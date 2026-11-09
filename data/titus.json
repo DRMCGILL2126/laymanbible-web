@@ -3,7 +3,7 @@
     "id": "titus",
     "name": "Titus",
     "testament": "New Testament",
-    "author": "Paul (attributed; debated among scholars)",
+    "author": "Paul the apostle",
     "dateWritten": "c. 62-66 AD",
     "writtenFrom": "Uncertain, possibly Nicopolis or Macedonia",
     "writtenTo": "Titus, Paul's delegate on the island of Crete",
@@ -108,17 +108,17 @@
       "wordStudies": [
         {
           "id": "elder",
-          "greek": "Greek: presbyteros",
-          "transliteration": "Elder",
-          "translatedAs": "An older man, and by extension, a community leader",
+          "greek": "Greek: πρεσβύτερος (presbyteros)",
+          "transliteration": "presbyteros",
+          "translatedAs": "elder",
           "meaning": "An older man, and by extension, a community leader. In Jewish and early Christian usage, elders were respected leaders who governed the community. Paul uses 'elder' (presbyteros) and 'overseer' (episkopos) interchangeably here.",
           "significance": "1:5"
         },
         {
           "id": "sound",
-          "greek": "Greek: hygiaino",
-          "transliteration": "Sound",
-          "translatedAs": "To be healthy",
+          "greek": "Greek: ὑγιαίνω (hygiainō)",
+          "transliteration": "hygiainō",
+          "translatedAs": "sound",
           "meaning": "To be healthy. Paul uses this medical term repeatedly for doctrine: 'sound' teaching is 'healthy' teaching. Doctrine is not abstract -- it either heals or sickens the community.",
           "significance": "1:9"
         }
@@ -141,8 +141,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The phrase 'God who never lies' may be a deliberate contrast with the Cretans, who were known as liars (see verse 12). God's truthfulness stands against Cretan cultural dishonesty.",
-            "now": "The claim that God made promises before creation raises deep questions about the nature of time, God's eternal plan, and the relationship between divine sovereignty and human history. Paul drops this massive theological claim into his opening greeting almost casually."
+            "then": "Writing to an island whose own poet called its people 'always liars' (verse 12), Paul opens by stressing that God 'can't lie.' His promises stand firm in a way human words never could.",
+            "now": "When people around us shade the truth, God's word stays completely reliable. A promise he made before time began is one a believer can rest on today."
           }
         },
         {
@@ -157,7 +157,7 @@
         {
           "number": 4,
           "text": "to Titus, my true child according to a common faith: Grace, mercy, and peace from God the Father and the Lord Jesus Christ our Savior.",
-          "explainer": "'To Titus, my true child in a common faith: Grace and peace from God the Father and Christ Jesus our Savior.' Titus receives the same 'true child' designation as Timothy (1 Timothy 1:2). The 'common faith' emphasizes what Paul and Titus share despite their different ethnic backgrounds (Jew and Greek).",
+          "explainer": "Titus gets the same title Paul gave Timothy -- 'true child' (1 Timothy 1:2) -- probably because Paul led him to faith. Their faith is 'common' because it is shared: Paul the Jew and Titus the Greek stand on exactly the same footing before God, and receive the same grace, mercy, and peace.",
           "annotations": [
             {
               "type": "person",
@@ -178,8 +178,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Appointing elders in every town', 'explanation': 'The Jewish synagogue model of elder governance was the template for early Christian church organization. Every Jewish community had a council of elders who managed community affairs. Paul adapted this model for Gentile churches, ensuring each local congregation had accountable leadership.'}"
+              "title": "Elders in every town",
+              "note": "Jewish communities were led by a council of elders who managed community affairs, and early churches followed a similar pattern. Paul wanted each local congregation on Crete to have its own accountable leaders rather than depend on a traveling apostle."
             }
           ],
           "crossReferences": [],
@@ -240,8 +240,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Teaching for shameful gain', 'explanation': 'Itinerant teachers in the ancient world often charged for their instruction. The false teachers on Crete were apparently profiting financially from their false teaching -- turning theology into a business that exploited families.'}"
+              "title": "Teaching for profit",
+              "note": "Traveling teachers in the ancient world often charged for their instruction. The false teachers on Crete were apparently making money from their teaching -- turning religion into a business that exploited whole families."
             }
           ],
           "crossReferences": [],
@@ -250,7 +250,7 @@
         {
           "number": 12,
           "text": "One of them, a prophet of their own, said, “Cretans are always liars, evil beasts, and idle gluttons.”",
-          "explainer": "'One of the Cretans, a prophet of their own, said, \"Cretans are always liars, evil beasts, lazy gluttons.\"' Paul quotes the Cretan poet Epimenides (c. 6th century BC), who was considered a prophet on Crete. This creates a logical paradox: if all Cretans are liars, and a Cretan said this, is the statement true?",
+          "explainer": "Paul quotes a Cretan poet, Epimenides (6th century BC), whom the Cretans themselves honored as a prophet. Even their own wise man said Cretans were known for lying, brutality, and laziness. It is also a famous puzzle: a Cretan saying all Cretans lie.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -277,14 +277,14 @@
         {
           "number": 15,
           "text": "To the pure, all things are pure; but to those who are defiled and unbelieving, nothing is pure; but both their mind and their conscience are defiled.",
-          "explainer": "'To the pure, all things are pure, but to the defiled and unbelieving, nothing is pure; but both their minds and their consciences are defiled.' Paul strikes at the root of the false teachers' asceticism: they make things unclean that God made clean. The problem is not in the things but in the people -- a defiled mind corrupts everything it touches.",
+          "explainer": "Paul strikes at the root of the false teachers' strict rules: they declared unclean what God made clean. The problem is not in the things themselves but in people. To the pure, God's gifts are pure; a defiled mind and conscience corrupt everything they touch.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Mark 7:15",
-              "text": "",
-              "connection": ""
+              "text": "There is nothing from outside of the man, that going into him can defile him; but the things which proceed out of the man are those that defile the man.",
+              "connection": "Jesus taught that nothing going into a person from outside makes them unclean; defilement comes from within. Paul applies the same truth against the Cretan teachers' food rules."
             }
           ],
           "thenVsNow": null
@@ -316,17 +316,17 @@
       "wordStudies": [
         {
           "id": "appeared",
-          "greek": "Greek: epiphaino",
-          "transliteration": "Appeared",
-          "translatedAs": "To shine upon, to become visible",
+          "greek": "Greek: ἐπιφαίνω (epiphainō)",
+          "transliteration": "epiphainō",
+          "translatedAs": "appeared",
           "meaning": "To shine upon, to become visible. The root of our word 'epiphany.' Paul uses it both for grace's first appearing in Christ and for the future glorious appearing at Christ's return. The gospel is bookended by two epiphanies.",
           "significance": "2:11"
         },
         {
           "id": "trains",
-          "greek": "Greek: paideuo",
-          "transliteration": "Trains",
-          "translatedAs": "To educate, discipline, train",
+          "greek": "Greek: παιδεύω (paideuō)",
+          "transliteration": "paideuō",
+          "translatedAs": "instructing",
           "meaning": "To educate, discipline, train. The word behind 'pedagogy.' Grace does not simply forgive -- it educates. It trains believers the way a tutor trains a child, shaping character through instruction and correction over time.",
           "significance": "2:12"
         }
@@ -348,8 +348,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Older men as models', 'explanation': \"In the ancient world, older men were expected to be the moral backbone of the community. Their behavior set the standard. Paul's instructions align with cultural expectations but ground them in Christian theology rather than social convention.\"}"
+              "title": "Older men as models",
+              "note": "In the ancient world, older men were expected to be the moral backbone of the community, and their behavior set the standard for others. Paul's instructions fit those expectations but root them in faith, love, and perseverance rather than mere social convention."
             }
           ],
           "crossReferences": [],
@@ -358,7 +358,7 @@
         {
           "number": 3,
           "text": "and that older women likewise be reverent in behavior, not slanderers nor enslaved to much wine, teachers of that which is good;",
-          "explainer": "'Older women likewise are to be reverent in behavior, not slanderers or slaves to much wine. They are to teach what is good.' Older women have a teaching role -- specifically mentoring younger women. They must model the behavior they teach.",
+          "explainer": "Older women are to be reverent in how they live, not gossips or heavy drinkers. They have a real teaching role -- especially mentoring younger women (verse 4) -- and they must model the good they teach.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -419,8 +419,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Slaves and masters on Crete', 'explanation': \"Slavery was pervasive throughout the Roman Empire. Cretan households included enslaved people in domestic and agricultural roles. Paul's instructions aim to make Christian slaves distinctive in their conduct, not to endorse the institution.\"}"
+              "title": "Slaves in Cretan households",
+              "note": "Slavery was everywhere in the Roman Empire, and Cretan households included enslaved people in domestic and farm work. Paul's aim is for Christian slaves to stand out by their honesty and faithfulness, making the gospel attractive -- not to endorse the institution."
             }
           ],
           "crossReferences": [],
@@ -429,7 +429,7 @@
         {
           "number": 10,
           "text": "not stealing, but showing all good fidelity; that they may adorn the doctrine of God, our Savior, in all things.",
-          "explainer": "'Not pilfering, but showing all good faith, so that in everything they may adorn the doctrine of God our Savior.' The stunning phrase: slaves can 'adorn' (kosmeo -- make beautiful, decorate) the doctrine of God. The lowest members of society, by their faithful conduct, make the gospel attractive. This is revolutionary -- the enslaved person becomes a theologian in action.",
+          "explainer": "Slaves were to be honest and completely trustworthy, not pilfering from their masters. Paul's striking point: by faithful conduct they adorn (kosmeō -- to decorate, make beautiful) the teaching about God our Savior. People with the lowest status could make the gospel beautiful to everyone around them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -438,7 +438,7 @@
         {
           "number": 11,
           "text": "For the grace of God has appeared, bringing salvation to all men,",
-          "explainer": "'For the grace of God has appeared, bringing salvation for all people.' This begins one of the greatest theological passages in Paul's letters. Grace is personified -- it 'appeared' (epiphany language), like the sun rising. It brings salvation not for a select group but for all people. This is the theological foundation for everything Paul has been instructing.",
+          "explainer": "This begins one of the richest passages in Paul's letters. God's grace has appeared -- like the sun rising -- in the coming of Jesus, bringing salvation not for a select group but for all people. This grace is the foundation for everything Paul has been teaching.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -456,8 +456,8 @@
           "crossReferences": [
             {
               "reference": "Romans 6:1-2",
-              "text": "",
-              "connection": ""
+              "text": "What shall we say then? Shall we continue in sin, that grace may abound? May it never be! We who died to sin, how could we live in it any longer?",
+              "connection": "Paul answers the same question there: grace never gives permission to keep sinning. Here he adds that grace actively trains believers to say no to ungodliness."
             }
           ],
           "thenVsNow": null
@@ -465,7 +465,7 @@
         {
           "number": 13,
           "text": "looking for the blessed hope and appearing of the glory of our great God and Savior, Jesus Christ;",
-          "explainer": "'Waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ.' Between the two epiphanies -- grace's past appearing and glory's future appearing -- believers live in hopeful expectation. The phrase 'our great God and Savior Jesus Christ' is one of the clearest affirmations of Christ's deity in the New Testament.",
+          "explainer": "Christians live between two appearings: grace has already appeared in Jesus' first coming, and his glory will appear when he returns. Calling him \"our great God and Savior, Jesus Christ\" is one of the clearest statements in the New Testament that Jesus is God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -480,8 +480,8 @@
           "crossReferences": [
             {
               "reference": "Exodus 19:5",
-              "text": "",
-              "connection": ""
+              "text": "Now therefore, if you will indeed obey my voice, and keep my covenant, then you shall be my own possession from among all peoples; for all the earth is mine;",
+              "connection": "God called Israel his 'own possession' at Sinai. Paul uses the same language for the people Christ has redeemed and purified for himself."
             }
           ],
           "thenVsNow": null
@@ -489,7 +489,7 @@
         {
           "number": 15,
           "text": "Say these things and exhort and reprove with all authority. Let no man despise you.",
-          "explainer": "'Declare these things; exhort and rebuke with all authority. Let no one disregard you.' Titus has the full weight of apostolic authority behind him. His teaching is not opinion but proclamation. 'Let no one disregard you' echoes the similar charge to Timothy (1 Timothy 4:12).",
+          "explainer": "Titus is to teach these things with full authority, because the authority is God's, not his own. His message is not personal opinion but proclamation. The charge that no one should despise him echoes Paul's words to Timothy (1 Timothy 4:12).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -514,17 +514,17 @@
       "wordStudies": [
         {
           "id": "regeneration",
-          "greek": "Greek: palingenesia",
-          "transliteration": "Regeneration",
-          "translatedAs": "New birth, renewal, being born again",
+          "greek": "Greek: παλιγγενεσία (palingenesia)",
+          "transliteration": "palingenesia",
+          "translatedAs": "regeneration",
           "meaning": "New birth, renewal, being born again. Used only here and in Matthew 19:28 in the New Testament. It describes the radical new beginning that salvation brings -- not improvement but complete re-creation.",
           "significance": "3:5"
         },
         {
           "id": "justified",
-          "greek": "Greek: dikaioo",
-          "transliteration": "Justified",
-          "translatedAs": "To declare righteous, to put right with God",
+          "greek": "Greek: δικαιόω (dikaioō)",
+          "transliteration": "dikaioō",
+          "translatedAs": "justified",
           "meaning": "To declare righteous, to put right with God. Justification is a legal metaphor: God the judge pronounces the defendant 'not guilty' -- not because of innocence but because of grace. In Titus, justification leads to inheritance -- becoming heirs of eternal life.",
           "significance": "3:7"
         }
@@ -533,14 +533,14 @@
         {
           "number": 1,
           "text": "Remind them to be in subjection to rulers and to authorities, to be obedient, to be ready for every good work,",
-          "explainer": "'Remind them to be submissive to rulers and authorities, to be obedient, to be ready for every good work.' Christians should be model citizens. In a Roman province like Crete, this was both practical wisdom (avoid persecution) and theological conviction (government serves God's purposes).",
+          "explainer": "Christians are to be model citizens -- respecting rulers and authorities, obeying, and ready to do good. On Crete under Roman rule, this was both practical wisdom and a matter of conviction: God uses government for his purposes.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Romans 13:1-7",
-              "text": "",
-              "connection": ""
+              "text": "Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God. Therefore he who resists the authority, withstands the ordinance of God; and those who withstand will receive to themselves judgment. For rulers are not a terror to the good…",
+              "connection": "Paul's fuller teaching on why Christians submit to governing authorities: rulers are appointed by God to restrain evil and reward good."
             }
           ],
           "thenVsNow": null
@@ -560,7 +560,7 @@
         {
           "number": 3,
           "text": "For we were also once foolish, disobedient, deceived, serving various lusts and pleasures, living in malice and envy, hateful, and hating one another.",
-          "explainer": "'For we ourselves were once foolish, disobedient, led astray, slaves to various passions and pleasures, passing our days in malice and envy, hated by others and hating one another.' Paul includes himself: 'we' were just as bad. This prevents any self-righteousness in Christian moral instruction. The catalog of pre-conversion vices is stark and honest.",
+          "explainer": "Paul includes himself: we too were once foolish, disobedient, and deceived, enslaved to our desires and full of hatred. This honest look at life before Christ keeps believers from self-righteousness and shows how much grace has changed them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -583,8 +583,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The false teachers promoted works-based righteousness through Jewish law observance. Paul counters with the most explicit denial possible: salvation is not based on 'works done by us in righteousness' but on God's mercy alone.",
-            "now": "This verse is a cornerstone of Protestant theology and the doctrine of sola gratia (grace alone). The phrase 'washing of regeneration' has been connected to baptism by many traditions, creating an ongoing discussion about the relationship between baptism and salvation."
+            "then": "The false teachers on Crete stressed law-keeping as the path to being right with God. Paul answers plainly: God saved us because of his mercy, not because of anything good we had done.",
+            "now": "No one earns salvation by a good track record; it is a gift of God's mercy and the Holy Spirit's renewing work. Christians understand the link between the 'washing' here and baptism in different ways, but all agree the new life is God's doing."
           }
         },
         {
@@ -596,8 +596,8 @@
           "crossReferences": [
             {
               "reference": "Joel 2:28",
-              "text": "",
-              "connection": ""
+              "text": "“It will happen afterward, that I will pour out my Spirit on all flesh; and your sons and your daughters will prophesy. Your old men will dream dreams. Your young men will see visions.",
+              "connection": "God promised through Joel to 'pour out' his Spirit on all people. Peter announced its fulfillment at Pentecost (Acts 2:17), and Paul speaks of that same Spirit poured out richly on believers."
             }
           ],
           "thenVsNow": null
@@ -605,7 +605,7 @@
         {
           "number": 7,
           "text": "that being justified by his grace, we might be made heirs according to the hope of eternal life.",
-          "explainer": "'So that being justified by his grace we might become heirs according to the hope of eternal life.' Justification by grace leads to inheritance. The legal metaphor (justified) flows into the family metaphor (heirs). We are declared righteous and adopted as children -- and children inherit the family estate.",
+          "explainer": "Being justified means being declared right with God, and it comes by his grace, not our effort. Paul moves from a courtroom picture to a family one: those declared righteous are adopted as children, and children become heirs of eternal life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -614,13 +614,13 @@
         {
           "number": 8,
           "text": "This saying is faithful, and concerning these things I desire that you affirm confidently, so that those who have believed God may be careful to maintain good works. These things are good and profitable to men;",
-          "explainer": "'The saying is trustworthy, and I want you to insist on these things, so that those who have believed in God may be careful to devote themselves to good works.' Another 'trustworthy saying' formula. The punchline of the entire letter: those saved by grace should be devoted to good works. Grace and works are not opposed -- grace produces works.",
+          "explainer": "Another trustworthy saying, and the punchline of the letter. Paul wants Titus to stress these truths so that those who believe God will devote themselves to good works. Grace and good works are not opposites -- grace is what produces them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The false teachers on Crete were producing arguments and divisions, not good works. Paul's emphasis on practical goodness was a direct counter to their speculative, fruitless theology.",
-            "now": "The tension between grace and works continues to generate theological discussion. Titus 3:5-8 is one of the clearest passages showing how they relate: grace saves (v.5), and saved people do good works (v.8). Works are not the cause but the result of salvation."
+            "then": "The false teachers on Crete were producing arguments and divisions, not good works. Paul's emphasis on practical goodness was a direct answer to their speculative, fruitless teaching.",
+            "now": "Grace saves (verse 5), and saved people get busy doing good (verse 8). Good works are not the price of salvation but its fruit -- a test any believer can apply to their own week."
           }
         },
         {
@@ -639,8 +639,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Two warnings then separation', 'explanation': 'This mirrors the Jewish principle of multiple witnesses and warnings before judgment (Deuteronomy 19:15). Paul adapts it for church discipline: give the divisive person two chances to repent, then protect the community by separating.'}"
+              "title": "Warning before separating",
+              "note": "Paul's two-step warning echoes Jesus' pattern for dealing with a brother who sins: go to him, then go again with others, and only then treat him as an outsider (Matthew 18:15-17). The goal is to give the divisive person real chances to repent while still protecting the church."
             }
           ],
           "crossReferences": [],
@@ -658,7 +658,7 @@
         {
           "number": 12,
           "text": "When I send Artemas to you, or Tychicus, be diligent to come to me to Nicopolis, for I have determined to winter there.",
-          "explainer": "'When I send Artemas or Tychicus to you, do your best to come to me at Nicopolis, for I have decided to spend the winter there.' Practical travel plans. Paul will send a replacement for Titus so that Titus can join Paul. Nicopolis in western Greece is the winter destination.",
+          "explainer": "Practical travel plans. Paul will send Artemas or Tychicus to take over in Crete so Titus can join him at Nicopolis, a city in western Greece, where Paul has decided to spend the winter.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -673,8 +673,8 @@
           "crossReferences": [
             {
               "reference": "Acts 18:24-28",
-              "text": "",
-              "connection": ""
+              "text": "Now a certain Jew named Apollos, an Alexandrian by race, an eloquent man, came to Ephesus. He was mighty in the Scriptures. This man had been instructed in the way of the Lord; and being fervent in spirit, he spoke and taught accurately the things concerning Jesus, although he knew only the baptism of John. He…",
+              "connection": "Introduces Apollos, the eloquent Alexandrian teacher who knew the Scriptures well. He is now traveling through Crete, and Titus is to supply what he needs."
             }
           ],
           "thenVsNow": null

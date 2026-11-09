@@ -43,20 +43,20 @@
         "name": "Sodom and Gomorrah",
         "description": "Ancient cities destroyed by God as judgment for their wickedness. Jude uses them as one of three warning examples of divine judgment alongside the Exodus generation and the fallen angels.",
         "culturalSignificance": "Sodom and Gomorrah were the quintessential examples of divine judgment in Jewish tradition. Their destruction by fire from heaven became proverbial for what happens when a community abandons moral boundaries.",
-        "modernLocation": "Traditionally located near the southern end of the Dead Sea, though the exact site is debated.",
+        "modernLocation": "Traditionally located near the southern end of the Dead Sea; the exact site is unknown.",
         "latitude": 31.1,
         "longitude": 35.4
       }
     ],
     "timeline": [
       {
-        "date": "c. 1400 BC (traditional)",
-        "event": "Exodus generation rebels in the wilderness",
+        "date": "c. 2000 BC (traditional)",
+        "event": "Destruction of Sodom and Gomorrah",
         "isThisBook": false
       },
       {
-        "date": "c. 2000 BC (traditional)",
-        "event": "Destruction of Sodom and Gomorrah",
+        "date": "c. 1446-1406 BC (traditional)",
+        "event": "Exodus generation rebels in the wilderness",
         "isThisBook": false
       },
       {
@@ -65,13 +65,13 @@
         "isThisBook": false
       },
       {
-        "date": "c. 49 AD",
-        "event": "Jerusalem Council; James leads the church",
+        "date": "c. 62 AD",
+        "event": "James the Just, Jude's brother, martyred in Jerusalem",
         "isThisBook": false
       },
       {
-        "date": "c. 62 AD",
-        "event": "James the Just martyred in Jerusalem",
+        "date": "c. 64-68 AD",
+        "event": "Nero persecutes Christians in Rome",
         "isThisBook": false
       },
       {
@@ -80,13 +80,13 @@
         "isThisBook": true
       },
       {
-        "date": "c. 64-68 AD",
-        "event": "Nero persecutes Christians in Rome",
+        "date": "70 AD",
+        "event": "Romans destroy Jerusalem and the Temple",
         "isThisBook": false
       },
       {
-        "date": "70 AD",
-        "event": "Romans destroy Jerusalem and the Temple",
+        "date": "c. 81-96 AD",
+        "event": "Emperor Domitian questions Jude's grandsons as descendants of David (recorded by Hegesippus)",
         "isThisBook": false
       }
     ]
@@ -103,31 +103,31 @@
           "God's preserving power",
           "The great doxology"
         ],
-        "contextInBook": "As a single-chapter book, this is the entire epistle. Jude shares significant material with 2 Peter 2, and scholars debate which letter borrowed from the other. Jude's unique contributions include his citations from 1 Enoch and the Assumption of Moses -- non-canonical Jewish texts that were widely read in the first century."
+        "contextInBook": "As a single-chapter book, this is the entire epistle. Jude shares much of its material with 2 Peter 2, where Peter gives a similar warning about false teachers. Jude also draws on 1 Enoch and the Assumption of Moses -- Jewish writings outside the Bible that were widely read in the first century -- using them as illustrations his readers would recognize."
       },
       "wordStudies": [
         {
           "id": "contend",
-          "greek": "Greek: epagonizomai",
-          "transliteration": "Contend",
-          "translatedAs": "To fight strenuously, to contend with great effort",
+          "greek": "Greek: ἐπαγωνίζομαι (epagōnizomai)",
+          "transliteration": "epagōnizomai",
+          "translatedAs": "contend earnestly",
           "meaning": "To fight strenuously, to contend with great effort. The word is an intensified form of agonizomai (from which we get 'agonize'). Jude is calling for an intense, sustained struggle to defend the faith -- not casual disagreement but vigorous defense.",
           "significance": "1:3"
         },
         {
           "id": "love_feasts",
-          "greek": "Greek: agapais",
-          "transliteration": "Love feasts",
-          "translatedAs": "Communal meals shared by early Christians, often c",
+          "greek": "Greek: ἀγάπη (agapē), here plural ἀγάπαις (agapais)",
+          "transliteration": "agapais",
+          "translatedAs": "love feasts",
           "meaning": "Communal meals shared by early Christians, often connected with the Lord's Supper. The word agape (love) gives them their name. These were practical expressions of Christian community where rich and poor ate together as equals.",
           "significance": "1:12"
         },
         {
           "id": "kept",
-          "greek": "Greek: tereo",
-          "transliteration": "Kept",
-          "translatedAs": "To guard, watch over, preserve",
-          "meaning": "To guard, watch over, preserve. Jude uses this word three times: believers are 'kept for Jesus Christ' (v.1), fallen angels are 'kept in chains' (v.6), and the gloom of darkness is 'kept' for false teachers (v.13). The same God who keeps believers safe keeps judgment certain for the wicked.",
+          "greek": "Greek: τηρέω (tēreō)",
+          "transliteration": "tēreō",
+          "translatedAs": "kept; keep",
+          "meaning": "To guard, watch over, preserve. Jude uses this word five times: believers are 'kept for Jesus Christ' (v.1), the angels did not 'keep' their first domain and so God has 'kept' them in chains (v.6), the blackness of darkness is 'reserved' for the false teachers (v.13), and believers must 'keep' themselves in God's love (v.21). The same God who keeps believers safe keeps judgment certain for the wicked.",
           "significance": "1:1"
         }
       ],
@@ -185,8 +185,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Turning grace into licentiousness', 'explanation': 'This heresy (antinomianism) argued that since God forgives freely, moral behavior is irrelevant. Some early groups claimed that the body was separate from the spirit, so what you did physically had no spiritual consequence. This logic turned Christian freedom into moral chaos.'}"
+              "title": "Grace Twisted Into License",
+              "note": "This error (sometimes called antinomianism, meaning 'against law') argued that since God forgives freely, moral behavior is irrelevant. Some early groups claimed that the body was separate from the spirit, so what you did physically had no spiritual consequence. This logic turned Christian freedom into moral chaos."
             }
           ],
           "crossReferences": [],
@@ -201,13 +201,13 @@
           "crossReferences": [
             {
               "reference": "Numbers 14:29-30",
-              "text": "",
-              "connection": ""
+              "text": "Your dead bodies shall fall in this wilderness; and all who were counted of you, according to your whole number, from twenty years old and upward, who have murmured against me, surely you shall not come into the land, concerning which I swore that I would make you dwell therein, except Caleb the son of Jephunneh,…",
+              "connection": "God declared that the adults who refused to trust him after the Exodus would die in the wilderness -- the judgment Jude recalls."
             },
             {
               "reference": "1 Corinthians 10:1-5",
-              "text": "",
-              "connection": ""
+              "text": "Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea; and were all baptized into Moses in the cloud and in the sea; and all ate the same spiritual food; and all drank the same spiritual drink. For they drank of a spiritual rock that followed them,…",
+              "connection": "Paul uses the same wilderness generation as a warning: all were rescued from Egypt, yet most of them fell in the desert."
             }
           ],
           "thenVsNow": null
@@ -219,20 +219,20 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': '1 Enoch and the Watchers', 'explanation': '1 Enoch was a widely read Jewish apocalyptic text that expanded on Genesis 6. It described 200 angels (Watchers) who descended to earth, married human women, and taught forbidden knowledge. Though not canonical, it profoundly influenced Jewish and early Christian thought about angels, demons, and final judgment.'}"
+              "title": "1 Enoch and the Watchers",
+              "note": "1 Enoch was a widely read Jewish writing that expanded on Genesis 6. It described 200 angels (the 'Watchers') who came down to earth, married human women, and taught forbidden knowledge. It is not part of the Bible, but it shaped how many Jews and early Christians talked about fallen angels and final judgment."
             }
           ],
           "crossReferences": [
             {
               "reference": "Genesis 6:1-4",
-              "text": "",
-              "connection": ""
+              "text": "When men began to multiply on the surface of the ground, and daughters were born to them, God’s sons saw that men’s daughters were beautiful, and they took any that they wanted for themselves as wives. Yahweh said, “My Spirit will not strive with man forever, because he also is flesh; so his days will be one…",
+              "connection": "The account of the 'sons of God' and human women that Jude's readers connected with the angels who left their proper place."
             },
             {
               "reference": "2 Peter 2:4",
-              "text": "",
-              "connection": ""
+              "text": "For if God didn’t spare angels when they sinned, but cast them down to Tartarus, and committed them to pits of darkness, to be reserved for judgment;",
+              "connection": "Peter gives the same example: God did not spare angels who sinned but cast them into darkness to be kept for judgment."
             }
           ],
           "thenVsNow": null
@@ -246,8 +246,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 19:1-29",
-              "text": "",
-              "connection": ""
+              "text": "The two angels came to Sodom at evening. Lot sat in the gate of Sodom. Lot saw them, and rose up to meet them. He bowed himself with his face to the earth, and he said, “See now, my lords, please come into your servant’s house, stay all night, wash your feet, and you can rise up early, and go on your way.” They…",
+              "connection": "The account of God raining fire on Sodom and Gomorrah after the men of Sodom tried to assault Lot's angelic visitors."
             }
           ],
           "thenVsNow": null
@@ -264,12 +264,12 @@
         {
           "number": 9,
           "text": "But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, “May the Lord rebuke you!”",
-          "explainer": "Jude cites a tradition from the Assumption of Moses (a lost Jewish text): the archangel Michael, when disputing with the devil about Moses' body, did not dare pronounce a slanderous judgment but said 'The Lord rebuke you.' If the highest archangel showed such restraint, how arrogant are these false teachers who casually slander spiritual realities they do not understand?",
+          "explainer": "Jude draws on a story from the Assumption of Moses, a Jewish writing whose ending is now lost: the archangel Michael, disputing with the devil over Moses' body, did not hurl insults but left judgment to God -- 'May the Lord rebuke you!' (the same words used in Zechariah 3:2). If the mightiest angel showed such restraint, the false teachers' casual mockery of spiritual powers is arrogance.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'The Assumption of Moses', 'explanation': \"A Jewish pseudepigraphal text, now mostly lost, that apparently described a dispute between Michael and Satan over the body of Moses after his death. Jude's citation of this non-canonical text shows that early Christians were willing to draw on Jewish traditions beyond the Hebrew Bible when they contained useful illustrations.\"}"
+              "title": "The Assumption of Moses",
+              "note": "A Jewish writing, only partly preserved today, whose lost ending apparently described a dispute between Michael and Satan over the body of Moses after his death. Jude uses this familiar story the way a preacher might use a well-known illustration, to make a point his readers would immediately grasp."
             }
           ],
           "crossReferences": [],
@@ -293,18 +293,18 @@
           "crossReferences": [
             {
               "reference": "Genesis 4:3-8",
-              "text": "",
-              "connection": ""
+              "text": "As time passed, Cain brought an offering to Yahweh from the fruit of the ground. Abel also brought some of the firstborn of his flock and of its fat. Yahweh respected Abel and his offering, but he didn’t respect Cain and his offering. Cain was very angry, and the expression on his face fell. Yahweh said to Cain,…",
+              "connection": "Cain killed his brother Abel out of jealousy after God accepted Abel's offering -- the first 'way' Jude names."
             },
             {
               "reference": "Numbers 22-24; 31:16",
-              "text": "",
-              "connection": ""
+              "text": "The children of Israel traveled, and encamped in the plains of Moab beyond the Jordan at Jericho. Balak the son of Zippor saw all that Israel had done to the Amorites. …",
+              "connection": "Balaam was hired to curse Israel, and later his advice led Israel into immorality and idolatry -- the error of corrupting others for gain."
             },
             {
               "reference": "Numbers 16:1-35",
-              "text": "",
-              "connection": ""
+              "text": "Now Korah, the son of Izhar, the son of Kohath, the son of Levi, with Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took some men. They rose up before Moses, with some of the children of Israel, two hundred fifty princes of the congregation, called to the assembly, men of renown.…",
+              "connection": "Korah led a revolt against the leadership God gave through Moses and Aaron, and the earth swallowed the rebels."
             }
           ],
           "thenVsNow": {
@@ -315,7 +315,7 @@
         {
           "number": 12,
           "text": "These are hidden rocky reefs in your love feasts when they feast with you, shepherds who without fear feed themselves; clouds without water, carried along by winds; autumn trees without fruit, twice dead, plucked up by the roots;",
-          "explainer": "The false teachers are 'hidden reefs' at the community's love feasts -- invisible dangers that can wreck ships. They feast shamelessly, 'feeding only themselves.' Four devastating nature metaphors follow: waterless clouds (promising rain but delivering nothing), late autumn trees without fruit (doubly dead and uprooted), wild waves of the sea (foaming up their own shame), and wandering stars (for whom the blackest darkness is reserved forever).",
+          "explainer": "Jude turns to nature for pictures of the false teachers. They are hidden reefs at the church's love feasts -- unseen dangers that wreck ships -- and shepherds who feed only themselves. They are clouds that promise rain but blow past dry, and autumn trees with no fruit, uprooted and 'twice dead.' All show, no substance.",
           "annotations": [
             {
               "type": "word",
@@ -327,8 +327,8 @@
           ],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Hidden reefs', 'explanation': \"Some translations read 'spots' or 'blemishes,' but the Greek spilas most likely means submerged rocks that shipwreck unwary sailors. Mediterranean seafaring was dangerous, and hidden reefs were every captain's nightmare. The metaphor captures how false teachers look like part of the community while secretly destroying it.\"}"
+              "title": "Hidden Reefs",
+              "note": "Some translations read 'spots' or 'blemishes,' but the Greek spilas most likely means submerged rocks that shipwreck unwary sailors. Mediterranean seafaring was dangerous, and hidden reefs were every captain's nightmare. The metaphor captures how false teachers look like part of the community while secretly destroying it."
             }
           ],
           "crossReferences": [],
@@ -337,7 +337,7 @@
         {
           "number": 13,
           "text": "wild waves of the sea, foaming out their own shame; wandering stars, for whom the blackness of darkness has been reserved forever.",
-          "explainer": "Wild waves of the sea foaming up their own shame, wandering stars for whom the gloom of utter darkness has been reserved forever. The 'wandering stars' may allude to the fate of the fallen angels in 1 Enoch, where disobedient stars (a symbol for angels) are imprisoned in a place of darkness. The metaphors pile up to create a devastating portrait of spiritual emptiness.",
+          "explainer": "Two more pictures finish the portrait. Like wild waves that churn up foam and debris on the shore, these teachers spill out their own shame. Like 'wandering stars' that leave their course, they are headed for darkness forever -- an image 1 Enoch also uses for rebellious angels.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -350,23 +350,33 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Seventh from Adam', 'explanation': \"In Jewish numerology, seven signified completeness and perfection. Enoch's position as seventh from Adam gave his prophecies special authority. The genealogy runs: Adam, Seth, Enosh, Kenan, Mahalalel, Jared, Enoch.\"}"
+              "title": "Seventh From Adam",
+              "note": "Counting Adam as the first, Enoch was the seventh generation: Adam, Seth, Enosh, Kenan, Mahalalel, Jared, Enoch. Genesis 5:24 says Enoch 'walked with God' and was taken by God without dying, which made him an honored figure in Jewish tradition."
             }
           ],
           "crossReferences": [
             {
               "reference": "Genesis 5:18-24",
-              "text": "",
-              "connection": ""
-            },
-            {
-              "reference": "1 Enoch 1:9",
-              "text": "",
-              "connection": ""
+              "text": "Jared lived one hundred sixty-two years, then became the father of Enoch. Jared lived after he became the father of Enoch eight hundred years, and became the father of other sons and daughters. All of the days of Jared were nine hundred sixty-two years, then he died. Enoch lived sixty-five years, then became the…",
+              "connection": "Genesis lists Enoch as the seventh generation from Adam and says he walked with God and was taken by God."
             }
           ],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "Why does Jude quote the Book of Enoch?",
+              "views": [
+                {
+                  "label": "Selective quotation view",
+                  "text": "Many Christians hold that Jude quotes a well-known Jewish writing, 1 Enoch 1:9, because this particular saying spoke truly about God's coming judgment, without treating the whole book as Scripture. Paul similarly quoted Greek poets when their words fit (Acts 17:28; Titus 1:12). Guided by the Spirit, Jude affirms the truth of the words he cites, which his readers already knew."
+                },
+                {
+                  "label": "Enoch as Scripture",
+                  "text": "Others think Jude, like many Jews of his day, treated 1 Enoch as a truly prophetic book. He says Enoch \"prophesied,\" and Jude 6 echoes Enoch's account of imprisoned angels. Copies of Enoch were found among the Dead Sea Scrolls, early Christian writers such as Tertullian valued it, and the Ethiopian Orthodox Church still includes it in its Bible."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 15,
@@ -407,13 +417,13 @@
           "crossReferences": [
             {
               "reference": "2 Peter 3:3",
-              "text": "",
-              "connection": ""
+              "text": "knowing this first, that in the last days mockers will come, walking after their own lusts,",
+              "connection": "Peter gives the same apostolic warning: in the last days scoffers will come, following their own desires."
             },
             {
               "reference": "Acts 20:29-30",
-              "text": "",
-              "connection": ""
+              "text": "For I know that after my departure, vicious wolves will enter in among you, not sparing the flock. Men will arise from among your own selves, speaking perverse things, to draw away the disciples after them.",
+              "connection": "Paul warned the Ephesian elders that savage wolves would come in and men would rise up from among them to draw disciples away."
             }
           ],
           "thenVsNow": null
@@ -430,7 +440,7 @@
         {
           "number": 20,
           "text": "But you, beloved, keep building up yourselves on your most holy faith, praying in the Holy Spirit.",
-          "explainer": "Jude now gives four positive commands to the community: build yourselves up in your most holy faith, pray in the Holy Spirit, keep yourselves in the love of God, and wait for the mercy of our Lord Jesus Christ. The first command begins here -- building up through the faith that was 'once for all delivered' (echoing verse 3).",
+          "explainer": "Now Jude turns to what believers should do, giving four commands across verses 20-21. The first two are here: keep building yourselves up on 'your most holy faith' -- the faith delivered once for all (verse 3) -- and pray in the Holy Spirit, the very Spirit the false teachers lack (verse 19).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -466,8 +476,8 @@
           "crossReferences": [
             {
               "reference": "Zechariah 3:2-4",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh said to Satan, “Yahweh rebuke you, Satan! Yes, Yahweh who has chosen Jerusalem rebuke you! Isn’t this a burning stick plucked out of the fire?” Now Joshua was clothed with filthy garments, and was standing before the angel. He answered and spoke to those who stood before him, saying, “Take the filthy…",
+              "connection": "Zechariah sees the high priest Joshua as 'a burning stick plucked from the fire,' and God removes his filthy clothes -- the same images of rescue and stained garments Jude uses."
             }
           ],
           "thenVsNow": null
@@ -487,7 +497,7 @@
         {
           "number": 25,
           "text": "to God our Savior, who alone is wise, be glory and majesty, dominion and power, both now and forever. Amen.",
-          "explainer": "To the only God our Savior, through Jesus Christ our Lord, be glory, majesty, dominion, and authority, before all time, now, and forever. Amen. The doxology ascribes to God four attributes -- glory, majesty, dominion, authority -- and places them outside time itself: before all ages, in the present, and into all eternity. The letter that began with alarm ends with worship.",
+          "explainer": "The doxology names God as Savior and the only wise God, and gives him glory, majesty, dominion, and power, 'both now and forever.' A letter that began with alarm about false teachers ends in worship, reminding readers that all authority belongs to God alone.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

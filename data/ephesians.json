@@ -3,7 +3,7 @@
     "id": "ephesians",
     "name": "Ephesians",
     "testament": "New Testament",
-    "author": "Paul the Apostle (debated; possibly a close associate writing in Paul's name)",
+    "author": "Paul the Apostle",
     "dateWritten": "c. 60-62 AD",
     "writtenFrom": "Rome, during Paul's first imprisonment",
     "writtenTo": "The church in Ephesus and surrounding churches in Asia Minor",
@@ -11,7 +11,7 @@
     "verseCount": 155,
     "explainer": {
       "overview": "Ephesians is the most majestic and cosmic of Paul's letters. While Galatians is a battlefield and Corinthians a courtroom, Ephesians is a cathedral. Paul soars to theological heights describing God's eternal plan to unite all things in Christ -- things in heaven and on earth. The letter divides cleanly: chapters 1-3 describe what God has done (spiritual blessings, salvation by grace, the mystery of Jew-Gentile unity in Christ); chapters 4-6 describe how believers should live in response (unity, holiness, household relationships, and spiritual warfare). The language is elevated, the sentences are long, and the vision is breathtaking.",
-      "historicalContext": "Paul writes from prison in Rome (c. 60-62 AD). Ephesus was the capital of the Roman province of Asia and one of the largest cities in the empire. Paul spent over two years there (Acts 19) and had deep relationships with the church. Some scholars believe the letter was circular -- sent to multiple churches in the region, not just Ephesus. The oldest manuscripts omit 'in Ephesus' from 1:1, supporting this theory.",
+      "historicalContext": "Paul writes from prison in Rome (c. 60-62 AD). Ephesus was the leading city of the Roman province of Asia and one of the largest cities in the empire. Paul spent over two years there (Acts 19) and had deep relationships with the church. The letter may also have been meant to be passed around to other churches in the region; a few of the oldest manuscripts lack the words 'in Ephesus' in 1:1.",
       "whyItMatters": "Ephesians presents the most expansive vision of the church in the New Testament. It is not a local congregation but a cosmic reality -- the body of Christ, the fullness of him who fills all in all. The letter's teaching on grace ('by grace you have been saved through faith, and this is not your own doing') is the clearest summary of the gospel in Paul's letters. Its vision of Jew-Gentile unity, household ethics, and spiritual warfare continue to shape Christian theology and practice.",
       "keyThemes": [
         "Spiritual blessings in Christ",
@@ -97,17 +97,17 @@
       "wordStudies": [
         {
           "id": "blessed",
-          "greek": "Greek: eulogetos / eulogeo",
-          "transliteration": "Blessed",
-          "translatedAs": "Two related words: God is 'blessed' (praised, eulo",
+          "greek": "Greek: εὐλογητός / εὐλογέω (eulogētos / eulogeō)",
+          "transliteration": "eulogētos / eulogeō",
+          "translatedAs": "Blessed",
           "meaning": "Two related words: God is 'blessed' (praised, eulogetos) and has 'blessed' us (eulogeo, bestowed benefits). The same root gives us 'eulogy.' God is praised because he has bestowed every spiritual benefit.",
           "significance": "1:3"
         },
         {
           "id": "mystery",
-          "greek": "Greek: mysterion",
-          "transliteration": "Mystery",
-          "translatedAs": "Not a puzzle to be solved but a divine secret now ",
+          "greek": "Greek: μυστήριον (mystērion)",
+          "transliteration": "mystērion",
+          "translatedAs": "Mystery",
           "meaning": "Not a puzzle to be solved but a divine secret now revealed. In Paul's usage, the 'mystery' is God's plan to unite Jews and Gentiles in Christ -- something hidden for ages but now made known through the gospel.",
           "significance": "1:9"
         }
@@ -116,16 +116,31 @@
         {
           "number": 1,
           "text": "Paul, an apostle of Christ Jesus through the will of God, to the saints who are at Ephesus, and the faithful in Christ Jesus:",
-          "explainer": "Paul, an apostle of Christ Jesus by the will of God, to the saints who are in Ephesus and are faithful in Christ Jesus. Some ancient manuscripts omit 'in Ephesus,' suggesting this was a circular letter for multiple churches in Asia Minor.",
+          "explainer": "Paul opens by naming himself an apostle -- one sent by Christ -- by God's will, not his own choice. He writes to God's holy people in Ephesus. A few early copies lack the words 'at Ephesus,' so the letter may also have been passed around other churches in the region.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "Did Paul write Ephesians?",
+              "views": [
+                {
+                  "label": "Traditional view",
+                  "text": "The letter names Paul as its author twice (1:1; 3:1), and early Christians accepted it without question; Polycarp cites it as Scripture and Irenaeus quotes it as Paul's. Supporters explain its long sentences and distinctive style by its prayerful, worshipful tone and its purpose as a circular letter, and note its close parallels with Colossians, written at about the same time."
+                },
+                {
+                  "label": "Critical scholars' view",
+                  "text": "Ephesians was written after Paul's death, perhaps around AD 80-90, by a follower writing in his name to apply his teaching to a new generation. Supporters point to its long, flowing sentences, vocabulary unlike Paul's undisputed letters, its view of the church as universal, and its close dependence on Colossians. This view is common among critical scholars, who note that writing in a teacher's name was a known ancient practice."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 2,
           "text": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
-          "explainer": "Grace and peace from God our Father and the Lord Jesus Christ. The standard Pauline greeting -- grace as the source, peace as the result.",
+          "explainer": "This is Paul's usual greeting, but it is more than a polite hello. Grace is God's undeserved kindness, the source of everything; peace is the wholeness that results from it. Both come from the Father and the Lord Jesus together.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -134,7 +149,7 @@
         {
           "number": 3,
           "text": "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavenly places in Christ;",
-          "explainer": "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly places. This verse launches the longest sentence in the Greek New Testament (vv. 3-14). 'Every spiritual blessing' -- nothing is held back. The blessings are already given, not promised for the future.",
+          "explainer": "Paul bursts into praise, beginning one long sentence that runs through verse 14 in the Greek. Because believers are united to Christ, God has already given them every spiritual blessing -- nothing held back. These blessings are not just promised for the future; they belong to believers now.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -152,8 +167,8 @@
           "crossReferences": [
             {
               "reference": "Romans 8:29-30",
-              "text": "",
-              "connection": ""
+              "text": "For whom he foreknew, he also predestined to be conformed to the image of his Son, that he might be the firstborn among many brothers. Whom he predestined, those he also called. Whom he called, those he also justified. Whom he justified, those he also glorified.",
+              "connection": "Paul traces the same chain of God's purpose: those he foreknew he predestined to be conformed to the image of his Son, and then called, justified, and glorified."
             }
           ],
           "thenVsNow": null
@@ -179,14 +194,14 @@
         {
           "number": 7,
           "text": "in whom we have our redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace,",
-          "explainer": "In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace. Redemption means being bought out of slavery. The price was Christ's blood. The measure of grace is not its existence but its riches -- God gives extravagantly.",
+          "explainer": "Redemption means being bought out of slavery, and the price paid was Christ's own blood. Through his death believers are forgiven for their sins. God does not give this grudgingly but out of the riches of his grace -- he gives extravagantly.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Colossians 1:14",
-              "text": "",
-              "connection": ""
+              "text": "in whom we have our redemption, the forgiveness of our sins;",
+              "connection": "Nearly the same words in Paul's sister letter: in Christ we have redemption, the forgiveness of sins."
             }
           ],
           "thenVsNow": null
@@ -260,7 +275,7 @@
         {
           "number": 15,
           "text": "For this cause I also, having heard of the faith in the Lord Jesus which is among you, and the love which you have toward all the saints,",
-          "explainer": "Paul has heard of the Ephesians' faith in the Lord Jesus and their love toward all the saints. The phrasing suggests some distance between Paul and the recipients, consistent with the circular letter theory.",
+          "explainer": "Paul has heard good news of their faith in the Lord Jesus and their love for all God's people. Faith and love belong together: trust in Christ shows itself in care for other believers, and this report moves Paul to the thanksgiving and prayer that follow.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -278,7 +293,7 @@
         {
           "number": 17,
           "text": "that the God of our Lord Jesus Christ, the Father of glory, may give to you a spirit of wisdom and revelation in the knowledge of him;",
-          "explainer": "Paul prays that the God of our Lord Jesus Christ, the Father of glory, would give them the Spirit of wisdom and of revelation in the knowledge of him. He does not pray for new blessings but for understanding of blessings already given.",
+          "explainer": "Paul's prayer is not for new blessings but for deeper understanding of the ones already given. He asks the Father to give believers wisdom and insight from God himself, so they can know him more fully and personally.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -314,8 +329,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 110:1",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”",
+              "connection": "God says to David's Lord, 'Sit at my right hand, until I make your enemies your footstool.' Paul sees this fulfilled when God seated the risen Christ at his right hand."
             }
           ],
           "thenVsNow": null
@@ -323,12 +338,12 @@
         {
           "number": 21,
           "text": "far above all rule, and authority, and power, and dominion, and every name that is named, not only in this age, but also in that which is to come.",
-          "explainer": "Far above all rule, authority, power, dominion, and every name that is named, not only in this age but also in the one to come. Christ's exaltation is above every conceivable power structure -- spiritual, political, cosmic. Paul catalogs every category of authority and puts Christ above them all.",
+          "explainer": "Paul lists every kind of authority he can think of -- spiritual, political, or cosmic, now or in the age to come -- and places the risen Christ far above all of them. No power anywhere outranks him.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Spiritual powers', 'explanation': \"In the world of Ephesus, people lived in fear of spiritual forces -- angels, demons, astrological powers, magical beings. Paul's list of 'rule, authority, power, dominion' covers every category of supernatural power the Ephesians might fear. Christ is above them all.\"}"
+              "title": "Christ Above Every Power",
+              "note": "In the world of Ephesus, people lived in fear of spiritual forces -- angels, demons, astrological powers, and magical beings. Paul's list of 'rule, authority, power, and dominion' covers every kind of supernatural power the Ephesians might fear. Christ is above them all."
             }
           ],
           "crossReferences": [],
@@ -346,7 +361,7 @@
         {
           "number": 23,
           "text": "which is his body, the fullness of him who fills all in all.",
-          "explainer": "The church is his body, the fullness of him who fills all in all. This is one of the most extraordinary claims in the New Testament: the church is the 'fullness' (pleroma) of Christ. Christ fills everything, and the church is the vessel through which he does it.",
+          "explainer": "The church is Christ's body -- an extraordinary claim -- and Paul calls it his 'fullness' (Greek plērōma). Christ fills all things, and the church is the place where his presence and life are seen and shared in the world.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -371,16 +386,16 @@
       "wordStudies": [
         {
           "id": "grace",
-          "greek": "Greek: charis",
-          "transliteration": "Grace",
+          "greek": "Greek: χάρις (charis)",
+          "transliteration": "charis",
           "translatedAs": "Unmerited favor, a free gift",
           "meaning": "Unmerited favor, a free gift. In Ephesians 2:8-9, Paul makes grace the sole basis of salvation, explicitly excluding human works as a contributing factor. Grace is not a reward for effort but a gift that precedes and enables any response.",
           "significance": "2:8"
         },
         {
           "id": "workmanship",
-          "greek": "Greek: poiema",
-          "transliteration": "Workmanship",
+          "greek": "Greek: ποίημα (poiēma)",
+          "transliteration": "poiēma",
           "translatedAs": "Something made, a product of creative work",
           "meaning": "Something made, a product of creative work. English 'poem' derives from it. Believers are God's artwork, his masterpiece. They are not self-made but God-made, created for a purpose.",
           "significance": "2:10"
@@ -408,7 +423,7 @@
         {
           "number": 3,
           "text": "among whom we also all once lived in the lusts of our flesh, doing the desires of the flesh and of the mind, and were by nature children of wrath, even as the rest.",
-          "explainer": "All of us once lived in the passions of our flesh, carrying out the desires of the body and the mind. 'All of us' -- Paul includes himself. Jews and Gentiles alike were children of wrath by nature. No one is exempt.",
+          "explainer": "Paul quickly adds 'we also' -- he and his fellow Jewish believers were no better off than the Gentiles. Everyone once followed selfish desires of body and mind, and by nature all stood under God's just anger. The need for rescue is universal, which sets up the 'But God' of verse 4.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -429,7 +444,7 @@
         {
           "number": 5,
           "text": "even when we were dead through our trespasses, made us alive together with Christ (by grace you have been saved),",
-          "explainer": "Even when we were dead in our trespasses, God made us alive together with Christ -- by grace you have been saved. The parenthetical 'by grace you have been saved' interrupts the sentence because Paul cannot contain himself. He will develop this in verses 8-9, but he blurts it out here first.",
+          "explainer": "Spiritually dead people cannot revive themselves, but God made believers alive together with Christ. Paul is so moved that he breaks off mid-sentence to exclaim that it is all by grace. He will explain this fully in verses 8-9, but he can't wait to say it here.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -444,8 +459,8 @@
           "crossReferences": [
             {
               "reference": "Colossians 3:1-3",
-              "text": "",
-              "connection": ""
+              "text": "If then you were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God. Set your mind on the things that are above, not on the things that are on the earth. For you died, and your life is hidden with Christ in God.",
+              "connection": "Paul draws the practical lesson: since believers have been raised with Christ, they should set their minds on things above, where Christ is seated."
             }
           ],
           "thenVsNow": null
@@ -462,13 +477,13 @@
         {
           "number": 8,
           "text": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,",
-          "explainer": "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God. The most concise summary of the gospel in the entire Bible. Three clarifications: (1) the means is grace, (2) the instrument is faith, (3) even the faith is God's gift.",
+          "explainer": "This is one of the clearest summaries of the gospel in the Bible. Salvation comes by grace -- God's undeserved kindness -- and is received through faith, simply trusting Christ. None of it starts with us; the whole of salvation is God's gift.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a world where every relationship involved obligation and reciprocity, a completely free gift with no strings attached was almost unthinkable. Paul insists salvation is entirely gratuitous.",
-            "now": "This verse is the foundation of Protestant soteriology (doctrine of salvation). The debate over whether 'this' refers to grace, faith, or the whole package has occupied theologians for centuries, but the basic point is clear: salvation is a gift."
+            "then": "In a world where every relationship involved obligation and repayment, a completely free gift with no strings attached was almost unthinkable. Paul insists salvation is entirely free.",
+            "now": "No one earns their way to God. Salvation is a gift received with empty hands, which frees believers from anxiously trying to prove themselves and turns their obedience into grateful response."
           }
         },
         {
@@ -483,7 +498,7 @@
         {
           "number": 10,
           "text": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
-          "explainer": "We are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them. Works are not the cause of salvation but the result. God prepared the good works before we were born; we walk into them by his design.",
+          "explainer": "Right after saying salvation is not by works, Paul shows where works fit: they are the result, not the cause. Believers are God's handiwork, newly created in Christ, and God planned the good they would do before they were born. They simply walk into it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -496,8 +511,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Circumcision/Uncircumcision', 'explanation': \"Jews defined Gentiles by their lack of circumcision. The term 'uncircumcision' was a slur -- it meant 'outsider, unclean, not part of God's people.' Paul notes that circumcision itself is merely 'made by hands,' implying it is a human work, not the ultimate marker of belonging.\"}"
+              "title": "'Uncircumcision' as a Label",
+              "note": "Jews defined Gentiles by their lack of circumcision, and 'the uncircumcision' was often a term of contempt meaning outsiders who were not part of God's people. Paul notes that circumcision itself is merely 'made by hands' -- a physical mark, not the true sign of belonging to God."
             }
           ],
           "crossReferences": [],
@@ -506,7 +521,7 @@
         {
           "number": 12,
           "text": "that you were at that time separate from Christ, alienated from the commonwealth of Israel, and strangers from the covenants of the promise, having no hope and without God in the world.",
-          "explainer": "Remember that you were separated from Christ, alienated from the commonwealth of Israel, strangers to the covenants of promise, having no hope and without God in the world. Five deprivations: no Messiah, no citizenship, no covenants, no hope, no God. This was the Gentile condition -- total spiritual bankruptcy.",
+          "explainer": "Paul reminds his Gentile readers of their former condition, listing five losses: no Messiah, no place among God's people Israel, no share in God's covenant promises, no hope, and no God. Before Christ they were spiritually bankrupt.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -515,14 +530,14 @@
         {
           "number": 13,
           "text": "But now in Christ Jesus you who once were far off are made near in the blood of Christ.",
-          "explainer": "But now in Christ Jesus you who once were far off have been brought near by the blood of Christ. 'Far off' and 'near' are technical Jewish terms. Jews were 'near' to God; Gentiles were 'far off.' Christ's blood has eliminated the distance.",
+          "explainer": "Jews spoke of themselves as near to God and of Gentiles as far off. Through Christ's death on the cross, that distance has been removed completely. Gentiles who were once outsiders are now brought close to God, on the same footing as everyone else.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Isaiah 57:19",
-              "text": "",
-              "connection": ""
+              "text": "I create the fruit of the lips: Peace, peace, to him who is far off and to him who is near,” says Yahweh; “and I will heal them.”",
+              "connection": "Isaiah's promise of 'peace, peace, to him who is far off and to him who is near,' which Paul applies to Gentiles (far) and Jews (near) brought together in Christ."
             }
           ],
           "thenVsNow": null
@@ -534,8 +549,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'The dividing wall', 'explanation': 'The Jerusalem Temple had a literal stone barrier (the soreg) separating the Court of the Gentiles from the inner courts. Inscriptions in Greek and Latin warned that any Gentile who passed beyond it would be responsible for their own death. This physical wall symbolized the theological wall between Jew and Gentile.'}"
+              "title": "The Temple Barrier",
+              "note": "The Jerusalem Temple had a stone barrier (the soreg) separating the Court of the Gentiles from the inner courts. Warning inscriptions, two of which have been found, told any Gentile who passed beyond it that he would be responsible for his own death. This physical wall pictured the deep divide between Jew and Gentile that Christ has torn down."
             }
           ],
           "crossReferences": [],
@@ -565,7 +580,7 @@
         {
           "number": 17,
           "text": "He came and preached peace to you who were far off and to those who were near.",
-          "explainer": "He came and preached peace to you who were far off and peace to those who were near. Christ's peace is for both groups -- Gentiles who were far and Jews who were near. The gospel does not favor either side.",
+          "explainer": "Jesus' message of peace was for everyone -- Gentiles, who had been far from God, and Jews, who had been near. The gospel doesn't favor one group over the other; both need it, and both receive it on the same terms.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -574,7 +589,7 @@
         {
           "number": 18,
           "text": "For through him we both have our access in one Spirit to the Father.",
-          "explainer": "Through Christ we both have access in one Spirit to the Father. Trinitarian access: through Christ (the mediator), in the Spirit (the means), to the Father (the destination). Jew and Gentile approach God on the same terms.",
+          "explainer": "The whole Trinity is at work here: believers come through Christ, who opens the way, by the Holy Spirit, who brings them in, to the Father, who welcomes them. Jews and Gentiles approach God on exactly the same terms.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -583,7 +598,7 @@
         {
           "number": 19,
           "text": "So then you are no longer strangers and foreigners, but you are fellow citizens with the saints, and of the household of God,",
-          "explainer": "You are no longer strangers and aliens but fellow citizens with the saints and members of the household of God. The political metaphor (citizenship) merges with the family metaphor (household). Gentiles have both civic rights and family belonging.",
+          "explainer": "Paul mixes two pictures. Gentile believers are now citizens of God's kingdom alongside all his people, and they are also members of God's own family. They have both full rights and true belonging -- no longer outsiders looking in.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -592,14 +607,14 @@
         {
           "number": 20,
           "text": "being built on the foundation of the apostles and prophets, Christ Jesus himself being the chief cornerstone;",
-          "explainer": "Built on the foundation of the apostles and prophets, Christ Jesus himself being the cornerstone. The church is a building. The apostles and prophets are the foundation. Christ is the cornerstone -- the stone that determines the alignment of everything else.",
+          "explainer": "Paul pictures the church as a building. The apostles and prophets, who first received and taught God's message, are its foundation. Christ is the chief cornerstone -- the first stone laid, which sets the line for everything else built on it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "1 Corinthians 3:10-11",
-              "text": "",
-              "connection": ""
+              "text": "According to the grace of God which was given to me, as a wise master builder I laid a foundation, and another builds on it. But let each man be careful how he builds on it. For no one can lay any other foundation than that which has been laid, which is Jesus Christ.",
+              "connection": "Paul describes himself as laying the church's foundation, which is Jesus Christ himself -- no other foundation can be laid."
             }
           ],
           "thenVsNow": null
@@ -640,16 +655,16 @@
       "wordStudies": [
         {
           "id": "stewardship/dispensation",
-          "greek": "Greek: oikonomia",
-          "transliteration": "Stewardship/Dispensation",
-          "translatedAs": "The management of a household",
+          "greek": "Greek: οἰκονομία (oikonomia)",
+          "transliteration": "oikonomia",
+          "translatedAs": "Administration, stewardship",
           "meaning": "The management of a household. Paul was given the 'stewardship of God's grace' -- he is the household manager responsible for distributing God's grace to the Gentiles. The English word 'economy' comes from this root.",
           "significance": "3:2"
         },
         {
           "id": "comprehend",
-          "greek": "Greek: katalambano",
-          "transliteration": "Comprehend",
+          "greek": "Greek: καταλαμβάνω (katalambanō)",
+          "transliteration": "katalambanō",
           "translatedAs": "To seize, grasp, lay hold of",
           "meaning": "To seize, grasp, lay hold of. Paul prays that believers would be able to 'seize' the dimensions of Christ's love. The word implies both intellectual understanding and experiential apprehension -- you do not just think about it; you grab hold of it.",
           "significance": "3:18"
@@ -725,7 +740,7 @@
         {
           "number": 8,
           "text": "To me, the very least of all saints, was this grace given, to preach to the Gentiles the unsearchable riches of Christ,",
-          "explainer": "To Paul, the very least of all the saints, this grace was given: to preach to the Gentiles the unsearchable riches of Christ. 'The very least of all saints' -- Paul coins a word (elachistoteros, a comparative of a superlative) to express how undeserving he feels. The greatest missionary in history considers himself the smallest saint.",
+          "explainer": "Paul calls himself less than the least of God's people, even coining a Greek word (elachistoteros) to say it. The man God used to carry the gospel across the Roman world never got over the wonder that God chose him to share Christ's endless riches with the Gentiles.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -749,8 +764,8 @@
           "crossReferences": [
             {
               "reference": "1 Peter 1:12",
-              "text": "",
-              "connection": ""
+              "text": "To them it was revealed, that not to themselves, but to you, they ministered these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.",
+              "connection": "Peter says the good news contains things 'angels desire to look into.' Paul says the church now displays God's wisdom to heavenly powers."
             }
           ],
           "thenVsNow": null
@@ -767,7 +782,7 @@
         {
           "number": 12,
           "text": "in whom we have boldness and access in confidence through our faith in him.",
-          "explainer": "In Christ we have boldness and access with confidence through our faith in him. Boldness (parrhesia) and access (prosagoge) -- believers can approach God with the confidence of a child approaching a loving parent, not the terror of a subject approaching a king.",
+          "explainer": "Through faith in Christ, believers can come to God freely and confidently. The Greek words mean boldness to speak openly (parrēsia) and a welcome entrance (prosagōgē) -- like a child running to a loving parent, not a subject trembling before a king.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -789,8 +804,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Bowing the knees', 'explanation': \"Standing was the normal Jewish posture for prayer. Kneeling indicated special urgency, humility, or intensity. Paul's kneeling signals that what follows is not routine prayer but a deeply felt petition.\"}"
+              "title": "Kneeling to Pray",
+              "note": "Standing was the normal Jewish posture for prayer. Kneeling showed special urgency, humility, or intensity. Paul's kneeling signals that what follows is not routine prayer but a deeply felt request."
             }
           ],
           "crossReferences": [],
@@ -826,19 +841,19 @@
         {
           "number": 18,
           "text": "may be strengthened to comprehend with all the saints what is the width and length and height and depth,",
-          "explainer": "May they have strength to comprehend with all the saints what is the breadth and length and height and depth. Paul wants them to grasp the dimensions of something so vast it exceeds measurement. The four dimensions suggest totality -- Christ's love extends in every direction.",
+          "explainer": "Paul wants believers, together with all God's people, to grasp something so vast it can't be measured. Width, length, height, and depth suggest totality -- Christ's love reaches in every direction, and no one can get beyond it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Some scholars connect the four dimensions to the cosmic structure of the ancient worldview -- north, south, east, west; or earth to heaven and back. Others see it as simply expressing immeasurable vastness.",
-            "now": "This prayer reminds us that knowing Christ's love is not a private, individual experience but a communal one -- 'with all the saints.' The dimensions of love are too big for one person to grasp alone."
+            "then": "Paul was writing to believers from very different backgrounds, Jews and Gentiles newly made one family. He prays that together they would grasp how wide, long, high, and deep Christ's love is -- big enough to hold them all.",
+            "now": "This prayer reminds us that knowing Christ's love is not a private, individual experience but a shared one -- 'with all the saints.' The dimensions of his love are too big for one person to grasp alone."
           }
         },
         {
           "number": 19,
           "text": "and to know Christ’s love which surpasses knowledge, that you may be filled with all the fullness of God.",
-          "explainer": "To know the love of Christ that surpasses knowledge, that you may be filled with all the fullness of God. A beautiful paradox: Paul prays they would 'know' what 'surpasses knowledge.' Some realities can be experienced even though they cannot be fully comprehended.",
+          "explainer": "Here is a beautiful paradox: Paul prays that they would know a love that is beyond knowing. Christ's love can be truly experienced even though it can never be fully understood, and knowing it fills believers with God's own life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -856,7 +871,7 @@
         {
           "number": 21,
           "text": "to him be the glory in the assembly and in Christ Jesus to all generations forever and ever. Amen.",
-          "explainer": "To him be glory in the church and in Christ Jesus throughout all generations, forever and ever. Amen. God is glorified in the church -- this flawed, struggling community is the vehicle of God's eternal glory. The doxology closes the doctrinal half of the letter.",
+          "explainer": "Paul ends his prayer with praise. God's glory shows up in the church -- this imperfect, struggling community -- and in Christ Jesus, for all time. This doxology closes the teaching half of the letter before Paul turns to how believers should live.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -881,9 +896,9 @@
       "wordStudies": [
         {
           "id": "equip/equipping",
-          "greek": "Greek: katartismos",
-          "transliteration": "Equip/Equipping",
-          "translatedAs": "To mend, prepare, make complete",
+          "greek": "Greek: καταρτισμός (katartismos)",
+          "transliteration": "katartismos",
+          "translatedAs": "Perfecting, equipping",
           "meaning": "To mend, prepare, make complete. Used for setting a broken bone, mending fishing nets, or preparing something for its intended purpose. The church's ministers do not do the ministry themselves -- they prepare the saints to do it.",
           "significance": "4:12"
         }
@@ -901,7 +916,7 @@
         {
           "number": 2,
           "text": "with all lowliness and humility, with patience, bearing with one another in love;",
-          "explainer": "With all humility and gentleness, with patience, bearing with one another in love. Four qualities that make community possible: humility (not thinking too highly of yourself), gentleness (not being harsh), patience (not giving up on people), and bearing with one another (tolerating each other's flaws).",
+          "explainer": "Paul names what makes life together possible: humility (not thinking too highly of yourself), patience (not giving up on people), and bearing with one another in love (putting up with each other's flaws). Unity is built from ordinary daily attitudes like these.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -910,7 +925,7 @@
         {
           "number": 3,
           "text": "being eager to keep the unity of the Spirit in the bond of peace.",
-          "explainer": "Eager to maintain the unity of the Spirit in the bond of peace. Unity is not something believers create -- it already exists as a gift of the Spirit. Their job is to maintain it, which requires effort and intentionality.",
+          "explainer": "Believers don't create unity -- the Holy Spirit has already made them one. Their job is to guard and keep it, and that takes real effort. Peace is the bond that holds them together, like a cord tying them as one.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -937,7 +952,7 @@
         {
           "number": 6,
           "text": "one God and Father of all, who is over all, and through all, and in us all.",
-          "explainer": "One God and Father of all, who is over all and through all and in all. The seventh and culminating unity: one God who is universally sovereign (over all), universally active (through all), and universally present (in all).",
+          "explainer": "This is the seventh and highest 'one' in Paul's list: one God and Father. He rules over everything, works through everything, and lives in his people. Every other unity the church has flows from him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -964,8 +979,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 68:18",
-              "text": "",
-              "connection": ""
+              "text": "You have ascended on high. You have led away captives. You have received gifts among men, yes, among the rebellious also, that Yah God might dwell there.",
+              "connection": "Paul quotes this victory psalm, where God ascends on high leading captives and receiving gifts. Paul shows the risen, ascended Christ now giving gifts to his people."
             }
           ],
           "thenVsNow": null
@@ -982,7 +997,7 @@
         {
           "number": 10,
           "text": "He who descended is the one who also ascended far above all the heavens, that he might fill all things.",
-          "explainer": "He who descended is the same one who ascended far above all the heavens, so that he might fill all things. Christ's ascension is not an escape from the world but the means of filling it with his presence.",
+          "explainer": "The same Jesus who came down to earth has now gone up far above the heavens. His ascension was not an escape from the world but taking his throne, so that he might fill all things with his presence and rule.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -995,8 +1010,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'The fivefold ministry', 'explanation': \"Apostles (sent ones who pioneer new work), prophets (who speak God's current word), evangelists (who proclaim the gospel to outsiders), shepherds/pastors (who care for the flock), and teachers (who instruct in the faith). Whether these are five distinct roles or overlapping functions is debated.\"}"
+              "title": "Gifts of Leaders",
+              "note": "Apostles were sent out to plant the church, prophets spoke God's word, evangelists proclaimed the gospel to outsiders, and shepherds (pastors) and teachers cared for and instructed the flock. In the Greek, 'shepherds and teachers' are closely joined, so they may describe one role. Each is a gift from the risen Christ to build up his people."
             }
           ],
           "crossReferences": [],
@@ -1010,14 +1025,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In ancient religion, the priesthood performed sacred functions that ordinary people could not. Paul's model is radically different: every believer is a minister, and the leaders' role is to prepare them.",
-            "now": "This verse is the theological basis for the Protestant 'priesthood of all believers' and challenges any ministry model where clergy do everything while laity watch."
+            "then": "In ancient religion, priests performed sacred duties that ordinary people could not. Paul's picture is different: every believer has work to do, and leaders exist to prepare them for it.",
+            "now": "Every Christian has a part in the church's work. Pastors and teachers succeed not by doing everything themselves but by helping ordinary believers serve well."
           }
         },
         {
           "number": 13,
           "text": "until we all attain to the unity of the faith, and of the knowledge of the Son of God, to a full grown man, to the measure of the stature of the fullness of Christ;",
-          "explainer": "Until we all attain to the unity of the faith and of the knowledge of the Son of God, to mature manhood, to the measure of the stature of the fullness of Christ. The goal: corporate maturity measured against Christ himself. The church grows toward Christ-likeness as a body, not just as individuals.",
+          "explainer": "The goal is maturity -- and the measuring stick is Christ himself. Paul pictures the church growing up together into one full-grown person, united in faith and in knowing God's Son. Believers grow toward Christ-likeness as a body, not just as individuals.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1140,8 +1155,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 4:4",
-              "text": "",
-              "connection": ""
+              "text": "Stand in awe, and don’t sin. Search your own heart on your bed, and be still. Selah.",
+              "connection": "Paul quotes this psalm in its Greek form ('Be angry, and don't sin'). The psalm goes on to urge quiet reflection on one's bed -- dealing with anger before sleep."
             }
           ],
           "thenVsNow": null
@@ -1179,14 +1194,14 @@
         {
           "number": 30,
           "text": "Don’t grieve the Holy Spirit of God, in whom you were sealed for the day of redemption.",
-          "explainer": "Do not grieve the Holy Spirit of God, by whom you were sealed for the day of redemption. The Spirit is not a force but a person who can be grieved. The things listed in this context -- lying, anger, stealing, corrupt speech -- cause the Spirit pain.",
+          "explainer": "The Holy Spirit is not an impersonal force but a person who can be grieved. The sins Paul has just listed -- lying, anger, stealing, harmful speech -- cause him sorrow. Yet the Spirit is also God's seal, marking believers as his until the day of final redemption.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Isaiah 63:10",
-              "text": "",
-              "connection": ""
+              "text": "But they rebelled, and grieved his holy Spirit. Therefore he turned and became their enemy, and he himself fought against them.",
+              "connection": "Isaiah recalls how Israel in the wilderness rebelled and grieved God's Holy Spirit. Paul warns believers not to repeat that pattern."
             }
           ],
           "thenVsNow": null
@@ -1194,7 +1209,7 @@
         {
           "number": 31,
           "text": "Let all bitterness, wrath, anger, outcry, and slander, be put away from you, with all malice.",
-          "explainer": "Let all bitterness and wrath and anger and clamor and slander be put away from you, along with all malice. A comprehensive list of relational poisons to be eliminated. Each one destroys community.",
+          "explainer": "Paul lists attitudes that poison relationships: bitterness, rage, anger, shouting, slander, and malice. Each one tears community apart, so each is to be removed completely -- not managed or toned down. Verse 32 shows what replaces them: kindness and forgiveness.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1227,8 +1242,8 @@
       "wordStudies": [
         {
           "id": "submit",
-          "greek": "Greek: hypotasso",
-          "transliteration": "Submit",
+          "greek": "Greek: ὑποτάσσω (hypotassō)",
+          "transliteration": "hypotassō",
           "translatedAs": "To arrange oneself under, to voluntarily yield",
           "meaning": "To arrange oneself under, to voluntarily yield. It is a military term for soldiers arranging themselves under a commander. In Ephesians 5, it is mutual (5:21) before being applied specifically to wives (5:22). The wife's submission is modeled on the church's voluntary response to Christ, not coerced obedience.",
           "significance": "5:21-22"
@@ -1238,7 +1253,7 @@
         {
           "number": 1,
           "text": "Be therefore imitators of God, as beloved children.",
-          "explainer": "Therefore be imitators of God, as beloved children. The standard for behavior is nothing less than God himself. But the motivation is not fear -- it is identity. They imitate God because they are his beloved children.",
+          "explainer": "The standard for how believers live is nothing less than God himself. But the motive isn't fear -- it's identity. Just as children naturally copy a parent they love, God's beloved children learn to act like their Father.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1253,8 +1268,8 @@
           "crossReferences": [
             {
               "reference": "Galatians 2:20",
-              "text": "",
-              "connection": ""
+              "text": "I have been crucified with Christ, and it is no longer I that live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me, and gave himself up for me.",
+              "connection": "Paul uses the same words for Christ's personal love: he 'loved me, and gave himself up for me.'"
             }
           ],
           "thenVsNow": null
@@ -1289,7 +1304,7 @@
         {
           "number": 6,
           "text": "Let no one deceive you with empty words. For because of these things, the wrath of God comes on the children of disobedience.",
-          "explainer": "Let no one deceive them with empty words, for because of these things the wrath of God comes upon the sons of disobedience. Some teachers may have been minimizing the seriousness of sin. Paul pushes back: divine judgment is real.",
+          "explainer": "Some people apparently treated sin lightly, saying it didn't really matter. Paul warns believers not to be fooled by such hollow talk. The sins he has just named bring God's real judgment on those who refuse to obey him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1316,7 +1331,7 @@
         {
           "number": 9,
           "text": "for the fruit of the Spirit is in all goodness and righteousness and truth,",
-          "explainer": "For the fruit of light is found in all that is good and right and true. Three qualities characterize life in the light: goodness, righteousness, and truth. These are the outward evidence of inward transformation.",
+          "explainer": "The Spirit's fruit shows up as goodness, righteousness, and truth (many manuscripts read 'the fruit of the light,' fitting verse 8). These three qualities are the visible evidence that someone now lives as a child of light.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1365,8 +1380,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Early Christian hymn', 'explanation': \"Paul introduces this with 'it says' (dio legei), suggesting he is quoting a known source. The rhythmic, poetic structure supports the theory that this was a baptismal hymn sung when new converts emerged from the water.\"}"
+              "title": "An Early Christian Song",
+              "note": "Paul introduces these lines with 'he says' (Greek dio legei), the way he introduces Scripture. The words echo Isaiah 60:1 and 26:19 and have a rhythmic, song-like shape, so they may come from an early Christian hymn, perhaps sung at baptisms."
             }
           ],
           "crossReferences": [],
@@ -1393,7 +1408,7 @@
         {
           "number": 17,
           "text": "Therefore don’t be foolish, but understand what the will of the Lord is.",
-          "explainer": "Therefore do not be foolish, but understand what the will of the Lord is. Understanding God's will is not mystical but practical -- it involves the ethical discernment Paul has been describing.",
+          "explainer": "Knowing God's will is not mysterious or mystical -- it is practical. It means learning to discern what pleases the Lord in everyday choices, the kind of wise, careful living Paul has been describing. Living carelessly is the foolish alternative.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1437,28 +1452,43 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In Greco-Roman household codes, submission was always one-directional: wives to husbands, children to parents, slaves to masters. Paul's introduction of mutual submission was genuinely countercultural.",
-            "now": "This verse is central to debates about marriage and authority in the church. Those who emphasize mutual submission read the household code differently from those who emphasize hierarchical roles."
+            "then": "In Greco-Roman household codes, submission flowed in one direction only: wives to husbands, children to parents, slaves to masters. Paul's call for every believer to put others first was genuinely countercultural.",
+            "now": "Whatever their role, every believer is called to yield to others out of reverence for Christ. Marriage, family, and church relationships are meant to be shaped by humble, Christlike service rather than by power."
           }
         },
         {
           "number": 22,
           "text": "Wives, be subject to your own husbands, as to the Lord.",
-          "explainer": "Wives, submit to your own husbands, as to the Lord. The Greek text has no verb here -- it borrows 'submit' from verse 21. The wife's submission is voluntary (not coerced), specific (to her own husband, not to all men), and analogical (as to the Lord, not as to a master).",
+          "explainer": "In the Greek, this verse has no verb of its own -- it borrows one from verse 21, where all believers submit to one another. A wife's submission is freely given, not forced; it is to her own husband, not to men in general; and she offers it as part of serving the Lord.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Household codes', 'explanation': \"Greco-Roman philosophers (Aristotle, Seneca) wrote household codes prescribing relationships between husband/wife, parent/child, and master/slave. Paul adopts the form but transforms the content: the model for every relationship is Christ's self-giving love, and mutual submission is the governing principle.\"}"
+              "title": "Greco-Roman Household Codes",
+              "note": "Greek and Roman writers such as Aristotle and Seneca discussed how a household should be run: husband and wife, parent and child, master and slave. Paul uses the same outline but transforms the content: the model for every relationship is Christ's self-giving love, and reverence for Christ governs all of it."
             }
           ],
           "crossReferences": [],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "What does 'wives, submit' mean today?",
+              "views": [
+                {
+                  "label": "Complementarian view",
+                  "text": "Many Christians note that Paul grounds this call in the pattern of Christ and the church (5:23-25), not merely in first-century custom. They hold that husbands carry a God-given responsibility to lead with sacrificial, Christlike love, and wives are called to respect and support that leadership, while both are equal in worth and heirs together of grace (1 Peter 3:7; Galatians 3:28)."
+                },
+                {
+                  "label": "Egalitarian view",
+                  "text": "Many Christians read this verse through 5:21, \"subjecting yourselves to one another in the fear of Christ.\" In the oldest Greek manuscripts verse 22 has no verb of its own and borrows it from verse 21. They see Paul working within Roman household codes while transforming them, and hold that husbands and wives today are called to mutual submission and shared leadership."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 23,
           "text": "For the husband is the head of the wife, as Christ also is the head of the assembly, being himself the savior of the body.",
-          "explainer": "For the husband is the head of the wife even as Christ is the head of the church, his body, and is himself its Savior. 'Head' (kephale) is debated: does it mean 'authority over' or 'source/origin'? In either reading, the analogy with Christ as head of the church sets an extraordinarily high standard.",
+          "explainer": "Paul compares a husband's role to Christ's headship over the church -- and immediately defines that headship by Christ being the Savior of his body. A husband's leadership is measured by Christ, who used his position to protect and give himself for his people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1476,7 +1506,7 @@
         {
           "number": 25,
           "text": "Husbands, love your wives, even as Christ also loved the assembly, and gave himself up for it;",
-          "explainer": "Husbands, love your wives, as Christ loved the church and gave himself up for her. This is the most demanding instruction in the passage. If the wife's model is the church's submission, the husband's model is Christ's crucifixion. The husband is called to self-sacrificial death for his wife's benefit.",
+          "explainer": "This is the most demanding command in the passage. The husband's model is Christ, who loved the church so much that he died for her. A husband is called to that same self-giving love -- putting his wife's good ahead of his own, even at the cost of his life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1488,7 +1518,7 @@
         {
           "number": 26,
           "text": "that he might sanctify it, having cleansed it by the washing of water with the word,",
-          "explainer": "That he might sanctify her, having cleansed her by the washing of water with the word. Christ's purpose in loving the church is to make her holy. The 'washing of water' likely refers to baptism accompanied by the gospel message.",
+          "explainer": "Christ's purpose in loving the church is to make her holy. He cleanses her, like a bride washed and made ready for her wedding. The washing with water and the word most likely points to baptism together with the gospel message.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1515,7 +1545,7 @@
         {
           "number": 29,
           "text": "For no man ever hated his own flesh; but nourishes and cherishes it, even as the Lord also does the assembly;",
-          "explainer": "No one ever hated his own flesh, but nourishes and cherishes it, just as Christ does the church. Self-care is natural; Paul says spousal care should be equally natural.",
+          "explainer": "Paul appeals to common sense: no one hates their own body. People feed it, protect it, and care for it without thinking twice. That is how Christ treats the church -- he nourishes and cherishes it -- and how a husband should naturally care for his wife, who is one flesh with him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1524,7 +1554,7 @@
         {
           "number": 30,
           "text": "because we are members of his body, of his flesh and bones.",
-          "explainer": "Because we are members of his body. The church is literally Christ's body. The marriage analogy and the body metaphor converge.",
+          "explainer": "Believers belong to Christ as truly as limbs belong to a body. The words 'of his flesh and bones' echo Adam's words about Eve (Genesis 2:23), preparing for the Genesis quotation in the next verse.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1539,8 +1569,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 2:24",
-              "text": "",
-              "connection": ""
+              "text": "Therefore a man will leave his father and his mother, and will join with his wife, and they will be one flesh.",
+              "connection": "The verse Paul quotes: God's original design for marriage, where a man leaves his parents, is joined to his wife, and the two become one flesh."
             }
           ],
           "thenVsNow": null
@@ -1557,7 +1587,7 @@
         {
           "number": 33,
           "text": "Nevertheless each of you must also love his own wife even as himself; and let the wife see that she respects her husband.",
-          "explainer": "However, let each one of you love his wife as himself, and let the wife see that she respects her husband. Paul summarizes with two practical commands: husbands love, wives respect. Both are active choices, not emotional states.",
+          "explainer": "Paul sums up with two practical commands: husbands are to love their wives as they love themselves, and wives are to respect their husbands. Both are active choices made day by day, not feelings that come and go.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1581,17 +1611,17 @@
       "wordStudies": [
         {
           "id": "wrestle/struggle",
-          "greek": "Greek: pale",
-          "transliteration": "Wrestle/Struggle",
-          "translatedAs": "A wrestling term for hand-to-hand combat",
+          "greek": "Greek: πάλη (palē)",
+          "transliteration": "palē",
+          "translatedAs": "Wrestling",
           "meaning": "A wrestling term for hand-to-hand combat. The imagery is not distant warfare but close, personal conflict. The spiritual battle is intimate and demanding, not abstract.",
           "significance": "6:12"
         },
         {
           "id": "stand",
-          "greek": "Greek: histemi",
-          "transliteration": "Stand",
-          "translatedAs": "To stand firm, to hold one's ground",
+          "greek": "Greek: ἵστημι (histēmi)",
+          "transliteration": "histēmi",
+          "translatedAs": "Stand",
           "meaning": "To stand firm, to hold one's ground. Paul uses it four times in verses 11-14. The armor is defensive -- the goal is not to advance territory but to hold the ground Christ has already won. The battle is to stand, not to conquer.",
           "significance": "6:11, 13, 14"
         }
@@ -1609,14 +1639,14 @@
         {
           "number": 2,
           "text": "“Honor your father and mother,” which is the first commandment with a promise:",
-          "explainer": "Honor your father and mother -- this is the first commandment with a promise. Paul quotes the fifth commandment and notes that it comes with a built-in reward.",
+          "explainer": "Paul quotes the fifth of the Ten Commandments (Exodus 20:12) and points out that it is the first one with a promise attached. Honoring parents comes with a built-in blessing, which Paul spells out in the next verse.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Exodus 20:12",
-              "text": "",
-              "connection": ""
+              "text": "“Honor your father and your mother, that your days may be long in the land which Yahweh your God gives you.",
+              "connection": "The fifth commandment, which Paul quotes, with its promise that it will go well with those who honor their parents."
             }
           ],
           "thenVsNow": null
@@ -1649,8 +1679,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Slavery in the Roman Empire', 'explanation': 'Roman slavery was not race-based but was ubiquitous. Slaves could be educated, skilled professionals. Paul does not call for revolution (which would have been suicidal) but subverts the institution by treating slaves as full members of the community and reminding masters they have a Master in heaven.'}"
+              "title": "Slavery in Rome",
+              "note": "Roman slavery was not based on race, but it was everywhere; slaves could be educated, skilled professionals. Paul does not call for revolt, which would have meant death, but he undermines the institution by treating slaves as full members of the church and reminding masters that they too have a Master in heaven."
             }
           ],
           "crossReferences": [],
@@ -1686,7 +1716,7 @@
         {
           "number": 9,
           "text": "You masters, do the same things to them, and give up threatening, knowing that he who is both their Master and yours is in heaven, and there is no partiality with him.",
-          "explainer": "Masters, do the same to them, and stop your threatening, knowing that he who is both their Master and yours is in heaven, and that there is no partiality with him. Masters are accountable to God for how they treat their slaves. They have a Master too. This relativizes their authority and introduces accountability.",
+          "explainer": "Masters, too, must answer to God for how they treat their slaves. They are to treat them well and stop using threats, because they also have a Master in heaven who plays no favorites. Their authority is real but limited, and they will be held accountable.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1707,7 +1737,7 @@
         {
           "number": 11,
           "text": "Put on the whole armor of God, that you may be able to stand against the wiles of the devil.",
-          "explainer": "Put on the whole armor of God, that you may be able to stand against the schemes of the devil. The armor is God's -- it belongs to him and comes from him. The enemy's weapons are 'schemes' (methodeia) -- strategic, calculated attacks, not random assaults.",
+          "explainer": "The armor belongs to God and comes from him -- believers can't make it themselves. The devil's 'wiles' (Greek methodeia) are calculated, strategic tricks, not random attacks. Only God's armor lets believers stand their ground against them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1721,14 +1751,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The Ephesians lived in a world saturated with belief in spiritual powers. The Temple of Artemis, magical practices, and astrological anxiety were everyday realities. Paul affirms the reality of these powers while declaring Christ's supremacy over them.",
-            "now": "Modern readers debate whether 'spiritual forces' are personal beings or systemic structures (racism, corruption, injustice). Paul would likely say: both. The powers are real, personal, and expressed through human systems."
+            "then": "The Ephesians lived in a world saturated with belief in spiritual powers. The Temple of Artemis, magical practices, and astrological anxiety were everyday realities. Paul affirms that these powers are real while declaring Christ's supremacy over them.",
+            "now": "The struggles believers face -- temptation, deception, opposition -- have a spiritual side. Christians fight them not with anger at people but with prayer, truth, and the strength God gives."
           }
         },
         {
           "number": 13,
           "text": "Therefore put on the whole armor of God, that you may be able to withstand in the evil day, and, having done all, to stand.",
-          "explainer": "Therefore take up the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand firm. 'The evil day' -- every day is potentially an evil day. The armor must be worn constantly, not just in crisis.",
+          "explainer": "The evil day may be any time of attack or testing, and it can come without warning. So the armor must be worn all the time, not only in a crisis. After doing everything they can, believers are to keep standing firm and not give ground.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1737,14 +1767,14 @@
         {
           "number": 14,
           "text": "Stand therefore, having the utility belt of truth buckled around your waist, and having put on the breastplate of righteousness,",
-          "explainer": "Stand therefore, having fastened on the belt of truth, and having put on the breastplate of righteousness. Truth is the belt that holds everything together -- without truth, the armor falls apart. Righteousness (both imputed and lived) protects the heart.",
+          "explainer": "Like a soldier's belt that holds the rest of his gear in place, truth holds the Christian's life together. Righteousness -- both the right standing God gives in Christ and a life lived rightly -- protects the heart like a breastplate.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Isaiah 59:17",
-              "text": "",
-              "connection": ""
+              "text": "He put on righteousness as a breastplate, and a helmet of salvation on his head. He put on garments of vengeance for clothing, and was clad with zeal as a mantle.",
+              "connection": "Isaiah pictures God himself putting on righteousness as a breastplate and salvation as a helmet. Paul tells believers to wear God's own armor."
             }
           ],
           "thenVsNow": null
@@ -1765,8 +1795,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Flaming darts', 'explanation': 'Ancient armies used arrows dipped in pitch and set on fire. The Roman scutum (large shield) was covered in leather that could be soaked in water to extinguish these missiles. Paul sees temptation, accusation, and doubt as flaming projectiles that faith can quench.'}"
+              "title": "Flaming Arrows",
+              "note": "Ancient armies used arrows dipped in pitch and set on fire. The large Roman shield was covered in leather that could be soaked in water to put out these missiles. Paul pictures temptation, accusation, and doubt as flaming arrows that faith can quench."
             }
           ],
           "crossReferences": [],
@@ -1781,8 +1811,8 @@
           "crossReferences": [
             {
               "reference": "Hebrews 4:12",
-              "text": "",
-              "connection": ""
+              "text": "For the word of God is living and active, and sharper than any two-edged sword, piercing even to the dividing of soul and spirit, of both joints and marrow, and is able to discern the thoughts and intentions of the heart.",
+              "connection": "God's word is described as living and active, sharper than any two-edged sword -- the same weapon Paul places in the believer's hand."
             }
           ],
           "thenVsNow": null
@@ -1820,7 +1850,7 @@
         {
           "number": 21,
           "text": "But that you also may know my affairs, how I am doing, Tychicus, the beloved brother and faithful servant in the Lord, will make known to you all things;",
-          "explainer": "So that they may also know how Paul is, Tychicus the beloved brother and faithful minister in the Lord will tell them everything.",
+          "explainer": "Paul wants the believers to know how he is doing in prison, so he sends Tychicus, a trusted coworker from the province of Asia (Acts 20:4). Tychicus likely carried this letter, along with Colossians (Colossians 4:7-8), and would share the personal news Paul did not write down.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1829,7 +1859,7 @@
         {
           "number": 22,
           "text": "whom I have sent to you for this very purpose, that you may know our state, and that he may comfort your hearts.",
-          "explainer": "Paul has sent Tychicus for this very purpose, that they may know how he and his companions are, and that Tychicus may encourage their hearts.",
+          "explainer": "Tychicus' trip had a pastoral purpose, not just a practical one: Paul wanted the churches encouraged, not worried. Even in chains, Paul's concern is for others, and he wants them to know that God is still at work through his imprisonment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1847,7 +1877,7 @@
         {
           "number": 24,
           "text": "Grace be with all those who love our Lord Jesus Christ with incorruptible love. Amen.",
-          "explainer": "Grace be with all who love our Lord Jesus Christ with love incorruptible. The letter that began with grace (1:2) ends with grace. 'Love incorruptible' -- undying, unfading love for Christ is the final mark of genuine faith.",
+          "explainer": "The letter that began with grace (1:2) ends with grace. Paul's final blessing rests on all who love Jesus with a love that never fades or decays -- an undying love for Christ that is the mark of genuine faith.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

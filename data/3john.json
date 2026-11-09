@@ -3,7 +3,7 @@
     "id": "3john",
     "name": "3 John",
     "testament": "New Testament",
-    "author": "The Elder (traditionally John the Apostle)",
+    "author": "John the Apostle, who calls himself 'the elder'",
     "dateWritten": "c. 85-95 AD",
     "writtenFrom": "Traditionally Ephesus",
     "writtenTo": "Gaius, a faithful church member",
@@ -26,7 +26,7 @@
         "id": "the_elder_3john",
         "name": "The Elder",
         "role": "Author of the letter",
-        "bio": "The same 'elder' who wrote 2 John. He represents the older, apostolic authority structure of the early church. His conflict with Diotrephes shows that his authority, though real, was not unchallenged. He writes with warmth and pastoral concern, commending Gaius and promising to deal with Diotrephes in person.",
+        "bio": "The apostle John, the same 'elder' who wrote 2 John. As the last living apostle, he carried authority across the churches of the region. His conflict with Diotrephes shows that his authority, though real, was not unchallenged. He writes with warmth and pastoral concern, commending Gaius and promising to deal with Diotrephes in person.",
         "culturalContext": "The elder's authority appears to extend across multiple house churches in a region, suggesting a network of congregations connected by shared leadership and traveling teachers. This network was being disrupted by local leaders asserting independence."
       },
       {
@@ -116,18 +116,18 @@
       "wordStudies": [
         {
           "id": "fellow_workers",
-          "greek": "Greek: synergoi",
-          "transliteration": "Fellow workers",
-          "translatedAs": "Co-laborers, partners in the work",
+          "greek": "Greek: συνεργός (synergos)",
+          "transliteration": "synergoi",
+          "translatedAs": "fellow workers",
           "meaning": "Co-laborers, partners in the work. By showing hospitality to traveling missionaries, Gaius becomes a 'fellow worker with the truth' -- a partner in the gospel mission even though he is not traveling himself. Support roles are not secondary roles.",
           "significance": "1:8"
         },
         {
           "id": "loves_to_be_first",
-          "greek": "Greek: philoproteuo",
-          "transliteration": "Loves to be first",
-          "translatedAs": "To love being preeminent, to desire the first plac",
-          "meaning": "To love being preeminent, to desire the first place. This word appears nowhere else in the New Testament or in earlier Greek literature. It may have been coined by the elder to describe Diotrephes' distinctive vice -- an obsession with being number one.",
+          "greek": "Greek: φιλοπρωτεύω (philoprōteuō)",
+          "transliteration": "philoprōteuō",
+          "translatedAs": "loves to be first",
+          "meaning": "To love being preeminent, to desire the first place. This word appears nowhere else in the New Testament and in no earlier surviving Greek writing. The elder may have coined it to describe Diotrephes' distinctive vice -- an obsession with being number one.",
           "significance": "1:9"
         }
       ],
@@ -186,8 +186,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Hospitality to strangers', 'explanation': 'In the ancient world without hotels (inns were notoriously dangerous and disreputable), hospitality was essential for travelers. Christian missionaries depended entirely on the hospitality of fellow believers. Hosts provided food, lodging, and often financial support for the next leg of the journey.'}"
+              "title": "Hosting Traveling Believers",
+              "note": "In the ancient world without hotels (inns were notoriously dangerous and disreputable), hospitality was essential for travelers. Christian missionaries depended entirely on the hospitality of fellow believers. Hosts provided food, lodging, and often financial support for the next leg of the journey."
             }
           ],
           "crossReferences": [],
@@ -223,8 +223,8 @@
           "crossReferences": [
             {
               "reference": "Philippians 4:14-17",
-              "text": "",
-              "connection": ""
+              "text": "However you did well that you shared in my affliction. You yourselves also know, you Philippians, that in the beginning of the Good News, when I departed from Macedonia, no assembly shared with me in the matter of giving and receiving but you only. For even in Thessalonica you sent once and again to my need. Not…",
+              "connection": "The Philippians shared in Paul's mission by sending him gifts, and Paul counted them partners in the work -- the same partnership John says supporters gain."
             }
           ],
           "thenVsNow": null
@@ -244,8 +244,8 @@
           ],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Loves to be first', 'explanation': \"The Greek philoproteuo is found nowhere else in ancient literature. The elder may have coined it to describe Diotrephes' specific pathology -- not just wanting authority (which could be legitimate) but loving preeminence itself. The disease is not leadership but the addiction to being number one.\"}"
+              "title": "A Word Made for Diotrephes",
+              "note": "The Greek philoproteuo appears in no earlier surviving Greek writing. The elder may have coined it to describe Diotrephes' specific problem -- not just wanting authority (which could be legitimate) but loving preeminence itself. The disease is not leadership but the addiction to being number one."
             }
           ],
           "crossReferences": [],
@@ -289,8 +289,8 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 19:15",
-              "text": "",
-              "connection": ""
+              "text": "One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sins. At the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established.",
+              "connection": "The law required two or three witnesses to establish a matter; Demetrius has three -- everyone, the truth itself, and the elder."
             }
           ],
           "thenVsNow": null
@@ -298,14 +298,14 @@
         {
           "number": 13,
           "text": "I had many things to write to you, but I am unwilling to write to you with ink and pen;",
-          "explainer": "The elder has much to write but does not want to use pen and ink. He hopes to come face to face and talk directly. Some matters require presence, not paper -- especially conflicts as sensitive as the situation with Diotrephes.",
+          "explainer": "The elder still has plenty to say, but he would rather not put it all in ink. Some things -- especially a conflict as delicate as the trouble with Diotrephes -- are better handled in person than on paper.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "2 John 12",
-              "text": "",
-              "connection": ""
+              "text": "Having many things to write to you, I don’t want to do so with paper and ink, but I hope to come to you, and to speak face to face, that our joy may be made full.",
+              "connection": "2 John ends the same way: John has many things to write but prefers not to use paper and ink, hoping instead to visit in person."
             }
           ],
           "thenVsNow": null
@@ -313,7 +313,7 @@
         {
           "number": 14,
           "text": "but I hope to see you soon, and we will speak face to face. Peace be to you. The friends greet you. Greet the friends by name.",
-          "explainer": "Peace to you. The friends greet you. Greet the friends by name. The letter ends with the simplest possible blessing -- 'peace' -- and the warmest possible instruction: greet the friends individually, by name. In a letter about the abuse and proper use of personal relationships, the elder's final word is personal connection.",
+          "explainer": "John hopes to visit soon and talk face to face. He closes with the simplest blessing -- 'peace' -- and the warmest instruction: greet the friends one by one, by name. In a letter about how people are treated in the church, his last word is personal care for each believer.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

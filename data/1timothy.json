@@ -3,7 +3,7 @@
     "id": "1timothy",
     "name": "1 Timothy",
     "testament": "New Testament",
-    "author": "Paul (attributed; debated among scholars)",
+    "author": "Paul the apostle",
     "dateWritten": "c. 62-66 AD",
     "writtenFrom": "Likely Macedonia",
     "writtenTo": "Timothy, Paul's delegate in Ephesus",
@@ -12,7 +12,7 @@
     "explainer": {
       "overview": "First Timothy is a pastoral letter -- written not to a church but to a church leader. Paul has left his protege Timothy in charge of the church in Ephesus, one of the most important and troubled congregations in the early Christian world. The letter is essentially a leadership manual: how to deal with false teachers, how to organize worship, what qualifications church leaders should meet, how to handle different groups within the congregation (widows, elders, slaves), and how to maintain personal integrity in ministry. Running through it all is Paul's concern that Timothy stay strong despite his youth and the opposition he faces.",
       "historicalContext": "Ephesus was the fourth-largest city in the Roman Empire and home to the famous Temple of Artemis, one of the Seven Wonders of the Ancient World. The church there faced threats from false teachers who mixed Jewish legalism with proto-Gnostic speculation -- myths, genealogies, and ascetic rules. Timothy, who was naturally timid, had to stand firm against influential opponents. Paul writes to bolster Timothy's authority and provide practical guidance for church administration.",
-      "whyItMatters": "First Timothy has shaped church organization for two millennia. Its instructions about elders, deacons, and church governance became the foundation for virtually all Christian institutional structures. The letter also contains some of the most debated passages in the New Testament -- particularly regarding the role of women in worship (2:11-15). Its vision of 'godliness' as the integration of right belief and right living continues to define Christian pastoral leadership.",
+      "whyItMatters": "First Timothy has shaped church organization for two millennia. Its instructions about elders, deacons, and church governance became the foundation for Christian leadership structures in nearly every tradition. The letter also gives Paul's instructions on how men and women are to conduct themselves in worship (2:8-15), which churches still turn to when ordering their life together. Its vision of 'godliness' as the joining of right belief and right living continues to define Christian pastoral leadership.",
       "keyThemes": [
         "Sound doctrine vs. false teaching",
         "Church organization and leadership qualifications",
@@ -121,17 +121,17 @@
       "wordStudies": [
         {
           "id": "sound_doctrine",
-          "greek": "Greek: hygiainouse didaskalia",
-          "transliteration": "Sound doctrine",
-          "translatedAs": "Literally 'healthy teaching",
+          "greek": "Greek: ὑγιαινούσῃ διδασκαλίᾳ (hygiainousē didaskalia)",
+          "transliteration": "hygiainousē didaskalia",
+          "translatedAs": "the sound doctrine",
           "meaning": "Literally 'healthy teaching.' The metaphor is medical: sound doctrine is teaching that produces health in the community. False teaching, by contrast, is a disease that spreads and corrupts.",
           "significance": "1:10"
         },
         {
           "id": "entrusted",
-          "greek": "Greek: pisteuo",
-          "transliteration": "Entrusted",
-          "translatedAs": "To be entrusted with something valuable",
+          "greek": "Greek: πιστεύω (pisteuō)",
+          "transliteration": "pisteuō",
+          "translatedAs": "committed to my trust",
           "meaning": "To be entrusted with something valuable. Paul sees the gospel as a precious deposit placed in his care. He now entrusts it to Timothy, who must guard and transmit it faithfully.",
           "significance": "1:11"
         }
@@ -144,7 +144,22 @@
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "Did Paul write the letters to Timothy and Titus?",
+              "views": [
+                {
+                  "label": "Traditional view",
+                  "text": "The letters name Paul as author and include personal details, such as the cloak and scrolls he left at Troas (2 Timothy 4:13). Irenaeus, around AD 180, quoted them as Paul's. Supporters explain differences in vocabulary as the result of new subjects, Paul's older age, or a secretary helping him write, probably in the 60s AD near the end of his life."
+                },
+                {
+                  "label": "Critical scholars' view",
+                  "text": "Many critical scholars think a follower of Paul wrote these letters in his name, perhaps between AD 80 and 120, to apply his teaching to a later generation. They point to vocabulary and style unlike Paul's other letters, a more settled church structure of overseers and elders, and travels that are hard to fit into Acts. Writing in a respected teacher's name was a known ancient practice."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 2,
@@ -174,8 +189,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Myths and genealogies', 'explanation': 'These likely refer to speculative Jewish-Christian teachings that expanded Old Testament narratives with elaborate stories about angels, spiritual hierarchies, and ancestral chains. Similar material appears in later Gnostic texts. The problem was not curiosity but substituting speculation for the gospel.'}"
+              "title": "Myths and genealogies",
+              "note": "These likely refer to speculative Jewish-Christian teachings that expanded Old Testament narratives with elaborate stories about angels, spiritual hierarchies, and ancestral chains. Similar material appears in later Gnostic texts. The problem was not curiosity but substituting speculation for the gospel."
             }
           ],
           "crossReferences": [],
@@ -217,8 +232,8 @@
           "crossReferences": [
             {
               "reference": "Romans 7:12",
-              "text": "",
-              "connection": ""
+              "text": "Therefore the law indeed is holy, and the commandment holy, and righteous, and good.",
+              "connection": "Paul says the same thing to the Romans: the law itself is holy, righteous, and good -- the problem is how people use it."
             }
           ],
           "thenVsNow": null
@@ -271,8 +286,8 @@
           "crossReferences": [
             {
               "reference": "Acts 9:1-19",
-              "text": "",
-              "connection": ""
+              "text": "But Saul, still breathing threats and slaughter against the disciples of the Lord, went to the high priest, and asked for letters from him to the synagogues of Damascus, that if he found any who were of the Way, whether men or women, he might bring them bound to Jerusalem. As he traveled, he got close to Damascus,…",
+              "connection": "The account of Paul's conversion on the road to Damascus, when the persecutor of the church met the risen Jesus and received mercy."
             }
           ],
           "thenVsNow": null
@@ -289,7 +304,7 @@
         {
           "number": 15,
           "text": "The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners; of whom I am chief.",
-          "explainer": "'The saying is trustworthy and deserving of full acceptance, that Christ Jesus came into the world to save sinners, of whom I am the foremost.' This may be an early Christian creed. Paul claims the title 'chief of sinners' not as false modesty but as a theological statement: if grace reached him, it can reach anyone.",
+          "explainer": "This is one of five trustworthy sayings in Paul's letters to Timothy and Titus, a short summary of the gospel: Christ Jesus came into the world to save sinners. Paul calls himself the worst of them -- not false modesty, but a reminder that if grace reached a former persecutor, it can reach anyone.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -320,8 +335,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Prophecies about Timothy', 'explanation': \"In the early church, the Holy Spirit would speak through prophets to identify and commission individuals for specific ministry. Timothy's calling was publicly confirmed through such prophetic utterances, giving his ministry an objective basis beyond personal inclination.\"}"
+              "title": "Prophecies about Timothy",
+              "note": "In the early church, the Holy Spirit would speak through prophets to identify and commission individuals for specific ministry. Timothy's calling was publicly confirmed through such prophetic utterances, giving his ministry an objective basis beyond personal inclination."
             }
           ],
           "crossReferences": [],
@@ -345,8 +360,8 @@
           "crossReferences": [
             {
               "reference": "1 Corinthians 5:5",
-              "text": "",
-              "connection": ""
+              "text": "are to deliver such a one to Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus.",
+              "connection": "Paul uses the same phrase, handing someone over to Satan, for removing an unrepentant man from the church so that he might ultimately be saved."
             }
           ],
           "thenVsNow": null
@@ -356,7 +371,7 @@
     {
       "number": 2,
       "explainer": {
-        "summary": "Paul turns from false teaching to proper worship. He begins with the priority of prayer for all people, including rulers, grounding this in God's desire for all to be saved. He then provides one of the New Testament's clearest statements about Christ as the sole mediator between God and humanity. The chapter's second half addresses the behavior of men and women in worship -- men should pray without anger, women should dress modestly and learn quietly. The passage about women's roles (2:11-15) is among the most debated in all of Paul's letters.",
+        "summary": "Paul turns from false teaching to proper worship. He begins with the priority of prayer for all people, including rulers, grounding this in God's desire for all to be saved. He then gives one of the New Testament's clearest statements about Christ as the one mediator between God and humanity. The chapter's second half addresses the conduct of men and women in worship -- men should pray without anger, and women should dress modestly, adorn themselves with good works, and learn quietly. Paul grounds his instructions about teaching and authority in the account of creation and the fall in Genesis 2-3.",
         "themes": [
           "Prayer for all people, including authorities",
           "God's desire for universal salvation",
@@ -368,17 +383,17 @@
       "wordStudies": [
         {
           "id": "mediator",
-          "greek": "Greek: mesites",
-          "transliteration": "Mediator",
-          "translatedAs": "One who stands between two parties to reconcile th",
+          "greek": "Greek: μεσίτης (mesitēs)",
+          "transliteration": "mesitēs",
+          "translatedAs": "mediator",
           "meaning": "One who stands between two parties to reconcile them. In legal contexts, a mediator arbitrated disputes. Paul says there is only one mediator between God and humanity -- Christ Jesus, who is himself human. This eliminates all other claimed intermediaries.",
           "significance": "2:5"
         },
         {
           "id": "ransom",
-          "greek": "Greek: antilytron",
-          "transliteration": "Ransom",
-          "translatedAs": "The price paid to free a slave or prisoner",
+          "greek": "Greek: ἀντίλυτρον (antilytron)",
+          "transliteration": "antilytron",
+          "translatedAs": "ransom",
           "meaning": "The price paid to free a slave or prisoner. The prefix anti- means 'in place of,' making this a substitutionary term. Christ gave himself as the price paid in humanity's place.",
           "significance": "2:6"
         }
@@ -403,8 +418,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Praying for rulers', 'explanation': 'This instruction was remarkable because the Roman emperor claimed divine status and demanded worship. Christians could not worship Caesar, but Paul says they should pray for him. This distinguished Christianity from political revolution while maintaining its theological exclusivism.'}"
+              "title": "Praying for rulers",
+              "note": "This instruction was remarkable because the Roman emperor claimed divine status and demanded worship. Christians could not worship Caesar, but Paul says they should pray for him. This distinguished Christianity from political revolution while maintaining its theological exclusivism."
             }
           ],
           "crossReferences": [],
@@ -428,8 +443,8 @@
           "crossReferences": [
             {
               "reference": "2 Peter 3:9",
-              "text": "",
-              "connection": ""
+              "text": "The Lord is not slow concerning his promise, as some count slowness; but is patient with us, not wishing that any should perish, but that all should come to repentance.",
+              "connection": "Peter likewise says God is patient because he does not want anyone to perish but wants all to come to repentance."
             }
           ],
           "thenVsNow": null
@@ -476,8 +491,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Lifting holy hands', 'explanation': \"Praying with uplifted, open hands was standard in both Jewish and Greco-Roman worship. The open hands symbolized receptivity to God and transparency -- nothing hidden. Paul's addition of 'holy' shifts the focus from posture to character.\"}"
+              "title": "Lifting holy hands",
+              "note": "Praying with uplifted, open hands was standard in both Jewish and Greco-Roman worship. The open hands symbolized receptivity to God and transparency -- nothing hidden. Paul's addition of 'holy' shifts the focus from posture to character."
             }
           ],
           "crossReferences": [],
@@ -490,8 +505,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Braided hair and gold', 'explanation': \"Elaborate hairstyles interwoven with gold threads, pearls, and jewels were markers of extreme wealth and social status. In Ephesian culture, such displays created visible class divisions within the worshipping community. Paul's concern is not aesthetics but the social dynamics of wealth on display.\"}"
+              "title": "Braided hair and gold",
+              "note": "Elaborate hairstyles interwoven with gold threads, pearls, and jewels were markers of extreme wealth and social status. In Ephesian culture, such displays created visible class divisions within the worshipping community. Paul's concern is not aesthetics but the social dynamics of wealth on display."
             }
           ],
           "crossReferences": [],
@@ -512,12 +527,12 @@
         {
           "number": 11,
           "text": "Let a woman learn in quietness with full submission.",
-          "explainer": "'Let a woman learn quietly with all submissiveness.' This verse is heavily debated. The positive element often overlooked: Paul says women should learn. In a culture where many rabbis did not teach women at all, Paul's insistence that women learn was progressive. The qualifier 'quietly' may refer to a learning posture (attentive, not disruptive) rather than absolute silence.",
+          "explainer": "Paul's first instruction here is that women should learn -- they are to be taught the faith as full members of God's household, which was notable in a world where women were often left out of religious instruction. They are to receive that teaching in a quiet, teachable spirit, accepting the order Paul is setting for the church's gathering.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Women learning', 'explanation': \"Most first-century rabbis did not educate women in Torah. Some explicitly forbade it. Paul's command that women should learn was actually an advancement of women's status in the religious community, even though modern readers focus on the restrictions.\"}"
+              "title": "Women learning",
+              "note": "Most first-century rabbis did not educate women in Torah. Some explicitly forbade it. Paul's command that women should learn was actually an advancement of women's status in the religious community, even though modern readers focus on the restrictions."
             }
           ],
           "crossReferences": [],
@@ -526,14 +541,29 @@
         {
           "number": 12,
           "text": "But I don’t permit a woman to teach, nor to exercise authority over a man, but to be in quietness.",
-          "explainer": "'I do not permit a woman to teach or to exercise authority over a man; rather, she is to remain quiet.' This is the most contested verse in the Pastoral Epistles. Interpretations range from a universal, permanent prohibition on women in church leadership to a situation-specific response to the false teaching crisis in Ephesus where women were being targeted by the false teachers.",
+          "explainer": "Paul states plainly that he does not permit a woman to teach or to hold authority over a man in the church's gathering; instead she is to be quiet. Churches today apply this instruction in different ways when deciding who preaches and leads, but the verse itself concerns the order of teaching and authority in the congregation, and Paul goes on to give his reasons.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In the specific context of Ephesus, women may have been particularly susceptible to or involved in spreading the false teaching Paul is combating. The restriction may be a targeted response to that crisis.",
-            "now": "This verse is at the center of debates about women's ordination and church leadership that divide Christian denominations. Egalitarians argue the restriction was situational; complementarians argue it is universal. Both sides claim Paul's broader theology supports their position."
-          }
+            "then": "In Ephesus, false teachers were spreading confusion through the church, and Paul set clear lines for who would teach and exercise authority when believers gathered, rooting them in creation (v. 13) rather than in personal preference.",
+            "now": "Churches still look to this verse when deciding who preaches and leads, and they apply it in different ways. Every reader is called to take Paul's words seriously and to order church life with humility, love, and respect for one another."
+          },
+          "twoViews": [
+            {
+              "title": "Can women teach and lead in the church?",
+              "views": [
+                {
+                  "label": "Complementarian view",
+                  "text": "Many Christians note that Paul bases this instruction on creation, \"Adam was formed first\" (2:13), rather than on local custom. They hold that the office of pastor or elder, and authoritative teaching of the whole church, belongs to qualified men. Women are equally valued and gifted, serving and teaching in many other ways, as Priscilla and the older women of Titus 2:3-5 did."
+                },
+                {
+                  "label": "Egalitarian view",
+                  "text": "Many Christians read this as a specific instruction for Ephesus, where false teaching was spreading (1 Timothy 1:3-7) and few women had been taught. They note the rare Greek word authentein, possibly meaning \"domineer,\" and point to women Paul honored: Phoebe the deacon, Junia \"notable among the apostles,\" and Priscilla (Romans 16:1-7). They conclude that gifted women may teach and lead today."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 13,
@@ -544,8 +574,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 2:7, 21-22",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.",
+              "connection": "The creation account Paul draws on: God formed Adam first from the dust, then made Eve from Adam's side."
             }
           ],
           "thenVsNow": null
@@ -553,14 +583,14 @@
         {
           "number": 14,
           "text": "Adam wasn’t deceived, but the woman, being deceived, has fallen into disobedience;",
-          "explainer": "'Adam was not deceived, but the woman was deceived and became a transgressor.' Paul refers to Eve's deception by the serpent. This is a difficult argument -- it is unclear whether Paul means women are more susceptible to deception or whether he is making a specific typological point about the Genesis narrative.",
+          "explainer": "Paul's second reason comes from the fall in Genesis 3: the serpent deceived Eve, and she was the first to disobey (see also 2 Corinthians 11:3). Adam was not tricked, yet he still sinned with his eyes open -- and elsewhere Paul holds Adam responsible for bringing sin into the world (Romans 5:12).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Genesis 3:1-6",
-              "text": "",
-              "connection": ""
+              "text": "Now the serpent was more subtle than any animal of the field which Yahweh God had made. He said to the woman, “Has God really said, ‘You shall not eat of any tree of the garden?’” The woman said to the serpent, “We may eat fruit from the trees of the garden, but not the fruit of the tree which is in the middle of…",
+              "connection": "The account of the serpent deceiving Eve, who ate the forbidden fruit and gave it to Adam."
             }
           ],
           "thenVsNow": null
@@ -568,7 +598,7 @@
         {
           "number": 15,
           "text": "but she will be saved through her childbearing, if they continue in faith, love, and sanctification with sobriety.",
-          "explainer": "'Yet she will be saved through childbearing -- if they continue in faith and love and holiness, with self-control.' One of the most puzzling verses in Paul's letters. Interpretations include: (1) women will be kept safe through the process of childbearing, (2) women will be saved through THE childbearing -- the birth of Christ through Mary, (3) women's salvation is expressed through their domestic roles. No interpretation is without difficulty.",
+          "explainer": "Paul ends with hope for women: though Eve fell, women 'will be saved through childbearing' as they continue in faith, love, and holiness. Paul does not spell out exactly what he means, but salvation here is clearly tied to continuing in faith, not to childbearing alone. Many Christians also hear an echo of the promised child of the woman (Genesis 3:15), fulfilled in Jesus.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -591,17 +621,17 @@
       "wordStudies": [
         {
           "id": "overseer",
-          "greek": "Greek: episkopos",
-          "transliteration": "Overseer",
-          "translatedAs": "One who watches over, a superintendent",
+          "greek": "Greek: ἐπίσκοπος (episkopos)",
+          "transliteration": "episkopos",
+          "translatedAs": "overseer",
           "meaning": "One who watches over, a superintendent. This is the word that eventually became 'bishop.' In Paul's usage, overseer and elder (presbyteros) appear to be interchangeable terms for the same role.",
           "significance": "3:1"
         },
         {
           "id": "deacon",
-          "greek": "Greek: diakonos",
-          "transliteration": "Deacon",
-          "translatedAs": "A servant or minister",
+          "greek": "Greek: διάκονος (diakonos)",
+          "transliteration": "diakonos",
+          "translatedAs": "servants (deacons)",
           "meaning": "A servant or minister. Originally a table-waiter, the term came to designate a specific church office focused on practical service. Deacons served alongside overseers but with a different focus.",
           "significance": "3:8"
         }
@@ -627,12 +657,12 @@
         {
           "number": 2,
           "text": "The overseer therefore must be without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching;",
-          "explainer": "An overseer must be 'above reproach, the husband of one wife, sober-minded, self-controlled, respectable, hospitable, able to teach.' The list begins with character, not competence. 'Husband of one wife' is debated: it may mean monogamous, faithful to one's spouse, or never divorced.",
+          "explainer": "The list of qualities for an overseer begins with character, not skills: blameless, faithful in marriage, self-controlled, sensible, respectable, welcoming to guests, and able to teach. 'Husband of one wife' is literally 'a one-woman man' -- a call to complete marital faithfulness, which churches apply to questions like divorce and remarriage in different ways.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Husband of one wife', 'explanation': \"The Greek literally reads 'a one-woman man.' This could prohibit polygamy (still practiced in some Jewish communities), require marital faithfulness, or exclude divorced men. The emphasis seems to be on sexual integrity and relational fidelity rather than a specific marital status.\"}"
+              "title": "Husband of one wife",
+              "note": "The Greek literally reads 'a one-woman man.' This could prohibit polygamy (still practiced in some Jewish communities), require marital faithfulness, or exclude divorced men. The emphasis seems to be on sexual integrity and relational fidelity rather than a specific marital status."
             }
           ],
           "crossReferences": [],
@@ -655,8 +685,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In the ancient world, a man's household included not just his nuclear family but potentially slaves, freedmen, and dependents. Managing a household was a recognized leadership skill that transferred to public life.",
-            "now": "The connection between family life and leadership fitness remains a fixture of pastoral evaluation, though its application is debated. Does a leader's family life always reflect leadership ability? The principle invites ongoing discernment."
+            "then": "In the ancient world, a man's household included not just his nuclear family but potentially slaves, freedmen, and dependents. Managing a household was a recognized leadership skill that carried over into public life.",
+            "now": "Churches still look at a person's home life when choosing pastors, elders, and deacons. How someone cares for and leads their own family remains one of the clearest windows into how they will care for God's people."
           }
         },
         {
@@ -693,8 +723,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Not double-tongued', 'explanation': 'Greek dilogos -- saying one thing to one person and another to someone else. In a community managing shared resources, a deacon who told different stories to different people would quickly destroy trust.'}"
+              "title": "Not double-tongued",
+              "note": "Greek dilogos -- saying one thing to one person and another to someone else. In a community managing shared resources, a deacon who told different stories to different people would quickly destroy trust."
             }
           ],
           "crossReferences": [],
@@ -721,14 +751,14 @@
         {
           "number": 11,
           "text": "Their wives in the same way must be reverent, not slanderers, temperate, faithful in all things.",
-          "explainer": "'Their wives likewise must be dignified, not slanderers, but sober-minded, faithful in all things.' The Greek word (gynaikas) could mean 'wives' or 'women.' If 'women,' Paul may be addressing female deacons (deaconesses), which is supported by Romans 16:1 where Phoebe is called a deacon.",
+          "explainer": "The Greek word here (gynaikas) can mean either 'wives' or 'women,' so the verse describes either the wives of deacons or women who serve as deacons -- Phoebe is called a 'servant' (diakonos) of the church in Romans 16:1. Either way, the same marks of trustworthy character apply: dignity, no slander, self-control, and faithfulness in everything.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Romans 16:1",
-              "text": "",
-              "connection": ""
+              "text": "I commend to you Phoebe, our sister, who is a servant of the assembly that is at Cenchreae,",
+              "connection": "Paul commends Phoebe, calling her a servant (diakonos, the same word used for deacons) of the church at Cenchreae."
             }
           ],
           "thenVsNow": null
@@ -772,7 +802,7 @@
         {
           "number": 16,
           "text": "Without controversy, the mystery of godliness is great:\nGod was revealed in the flesh,\njustified in the spirit,\nseen by angels,\npreached among the nations,\nbelieved on in the world,\nand received up in glory.",
-          "explainer": "'Great indeed, we confess, is the mystery of godliness.' Paul quotes what is likely an early Christian hymn: 'He was manifested in the flesh, vindicated by the Spirit, seen by angels, proclaimed among the nations, believed on in the world, taken up in glory.' Six lines, each a couplet, tracing Christ's journey from incarnation to ascension. This may be one of the oldest pieces of Christian poetry.",
+          "explainer": "Paul quotes what is likely an early Christian hymn, calling it the great 'mystery of godliness' -- a truth once hidden and now revealed. In six short lines it traces Christ's whole story: God coming in human flesh, vindicated by the Spirit in the resurrection, seen by angels, preached to the nations, believed in the world, and taken up into glory at the ascension.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -799,17 +829,17 @@
       "wordStudies": [
         {
           "id": "godliness",
-          "greek": "Greek: eusebeia",
-          "transliteration": "Godliness",
-          "translatedAs": "Reverence, piety, proper devotion",
+          "greek": "Greek: εὐσέβεια (eusebeia)",
+          "transliteration": "eusebeia",
+          "translatedAs": "godliness",
           "meaning": "Reverence, piety, proper devotion. In Greek culture, eusebeia meant fulfilling your obligations to the gods and to society. Paul co-opts the term for the Christian life: godliness is the integration of right belief, right worship, and right living.",
           "significance": "4:7"
         },
         {
           "id": "exercise",
-          "greek": "Greek: gymnazo",
-          "transliteration": "Exercise",
-          "translatedAs": "To train naked -- the origin of our word 'gymnasiu",
+          "greek": "Greek: γυμνάζω (gymnazō)",
+          "transliteration": "gymnazō",
+          "translatedAs": "exercise",
           "meaning": "To train naked -- the origin of our word 'gymnasium.' Athletes trained rigorously, stripping down to essentials. Paul says the same discipline should be applied to spiritual growth.",
           "significance": "4:7"
         }
@@ -824,8 +854,8 @@
           "crossReferences": [
             {
               "reference": "2 Timothy 3:1-5",
-              "text": "",
-              "connection": ""
+              "text": "But know this, that in the last days, grievous times will come. For men will be lovers of self, lovers of money, boastful, arrogant, blasphemers, disobedient to parents, unthankful, unholy, without natural affection, unforgiving, slanderers, without self-control, fierce, not lovers of good, traitors, headstrong,…",
+              "connection": "Paul gives Timothy a parallel warning about the hard times of the last days, when people will hold a form of godliness while denying its power."
             }
           ],
           "thenVsNow": null
@@ -854,14 +884,14 @@
         {
           "number": 4,
           "text": "For every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving.",
-          "explainer": "'For everything created by God is good, and nothing is to be rejected if it is received with thanksgiving.' Paul echoes Genesis 1: God looked at creation and declared it good. The false teachers are contradicting the Creator himself.",
+          "explainer": "Everything God created is good, echoing Genesis 1, where God looked at what he made and called it good. Food and marriage are gifts to be received with thanksgiving. The false teachers who forbade them (verse 3) were contradicting the Creator himself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Genesis 1:31",
-              "text": "",
-              "connection": ""
+              "text": "God saw everything that he had made, and, behold, it was very good. There was evening and there was morning, a sixth day.",
+              "connection": "At the end of creation God saw everything he had made and declared it very good -- the truth Paul uses against those who forbid marriage and foods."
             }
           ],
           "thenVsNow": null
@@ -917,7 +947,7 @@
         {
           "number": 10,
           "text": "For to this end we both labor and suffer reproach, because we have set our trust in the living God, who is the Savior of all men, especially of those who believe.",
-          "explainer": "'For to this end we toil and strive, because we have our hope set on the living God, who is the Savior of all people, especially of those who believe.' The hope of the living God motivates the hard work of godliness. God is the 'Savior of all people' -- his saving intent is universal, though those who believe experience it most fully.",
+          "explainer": "Paul works hard and endures criticism because his hope is in the living God. God is called the Savior of all people -- his saving kindness reaches out to everyone -- and especially of those who believe, who receive that salvation fully.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -935,12 +965,12 @@
         {
           "number": 12,
           "text": "Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.",
-          "explainer": "'Let no one despise you for your youth, but set the believers an example in speech, in conduct, in love, in faith, in purity.' Timothy's best defense against age-based criticism is not argument but character. Five areas of exemplary living are named.",
+          "explainer": "Timothy was young for a leader, and some in Ephesus may have dismissed him for it. Paul's answer is not to argue but to live so well that no one can fault him -- an example in speech, way of life, love, spirit, faith, and purity. Six areas cover everything from his words to his private life.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Despising youth', 'explanation': \"In the ancient world, authority came with age. A man under 40 was still considered 'young' and would not normally be given leadership over his elders. Timothy may have been in his early to mid-thirties, making his authority over the Ephesian church a hard sell culturally.\"}"
+              "title": "Despising youth",
+              "note": "In the ancient world, authority came with age. A man under 40 was still considered 'young' and would not normally be given leadership over his elders. Timothy may have been in his early to mid-thirties, making his authority over the Ephesian church a hard sell culturally."
             }
           ],
           "crossReferences": [],
@@ -961,7 +991,7 @@
         {
           "number": 14,
           "text": "Don’t neglect the gift that is in you, which was given to you by prophecy, with the laying on of the hands of the elders.",
-          "explainer": "'Do not neglect the gift you have, which was given you by prophecy when the council of elders laid their hands on you.' Timothy was publicly ordained with the laying on of hands and the confirmation of prophetic words. This spiritual gift is not something he earned but something entrusted to him that he must steward.",
+          "explainer": "Timothy had been set apart publicly when the elders laid their hands on him, confirmed by prophetic words. His spiritual gift was not earned but entrusted to him, and he must use it faithfully rather than let it lie idle.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1003,17 +1033,17 @@
       "wordStudies": [
         {
           "id": "honor",
-          "greek": "Greek: timao",
-          "transliteration": "Honor",
-          "translatedAs": "To value, respect, and compensate",
+          "greek": "Greek: τιμάω (timaō)",
+          "transliteration": "timaō",
+          "translatedAs": "honor",
           "meaning": "To value, respect, and compensate. The word carries both social and financial meanings. When Paul says to 'honor' widows and elders, he means both respect them and provide for them materially.",
           "significance": "5:3"
         },
         {
           "id": "double_honor",
-          "greek": "Greek: diplous time",
-          "transliteration": "Double honor",
-          "translatedAs": "Double the standard compensation or respect",
+          "greek": "Greek: διπλῆς τιμῆς (diplēs timēs)",
+          "transliteration": "diplēs timēs",
+          "translatedAs": "double honor",
           "meaning": "Double the standard compensation or respect. When applied to elders who 'labor in preaching and teaching,' this likely means financial remuneration -- they should be paid for their work.",
           "significance": "5:17"
         }
@@ -1022,12 +1052,12 @@
         {
           "number": 1,
           "text": "Don’t rebuke an older man, but exhort him as a father; the younger men as brothers;",
-          "explainer": "'Do not rebuke an older man but encourage him as you would a father.' Paul gives Timothy relational categories for pastoral care. An older man should be treated as a father -- with respect, not confrontation.",
+          "explainer": "Paul gives Timothy family categories for pastoral care. An older man who needs correcting should be appealed to with the respect owed a father, not harshly rebuked, and younger men should be treated as brothers -- equals, not subordinates to be lorded over.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Age-based respect', 'explanation': 'In the ancient Mediterranean, elders held automatic social authority. A younger man rebuking an older man would violate deep cultural norms. Paul tells Timothy to work within these norms, using encouragement rather than direct rebuke.'}"
+              "title": "Age-based respect",
+              "note": "In the ancient Mediterranean, elders held automatic social authority. A younger man rebuking an older man would violate deep cultural norms. Paul tells Timothy to work within these norms, using encouragement rather than direct rebuke."
             }
           ],
           "crossReferences": [],
@@ -1036,7 +1066,7 @@
         {
           "number": 2,
           "text": "the elder women as mothers; the younger as sisters, in all purity.",
-          "explainer": "Treat younger men as brothers, older women as mothers, younger women as sisters 'in all purity.' The family model governs all relationships. The qualifier 'in all purity' for younger women acknowledges the potential for sexual temptation in pastoral relationships.",
+          "explainer": "The family pattern continues: older women are to be honored like mothers and younger women treated like sisters. The added words 'in all purity' guard against any hint of impropriety, protecting both Timothy and the women he serves.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1054,7 +1084,7 @@
         {
           "number": 4,
           "text": "But if any widow has children or grandchildren, let them learn first to show piety towards their own family, and to repay their parents, for this is\n acceptable in the sight of God.",
-          "explainer": "If a widow has children or grandchildren, they should care for her first. 'Let them first learn to show godliness to their own household and to make some return to their parents.' Family responsibility comes before church charity.",
+          "explainer": "Before the church steps in, a widow's own children and grandchildren should take care of her. Paul calls this 'piety' -- real godliness begins at home -- and sees it as repaying parents for the years they spent raising their children. God is pleased when families honor their elders this way (compare Exodus 20:12).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1093,7 +1123,7 @@
         {
           "number": 8,
           "text": "But if anyone doesn’t provide for his own, and especially his own household, he has denied the faith, and is worse than an unbeliever.",
-          "explainer": "'If anyone does not provide for his relatives, and especially for members of his household, he has denied the faith and is worse than an unbeliever.' This is one of Paul's strongest statements: neglecting family is a denial of Christian faith. Even pagans care for their own.",
+          "explainer": "Caring for your own family is part of the Christian faith. Someone who refuses to provide for relatives, especially their own household, is denying the faith in practice -- and behaving worse than unbelievers, who usually care for their own.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1106,8 +1136,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Enrollment of widows', 'explanation': 'The early church maintained an official list of widows who received regular financial support. This was an organized charity with clear eligibility criteria -- one of the earliest known institutional welfare programs.'}"
+              "title": "Enrollment of widows",
+              "note": "The early church maintained an official list of widows who received regular financial support. This was an organized charity with clear eligibility criteria -- one of the earliest known institutional welfare programs."
             }
           ],
           "crossReferences": [],
@@ -1143,7 +1173,7 @@
         {
           "number": 13,
           "text": "Besides, they also learn to be idle, going about from house to house. Not only idle, but also gossips and busybodies, saying things which they ought not.",
-          "explainer": "Younger widows may also become 'idlers, going about from house to house' as 'gossips and busybodies, saying what they should not.' Without purposeful occupation, they become sources of community disruption.",
+          "explainer": "Paul names a practical danger for younger widows supported by the church without a role to fill: time on their hands can turn into drifting from home to home, spreading gossip and meddling in others' affairs. Idle talk was the very thing tearing at the Ephesian church.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1173,7 +1203,7 @@
         {
           "number": 16,
           "text": "If any man or woman who believes has widows, let them relieve them, and don’t let the assembly be burdened; that it might relieve those who are widows indeed.",
-          "explainer": "'If any believing woman has relatives who are widows, let her care for them. Let the church not be burdened, so that it may care for those who are truly widows.' Resources are finite. Family responsibility frees up church resources for those who have no other support.",
+          "explainer": "Any believer, man or woman, who has widowed relatives should support them directly rather than leaving it to the church. That way the church's limited funds can go to the widows who truly have no one else.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1182,7 +1212,7 @@
         {
           "number": 17,
           "text": "Let the elders who rule well be counted worthy of double honor, especially those who labor in the word and in teaching.",
-          "explainer": "'Let the elders who rule well be considered worthy of double honor, especially those who labor in preaching and teaching.' 'Double honor' almost certainly includes financial compensation. Elders who work hard at leadership and teaching deserve to be paid.",
+          "explainer": "Elders who lead well, especially those who work hard at preaching and teaching, deserve double honor. As verse 18 shows, this includes fair pay: those who give themselves to leading the church should be supported.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1191,19 +1221,19 @@
         {
           "number": 18,
           "text": "For the Scripture says, “You shall not muzzle the ox when it treads out the grain.” And,\n“The laborer is worthy of his wages.”",
-          "explainer": "Paul supports this with two quotations: 'You shall not muzzle an ox when it treads out the grain' (Deuteronomy 25:4) and 'The laborer deserves his wages' (likely a saying of Jesus, cf. Luke 10:7). Scripture supports paying church leaders.",
+          "explainer": "Paul backs up paying church leaders with two quotations he calls 'Scripture': the law's command not to muzzle an ox while it threshes grain (Deuteronomy 25:4), and Jesus' own words that 'the laborer is worthy of his wages' (Luke 10:7). Those who work hard teaching God's people deserve support.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Deuteronomy 25:4",
-              "text": "",
-              "connection": ""
+              "text": "You shall not muzzle the ox when he treads out the grain.",
+              "connection": "The law Paul quotes: an ox treading out grain must be allowed to eat from it. Paul uses the same verse in 1 Corinthians 9:9 to argue that ministers should be supported."
             },
             {
               "reference": "Luke 10:7",
-              "text": "",
-              "connection": ""
+              "text": "Remain in that same house, eating and drinking the things they give, for the laborer is worthy of his wages. Don’t go from house to house.",
+              "connection": "Jesus speaks these exact words when sending out the seventy-two, and Paul quotes them alongside the law as Scripture."
             }
           ],
           "thenVsNow": null
@@ -1217,8 +1247,8 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 19:15",
-              "text": "",
-              "connection": ""
+              "text": "One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sins. At the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established.",
+              "connection": "The law required two or three witnesses to establish any charge, the standard Paul applies to accusations against elders."
             }
           ],
           "thenVsNow": null
@@ -1226,7 +1256,7 @@
         {
           "number": 20,
           "text": "Those who sin, reprove in the sight of all, that the rest also may be in fear.",
-          "explainer": "'As for those who persist in sin, rebuke them in the presence of all, so that the rest may stand in fear.' Public sin requires public correction. The purpose is both corrective (for the sinner) and preventive (for the community).",
+          "explainer": "Elders who keep on sinning are to be corrected publicly, in front of the whole church. This helps the one who sinned face the truth and warns everyone else to take sin seriously.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1257,8 +1287,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Wine for stomach ailments', 'explanation': 'In the ancient world, water quality was unreliable and often contaminated. Wine had mild antiseptic properties and was widely recommended as a digestive aid. This is medical advice, not a theology of alcohol consumption.'}"
+              "title": "Wine for stomach ailments",
+              "note": "In the ancient world, water quality was unreliable and often contaminated. Wine had mild antiseptic properties and was widely recommended as a digestive aid. This is medical advice, not a theology of alcohol consumption."
             }
           ],
           "crossReferences": [],
@@ -1301,17 +1331,17 @@
       "wordStudies": [
         {
           "id": "contentment",
-          "greek": "Greek: autarkeia",
-          "transliteration": "Contentment",
-          "translatedAs": "Self-sufficiency, having enough",
+          "greek": "Greek: αὐτάρκεια (autarkeia)",
+          "transliteration": "autarkeia",
+          "translatedAs": "contentment",
           "meaning": "Self-sufficiency, having enough. In Stoic philosophy, this meant needing nothing external for happiness. Paul transforms the concept: contentment comes not from self-reliance but from trusting God's provision. Having food and clothing is enough because God is enough.",
           "significance": "6:6"
         },
         {
           "id": "fight_the_good_fight",
-          "greek": "Greek: agonizomai ton kalon agona",
-          "transliteration": "Fight the good fight",
-          "translatedAs": "The language of athletic competition",
+          "greek": "Greek: ἀγωνίζου τὸν καλὸν ἀγῶνα (agōnizou ton kalon agōna)",
+          "transliteration": "agōnizou ton kalon agōna",
+          "translatedAs": "fight the good fight",
           "meaning": "The language of athletic competition. Agonizomai is the verb behind 'agonize' and 'agony.' The good fight is not a military battle but an athletic contest requiring maximum effort, discipline, and endurance.",
           "significance": "6:12"
         }
@@ -1324,8 +1354,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Slavery in the Roman Empire', 'explanation': \"Roman slavery was pervasive and varied enormously in conditions -- from brutal agricultural labor to educated household management. An estimated one-third of the population of major cities were enslaved. Paul's instructions operate within this reality, focusing on the believer's witness rather than the institution's reform.\"}"
+              "title": "Slavery in the Roman Empire",
+              "note": "Roman slavery was pervasive and varied enormously in conditions -- from brutal agricultural labor to educated household management. An estimated one-third of the population of major cities were enslaved. Paul's instructions operate within this reality, focusing on the believer's witness rather than the institution's reform."
             }
           ],
           "crossReferences": [],
@@ -1364,7 +1394,7 @@
         {
           "number": 5,
           "text": "constant friction of people of corrupt minds and destitute of the truth, who suppose that godliness is a means of gain. Withdraw yourself from such.",
-          "explainer": "These quarrels produce 'envy, dissension, slander, evil suspicions, and constant friction among people who are depraved in mind and deprived of the truth.' The fruit of false teaching is social destruction. The test of any teaching is its relational result: does it produce love or division?",
+          "explainer": "These quarrels breed constant friction among people whose minds are corrupted and who have lost hold of the truth. Worse, they treat religion as a way to make money. Paul's instruction to Timothy is simple: stay away from such people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1438,14 +1468,14 @@
         {
           "number": 12,
           "text": "Fight the good fight of faith. Take hold of the eternal life to which you were called, and you confessed the good confession in the sight of many witnesses.",
-          "explainer": "'Fight the good fight of the faith. Take hold of the eternal life to which you were called and about which you made the good confession in the presence of many witnesses.' Athletic and military imagery merge. Timothy's ministry is both a race and a battle, and his public confession of faith committed him to see it through.",
+          "explainer": "Timothy is to throw himself into the struggle of faith the way an athlete strains in a contest -- the Greek word (agōn) comes from the games. He must also take firm hold of eternal life, remembering the good confession of faith he made publicly before many witnesses, perhaps at his baptism or ordination.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "2 Timothy 4:7",
-              "text": "",
-              "connection": ""
+              "text": "I have fought the good fight. I have finished the course. I have kept the faith.",
+              "connection": "Near the end of his life Paul uses the same words of himself: 'I have fought the good fight, I have finished the course, I have kept the faith.'"
             }
           ],
           "thenVsNow": null
@@ -1459,8 +1489,8 @@
           "crossReferences": [
             {
               "reference": "John 18:36-37",
-              "text": "",
-              "connection": ""
+              "text": "Jesus answered, “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight, that I wouldn’t be delivered to the Jews. But now my Kingdom is not from here.” Pilate therefore said to him, “Are you a king then?” Jesus answered, “You say that I am a king. For this reason I have…",
+              "connection": "Jesus' own good confession before Pilate, testifying that his kingdom is not of this world and that he came to bear witness to the truth."
             }
           ],
           "thenVsNow": null
@@ -1481,8 +1511,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'King of kings', 'explanation': 'This was a title used by Persian emperors and claimed by Roman rulers. Paul applies it to God alone, making a politically subversive theological statement: no earthly ruler is truly supreme.'}"
+              "title": "King of kings",
+              "note": "This title was used by ancient Near Eastern rulers, such as the kings of Babylon and Persia (Ezra 7:12; Daniel 2:37). Paul applies it to God alone: no earthly ruler, including the Roman emperor who demanded honor as divine, is truly supreme."
             }
           ],
           "crossReferences": [],
@@ -1527,8 +1557,8 @@
           "crossReferences": [
             {
               "reference": "Matthew 6:19-21",
-              "text": "",
-              "connection": ""
+              "text": "“Don’t lay up treasures for yourselves on the earth, where moth and rust consume, and where thieves break through and steal; but lay up for yourselves treasures in heaven, where neither moth nor rust consume, and where thieves don’t break through and steal; for where your treasure is, there your heart will be also.",
+              "connection": "Jesus teaches the same thing: store up treasure in heaven, where it cannot be destroyed or stolen, rather than on earth."
             }
           ],
           "thenVsNow": null
@@ -1536,7 +1566,7 @@
         {
           "number": 20,
           "text": "Timothy, guard that which is committed to you, turning away from the empty chatter and oppositions of what is falsely called knowledge;",
-          "explainer": "'O Timothy, guard the deposit entrusted to you.' The 'deposit' (paratheke) is the apostolic gospel -- the body of truth Paul has transmitted. Timothy's primary job is not innovation but faithful preservation and transmission of what he has received.",
+          "explainer": "Paul's closing charge: guard 'that which is committed to you' -- the deposit (parathēkē) of the apostolic gospel. At the same time Timothy must turn away from empty talk and from the arguments of what is 'falsely called knowledge.' The Greek word is gnōsis, and the false teachers apparently claimed a special, superior knowledge.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1545,7 +1575,7 @@
         {
           "number": 21,
           "text": "which some profess, and thus have wandered from the faith. Grace be with you. Amen.",
-          "explainer": "'Avoid the irreverent babble and contradictions of what is falsely called knowledge.' The Greek for 'knowledge' here is gnosis -- possibly an early reference to what would later develop into the Gnostic heresy. The letter ends with 'Grace be with you' -- the same grace that opened it (1:2), encompassing the entire letter in divine favor.",
+          "explainer": "Some who embraced that so-called knowledge have already wandered off from the faith -- a sobering final warning. Paul then closes with a short blessing, 'Grace be with you.' The 'you' is plural, so the blessing reaches beyond Timothy to the whole church, ending the letter on the same grace with which it began (1:2).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

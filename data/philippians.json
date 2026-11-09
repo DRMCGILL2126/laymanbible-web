@@ -53,7 +53,7 @@
         "name": "Syntyche",
         "role": "Leader in the Philippian church",
         "bio": "Syntyche, like Euodia, was a woman who had labored alongside Paul in ministry. Their disagreement threatened the unity of the church, which is why Paul — who normally avoided naming names — called them out directly and asked a mediator to help them reconcile.",
-        "culturalContext": "Both Euodia and Syntyche have Greek names, suggesting they were Gentile (non-Jewish) converts. That Gentile women could become leaders in a religious community was revolutionary in the ancient world, where most religions restricted leadership to men of specific ethnic backgrounds."
+        "culturalContext": "Both Euodia and Syntyche have Greek names, suggesting they were Gentile (non-Jewish) converts. Paul's warm description of them as women who 'labored with me in the Good News' shows how much the early church valued the gospel work of women."
       },
       {
         "id": "clement",
@@ -129,7 +129,7 @@
       },
       {
         "date": "c. 50-52 AD",
-        "event": "Paul writes 1 Thessalonians (his first letter)",
+        "event": "Paul writes 1 Thessalonians (one of his earliest letters)",
         "isThisBook": false
       },
       {
@@ -179,7 +179,7 @@
       "wordStudies": [
         {
           "id": "doulos",
-          "greek": "δοῦλος",
+          "greek": "Greek: δοῦλος (doulos)",
           "transliteration": "doulos",
           "translatedAs": "servants",
           "meaning": "Literally means 'slave' — someone who belongs entirely to another. In the Roman world, slaves had no legal rights or personal autonomy. Paul deliberately chooses this word instead of 'apostle' to describe himself.",
@@ -187,7 +187,7 @@
         },
         {
           "id": "koinonia",
-          "greek": "κοινωνία",
+          "greek": "Greek: κοινωνία (koinōnia)",
           "transliteration": "koinōnia",
           "translatedAs": "partnership",
           "meaning": "Deep sharing, fellowship, and mutual participation. Much stronger than the English 'partnership' — it implies a shared life, not just a business arrangement. It can also mean financial sharing or communion.",
@@ -195,7 +195,7 @@
         },
         {
           "id": "splanchna",
-          "greek": "σπλάγχνα",
+          "greek": "Greek: σπλάγχνα (splanchna)",
           "transliteration": "splanchna",
           "translatedAs": "tender mercies",
           "meaning": "Literally refers to the internal organs (heart, lungs, liver). In Greek thought, this was where deep emotions were felt — similar to how we say 'gut feeling.' It expresses the deepest possible affection.",
@@ -203,10 +203,10 @@
         },
         {
           "id": "eilikrines",
-          "greek": "εἰλικρινής",
+          "greek": "Greek: εἰλικρινής (eilikrinēs)",
           "transliteration": "eilikrinēs",
           "translatedAs": "sincere",
-          "meaning": "Literally 'tested by sunlight' — like holding a piece of pottery up to the sun to check for hidden cracks. It means genuine, pure, without hidden flaws. Some scholars think it comes from 'judged by the sun.'",
+          "meaning": "Genuine, pure, without hidden flaws. The word is traditionally explained as 'judged by sunlight' -- like holding a piece of pottery up to the sun to check for hidden cracks.",
           "significance": "Paul prays that the Philippians will be 'sincere' — transparent and authentic, with nothing to hide. In a culture full of social performance and status games, this was a radical call to genuine character."
         }
       ],
@@ -247,7 +247,7 @@
         {
           "number": 2,
           "text": "Grace to you and peace from God our Father and the Lord Jesus Christ.",
-          "explainer": "This is Paul's standard greeting that blends two traditions: 'grace' is a Greek greeting concept (undeserved favor), and 'peace' (shalom) is the traditional Jewish greeting meaning wholeness and well-being. He is wishing them both.",
+          "explainer": "This is Paul's standard greeting, and it blends two worlds. 'Grace' (charis) is a Christian twist on the ordinary Greek letter greeting (chairein, 'greetings'), and it means God's undeserved favor. 'Peace' (shalom) is the traditional Jewish greeting meaning wholeness and well-being. He wishes them both, from God the Father and Jesus together.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -552,7 +552,7 @@
     {
       "number": 2,
       "explainer": {
-        "summary": "Chapter 2 is the heart of the letter. Paul urges the Philippians to be united and humble, putting others before themselves. To drive the point home, he quotes what many scholars believe is an early Christian hymn about Jesus -- describing how Jesus, though he was God, did not cling to that status but emptied himself, became a servant, and died on a cross. Because of this ultimate humility, God exalted him to the highest place. Paul then tells them to 'work out your salvation with fear and trembling' -- not meaning they need to earn it, but that they should take their spiritual growth seriously. He closes with updates about Timothy and Epaphroditus, two people he is sending to them.",
+        "summary": "Chapter 2 is the heart of the letter. Paul urges the Philippians to be united and humble, putting others before themselves. To drive the point home, he gives a beautiful, poetic description of Jesus -- often called the 'Christ hymn' -- telling how Jesus, though he was God, did not cling to that status but emptied himself, became a servant, and died on a cross. Because of this ultimate humility, God exalted him to the highest place. Paul then tells them to 'work out your salvation with fear and trembling' -- not meaning they need to earn it, but that they should take their spiritual growth seriously. He closes with updates about Timothy and Epaphroditus, two people he is sending to them.",
         "themes": [
           "Christ's humility as our model",
           "Unity and selflessness",
@@ -563,15 +563,15 @@
       "wordStudies": [
         {
           "id": "kenosis",
-          "greek": "κένωσις",
+          "greek": "Greek: κένωσις (kenōsis)",
           "transliteration": "kenōsis",
           "translatedAs": "emptied himself",
-          "meaning": "From the verb 'kenoō' meaning to empty, pour out, or make void. In Philippians 2:7, it describes Jesus voluntarily setting aside his divine privileges to become human. This concept became one of the most debated in Christian theology.",
+          "meaning": "From the verb 'kenoō' (used in 2:7 as 'ekenōsen'), meaning to empty, pour out, or make void. It describes Jesus voluntarily setting aside the privileges and glory he had with the Father to become human. He did not stop being God; he laid aside his rights and took on the life of a servant.",
           "significance": "The 'kenosis' is the theological heart of Philippians. It answers the question: what does true humility look like? According to Paul, it looks like the most powerful being in existence choosing to become the most vulnerable. This is the model Christians are called to follow."
         },
         {
           "id": "morphe",
-          "greek": "μορφή",
+          "greek": "Greek: μορφή (morphē)",
           "transliteration": "morphē",
           "translatedAs": "form",
           "meaning": "Not just outward appearance but essential nature or inner reality. When Paul says Jesus existed in the 'form of God,' he means Jesus possessed the actual nature and essence of God, not merely a resemblance.",
@@ -579,7 +579,7 @@
         },
         {
           "id": "harpagmos",
-          "greek": "ἁρπαγμός",
+          "greek": "Greek: ἁρπαγμός (harpagmos)",
           "transliteration": "harpagmos",
           "translatedAs": "a thing to be grasped",
           "meaning": "Something seized or clung to, like a prize to be exploited for personal advantage. The idea is that Jesus had every right to the privileges of deity but chose not to leverage them for his own benefit.",
@@ -587,7 +587,7 @@
         },
         {
           "id": "phobos_tromos",
-          "greek": "φόβος καὶ τρόμος",
+          "greek": "Greek: φόβος καὶ τρόμος (phobos kai tromos)",
           "transliteration": "phobos kai tromos",
           "translatedAs": "fear and trembling",
           "meaning": "Not terror or dread, but reverent awe and seriousness. This phrase appears multiple times in Paul's letters and in the Old Testament. It conveys taking something with the utmost gravity and respect.",
@@ -668,7 +668,7 @@
           "culturalNotes": [
             {
               "title": "The Christ Hymn",
-              "note": "Verses 6-11 are widely believed to be an early Christian hymn or poem that Paul is quoting. Its rhythmic structure and elevated language suggest it existed before Paul wrote this letter. If so, it is one of the oldest pieces of Christian worship ever recorded — composed within 20-30 years of Jesus' death."
+              "note": "Verses 6-11 are written in a rhythmic, poetic style, which is why Christians often call them the 'Christ Hymn.' Written only about 30 years after Jesus' death and resurrection, they are among the earliest records of Christians worshiping Jesus as truly God who became truly man."
             }
           ],
           "crossReferences": [
@@ -690,17 +690,26 @@
               "word": "emptied himself",
               "wordId": "kenosis",
               "startIndex": 4
-            },
-            {
-              "type": "word",
-              "word": "servant",
-              "wordId": "doulos",
-              "startIndex": 42
             }
           ],
           "culturalNotes": [],
           "crossReferences": [],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "What does it mean that Jesus 'emptied himself'?",
+              "views": [
+                {
+                  "label": "Traditional view",
+                  "text": "Jesus did not give up any divine attributes. He \"emptied himself\" by taking something on: a full human nature and a servant's form, veiling his glory and choosing not to use his rights for his own advantage. The verse itself explains the emptying as \"taking the form of a servant,\" and the Council of Chalcedon (AD 451) affirmed him as fully God and fully human."
+                },
+                {
+                  "label": "Kenotic view",
+                  "text": "Some theologians since the 1800s, such as Gottfried Thomasius in Germany and Charles Gore in England, hold that the Son freely laid aside the use, or even the possession, of certain divine powers, such as knowing all things, while remaining fully God. This let him live a truly human life. They point to Mark 13:32, where Jesus says he does not know the day or hour."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 8,
@@ -968,7 +977,7 @@
       "wordStudies": [
         {
           "id": "skubala",
-          "greek": "σκύβαλα",
+          "greek": "Greek: σκύβαλα (skybala)",
           "transliteration": "skybala",
           "translatedAs": "dung",
           "meaning": "One of the strongest words Paul ever uses — it means garbage, refuse, or excrement. Most modern translations soften it to 'rubbish' or 'garbage,' but Paul chose a deliberately shocking, crude word to make his point.",
@@ -976,15 +985,15 @@
         },
         {
           "id": "politeuma",
-          "greek": "πολίτευμα",
+          "greek": "Greek: πολίτευμα (politeuma)",
           "transliteration": "politeuma",
           "translatedAs": "citizenship",
-          "meaning": "A political term referring to a colony of foreigners living in a city while maintaining citizenship in their homeland. Roman colonies like Philippi were 'politeumata' of Rome — outposts of Roman culture and law in foreign lands.",
+          "meaning": "Citizenship, or the community a citizen belongs to. It was used for groups living far from their homeland while still belonging to it. Philippi worked this way too: it was a Roman colony in Greece whose citizens were legally citizens of Rome itself.",
           "significance": "When Paul tells the Philippians 'our citizenship is in heaven,' he is using language they understand viscerally. Just as Philippi was a colony of Rome, Christians are a colony of heaven — living in this world but belonging to another. Their ultimate allegiance is not to Caesar but to Christ."
         },
         {
           "id": "dikaiosyne",
-          "greek": "δικαιοσύνη",
+          "greek": "Greek: δικαιοσύνη (dikaiosynē)",
           "transliteration": "dikaiosynē",
           "translatedAs": "righteousness",
           "meaning": "Being in right standing or right relationship. In Paul's usage, it has two forms: righteousness earned by following the law (which Paul rejects as inadequate) and righteousness received as a gift through faith in Christ.",
@@ -1207,7 +1216,7 @@
             {
               "reference": "Psalm 121:1-2",
               "text": "I will lift up my eyes to the hills. Where does my help come from? My help comes from the LORD, who made heaven and earth.",
-              "connection": "Paul echoes the psalmist's confidence that help comes from God's realm, not earthly powers. Just as Israel looked to God rather than military alliances, Paul tells the Philippians to look to heaven rather than Rome for their true identity."
+              "connection": "The psalmist lifts his eyes and declares that his help comes from the Lord who made heaven and earth. Paul points the Philippians the same direction: their Savior comes from heaven, not from Rome, so that is where their true home and hope lie."
             }
           ],
           "thenVsNow": null
@@ -1237,7 +1246,7 @@
       "wordStudies": [
         {
           "id": "autarkes",
-          "greek": "αὐτάρκης",
+          "greek": "Greek: αὐτάρκης (autarkēs)",
           "transliteration": "autarkēs",
           "translatedAs": "content",
           "meaning": "Self-sufficient, independent of external circumstances. This was a key virtue in Stoic philosophy — the idea that a wise person needs nothing outside themselves to be happy. Paul borrows the concept but redefines it.",
@@ -1245,7 +1254,7 @@
         },
         {
           "id": "epieikes",
-          "greek": "ἐπιεικής",
+          "greek": "Greek: ἐπιεικής (epieikēs)",
           "transliteration": "epieikēs",
           "translatedAs": "gentleness",
           "meaning": "Reasonableness, fairness, a willingness to yield. It describes someone who does not insist on the letter of the law but shows gracious flexibility. Aristotle defined it as justice that goes beyond strict legal requirements.",
@@ -1253,7 +1262,7 @@
         },
         {
           "id": "eirene",
-          "greek": "εἰρήνη",
+          "greek": "Greek: εἰρήνη (eirēnē)",
           "transliteration": "eirēnē",
           "translatedAs": "peace",
           "meaning": "More than just absence of conflict — the Hebrew concept of 'shalom' which means wholeness, completeness, and flourishing. In Paul's usage, it is the peace that comes from God and guards the heart and mind.",
@@ -1311,7 +1320,7 @@
         {
           "number": 4,
           "text": "Rejoice in the Lord always! Again I will say, \"Rejoice!\"",
-          "explainer": "This is the thesis statement of the entire letter, repeated for emphasis: Rejoice! Always! Not just when things are going well -- always. Remember, Paul is writing this from a prison cell. If he can say 'rejoice,' it is not about circumstances.",
+          "explainer": "This is the thesis statement of the entire letter, repeated for emphasis: Rejoice! Always! Not just when things are going well -- always. Remember, Paul is writing this as a prisoner in chains. If he can say 'rejoice,' it is not about circumstances.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1470,7 +1479,7 @@
         {
           "number": 16,
           "text": "For even in Thessalonica you sent once and again to my need.",
-          "explainer": "Even when Paul was in the next city over (Thessalonica), they sent him money multiple times. They did not wait to be asked -- they just kept helping.",
+          "explainer": "Even while Paul was still in Thessalonica -- the next major city he preached in after leaving Philippi (Acts 17:1) -- they sent him help more than once. They did not wait to be asked; they just kept helping.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

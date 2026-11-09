@@ -12,7 +12,7 @@
     "explainer": {
       "overview": "1 Peter is a letter of hope written to suffering Christians. The recipients are 'elect exiles' -- chosen by God but marginalized by their society. They face social harassment, verbal abuse, and discrimination for their faith. Peter's response is not to tell them suffering will end but to reframe it: suffering is temporary, Christ suffered before them, and an imperishable inheritance awaits. The letter weaves together theology (what God has done), ethics (how to live), and encouragement (why to hope) into a masterful pastoral document.",
       "historicalContext": "The recipients lived in five Roman provinces covering most of modern Turkey: Pontus, Galatia, Cappadocia, Asia, and Bithynia. As Christians, they had withdrawn from the social and religious activities that defined civic life -- temple feasts, trade guild rituals, emperor worship. This withdrawal made them suspicious outsiders. The 'fiery trial' Peter mentions (4:12) likely refers to social persecution rather than state-sponsored violence, though Nero's persecution (c. 64 AD) may have been imminent.",
-      "whyItMatters": "1 Peter provides the New Testament's most sustained theology of suffering. It does not explain why God allows suffering but shows how suffering can be transformed through hope, holiness, and identification with Christ. The letter's vision of Christians as 'living stones' built into a spiritual house, a 'royal priesthood,' has profoundly shaped Christian self-understanding. Its instructions about submitting to authorities, household relationships, and suffering for doing good have been both treasured and debated throughout church history.",
+      "whyItMatters": "1 Peter provides the New Testament's most sustained teaching on suffering. It does not explain why God allows suffering but shows how suffering can be transformed through hope, holiness, and identification with Christ. The letter's vision of Christians as 'living stones' built into a spiritual house, a 'royal priesthood,' has profoundly shaped how believers understand who they are. Its instructions about respecting authorities, household relationships, and suffering for doing good have guided Christians living under pressure in every generation.",
       "keyThemes": [
         "Living hope through Christ's resurrection",
         "The identity of God's people: chosen, holy, royal priesthood",
@@ -41,7 +41,7 @@
       {
         "id": "babylon_rome",
         "name": "Babylon (Rome)",
-        "description": "Peter writes from 'Babylon' (5:13), which is almost universally understood as a code name for Rome. Just as ancient Babylon had conquered Jerusalem and exiled God's people, Rome had destroyed Jerusalem (or was about to) and was now the seat of imperial power.",
+        "description": "Peter writes from 'Babylon' (5:13), which is almost universally understood as a code name for Rome. Just as ancient Babylon had conquered Jerusalem and carried God's people into exile, Rome was now the seat of imperial power over God's scattered people -- and within a few years it would destroy Jerusalem itself (AD 70).",
         "culturalSignificance": "Calling Rome 'Babylon' was a form of prophetic critique that became common in both Jewish and Christian literature. It identified Rome as the latest in a long line of empires that opposed God's people. The book of Revelation uses the same code name extensively.",
         "modernLocation": "Rome, Italy.",
         "latitude": 41.9028,
@@ -74,7 +74,7 @@
         "isThisBook": false
       },
       {
-        "date": "c. 50-60 AD",
+        "date": "c. 47-57 AD",
         "event": "Paul establishes churches in Asia Minor (some of Peter's recipients)",
         "isThisBook": false
       },
@@ -118,17 +118,17 @@
       "wordStudies": [
         {
           "id": "living_hope",
-          "greek": "Greek: elpida zosan",
-          "transliteration": "Living hope",
-          "translatedAs": "A hope that is alive, dynamic, and growing -- not ",
+          "greek": "Greek: ἐλπίδα ζῶσαν (elpida zōsan)",
+          "transliteration": "elpida zōsan",
+          "translatedAs": "a living hope",
           "meaning": "A hope that is alive, dynamic, and growing -- not a static wish but an active, breathing expectation grounded in the resurrection of Jesus. Dead hopes disappoint; a living hope energizes and sustains.",
           "significance": "1:3"
         },
         {
           "id": "ransomed",
-          "greek": "Greek: elytrothete",
-          "transliteration": "Ransomed",
-          "translatedAs": "Redeemed, liberated by payment of a price",
+          "greek": "Greek: ἐλυτρώθητε (elytrōthēte)",
+          "transliteration": "elytrōthēte",
+          "translatedAs": "you were redeemed",
           "meaning": "Redeemed, liberated by payment of a price. The word was used for buying a slave's freedom or ransoming a prisoner of war. Peter says the ransom price was not gold or silver but Christ's blood.",
           "significance": "1:18"
         }
@@ -171,8 +171,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Inheritance', 'explanation': 'In the ancient world, inheritance was the primary means of wealth transfer between generations. But earthly inheritances could be lost to war, taxation, theft, or natural disaster. Peter describes an inheritance immune to every threat -- kept in heaven, beyond the reach of any earthly power.'}"
+              "title": "Inheritance that cannot be lost",
+              "note": "In the ancient world, inheritance was the main way wealth passed between generations. But earthly inheritances could be lost to war, taxation, theft, or natural disaster. Peter describes an inheritance immune to every threat -- kept in heaven, beyond the reach of any earthly power."
             }
           ],
           "crossReferences": [],
@@ -204,8 +204,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Metallurgy was well understood in the ancient world. Gold was purified by heating it until impurities rose to the surface and could be skimmed off. Peter's readers would have immediately grasped the analogy: suffering burns away what is false in faith.",
-            "now": "The metaphor of suffering as refining fire remains one of Christianity's most powerful and controversial claims. It does not romanticize suffering but insists that God can use it redemptively."
+            "then": "Metalworking was well understood in the ancient world. Gold was purified by heating it until impurities rose to the surface and could be skimmed off. Peter's readers would have immediately grasped the analogy: suffering burns away what is false in faith.",
+            "now": "The picture of suffering as a refining fire still comforts believers today. It does not make suffering pleasant, but it promises that God can use it to make our faith genuine and precious."
           }
         },
         {
@@ -244,8 +244,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 53",
-              "text": "",
-              "connection": ""
+              "text": "Who has believed our message? To whom has the arm of Yahweh been revealed? For he grew up before him as a tender plant, and as a root out of dry ground. He has no good looks or majesty. When we see him, there is no beauty that we should desire him. …",
+              "connection": "Isaiah 53 is the clearest example of the prophets foretelling 'the sufferings of Christ and the glories that would follow' -- the Servant is pierced for our sins and then lifted up."
             }
           ],
           "thenVsNow": null
@@ -262,7 +262,7 @@
         {
           "number": 13,
           "text": "Therefore prepare your minds for action, be sober, and set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ—",
-          "explainer": "Therefore, prepare your minds for action, be sober-minded, and set your hope fully on the grace coming at the revelation of Jesus Christ. The 'therefore' connects theology to ethics: because of what God has done, here is how to live. Mental discipline and forward-looking hope are the foundations.",
+          "explainer": "The 'therefore' links what God has done to how believers should live. Because of the salvation just described, Peter calls for clear, alert, disciplined minds and a hope set completely on the grace Jesus will bring when he returns.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -286,8 +286,8 @@
           "crossReferences": [
             {
               "reference": "Leviticus 19:2",
-              "text": "",
-              "connection": ""
+              "text": "“Speak to all the congregation of the children of Israel, and tell them, ‘You shall be holy; for I, Yahweh your God, am holy.",
+              "connection": "The command Peter quotes in verse 16 comes from Leviticus: 'You shall be holy; for I, Yahweh your God, am holy.'"
             }
           ],
           "thenVsNow": null
@@ -308,8 +308,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Time of exile', 'explanation': \"Peter consistently describes the Christian experience as 'exile' (paroikia -- from which we get 'parish'). Just as Israel lived as strangers in Egypt and Babylon, Christians live as strangers in a world that is not their true home. This exile is temporary; the homeland is heaven.\"}"
+              "title": "Living as exiles",
+              "note": "Peter repeatedly describes the Christian life as 'exile' or living as foreigners (paroikia -- the word from which we get 'parish'). Just as Israel lived as strangers in Egypt and Babylon, Christians live as strangers in a world that is not their true home. This exile is temporary; their true homeland is with God."
             }
           ],
           "crossReferences": [],
@@ -333,8 +333,8 @@
           "crossReferences": [
             {
               "reference": "Exodus 12:5",
-              "text": "",
-              "connection": ""
+              "text": "Your lamb shall be without defect, a male a year old. You shall take it from the sheep, or from the goats:",
+              "connection": "The Passover lamb had to be 'without defect.' Peter says Christ is that spotless lamb whose blood rescues God's people."
             }
           ],
           "thenVsNow": null
@@ -384,8 +384,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 40:6-8",
-              "text": "",
-              "connection": ""
+              "text": "The voice of one saying, “Cry!” One said, “What shall I cry?” “All flesh is like grass, and all its glory is like the flower of the field. The grass withers, the flower fades, because Yahweh’s breath blows on it. Surely the people are like grass. The grass withers, the flower fades; but the word of our God stands…",
+              "connection": "Peter quotes Isaiah 40:6-8, 'The grass withers, the flower fades; but the word of our God stands forever,' to contrast fading human life with God's lasting word."
             }
           ],
           "thenVsNow": null
@@ -417,17 +417,17 @@
       "wordStudies": [
         {
           "id": "living_stones",
-          "greek": "Greek: lithoi zontes",
-          "transliteration": "Living stones",
-          "translatedAs": "An oxymoron -- stones are inert, but these stones ",
+          "greek": "Greek: λίθοι ζῶντες (lithoi zōntes)",
+          "transliteration": "lithoi zōntes",
+          "translatedAs": "living stones",
           "meaning": "An oxymoron -- stones are inert, but these stones are alive. Each believer is a living building block in God's spiritual temple. The image combines permanence (stone) with vitality (living), capturing the dynamic nature of the church.",
           "significance": "2:5"
         },
         {
           "id": "overseer",
-          "greek": "Greek: episkopos",
-          "transliteration": "Overseer",
-          "translatedAs": "Guardian, superintendent, one who watches over",
+          "greek": "Greek: ἐπίσκοπος (episkopos)",
+          "transliteration": "episkopos",
+          "translatedAs": "Overseer",
           "meaning": "Guardian, superintendent, one who watches over. Applied to Christ as the 'Shepherd and Overseer of your souls.' The word eventually became the title 'bishop' in church governance, but here it describes Christ's direct pastoral care.",
           "significance": "2:25"
         }
@@ -457,14 +457,14 @@
         {
           "number": 3,
           "text": "if indeed you have tasted that the Lord is gracious:",
-          "explainer": "If indeed you have tasted that the Lord is good. The word 'tasted' (geuomai) implies personal experience, not secondhand report. They have experienced God's goodness directly, and that experience should create an appetite for more.",
+          "explainer": "Peter assumes his readers have already experienced the Lord's kindness for themselves. The word 'tasted' (geuomai) means personal experience, not secondhand report. Having tasted God's goodness directly, they should now crave more of it, like newborns longing for milk.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 34:8",
-              "text": "",
-              "connection": ""
+              "text": "Oh taste and see that Yahweh is good. Blessed is the man who takes refuge in him.",
+              "connection": "'Oh taste and see that Yahweh is good.' Peter borrows the psalm's language of tasting God's goodness."
             }
           ],
           "thenVsNow": null
@@ -481,7 +481,7 @@
         {
           "number": 5,
           "text": "You also, as living stones, are built up as a spiritual house, to be a holy priesthood, to offer up spiritual sacrifices, acceptable to God through Jesus Christ.",
-          "explainer": "You yourselves, like living stones, are being built up as a spiritual house, to be a holy priesthood, to offer spiritual sacrifices acceptable to God through Jesus Christ. The church is not a building; it is a living organism made of living people. Every believer is both a building block and a priest.",
+          "explainer": "Believers are pictured as living stones being fitted together into a spiritual house. The church is not a building; it is a living community made of people. Every believer is both a building block and a priest, offering spiritual sacrifices that God accepts because they come through Jesus Christ.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -499,8 +499,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 28:16",
-              "text": "",
-              "connection": ""
+              "text": "Therefore thus says the Lord Yahweh, “Behold, I lay in Zion for a foundation a stone, a tried stone, a precious cornerstone of a sure foundation. He who believes shall not act hastily.",
+              "connection": "Peter quotes Isaiah's promise of a precious cornerstone laid in Zion and applies it to Jesus, the foundation of God's people."
             }
           ],
           "thenVsNow": null
@@ -514,8 +514,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 118:22",
-              "text": "",
-              "connection": ""
+              "text": "The stone which the builders rejected has become the cornerstone.",
+              "connection": "'The stone which the builders rejected has become the cornerstone.' Jesus applied this psalm to himself (Matthew 21:42), and Peter does the same."
             }
           ],
           "thenVsNow": null
@@ -529,8 +529,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 8:14",
-              "text": "",
-              "connection": ""
+              "text": "He will be a sanctuary, but for both houses of Israel, he will be a trap and a snare for the inhabitants of Jerusalem.",
+              "connection": "Isaiah says the Lord will be 'a stone to stumble over and a rock to trip over' for those who refuse him. Peter applies this to people who reject Christ."
             }
           ],
           "thenVsNow": null
@@ -544,8 +544,8 @@
           "crossReferences": [
             {
               "reference": "Exodus 19:5-6",
-              "text": "",
-              "connection": ""
+              "text": "Now therefore, if you will indeed obey my voice, and keep my covenant, then you shall be my own possession from among all peoples; for all the earth is mine; and you shall be to me a kingdom of priests, and a holy nation.’ These are the words which you shall speak to the children of Israel.”",
+              "connection": "At Mount Sinai God called Israel 'my own possession... a kingdom of priests and a holy nation.' Peter applies these titles to the church."
             }
           ],
           "thenVsNow": null
@@ -559,8 +559,8 @@
           "crossReferences": [
             {
               "reference": "Hosea 2:23",
-              "text": "",
-              "connection": ""
+              "text": "I will sow her to me in the earth; and I will have mercy on her who had not obtained mercy; and I will tell those who were not my people, ‘You are my people;’ and they will say, ‘My God!’”",
+              "connection": "God promised, 'I will tell those who were not my people, \"You are my people.\"' Peter sees this fulfilled as Gentiles are welcomed into God's family."
             }
           ],
           "thenVsNow": null
@@ -593,8 +593,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Submission to authorities', 'explanation': \"Peter writes during a time when Christian loyalty was already suspect. Refusal to participate in the imperial cult raised questions about political reliability. Peter's instruction to submit to governing authorities was partly strategic -- demonstrating that Christians were not seditious -- and partly theological: God works through imperfect human structures.\"}"
+              "title": "Submission to authorities",
+              "note": "Peter writes at a time when Christians' loyalty was already suspect. Refusing to take part in emperor worship raised questions about whether they were politically reliable. Peter's call to respect governing authorities showed that Christians were not rebels, and it rested on the conviction that God works even through imperfect human rulers."
             }
           ],
           "crossReferences": [],
@@ -612,7 +612,7 @@
         {
           "number": 15,
           "text": "For this is the will of God, that by well-doing you should put to silence the ignorance of foolish men:",
-          "explainer": "For this is the will of God, that by doing good you should put to silence the ignorance of foolish people. Good behavior silences slander. The 'ignorance' of the critics can be overcome not by argument but by undeniable evidence of transformed lives.",
+          "explainer": "God's will is for Christians to answer slander by doing good. The ignorance of those who accuse believers is overcome not by clever argument but by the undeniable evidence of changed lives.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -639,12 +639,12 @@
         {
           "number": 18,
           "text": "Servants, be in subjection to your masters with all fear; not only to the good and gentle, but also to the wicked.",
-          "explainer": "Servants, submit to your masters with all respect, not only to the good and gentle but also to the unjust. Peter addresses household slaves -- a significant portion of the early church. His instruction to submit even to unjust masters is troubling to modern ears but must be read in its context.",
+          "explainer": "Peter speaks to household servants, many of them slaves -- a large part of the early church. He calls them to respectful submission even to harsh masters. This is not approval of injustice; as the next verses show, Peter points them to Christ, who suffered unjustly and entrusted himself to God.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Household slavery', 'explanation': \"Roman household slavery was not identical to chattel slavery in the Americas, though it was still dehumanizing. Household slaves had some legal protections and could sometimes earn their freedom. Peter does not endorse slavery but addresses the reality of his readers' situation, offering theological meaning within an unjust system.\"}"
+              "title": "Household slavery",
+              "note": "Roman household slavery was not identical to the race-based slavery of the Americas, though it was still dehumanizing. Household slaves had some legal protections and could sometimes earn their freedom. Peter does not endorse slavery; he speaks to his readers' real situation and gives their suffering meaning in light of Christ's own unjust suffering."
             }
           ],
           "crossReferences": [],
@@ -671,13 +671,13 @@
         {
           "number": 21,
           "text": "For to this you were called, because Christ also suffered for us, leaving you an example, that you should follow his steps,",
-          "explainer": "For to this you have been called, because Christ also suffered for you, leaving you an example, so that you might follow in his steps. Suffering is not an interruption of the Christian calling; it is part of the calling. Christ's suffering is both the means of salvation and the pattern for living.",
+          "explainer": "Suffering is not an interruption of the Christian calling; it is part of it. Christ suffered for us, and his suffering is both the means of our salvation and the pattern for our lives. Believers are called to walk in his footsteps, like a child tracing a model letter.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a society where suffering was seen as divine punishment or cosmic indifference, the claim that suffering could be a calling and that it followed Christ's own pattern was radical.",
-            "now": "The theology of redemptive suffering remains one of Christianity's most powerful and most controversial teachings. It offers meaning in suffering while risking the romanticization of oppression."
+            "then": "In a society where suffering was seen as divine punishment or the indifference of fate, the claim that suffering could be a calling that follows Christ's own steps was radical.",
+            "now": "When believers suffer unfairly today, Peter points them to Jesus' example: do not retaliate, keep doing good, and entrust yourself to God, who judges justly."
           }
         },
         {
@@ -689,8 +689,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 53:9",
-              "text": "",
-              "connection": ""
+              "text": "They made his grave with the wicked, and with a rich man in his death; although he had done no violence, nor was any deceit in his mouth.",
+              "connection": "Isaiah says the Servant 'had done no violence, nor was any deceit in his mouth.' Peter quotes it to show that Jesus' suffering was completely undeserved."
             }
           ],
           "thenVsNow": null
@@ -713,8 +713,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 53:5",
-              "text": "",
-              "connection": ""
+              "text": "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed.",
+              "connection": "'He was pierced for our transgressions... by his wounds we are healed.' Peter applies Isaiah's Suffering Servant directly to Jesus on the cross."
             }
           ],
           "thenVsNow": null
@@ -722,7 +722,7 @@
         {
           "number": 25,
           "text": "For you were going astray like sheep; but now have returned to the Shepherd and Overseer of your souls.",
-          "explainer": "For you were straying like sheep, but have now returned to the Shepherd and Overseer of your souls. The sheep-shepherd imagery from Isaiah 53:6 is completed. They were lost; now they are found. Christ is both their shepherd (who guides and feeds) and their overseer (who watches and protects).",
+          "explainer": "Peter echoes Isaiah 53:6, where people wander like sheep, and shows it fulfilled in Jesus. His readers were lost but have now come home. Christ is both their Shepherd, who guides and feeds them, and their Overseer, who watches over and protects their souls.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -746,9 +746,9 @@
       "wordStudies": [
         {
           "id": "appeal_to_god",
-          "greek": "Greek: eperotema eis theon",
-          "transliteration": "Appeal to God",
-          "translatedAs": "The word eperotema can mean 'pledge,' 'appeal,' or",
+          "greek": "Greek: ἐπερώτημα εἰς θεόν (eperōtēma eis theon)",
+          "transliteration": "eperōtēma eis theon",
+          "translatedAs": "the answer ... toward God",
           "meaning": "The word eperotema can mean 'pledge,' 'appeal,' or 'answer.' Baptism is described as an 'appeal to God for a good conscience' -- not a magical ritual but a conscious commitment to live with integrity before God.",
           "significance": "3:21"
         }
@@ -761,8 +761,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Christian wives with non-believing husbands', 'explanation': \"In the Greco-Roman world, wives were generally expected to follow their husband's religion. A woman who converted to Christianity while her husband remained pagan was in a socially precarious position. Peter's advice is strategic: win them through conduct, not confrontation, because a wife who openly challenged her husband's authority could face severe consequences.\"}"
+              "title": "Believing wives, pagan husbands",
+              "note": "In the Greco-Roman world, wives were generally expected to follow their husband's religion. A woman who became a Christian while her husband stayed pagan was in a precarious position. Peter's counsel is to win him through conduct rather than confrontation, since a wife who openly defied her husband could face severe consequences."
             }
           ],
           "crossReferences": [],
@@ -784,8 +784,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'External adornment', 'explanation': \"Elaborate hairstyles, gold jewelry, and expensive clothing were markers of wealth and social status in the Roman world. Roman moralists (both pagan and Christian) criticized women who used external adornment as a substitute for inner virtue. Peter's concern is the priority of character over appearance, not a blanket ban on looking nice.\"}"
+              "title": "Jewelry and status",
+              "note": "Elaborate hairstyles, gold jewelry, and expensive clothing were markers of wealth and social status in the Roman world, and even pagan moral teachers criticized women who relied on outward show instead of inner virtue. Peter's concern is the priority of character over appearance, not a blanket ban on looking nice."
             }
           ],
           "crossReferences": [],
@@ -826,8 +826,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a patriarchal culture where women had few legal rights, Peter's instruction to honor wives as 'fellow heirs of the grace of life' was revolutionary. Spiritual equality between husband and wife was a radical concept.",
-            "now": "The phrase 'weaker vessel' is often debated. In context, it likely refers to physical vulnerability, not intellectual or spiritual inferiority. The point is that physical difference should produce honor, not exploitation."
+            "then": "In a culture where women had few legal rights, Peter's instruction to honor wives as 'joint heirs of the grace of life' was revolutionary. Husband and wife stood as equals before God.",
+            "now": "'Weaker vessel' refers to physical vulnerability, not lesser worth -- Peter immediately calls wives equal heirs of grace. Husbands today are called to understand, honor, and protect their wives, and God takes it seriously enough to tie it to their prayers."
           }
         },
         {
@@ -848,8 +848,8 @@
           "crossReferences": [
             {
               "reference": "Romans 12:17",
-              "text": "",
-              "connection": ""
+              "text": "Repay no one evil for evil. Respect what is honorable in the sight of all men.",
+              "connection": "Paul gives the same instruction: 'Repay no one evil for evil.' Both apostles echo Jesus' command to bless those who curse you."
             }
           ],
           "thenVsNow": null
@@ -857,14 +857,14 @@
         {
           "number": 10,
           "text": "For,\n“He who would love life,\nand see good days,\nlet him keep his tongue from evil,\nand his lips from speaking deceit.",
-          "explainer": "Whoever desires to love life and see good days, let him keep his tongue from evil and his lips from speaking deceit. Peter quotes Psalm 34 to show that the good life depends on controlling speech and pursuing peace.",
+          "explainer": "Peter quotes Psalm 34 to show that a good life depends on controlling what we say. Anyone who wants to enjoy life and see good days must refuse to speak evil or deceit. Words matter to God, and a guarded tongue is part of following him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 34:12-16",
-              "text": "",
-              "connection": ""
+              "text": "Who is someone who desires life, and loves many days, that he may see good? Keep your tongue from evil, and your lips from speaking lies. Depart from evil, and do good. seek peace, and pursue it. Yahweh’s eyes are toward the righteous. His ears listen to their cry.",
+              "connection": "Peter quotes Psalm 34 (verses 12-16) as the basis for his teaching on guarding the tongue, pursuing peace, and trusting God's watchful care."
             }
           ],
           "thenVsNow": null
@@ -905,8 +905,8 @@
           "crossReferences": [
             {
               "reference": "Matthew 5:10",
-              "text": "",
-              "connection": ""
+              "text": "Blessed are those who have been persecuted for righteousness’ sake,  for theirs is the Kingdom of Heaven.",
+              "connection": "Jesus said, 'Blessed are those who have been persecuted for righteousness' sake.' Peter echoes the same beatitude."
             }
           ],
           "thenVsNow": null
@@ -944,7 +944,7 @@
         {
           "number": 18,
           "text": "Because Christ also suffered for sins once, the righteous for the unrighteous, that he might bring you to God; being put to death in the flesh, but made alive in the spirit;",
-          "explainer": "For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death in the flesh but made alive in the spirit. Christ's suffering was substitutionary (the righteous for the unrighteous), purposeful (to bring us to God), and victorious (death in flesh, life in spirit).",
+          "explainer": "Christ's death was once for all, never to be repeated. It was substitutionary -- the righteous one dying for the unrighteous. It had a purpose: to bring us to God. And it ended in victory: put to death in the body, he was made alive by the Spirit.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -953,16 +953,35 @@
         {
           "number": 19,
           "text": "in which he also went and preached to the spirits in prison,",
-          "explainer": "In which he went and proclaimed to the spirits in prison. This is one of the most debated verses in the New Testament. Who are these spirits? When did Christ preach to them? The most common interpretations involve Christ proclaiming victory to fallen angels (those from Genesis 6/1 Enoch) or to the dead from Noah's era.",
+          "explainer": "In that spirit, Christ went and made a proclamation to 'the spirits in prison.' Peter does not spell out who they are, but the next verse ties them to those who disobeyed in Noah's day. The main point is clear: the risen Christ is Lord even over the darkest spiritual powers.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Spirits in prison', 'explanation': \"The interpretation depends on identifying the 'spirits.' Options include: (1) fallen angels from Genesis 6, imprisoned in chains (as in Jude 6 and 2 Peter 2:4); (2) the dead from Noah's generation; (3) all the righteous dead in Sheol/Hades. The 'proclamation' may be a victory announcement rather than an evangelistic sermon. This passage influenced the credal statement 'he descended into hell.'\"}"
+              "title": "Spirits in prison",
+              "note": "Peter does not spell out who these spirits are, but verse 20 ties them to the disobedient of Noah's day. Christians have commonly understood this either as Christ announcing his victory to rebellious spirits held in prison (compare Jude 6 and 2 Peter 2:4), or as Christ's Spirit preaching through Noah to the people of that generation. This passage also lies behind the creed's line 'he descended into hell.'"
             }
           ],
           "crossReferences": [],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "Who are 'the spirits in prison'?",
+              "views": [
+                {
+                  "label": "Descent to the dead",
+                  "text": "Many early Christians, from Clement of Alexandria onward, understood this as Christ, between his death and resurrection, going to the realm of the dead and proclaiming his victory or the gospel to souls held there, especially those who died in Noah's day. Supporters link it to 1 Peter 4:6, \"the Good News was preached even to the dead,\" and the creed's \"he descended into hell.\""
+                },
+                {
+                  "label": "Preaching through Noah",
+                  "text": "Augustine and many later interpreters held that Christ, before he became human, preached by the Spirit through Noah to the people of Noah's generation while the ark was being built. Those people are now \"in prison,\" awaiting judgment. Supporters note that 1 Peter 1:11 says \"the Spirit of Christ\" spoke through the prophets, and 2 Peter 2:5 calls Noah \"a preacher of righteousness.\""
+                },
+                {
+                  "label": "Fallen angels view",
+                  "text": "Many modern interpreters think the \"spirits\" are the fallen angels of Genesis 6:1-4, who in Jewish tradition such as 1 Enoch were imprisoned for their sin before the flood. After rising, Christ announced his triumph over them as he went into heaven (3:22). Supporters note that \"spirits\" usually means supernatural beings, and 2 Peter 2:4 and Jude 6 mention imprisoned angels."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 20,
@@ -973,13 +992,13 @@
           "crossReferences": [
             {
               "reference": "Genesis 6-8",
-              "text": "",
-              "connection": ""
+              "text": "When men began to multiply on the surface of the ground, and daughters were born to them, God’s sons saw that men’s daughters were beautiful, and they took any that they wanted for themselves as wives. …",
+              "connection": "The account of Noah building the ark while judgment approached, with eight people saved through the flood."
             },
             {
               "reference": "2 Peter 2:5",
-              "text": "",
-              "connection": ""
+              "text": "and didn’t spare the ancient world, but preserved Noah with seven others, a preacher of righteousness, when he brought a flood on the world of the ungodly;",
+              "connection": "Peter returns to Noah in his second letter, calling him 'a preacher of righteousness' who was preserved with seven others when God judged the world."
             }
           ],
           "thenVsNow": null
@@ -992,8 +1011,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Baptism in the early church was a public act that could have serious social consequences -- declaring loyalty to Christ meant declaring independence from pagan society. The 'appeal to God for a good conscience' carried real weight.",
-            "now": "This verse is central to debates about baptism's role in salvation. Peter affirms that baptism 'saves' while specifying that its power comes not from the water itself but from the resurrection of Christ and the believer's commitment to God."
+            "then": "Baptism in the early church was a public act that could have serious social consequences -- declaring loyalty to Christ meant breaking with pagan society. The 'answer of a good conscience toward God' carried real weight.",
+            "now": "Peter says baptism 'saves,' yet makes clear its power is not in the water washing the body but in the risen Christ and a heart turned toward God. For believers today, it is a reminder that baptism means a real commitment to follow Jesus."
           }
         },
         {
@@ -1023,9 +1042,9 @@
       "wordStudies": [
         {
           "id": "fiery_trial",
-          "greek": "Greek: pyrosis",
-          "transliteration": "Fiery trial",
-          "translatedAs": "A burning, a smelting process",
+          "greek": "Greek: πύρωσις (pyrōsis)",
+          "transliteration": "pyrōsis",
+          "translatedAs": "fiery trial",
           "meaning": "A burning, a smelting process. The word is used for the refining of metals by fire. Peter uses it both for the literal persecution his readers face and for the spiritual purpose it serves -- purification. The trial is 'fiery' because it is intense, consuming, and transformative.",
           "significance": "4:12"
         }
@@ -1056,8 +1075,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Pagan social life', 'explanation': 'Most social life in the Greco-Roman world revolved around religious festivals, trade guild banquets, and public celebrations -- all of which involved sacrifice to pagan gods, heavy drinking, and sexual license. Withdrawing from these events meant withdrawing from virtually all social life, which is why Christians seemed so anti-social to their neighbors.'}"
+              "title": "Pagan social life",
+              "note": "Most social life in the Greco-Roman world revolved around religious festivals, trade guild banquets, and public celebrations -- all of which involved sacrifice to idols, heavy drinking, and sexual license. Withdrawing from these events meant withdrawing from much of social life, which is why Christians seemed so strange and anti-social to their neighbors."
             }
           ],
           "crossReferences": [],
@@ -1075,7 +1094,7 @@
         {
           "number": 5,
           "text": "who will give account to him who is ready to judge the living and the dead.",
-          "explainer": "They will give account to him who is ready to judge the living and the dead. The slanderers will face divine judgment. God judges both the living and the dead -- no one escapes accountability.",
+          "explainer": "Those who mock and slander believers for not joining their old ways will one day answer to God. He stands ready to judge both the living and the dead, so no one escapes accountability. Christians can leave the final verdict in his hands.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1111,8 +1130,8 @@
           "crossReferences": [
             {
               "reference": "Proverbs 10:12",
-              "text": "",
-              "connection": ""
+              "text": "Hatred stirs up strife, but love covers all wrongs.",
+              "connection": "'Love covers all wrongs.' Peter quotes this proverb to show that love forgives rather than keeps score (James 5:20 echoes it too)."
             }
           ],
           "thenVsNow": null
@@ -1165,8 +1184,8 @@
           "crossReferences": [
             {
               "reference": "Romans 8:17",
-              "text": "",
-              "connection": ""
+              "text": "and if children, then heirs; heirs of God, and joint heirs with Christ; if indeed we suffer with him, that we may also be glorified with him.",
+              "connection": "Paul says believers are 'joint heirs with Christ, if indeed we suffer with him, that we may also be glorified with him' -- the same pattern of suffering now, glory later."
             }
           ],
           "thenVsNow": null
@@ -1183,7 +1202,7 @@
         {
           "number": 15,
           "text": "For let none of you suffer as a murderer, or a thief, or an evil doer, or a meddler in other men’s matters.",
-          "explainer": "But let none of you suffer as a murderer, a thief, an evildoer, or as a meddler. The suffering that brings blessing is suffering for Christ, not suffering for wrongdoing. Peter adds 'meddler' (allotrioepiskopos -- literally 'overseer of others' affairs') alongside murder and theft, suggesting that busybody behavior was a real problem.",
+          "explainer": "But let none of you suffer as a murderer, a thief, an evildoer, or as a meddler. The suffering that brings blessing is suffering for Christ, not suffering for wrongdoing. Peter adds 'meddler' (allotriepiskopos -- literally 'overseer of others' affairs') alongside murder and theft, suggesting that busybody behavior was a real problem.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1207,8 +1226,8 @@
           "crossReferences": [
             {
               "reference": "Ezekiel 9:6",
-              "text": "",
-              "connection": ""
+              "text": "Kill utterly the old man, the young man, the virgin, little children and women; but don’t come near any man on whom is the mark. Begin at my sanctuary.” Then they began at the old men who were before the house.",
+              "connection": "In Ezekiel's vision, God's judgment starts at his own sanctuary: 'Begin at my sanctuary.' Peter says judgment begins with God's household."
             }
           ],
           "thenVsNow": null
@@ -1222,8 +1241,8 @@
           "crossReferences": [
             {
               "reference": "Proverbs 11:31",
-              "text": "",
-              "connection": ""
+              "text": "Behold, the righteous shall be repaid in the earth; how much more the wicked and the sinner!",
+              "connection": "Peter quotes Proverbs 11:31 in its Greek form: if the righteous are barely saved, what will happen to the ungodly and the sinner?"
             }
           ],
           "thenVsNow": null
@@ -1255,9 +1274,9 @@
       "wordStudies": [
         {
           "id": "shepherd",
-          "greek": "Greek: poimaino",
-          "transliteration": "Shepherd",
-          "translatedAs": "To tend as a shepherd tends sheep -- feeding, guid",
+          "greek": "Greek: ποιμαίνω (poimainō)",
+          "transliteration": "poimainō",
+          "translatedAs": "shepherd",
           "meaning": "To tend as a shepherd tends sheep -- feeding, guiding, protecting. Peter uses Jesus' own commission to him ('Feed my sheep,' John 21:15-17) as the model for church leadership. The shepherd does not own the sheep; they belong to the 'Chief Shepherd' (Christ).",
           "significance": "5:2"
         }
@@ -1281,12 +1300,12 @@
           "crossReferences": [
             {
               "reference": "John 21:15-17",
-              "text": "",
-              "connection": ""
+              "text": "So when they had eaten their breakfast, Jesus said to Simon Peter, “Simon, son of Jonah, do you love me more than these?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Feed my lambs.” He said to him again a second time, “Simon, son of Jonah, do you love me?” He said to him,…",
+              "connection": "After his resurrection, Jesus told Peter three times, 'Feed my sheep.' Peter now passes that same charge on to the elders."
             }
           ],
           "thenVsNow": {
-            "then": "In the early church, elders were unpaid leaders drawn from the community. The temptation to use the position for personal gain was real, especially when hosting the community's resources and finances.",
+            "then": "Elders were leaders drawn from within the local congregation, and some handled the church's money and resources. The temptation to use the position for personal gain was real.",
             "now": "Peter's three warnings -- against reluctance, greed, and authoritarianism -- address the three most common corruptions of religious leadership in every era."
           }
         },
@@ -1317,13 +1336,13 @@
           "crossReferences": [
             {
               "reference": "Proverbs 3:34",
-              "text": "",
-              "connection": ""
+              "text": "Surely he mocks the mockers, but he gives grace to the humble.",
+              "connection": "Peter quotes Proverbs 3:34 in its Greek form: 'God resists the proud, but gives grace to the humble.'"
             },
             {
               "reference": "James 4:6",
-              "text": "",
-              "connection": ""
+              "text": "But he gives more grace. Therefore it says, “God resists the proud, but gives grace to the humble.”",
+              "connection": "James quotes the same proverb and follows it, as Peter does, with a call to humble yourselves before God so that he will lift you up."
             }
           ],
           "thenVsNow": null
@@ -1343,14 +1362,14 @@
         {
           "number": 7,
           "text": "casting all your worries on him, because he cares for you.",
-          "explainer": "Cast all your anxieties on him, because he cares for you. One of the most beloved verses in the letter. Anxiety is not denied or dismissed but redirected -- cast it on God, because he is actively and personally concerned about you. The care is not abstract but specific: he cares for you.",
+          "explainer": "One of the most beloved verses in the letter. Worries are not denied or dismissed but handed over -- thrown onto God like a load lifted off your back. The reason is personal and specific: he cares for you, actively and individually.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 55:22",
-              "text": "",
-              "connection": ""
+              "text": "Cast your burden on Yahweh, and he will sustain you. He will never allow the righteous to be moved.",
+              "connection": "'Cast your burden on Yahweh and he will sustain you.' Peter echoes the psalmist's invitation to hand our worries to God."
             }
           ],
           "thenVsNow": null
@@ -1358,7 +1377,7 @@
         {
           "number": 8,
           "text": "Be sober and self-controlled. Be watchful. Your adversary, the devil, walks around like a roaring lion, seeking whom he may devour.",
-          "explainer": "Be sober-minded; be watchful. Your adversary the devil prowls around like a roaring lion, seeking someone to devour. The devil is not a cartoon figure but a real predator. Lions roar to terrify prey into panicking and running into an ambush. The devil uses fear as a weapon -- persecution is designed to make believers panic and abandon their faith.",
+          "explainer": "Be sober-minded; be watchful. Your adversary the devil prowls around like a roaring lion, seeking someone to devour. The devil is not a cartoon figure but a real predator. A lion's roar is meant to strike fear, and the devil uses fear as a weapon -- persecution is designed to frighten believers into abandoning their faith.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

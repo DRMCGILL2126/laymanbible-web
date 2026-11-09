@@ -3,7 +3,7 @@
     "id": "2timothy",
     "name": "2 Timothy",
     "testament": "New Testament",
-    "author": "Paul (attributed; debated among scholars)",
+    "author": "Paul the apostle",
     "dateWritten": "c. 66-67 AD",
     "writtenFrom": "Rome, from prison",
     "writtenTo": "Timothy, Paul's beloved protege",
@@ -150,17 +150,17 @@
       "wordStudies": [
         {
           "id": "deposit",
-          "greek": "Greek: paratheke",
-          "transliteration": "Deposit",
-          "translatedAs": "A valuable entrusted for safekeeping",
+          "greek": "Greek: παραθήκη (parathēkē)",
+          "transliteration": "parathēkē",
+          "translatedAs": "that good thing which was committed to you",
           "meaning": "A valuable entrusted for safekeeping. In banking and legal contexts, a deposit was something you were legally obligated to preserve and return intact. Paul uses it for the body of gospel truth Timothy must protect from corruption.",
           "significance": "1:14"
         },
         {
           "id": "ashamed",
-          "greek": "Greek: epaischynomai",
-          "transliteration": "Ashamed",
-          "translatedAs": "To feel shame or embarrassment, to be reluctant du",
+          "greek": "Greek: ἐπαισχύνομαι (epaischynomai)",
+          "transliteration": "epaischynomai",
+          "translatedAs": "ashamed",
           "meaning": "To feel shame or embarrassment, to be reluctant due to shame. Paul repeatedly urges Timothy not to be ashamed -- of the gospel, of Paul's imprisonment, or of suffering. In an honor-shame culture, this was a demand for counter-cultural courage.",
           "significance": "1:8"
         }
@@ -229,8 +229,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Laying on of hands', 'explanation': \"A physical act of commissioning and blessing with deep roots in Jewish practice. When Paul laid hands on Timothy, he was transferring spiritual authority and invoking God's empowerment for ministry. It was not magic but a visible sign of an invisible transaction.\"}"
+              "title": "Laying on of hands",
+              "note": "A physical act of commissioning and blessing with deep roots in Jewish practice. When Paul laid hands on Timothy, he was transferring spiritual authority and invoking God's empowerment for ministry. It was not magic but a visible sign of an invisible transaction."
             }
           ],
           "crossReferences": [],
@@ -239,7 +239,7 @@
         {
           "number": 7,
           "text": "For God didn’t give us a spirit of fear, but of power, love, and self-control.",
-          "explainer": "'For God gave us a spirit not of fear but of power and love and self-discipline.' One of the most quoted verses in Paul's letters. Fear (deilia -- cowardice, timidity) is not from God. What God gives instead is a threefold kit: power to act, love to motivate, and self-discipline to endure.",
+          "explainer": "The Greek word for fear here (deilia) means timidity or cowardice, and that does not come from God. Instead his Spirit gives power to act, love to motivate, and self-control to endure. Paul writes this to stir Timothy to boldness. It is one of Paul's best-loved verses.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -266,8 +266,8 @@
           "crossReferences": [
             {
               "reference": "Ephesians 1:4",
-              "text": "",
-              "connection": ""
+              "text": "even as he chose us in him before the foundation of the world, that we would be holy and without defect before him in love;",
+              "connection": "Paul tells the Ephesians the same truth: God chose his people in Christ before the foundation of the world."
             }
           ],
           "thenVsNow": null
@@ -293,7 +293,7 @@
         {
           "number": 12,
           "text": "For this cause I also suffer these things.\nYet I am not ashamed, for I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day.",
-          "explainer": "'But I am not ashamed, for I know whom I have believed, and I am convinced that he is able to guard until that day what has been entrusted to me.' Paul practices what he preaches. Despite prison and impending death, he is not ashamed. His confidence rests not in circumstances but in the character of the God he knows personally.",
+          "explainer": "Paul is suffering in prison and facing death, yet he is not ashamed. His confidence does not rest on his circumstances but on the God he knows personally, who will safely guard what Paul has entrusted to him until the day Christ returns.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -302,7 +302,7 @@
         {
           "number": 13,
           "text": "Hold the pattern of sound words which you have heard from me, in faith and love which is in Christ Jesus.",
-          "explainer": "'Follow the pattern of the sound words that you have heard from me, in the faith and love that are in Christ Jesus.' Timothy has a template: Paul's own teaching. He is to reproduce it faithfully, not innovate beyond it.",
+          "explainer": "Timothy has a pattern to follow: the sound teaching he heard from Paul. He is to hold onto it faithfully, not invent something new, and to do so with the faith and love that come from belonging to Christ Jesus.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -320,12 +320,12 @@
         {
           "number": 15,
           "text": "This you know, that all who are in Asia turned away from me; of whom are Phygelus and Hermogenes.",
-          "explainer": "'You are aware that all who are in Asia turned away from me, among whom are Phygelus and Hermogenes.' This is devastating. 'All' in Asia -- the province where Timothy is serving -- have abandoned Paul. The naming of Phygelus and Hermogenes suggests their defection was particularly painful or prominent.",
+          "explainer": "This is a painful admission. Everyone in the province of Asia, where Timothy was serving, had turned away from Paul. He names Phygelus and Hermogenes, probably because their desertion was especially prominent or hurtful.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Turning away from Paul', 'explanation': \"In Nero's Rome, association with a condemned man was dangerous. The mass abandonment of Paul was likely motivated by self-preservation. Supporting a prisoner awaiting execution could make you the next target.\"}"
+              "title": "Turning away from Paul",
+              "note": "In Nero's Rome, association with a condemned man was dangerous. The mass abandonment of Paul was likely motivated by self-preservation. Supporting a prisoner awaiting execution could make you the next target."
             }
           ],
           "crossReferences": [],
@@ -334,7 +334,7 @@
         {
           "number": 16,
           "text": "May the Lord grant mercy to the house of Onesiphorus, for he often refreshed me, and was not ashamed of my chain,",
-          "explainer": "'May the Lord grant mercy to the household of Onesiphorus, for he often refreshed me and was not ashamed of my chains.' Onesiphorus is the bright contrast to the deserters. He was not ashamed of Paul's imprisonment and actively sought him out to provide comfort.",
+          "explainer": "Onesiphorus stands in bright contrast to those who deserted Paul. He was not ashamed of Paul's chain; he often refreshed him and even searched him out in Rome (verse 17). Paul prays for God's mercy on his whole household.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -352,7 +352,7 @@
         {
           "number": 18,
           "text": "(the Lord grant to him to find the Lord’s mercy in that day); and in how many things he served at Ephesus, you know very well.",
-          "explainer": "Paul prays that the Lord will grant Onesiphorus mercy 'on that day.' The reference to Onesiphorus's household (v.16) and the prayer for future mercy suggests Onesiphorus may have already died -- possibly martyred for his association with Paul. This prayer for the dead is unusual in Paul's letters.",
+          "explainer": "Paul prays that Onesiphorus will find the Lord's mercy 'in that day' -- the day Christ returns as judge. He adds that Timothy already knows how much Onesiphorus helped the church at Ephesus, so his faithfulness to Paul in Rome was nothing new; it was the habit of a lifetime of service.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -377,17 +377,17 @@
       "wordStudies": [
         {
           "id": "rightly_handling",
-          "greek": "Greek: orthotomeo",
-          "transliteration": "Rightly handling",
-          "translatedAs": "To cut straight, to handle correctly",
+          "greek": "Greek: ὀρθοτομέω (orthotomeō)",
+          "transliteration": "orthotomeō",
+          "translatedAs": "properly handling",
           "meaning": "To cut straight, to handle correctly. The word comes from cutting a straight path or plowing a straight furrow. Applied to Scripture, it means interpreting and teaching accurately -- not twisting or distorting the text.",
           "significance": "2:15"
         },
         {
           "id": "gangrene",
-          "greek": "Greek: gangraina",
-          "transliteration": "Gangrene",
-          "translatedAs": "Gangrene -- dead tissue that spreads and destroys ",
+          "greek": "Greek: γάγγραινα (gangraina)",
+          "transliteration": "gangraina",
+          "translatedAs": "gangrene",
           "meaning": "Gangrene -- dead tissue that spreads and destroys living tissue around it. Paul uses this medical metaphor for the destructive spread of false teaching. It does not stay contained but infects everything it touches.",
           "significance": "2:17"
         }
@@ -405,7 +405,7 @@
         {
           "number": 2,
           "text": "The things which you have heard from me among many witnesses, commit the same to faithful men, who will be able to teach others also.",
-          "explainer": "'And what you have heard from me in the presence of many witnesses entrust to faithful men, who will be able to teach others also.' This is the most explicit description of apostolic succession in Paul's letters: four generations in one sentence -- Paul to Timothy to faithful men to others. The gospel must be transmitted, not hoarded.",
+          "explainer": "Timothy must pass on what he heard from Paul, publicly confirmed before many witnesses, to faithful people who will in turn teach others. Four generations appear in one sentence -- Paul, Timothy, faithful teachers, and those they teach. This is the clearest picture in Paul's letters of how the faith is handed down: the gospel must be passed on, not hoarded.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -417,7 +417,7 @@
         {
           "number": 3,
           "text": "You therefore must endure hardship, as a good soldier of Christ Jesus.",
-          "explainer": "'Share in suffering as a good soldier of Christ Jesus.' The first of three metaphors. A soldier's life involves hardship, danger, and obedience. Ministry is not a career path to comfort but a deployment into a conflict zone.",
+          "explainer": "This is the first of three pictures Paul uses for ministry -- the soldier, the athlete, and the farmer. A good soldier accepts hardship, danger, and obedience. Serving Christ is not a path to comfort but a call to endure.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -430,8 +430,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Civilian pursuits', 'explanation': 'Roman soldiers were legally prohibited from engaging in trade or business during their service. Their entire focus was to be on military duty. Paul applies this principle to ministry: a servant of Christ cannot be entangled in competing loyalties.'}"
+              "title": "Civilian pursuits",
+              "note": "Roman soldiers were legally prohibited from engaging in trade or business during their service. Their entire focus was to be on military duty. Paul applies this principle to ministry: a servant of Christ cannot be entangled in competing loyalties."
             }
           ],
           "crossReferences": [],
@@ -446,8 +446,8 @@
           "crossReferences": [
             {
               "reference": "1 Corinthians 9:24-27",
-              "text": "",
-              "connection": ""
+              "text": "Don’t you know that those who run in a race all run, but one receives the prize? Run like that, that you may win. Every man who strives in the games exercises self-control in all things. Now they do it to receive a corruptible crown, but we an incorruptible. I therefore run like that, not aimlessly. I fight like…",
+              "connection": "Paul uses the same athletic picture with the Corinthians: run to win and discipline yourself like an athlete, for an imperishable crown."
             }
           ],
           "thenVsNow": null
@@ -455,7 +455,7 @@
         {
           "number": 6,
           "text": "The farmer who labors must be the first to get a share of the crops.",
-          "explainer": "'It is the hard-working farmer who ought to have the first share of the crops.' The third metaphor. A farmer works long before the harvest comes. Ministry requires patience and sustained effort -- planting, watering, waiting -- before results appear.",
+          "explainer": "The third picture is the hard-working farmer, who rightly gets the first share of the harvest. Faithful labor for the gospel will be rewarded, but like farming it takes long, patient work -- plowing, planting, and waiting -- before the crop comes in.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -479,8 +479,8 @@
           "crossReferences": [
             {
               "reference": "Romans 1:3-4",
-              "text": "",
-              "connection": ""
+              "text": "concerning his Son, who was born of the offspring of David according to the flesh, who was declared to be the Son of God with power, according to the Spirit of holiness, by the resurrection from the dead, Jesus Christ our Lord,",
+              "connection": "Paul opens Romans with the same two truths about Jesus: descended from David according to the flesh, and declared Son of God by his resurrection."
             }
           ],
           "thenVsNow": null
@@ -509,7 +509,7 @@
         {
           "number": 11,
           "text": "This saying is trustworthy:\n“For if we died with him,\nwe will also live with him.",
-          "explainer": "'The saying is trustworthy.' Paul introduces another early Christian hymn or creedal statement. 'If we have died with him, we will also live with him.'",
+          "explainer": "Paul introduces a trustworthy saying, likely an early Christian hymn. Its first line -- if we died with him, we will also live with him -- echoes what Paul teaches about union with Christ (Romans 6:8): believers share in his death to sin now, and so they are sure to share in his resurrection life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -524,8 +524,8 @@
           "crossReferences": [
             {
               "reference": "Matthew 10:33",
-              "text": "",
-              "connection": ""
+              "text": "But whoever denies me before men, him I will also deny before my Father who is in heaven.",
+              "connection": "Jesus himself warns that whoever denies him before people, he will deny before his Father in heaven."
             }
           ],
           "thenVsNow": null
@@ -533,7 +533,7 @@
         {
           "number": 13,
           "text": "If we are faithless,\nhe remains faithful.\nFor he can’t deny himself.”",
-          "explainer": "'If we are faithless, he remains faithful -- for he cannot deny himself.' The hymn's final line is unexpectedly gracious. Even human faithlessness does not destroy God's faithfulness, because faithfulness is part of God's nature. He cannot be untrue to his own character.",
+          "explainer": "This closing line of the trustworthy saying is surprisingly gracious. Even when people fail to be faithful, Christ remains faithful, because faithfulness is part of who he is. He cannot be untrue to his own character.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -596,8 +596,8 @@
           "crossReferences": [
             {
               "reference": "Numbers 16:5",
-              "text": "",
-              "connection": ""
+              "text": "He said to Korah and to all his company, “In the morning, Yahweh will show who are his, and who is holy, and will cause him to come near to him. Even him whom he shall choose, he will cause to come near to him.",
+              "connection": "Moses says these words during Korah's rebellion: the Lord will show who belongs to him. Paul applies them to the false teachers troubling the church."
             }
           ],
           "thenVsNow": null
@@ -605,7 +605,7 @@
         {
           "number": 20,
           "text": "Now in a large house there are not only vessels of gold and of silver, but also of wood and of clay. Some are for honor, and some for dishonor.",
-          "explainer": "'In a great house there are not only vessels of gold and silver but also of wood and clay, some for honorable use, some for dishonorable.' The church, like a large household, contains a mix. Not everyone who is in the house is equally useful or honorable.",
+          "explainer": "A large house has fine dishes of gold and silver as well as everyday ones of wood and clay. Paul uses the picture to show that the church contains a mix of people; not everyone in it is equally honorable or useful to the Master.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -623,7 +623,7 @@
         {
           "number": 22,
           "text": "Flee from youthful lusts; but pursue righteousness, faith, love, and peace with those who call on the Lord out of a pure heart.",
-          "explainer": "'So flee youthful passions and pursue righteousness, faith, love, and peace, along with those who call on the Lord from a pure heart.' Two movements: flee (negative) and pursue (positive). Timothy must both avoid and actively chase. And he should do it in community -- 'along with those' who share his commitments.",
+          "explainer": "Paul gives Timothy two movements: run away from youthful lusts, and chase after righteousness, faith, love, and peace. He is not meant to do this alone but alongside others who call on the Lord with a pure heart.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -685,17 +685,17 @@
       "wordStudies": [
         {
           "id": "god-breathed",
-          "greek": "Greek: theopneustos",
-          "transliteration": "God-breathed",
-          "translatedAs": "Literally 'God-breathed' or 'breathed out by God",
+          "greek": "Greek: θεόπνευστος (theopneustos)",
+          "transliteration": "theopneustos",
+          "translatedAs": "God-breathed",
           "meaning": "Literally 'God-breathed' or 'breathed out by God.' This compound word (theos = God + pneo = breathe) appears only here in the New Testament. It describes Scripture's origin: it comes from God's own breath, just as the first human was animated by God's breath (Genesis 2:7).",
           "significance": "3:16"
         },
         {
           "id": "profitable",
-          "greek": "Greek: ophelimos",
-          "transliteration": "Profitable",
-          "translatedAs": "Useful, beneficial, advantageous",
+          "greek": "Greek: ὠφέλιμος (ōphelimos)",
+          "transliteration": "ōphelimos",
+          "translatedAs": "profitable",
           "meaning": "Useful, beneficial, advantageous. Paul does not merely say Scripture is inspired; he says it is useful. It has practical application for four purposes: teaching, reproof, correction, and training in righteousness.",
           "significance": "3:16"
         }
@@ -716,7 +716,7 @@
         {
           "number": 2,
           "text": "For men will be lovers of self, lovers of money, boastful, arrogant, blasphemers, disobedient to parents, unthankful, unholy,",
-          "explainer": "'For people will be lovers of self, lovers of money, proud, arrogant, abusive, disobedient to their parents, ungrateful, unholy.' The vice list begins with the root problem: self-love. From self-centeredness flows every other corruption. The list moves from internal attitudes (pride, arrogance) to external behaviors (abuse, disobedience).",
+          "explainer": "Paul describes what people will be like in the last days. The list starts with the root problem -- love of self -- and love of money follows. From self-centeredness flows every other corruption, from inner pride to outward behavior like disobeying parents.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -740,8 +740,8 @@
           "crossReferences": [
             {
               "reference": "Romans 1:25",
-              "text": "",
-              "connection": ""
+              "text": "who exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator, who is blessed forever. Amen.",
+              "connection": "Paul describes the same exchange in Romans: people who worship and serve created things rather than the Creator."
             }
           ],
           "thenVsNow": null
@@ -762,8 +762,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Creeping into households', 'explanation': \"In the ancient world, homes were the primary venue for religious instruction and worship. Teachers who 'crept into' households were exploiting the private setting to manipulate vulnerable members -- particularly women who had limited access to other sources of instruction.\"}"
+              "title": "Creeping into households",
+              "note": "In the ancient world, homes were the primary venue for religious instruction and worship. Teachers who 'crept into' households were exploiting the private setting to manipulate vulnerable members -- particularly women who had limited access to other sources of instruction."
             }
           ],
           "crossReferences": [],
@@ -787,8 +787,8 @@
           "crossReferences": [
             {
               "reference": "Exodus 7:11-12",
-              "text": "",
-              "connection": ""
+              "text": "Then Pharaoh also called for the wise men and the sorcerers. They also, the magicians of Egypt, did the same thing with their enchantments. For they each cast down their rods, and they became serpents: but Aaron’s rod swallowed up their rods.",
+              "connection": "Pharaoh's magicians copied Moses' sign with their secret arts, but Aaron's staff swallowed their staffs. Jewish tradition names these magicians Jannes and Jambres."
             }
           ],
           "thenVsNow": null
@@ -805,7 +805,7 @@
         {
           "number": 10,
           "text": "But you did follow my teaching, conduct, purpose, faith, patience, love, steadfastness,",
-          "explainer": "'You, however, have followed my teaching, my conduct, my aim in life, my faith, my patience, my love, my steadfastness.' Paul lists nine areas where Timothy has personally observed Paul's life. The contrast with the false teachers is total: Paul's life is an open book that matches his teaching.",
+          "explainer": "Unlike the false teachers, Paul has lived in the open, and Timothy has seen it up close. He knows Paul's teaching, conduct, purpose, faith, patience, love, and steadfastness -- seven marks of a life that matches its message, with Paul's sufferings added in the next verse.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -820,8 +820,8 @@
           "crossReferences": [
             {
               "reference": "Acts 14:19-20",
-              "text": "",
-              "connection": ""
+              "text": "But some Jews from Antioch and Iconium came there, and having persuaded the multitudes, they stoned Paul, and dragged him out of the city, supposing that he was dead. But as the disciples stood around him, he rose up, and entered into the city. On the next day he went out with Barnabas to Derbe.",
+              "connection": "At Lystra, Timothy's hometown, Paul was stoned and left for dead, yet he got up and went back into the city."
             }
           ],
           "thenVsNow": null
@@ -856,7 +856,7 @@
         {
           "number": 15,
           "text": "From infancy, you have known the holy Scriptures which are able to make you wise for salvation through faith, which is in Christ Jesus.",
-          "explainer": "'From childhood you have been acquainted with the sacred writings, which are able to make you wise for salvation through faith in Christ Jesus.' Timothy's knowledge of Scripture goes back to his childhood -- the teaching of Lois and Eunice. Scripture's purpose is not just information but salvation wisdom.",
+          "explainer": "Timothy had known the Scriptures since he was a small child, taught by his grandmother Lois and mother Eunice (1:5). Those Old Testament writings could make him wise for salvation, because they point to faith in Christ Jesus.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -868,14 +868,14 @@
         {
           "number": 16,
           "text": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,",
-          "explainer": "'All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness.' This is one of the most important verses in the Bible for the doctrine of Scripture. 'God-breathed' (theopneustos) means Scripture originates from God himself. Its four-fold usefulness covers the entire range of spiritual formation: what to believe (teaching), where you are wrong (reproof), how to get right (correction), and how to stay right (training).",
+          "explainer": "This is a key verse on what the Bible is. God-breathed (theopneustos) means Scripture comes from God himself. It is useful in four ways: teaching shows what to believe, reproof shows where we are wrong, correction shows how to get right, and instruction in righteousness shows how to stay right.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "2 Peter 1:20-21",
-              "text": "",
-              "connection": ""
+              "text": "knowing this first, that no prophecy of Scripture is of private interpretation. For no prophecy ever came by the will of man: but holy men of God spoke, being moved by the Holy Spirit.",
+              "connection": "Peter likewise teaches that Scripture did not come from human will; holy men spoke from God as they were moved by the Holy Spirit."
             }
           ],
           "thenVsNow": null
@@ -883,7 +883,7 @@
         {
           "number": 17,
           "text": "that the man of God may be complete, thoroughly equipped for every good work.",
-          "explainer": "'That the man of God may be complete, equipped for every good work.' Scripture's ultimate purpose: producing complete, fully equipped people of God. The emphasis on 'every good work' shows that Scripture is not just for knowing things but for doing things -- it is practical equipment for a life of service.",
+          "explainer": "Here is the goal of Scripture: to make God's people complete and thoroughly equipped for every good work. The Bible is not only for knowing things but for doing things -- practical equipment for a life of serving God and others.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -907,17 +907,17 @@
       "wordStudies": [
         {
           "id": "preach",
-          "greek": "Greek: kerusso",
-          "transliteration": "Preach",
-          "translatedAs": "To herald, to proclaim publicly",
+          "greek": "Greek: κηρύσσω (kēryssō)",
+          "transliteration": "kēryssō",
+          "translatedAs": "preach",
           "meaning": "To herald, to proclaim publicly. A kerux (herald) was an official spokesman who announced messages from the king. The herald did not invent the message; he delivered it with the authority of the one who sent him.",
           "significance": "4:2"
         },
         {
           "id": "departure",
-          "greek": "Greek: analusis",
-          "transliteration": "Departure",
-          "translatedAs": "A loosing, an unmooring",
+          "greek": "Greek: ἀνάλυσις (analysis)",
+          "transliteration": "analysis",
+          "translatedAs": "departure",
           "meaning": "A loosing, an unmooring. Used for a ship casting off its mooring ropes or a soldier striking his tent. Paul sees death not as an ending but as a departure -- setting sail for a new destination.",
           "significance": "4:6"
         }
@@ -926,7 +926,7 @@
         {
           "number": 1,
           "text": "I command you therefore before God and the Lord Jesus Christ, who will judge the living and the dead at his appearing and his Kingdom:",
-          "explainer": "'I charge you in the presence of God and of Christ Jesus, who is to judge the living and the dead, and by his appearing and his kingdom.' The most solemn charge in all of Paul's letters. Five witnesses are invoked: God, Christ Jesus, his role as judge, his future appearing, and his kingdom. The gravity is overwhelming.",
+          "explainer": "Paul gives his final charge with the greatest seriousness he can. He calls God and Christ Jesus as witnesses and reminds Timothy that Christ will one day judge the living and the dead, when he appears and his kingdom comes in full. Timothy's ministry will be answerable to that King.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -938,7 +938,7 @@
         {
           "number": 2,
           "text": "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort, with all patience and teaching.",
-          "explainer": "'Preach the word; be ready in season and out of season; reprove, rebuke, and exhort, with complete patience and teaching.' Five commands packed into one verse. 'In season and out of season' means when it is convenient and when it is not, when people want to hear it and when they do not.",
+          "explainer": "Paul gives Timothy five commands in one breath. Being urgent in season and out of season means preaching whether it is convenient or not, and whether people want to hear it or not -- always with patience and careful teaching.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -965,7 +965,7 @@
         {
           "number": 5,
           "text": "But you be sober in all things, suffer hardship, do the work of an evangelist, and fulfill your ministry.",
-          "explainer": "'As for you, always be sober-minded, endure suffering, do the work of an evangelist, fulfill your ministry.' Four final commands to Timothy personally. 'Sober-minded' means clear-headed -- not drunk on false teaching or panic. Timothy must endure, evangelize, and complete his assignment.",
+          "explainer": "Paul gives Timothy four personal commands. Being sober here means staying clear-headed, not swept away by false teaching or panic. Timothy must also endure hardship, keep sharing the good news, and complete the work God gave him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -974,12 +974,12 @@
         {
           "number": 6,
           "text": "For I am already being offered, and the time of my departure has come.",
-          "explainer": "'For I am already being poured out as a drink offering, and the time of my departure has come.' Paul shifts from Timothy's future to his own present. The drink offering was wine poured over a sacrifice -- Paul's life is the sacrifice, and his blood is being poured out. 'Departure' (analusis) means unmooring a ship or striking a tent. Death is not destruction but departure.",
+          "explainer": "Paul knows his death is near. He pictures his life as a drink offering -- wine poured out over a sacrifice. The Greek word for departure (analusis) was used for untying a ship or taking down a tent: for Paul, death is not destruction but departure.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Drink offering', 'explanation': 'In both Jewish and pagan worship, a drink offering (libation) was wine poured over a sacrifice as it burned on the altar. Paul pictures his entire life as a sacrifice to God, and his approaching death as the final pouring out that completes the offering.'}"
+              "title": "Drink offering",
+              "note": "In Israel's worship a drink offering of wine was poured out alongside the daily sacrifices (Numbers 28:7). Paul pictures his whole life as an offering to God, and his approaching death as the final pouring out that completes it. He used the same image in Philippians 2:17."
             }
           ],
           "crossReferences": [],
@@ -988,7 +988,7 @@
         {
           "number": 7,
           "text": "I have fought the good fight. I have finished the course. I have kept the faith.",
-          "explainer": "'I have fought the good fight, I have finished the race, I have kept the faith.' Three metaphors for a completed life: military combat, athletic competition, and faithful stewardship. Paul has done all three. This is not boasting but testimony -- a man looking back on a life fully invested, with no regrets.",
+          "explainer": "Looking back, Paul uses three pictures for his life: a soldier who fought well, a runner who finished the course, and a steward who kept what was entrusted to him. This is not boasting but testimony from a life fully spent for Christ.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1000,14 +1000,14 @@
         {
           "number": 8,
           "text": "From now on, there is stored up for me the crown of righteousness, which the Lord, the righteous judge, will give to me on that day; and not to me only, but also to all those who have loved his appearing.",
-          "explainer": "'Henceforth there is laid up for me the crown of righteousness, which the Lord, the righteous judge, will award to me on that day, and not only to me but also to all who have loved his appearing.' The athletic metaphor continues: after the race, the crown. This crown is not just for Paul -- it is for everyone who loves Christ's return. Paul's confidence extends to all the faithful.",
+          "explainer": "After the race comes the prize. Paul is sure the Lord, the righteous judge, will give him the crown of righteousness on the day Christ returns -- and not just him, but everyone who has loved and longed for his appearing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "1 Corinthians 9:25",
-              "text": "",
-              "connection": ""
+              "text": "Every man who strives in the games exercises self-control in all things. Now they do it to receive a corruptible crown, but we an incorruptible.",
+              "connection": "Paul contrasts the perishable wreath an athlete wins with the imperishable crown that awaits believers."
             }
           ],
           "thenVsNow": null
@@ -1015,7 +1015,7 @@
         {
           "number": 9,
           "text": "Be diligent to come to me soon,",
-          "explainer": "'Do your best to come to me soon.' The personal section begins. Paul wants Timothy to come to Rome as quickly as possible. The urgency suggests Paul knows time is short.",
+          "explainer": "The personal part of the letter begins. Paul, in prison in Rome, urges Timothy to come quickly. The urgency shows that Paul knows his time is short and longs to see his dear friend once more.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1041,7 +1041,7 @@
         {
           "number": 11,
           "text": "Only Luke is with me. Take Mark, and bring him with you, for he is useful to me for service.",
-          "explainer": "'Only Luke is with me.' Four words that convey both deep loneliness and deep gratitude. Of all Paul's companions, only Luke the physician has stayed. 'Get Mark and bring him with you, for he is useful to me for ministry.' The same Mark who Paul once rejected (Acts 15:38) is now 'useful.' Reconciliation and growth have happened.",
+          "explainer": "Of all Paul's companions, only Luke the physician has stayed with him -- a short line full of loneliness and gratitude. Paul also asks for Mark, the same Mark he once refused to take on a journey (Acts 15:37-39). Now he calls him 'useful for service,' a quiet sign of reconciliation and growth.",
           "annotations": [
             {
               "type": "person",
@@ -1055,8 +1055,8 @@
           "crossReferences": [
             {
               "reference": "Acts 15:37-39",
-              "text": "",
-              "connection": ""
+              "text": "Barnabas planned to take John, who was called Mark, with them also. But Paul didn’t think that it was a good idea to take with them someone who had withdrawn from them in Pamphylia, and didn’t go with them to do the work. Then the contention grew so sharp that they separated from each other. Barnabas took Mark with…",
+              "connection": "Mark had deserted Paul and Barnabas earlier, and Paul refused to take him on the next journey -- a dispute that split Paul and Barnabas."
             }
           ],
           "thenVsNow": null
@@ -1085,7 +1085,7 @@
         {
           "number": 14,
           "text": "Alexander, the coppersmith, did much evil to me. The Lord will repay him according to his deeds,",
-          "explainer": "'Alexander the coppersmith did me great harm; the Lord will repay him according to his deeds.' Paul names a specific opponent who has caused significant damage. He does not seek personal revenge but entrusts the matter to God's justice.",
+          "explainer": "Paul names an opponent, Alexander the coppersmith, who did him serious harm. Yet Paul does not seek personal revenge; he leaves the matter in God's hands, trusting the Lord to repay him justly.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1103,14 +1103,14 @@
         {
           "number": 16,
           "text": "At my first defense, no one came to help me, but all left me. May it not be held against them.",
-          "explainer": "'At my first defense no one came to stand by me, but all deserted me. May it not be charged against them!' Paul's first court appearance -- no one supported him. Everyone abandoned him to face the Roman legal system alone. His response is pure grace: he does not hold it against them.",
+          "explainer": "At Paul's first hearing before the Roman court, no one stood with him; everyone deserted him. His response is full of grace, echoing Jesus and Stephen: he prays that it will not be held against them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Luke 23:34",
-              "text": "",
-              "connection": ""
+              "text": "Jesus said, “Father, forgive them, for they don’t know what they are doing.” Dividing his garments among them, they cast lots.",
+              "connection": "Like Jesus praying for those who crucified him, Paul asks that those who deserted him not be held accountable."
             }
           ],
           "thenVsNow": null
@@ -1118,7 +1118,7 @@
         {
           "number": 17,
           "text": "But the Lord stood by me, and strengthened me, that through me the message might be fully proclaimed, and that all the Gentiles might hear; and I was delivered out of the mouth of the lion.",
-          "explainer": "'But the Lord stood by me and strengthened me, so that through me the message might be fully proclaimed and all the Gentiles might hear it. So I was rescued from the lion's mouth.' When everyone else left, the Lord stayed. Paul's first defense became an opportunity to preach the gospel to a Roman court. 'The lion's mouth' may refer to Nero, to Satan, or to the general danger of execution.",
+          "explainer": "When everyone else left, the Lord stayed. He strengthened Paul, and Paul used his defense to proclaim the gospel before a Roman court so the Gentiles could hear. Being delivered out of the mouth of the lion means he was rescued from the immediate danger of death.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1130,7 +1130,7 @@
         {
           "number": 18,
           "text": "And the Lord will deliver me from every evil work, and will preserve me for his heavenly Kingdom; to whom be the glory forever and ever. Amen.",
-          "explainer": "'The Lord will rescue me from every evil deed and bring me safely into his heavenly kingdom. To him be the glory forever and ever. Amen.' Paul does not expect to escape death -- he has already said his departure has come (v.6). His confidence is that death itself is a rescue, a safe arrival into God's kingdom. The doxology erupts naturally.",
+          "explainer": "Paul does not expect to escape death -- he has already said his departure has come (verse 6). His confidence is that the Lord will keep him from every evil and bring him safely into his heavenly Kingdom. Praise follows naturally.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1161,8 +1161,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Before winter', 'explanation': 'The Mediterranean sailing season ended in November. Ships did not travel during winter months. If Timothy delayed past autumn, he could not reach Rome until spring -- and Paul might not live that long.'}"
+              "title": "Before winter",
+              "note": "The Mediterranean sailing season ended in November. Ships did not travel during winter months. If Timothy delayed past autumn, he could not reach Rome until spring -- and Paul might not live that long."
             }
           ],
           "crossReferences": [],
@@ -1171,7 +1171,7 @@
         {
           "number": 22,
           "text": "The Lord Jesus Christ be with your spirit. Grace be with you. Amen.",
-          "explainer": "'The Lord be with your spirit. Grace be with you.' Paul's final written words. Singular ('your spirit') shifts to plural ('you all'). Paul addresses Timothy personally but extends grace to the entire community. The last word of Paul's last letter is grace.",
+          "explainer": "These are Paul's last recorded words. He blesses Timothy personally (\"your spirit\" is singular), but in Greek the you in the next line is plural, extending grace to the whole church. Fittingly, Paul's last letter ends with grace.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

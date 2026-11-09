@@ -11,7 +11,7 @@
     "verseCount": 47,
     "explainer": {
       "overview": "Second Thessalonians is a short, intense follow-up letter addressing a crisis: some Thessalonian believers have become convinced that the 'Day of the Lord' has already arrived. This has caused panic and confusion, with some believers quitting their jobs and becoming idle, apparently reasoning that if the end has come, there is no point in working. Paul writes to calm them down, correct their eschatology, and get them back to productive living. The letter moves from encouragement under persecution (chapter 1) to theological correction about end-times events (chapter 2) to practical commands about working and community discipline (chapter 3).",
-      "historicalContext": "Thessalonica was a major port city and the capital of the Roman province of Macedonia. The church there was young -- Paul had only spent about three weeks there before being driven out by opposition (Acts 17:1-10). These new converts, mostly former pagans, were dealing with persecution from their neighbors and confusion about Christian teaching on the return of Christ. Someone may have forged a letter in Paul's name claiming the Day of the Lord had arrived (2:2), which prompted this urgent correction.",
+      "historicalContext": "Thessalonica was a major port city and the capital of the Roman province of Macedonia. The church there was young -- Paul had stayed only a short time (Acts 17:2 mentions three Sabbaths in the synagogue) before being driven out by opposition (Acts 17:1-10). These new converts, mostly former pagans, were dealing with persecution from their neighbors and confusion about Christian teaching on the return of Christ. Someone may have forged a letter in Paul's name claiming the Day of the Lord had arrived (2:2), which prompted this urgent correction.",
       "whyItMatters": "Second Thessalonians addresses a problem that has recurred throughout Christian history: date-setting and panic about the end times. Paul insists that certain events must happen first -- including the appearance of a 'man of lawlessness' who opposes God. The letter also establishes a principle that has shaped Christian ethics for two millennia: faith does not mean quitting your responsibilities. Believing in Christ's return is supposed to motivate faithful work and patient endurance, not idleness and freeloading.",
       "keyThemes": [
         "The Day of the Lord and proper eschatology",
@@ -40,7 +40,7 @@
         "id": "timothy",
         "name": "Timothy",
         "role": "Co-sender, Paul's protege",
-        "bio": "Timothy was Paul's most trusted younger associate. He had been sent back to Thessalonica to check on the church (1 Thessalonians 3:2) and his report likely prompted this second letter. He would later receive his own letters from Paul (1 and 2 Timothy).",
+        "bio": "Timothy was Paul's most trusted younger associate. He had been sent back to Thessalonica to check on the church (1 Thessalonians 3:2), and his report prompted 1 Thessalonians; further news from Thessalonica (3:11) led to this second letter. He would later receive his own letters from Paul (1 and 2 Timothy).",
         "culturalContext": "Timothy had a Jewish mother and Greek father, making him a living symbol of the church's mixed heritage. Paul had him circumcised to ease his acceptance among Jewish communities."
       }
     ],
@@ -113,17 +113,17 @@
       "wordStudies": [
         {
           "id": "revelation",
-          "greek": "Greek: apokalypsis",
-          "transliteration": "Revelation",
-          "translatedAs": "Literally 'unveiling' or 'uncovering",
+          "greek": "Greek: ἀποκάλυψις (apokalypsis)",
+          "transliteration": "apokalypsis",
+          "translatedAs": "is revealed",
           "meaning": "Literally 'unveiling' or 'uncovering.' When Paul speaks of the 'revelation of the Lord Jesus from heaven,' he means the moment when Christ's hidden glory will be publicly displayed for all to see. This is the same word that gives the book of Revelation its name.",
           "significance": "1:7"
         },
         {
           "id": "worthy",
-          "greek": "Greek: axioo",
-          "transliteration": "Worthy",
-          "translatedAs": "To count as worthy, to deem deserving",
+          "greek": "Greek: ἀξιόω (axioō)",
+          "transliteration": "axioō",
+          "translatedAs": "count worthy",
           "meaning": "To count as worthy, to deem deserving. Paul prays that God will count the Thessalonians worthy of their calling -- not because they have earned it, but because God's grace is making them into the kind of people who reflect his character.",
           "significance": "1:11"
         }
@@ -170,12 +170,12 @@
         {
           "number": 4,
           "text": "so that we ourselves boast about you in the assemblies of God for your perseverance and faith in all your persecutions and in the afflictions which you endure.",
-          "explainer": "Paul boasts about the Thessalonians to other churches -- their steadfastness and faith in the midst of persecutions and afflictions. This is notable because Paul rarely boasts about his churches to other congregations.",
+          "explainer": "Paul tells other churches how the Thessalonians are holding on to their faith through persecution. He did the same with other churches (2 Corinthians 9:2), using one church's example to encourage the rest -- and here, the Thessalonians' endurance is the story he loves to tell.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Boasting among churches', 'explanation': \"Paul's letters circulated among multiple congregations. To publicly praise one church to others was a powerful form of encouragement and created positive peer pressure. The Thessalonians were being held up as a model of perseverance.\"}"
+              "title": "Boasting among churches",
+              "note": "Paul's letters and reports circulated among multiple congregations. To publicly praise one church to others was a powerful form of encouragement and created positive peer pressure. The Thessalonians were being held up as a model of perseverance."
             }
           ],
           "crossReferences": [],
@@ -190,8 +190,8 @@
           "crossReferences": [
             {
               "reference": "Romans 8:17-18",
-              "text": "",
-              "connection": ""
+              "text": "and if children, then heirs; heirs of God, and joint heirs with Christ; if indeed we suffer with him, that we may also be glorified with him. For I consider that the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us.",
+              "connection": "Those who suffer with Christ will share his glory, and present sufferings are nothing compared with it."
             }
           ],
           "thenVsNow": null
@@ -223,8 +223,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 66:15",
-              "text": "",
-              "connection": ""
+              "text": "For, behold, Yahweh will come with fire, and his chariots will be like the whirlwind; to render his anger with fierceness, and his rebuke with flames of fire.",
+              "connection": "The Lord comes with fire to repay his enemies -- the Old Testament picture Paul draws on here."
             }
           ],
           "thenVsNow": null
@@ -232,13 +232,13 @@
         {
           "number": 9,
           "text": "who will pay the penalty: eternal destruction from the face of the Lord and from the glory of his might,",
-          "explainer": "The punishment is 'eternal destruction, away from the presence of the Lord.' The key phrase is separation from God's presence. For Paul, the essence of judgment is not torture but exclusion -- being cut off from the source of all goodness and life.",
+          "explainer": "The penalty is 'eternal destruction,' and Paul describes it as being shut out from the face of the Lord and the glory of his power. The heart of final judgment is losing God himself -- cut off forever from the source of all goodness and life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "First-century Jews had various views of final judgment, ranging from annihilation to eternal conscious punishment. Paul's language emphasizes separation rather than describing the mechanics of punishment.",
-            "now": "This verse is central to theological debates about the nature of hell. Some read 'eternal destruction' as annihilation; others as ongoing conscious separation from God. The emphasis on being 'away from the presence of the Lord' has shaped Christian theology of judgment for centuries."
+            "then": "Paul's readers were being mistreated by neighbors who seemed to face no consequences. Paul assures them that God's judgment is real and final, and that it means being cut off from the Lord's presence.",
+            "now": "This sobering verse shows what is at stake in rejecting the gospel: eternal separation from God. It is a reason to take Christ's offer of rescue seriously and to share it with urgency and compassion."
           }
         },
         {
@@ -257,8 +257,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Calling and worthiness', 'explanation': \"In the Roman world, 'calling' (klesis) could refer to a social invitation from a patron. To be 'worthy' of a patron's call meant living in a way that honored the relationship. Paul uses this social convention but transforms it: God is the ultimate patron, and worthiness comes through his empowerment, not human effort.\"}"
+              "title": "Calling and worthiness",
+              "note": "The word for 'calling' (klēsis) could also mean an invitation, such as an invitation to a meal. To be 'worthy' of an invitation meant living in a way that honored the one who invited you. Paul uses this idea but transforms it: God is the one who calls, and worthiness comes through his power, not human effort."
             }
           ],
           "crossReferences": [],
@@ -286,31 +286,31 @@
           "Standing firm in apostolic teaching",
           "God's sovereign plan over evil"
         ],
-        "contextInBook": "Chapter 2 is the reason Paul wrote this letter. The false claim that the Day of the Lord had arrived was destabilizing the community. Paul's detailed eschatological teaching here is among the most debated passages in the New Testament."
+        "contextInBook": "Chapter 2 is the reason Paul wrote this letter. The false claim that the Day of the Lord had arrived was destabilizing the community. Paul's teaching here, building on what he had already told them in person (2:5), is one of the New Testament's fullest descriptions of the events leading up to Christ's return."
       },
       "wordStudies": [
         {
           "id": "apostasy",
-          "greek": "Greek: apostasia",
-          "transliteration": "Apostasy",
-          "translatedAs": "A deliberate falling away, rebellion, or abandonme",
+          "greek": "Greek: ἀποστασία (apostasia)",
+          "transliteration": "apostasia",
+          "translatedAs": "the rebellion",
           "meaning": "A deliberate falling away, rebellion, or abandonment. In religious contexts, it means a wholesale abandonment of the faith. Paul says this great apostasy must precede the Day of the Lord.",
           "significance": "2:3"
         },
         {
           "id": "man_of_lawlessness",
-          "greek": "Greek: ho anthropos tes anomias",
-          "transliteration": "Man of lawlessness",
-          "translatedAs": "Literally 'the man of the absence of law",
-          "meaning": "Literally 'the man of the absence of law.' A figure who embodies total opposition to God's order. Identified also as 'the son of destruction' (a Semitic idiom meaning one destined for ruin). Christians have debated his identity for two thousand years.",
+          "greek": "Greek: ὁ ἄνθρωπος τῆς ἀνομίας (ho anthrōpos tēs anomias)",
+          "transliteration": "ho anthrōpos tēs anomias",
+          "translatedAs": "the man of sin",
+          "meaning": "Literally 'the man of lawlessness' -- a figure who embodies total opposition to God's order. Many manuscripts read 'man of sin' (hamartias) instead, which the WEB follows; the meaning is the same. He is also called 'the son of destruction,' a Hebrew-style idiom for one destined for ruin. Paul does not name him, because he had already taught the Thessalonians about him in person (2:5).",
           "significance": "2:3"
         },
         {
           "id": "restrainer",
-          "greek": "Greek: to katechon (neuter) / ho katechon (masculine)",
-          "transliteration": "Restrainer",
-          "translatedAs": "That which holds back or the one who holds back",
-          "meaning": "That which holds back or the one who holds back. Paul uses both neuter and masculine forms, suggesting the restraint is both a force and a person. The identity of the restrainer is one of the great unsolved puzzles of New Testament interpretation.",
+          "greek": "Greek: τὸ κατέχον / ὁ κατέχων (to katechon / ho katechōn)",
+          "transliteration": "to katechon / ho katechōn",
+          "translatedAs": "what is restraining / one who restrains",
+          "meaning": "That which holds back, or the one who holds back. Paul uses both a neuter form (2:6) and a masculine form (2:7), so the restraint is described both as a force and as a person. He does not name it, because the Thessalonians already knew (2:5-6); the point is that evil is held in check until the time God allows.",
           "significance": "2:6"
         }
       ],
@@ -324,8 +324,8 @@
           "crossReferences": [
             {
               "reference": "1 Thessalonians 4:13-18",
-              "text": "",
-              "connection": ""
+              "text": "But we don’t want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don’t grieve like the rest, who have no hope. For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus. For this we tell you by the word of the Lord,…",
+              "connection": "Paul's earlier teaching on Christ's coming and believers being gathered to meet him."
             }
           ],
           "thenVsNow": null
@@ -358,20 +358,20 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Sitting in the temple of God', 'explanation': \"Whether Paul means the literal Jerusalem Temple or the community of believers (which Paul elsewhere calls God's temple) is debated. If the literal Temple, this was written before its destruction in 70 AD. If the church, Paul envisions a figure who infiltrates and corrupts the Christian community from within.\"}"
+              "title": "Sitting in God's temple",
+              "note": "Paul does not explain this further. The temple in Jerusalem was still standing when he wrote (it was destroyed in AD 70), and Paul elsewhere calls the church God's temple (1 Corinthians 3:16). Either way, the picture is of a man seizing the place that belongs to God alone and demanding worship."
             }
           ],
           "crossReferences": [
             {
               "reference": "Daniel 11:36",
-              "text": "",
-              "connection": ""
+              "text": "“The king will do according to his will. He will exalt himself, and magnify himself above every god, and will speak marvelous things against the God of gods. He will prosper until the indignation is accomplished; for that which is determined will be done.",
+              "connection": "Daniel foresaw a king who would exalt himself above every god and speak against the God of gods."
             },
             {
               "reference": "Ezekiel 28:2",
-              "text": "",
-              "connection": ""
+              "text": "“Son of man, tell the prince of Tyre, ‘Thus says the Lord Yahweh: “Because your heart is lifted up, and you have said, ‘I am a god, I sit in the seat of God, in the middle of the seas;’ yet you are man, and not God, though you set your heart as the heart of God—",
+              "connection": "The proud ruler of Tyre claims to be a god sitting in God's seat -- the same self-deifying arrogance."
             }
           ],
           "thenVsNow": null
@@ -388,7 +388,7 @@
         {
           "number": 6,
           "text": "Now you know what is restraining him, to the end that he may be revealed in his own season.",
-          "explainer": "'And you know what is restraining him now so that he may be revealed in his time.' The famous 'restrainer' -- something or someone is holding back the man of lawlessness. The Thessalonians knew what Paul meant; we do not. Theories include the Roman Empire, the Holy Spirit, the archangel Michael, the rule of law, or Paul's own missionary work.",
+          "explainer": "Paul had already explained the 'restrainer' in person, so he doesn't spell it out here. What he makes clear is that something -- or someone -- is holding evil back for now, and the lawless one can only appear 'in his own season,' at the time God allows.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -404,7 +404,22 @@
           "thenVsNow": {
             "then": "For first-century readers, 'the mystery of lawlessness already at work' would have resonated with their experience of Roman oppression, emperor worship, and persecution. Evil was not theoretical -- it was their daily reality.",
             "now": "The idea that evil operates as a 'mystery' -- hidden, systemic, working beneath the surface -- resonates with modern experiences of institutional corruption, propaganda, and the gradual normalization of injustice."
-          }
+          },
+          "twoViews": [
+            {
+              "title": "Who or what is 'the one who restrains'?",
+              "views": [
+                {
+                  "label": "Government view",
+                  "text": "Early Christian writers such as Tertullian and John Chrysostom understood the restrainer as the Roman Empire, and more broadly as God-given government and law that hold back open lawlessness. Paul speaks both of \"what is restraining\" (2:6) and \"the one who restrains\" (2:7), which fits a power embodied in a ruler. When that order gives way, the lawless one is revealed."
+                },
+                {
+                  "label": "Holy Spirit view",
+                  "text": "Many Christians, especially in dispensational traditions, see the restrainer as the Holy Spirit, often working through the church. Only God, they reason, is strong enough to hold back Satan's lawless one, and the shift between \"what\" and \"who\" fits the Spirit, since the Greek word for spirit is grammatically neuter. When the church is taken up, this restraining presence is \"taken out of the way.\""
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 8,
@@ -415,8 +430,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 11:4",
-              "text": "",
-              "connection": ""
+              "text": "but with righteousness he will judge the poor, and decide with equity for the humble of the earth. He will strike the earth with the rod of his mouth; and with the breath of his lips he will kill the wicked.",
+              "connection": "The Messiah from Jesse's line will kill the wicked 'with the breath of his lips' -- the same picture of effortless victory."
             }
           ],
           "thenVsNow": null
@@ -448,8 +463,8 @@
           "crossReferences": [
             {
               "reference": "Romans 1:24-28",
-              "text": "",
-              "connection": ""
+              "text": "Therefore God also gave them up in the lusts of their hearts to uncleanness, that their bodies should be dishonored among themselves; who exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator, who is blessed forever. Amen. For this reason, God gave them up to vile…",
+              "connection": "God 'gave them up' to the lies and desires they chose -- the same pattern of judgment."
             }
           ],
           "thenVsNow": null
@@ -466,13 +481,13 @@
         {
           "number": 13,
           "text": "But we are bound to always give thanks to God for you, brothers loved by the Lord, because God chose you from the beginning for salvation through sanctification of the Spirit and belief in the truth;",
-          "explainer": "Paul pivots abruptly from judgment to thanksgiving: 'But we ought always to give thanks to God for you, brothers beloved by the Lord.' After the terrifying picture of the man of lawlessness, Paul reassures the Thessalonians that they are on the right side. God chose them 'as the firstfruits to be saved.'",
+          "explainer": "Paul turns from judgment to thanksgiving. After the dark picture of the man of lawlessness, he reassures the Thessalonians that they are safe: God chose them 'from the beginning' for salvation, working through the Spirit's sanctifying work and their own trust in the truth.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Firstfruits were the first portion of a harvest, offered to God as a guarantee that the full harvest would follow. Calling the Thessalonians 'firstfruits' meant they were early evidence of the great harvest of salvation God was bringing in.",
-            "now": "The doctrine of election -- God choosing people for salvation -- remains one of the most debated topics in Christian theology. Paul presents it here as a source of comfort, not controversy."
+            "then": "Paul's readers were a small, harassed minority in a pagan city. Hearing that God had chosen them from the beginning told them their faith was no accident and their future was secure.",
+            "now": "Paul presents God's choosing as comfort, not a puzzle. Believers who wonder whether they will make it can rest in the fact that God set his love on them first and is finishing his work in them by the Spirit."
           }
         },
         {
@@ -491,8 +506,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Traditions (paradoseis)', 'explanation': \"The Greek word paradosis means 'that which is handed over.' In Paul's usage, it refers to the body of teaching passed from the apostles to the churches. This is not human tradition in the negative sense but authoritative apostolic instruction.\"}"
+              "title": "Handed-down teaching",
+              "note": "The Greek word paradosis means 'that which is handed over.' In Paul's usage, it refers to the body of teaching passed from the apostles to the churches. This is not human tradition in the negative sense but authoritative apostolic instruction."
             }
           ],
           "crossReferences": [],
@@ -534,17 +549,17 @@
       "wordStudies": [
         {
           "id": "disorderly",
-          "greek": "Greek: ataktos",
-          "transliteration": "Disorderly",
+          "greek": "Greek: ἀτάκτως (ataktōs)",
+          "transliteration": "ataktōs",
           "translatedAs": "Out of rank, undisciplined",
           "meaning": "Out of rank, undisciplined. Originally a military term for a soldier who breaks formation. Paul uses it for believers who have abandoned the ordered life of the community -- not working, not contributing, disrupting the peace.",
           "significance": "3:6"
         },
         {
           "id": "busybodies",
-          "greek": "Greek: periergazomai",
-          "transliteration": "Busybodies",
-          "translatedAs": "A wordplay in Greek: instead of ergazomai (working",
+          "greek": "Greek: περιεργάζομαι (periergazomai)",
+          "transliteration": "periergazomai",
+          "translatedAs": "busybodies",
           "meaning": "A wordplay in Greek: instead of ergazomai (working), they are peri-ergazomai (working around, i.e., meddling). They are busy, but not with their own work -- they are interfering in everyone else's business.",
           "significance": "3:11"
         }
@@ -559,8 +574,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 147:15",
-              "text": "",
-              "connection": ""
+              "text": "He sends out his commandment to the earth. His word runs very swiftly.",
+              "connection": "God's word 'runs very swiftly' -- the image of a message racing ahead."
             }
           ],
           "thenVsNow": null
@@ -620,8 +635,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Imitation of the apostle', 'explanation': 'In the ancient world, philosophical teachers were expected to embody their teaching. A teacher who did not live by his own principles had no credibility. Paul consistently points to his own conduct as a model, not from arrogance but from this cultural expectation.'}"
+              "title": "Teachers as examples",
+              "note": "In the ancient world, philosophical teachers were expected to embody their teaching. A teacher who did not live by his own principles had no credibility. Paul consistently points to his own conduct as a model, not from arrogance but because a follower of Christ should be able to say 'imitate me.'"
             }
           ],
           "crossReferences": [],
@@ -636,8 +651,8 @@
           "crossReferences": [
             {
               "reference": "1 Corinthians 9:4-15",
-              "text": "",
-              "connection": ""
+              "text": "Have we no right to eat and to drink? Have we no right to take along a wife who is a believer, even as the rest of the apostles, and the brothers of the Lord, and Cephas? Or have only Barnabas and I no right to not work? What soldier ever serves at his own expense? Who plants a vineyard, and doesn’t eat of its…",
+              "connection": "Paul defends his right as an apostle to be supported, while explaining why he chose not to use it."
             }
           ],
           "thenVsNow": null
@@ -654,7 +669,7 @@
         {
           "number": 10,
           "text": "For even when we were with you, we commanded you this: “If anyone will not work, don’t let him eat.”",
-          "explainer": "'For even when we were with you, we would give you this command: If anyone is not willing to work, let him not eat.' This is one of the most quoted sentences in the Pauline letters. Note the precision: 'not willing to work,' not 'unable to work.' Paul is addressing voluntary idleness, not disability or unemployment.",
+          "explainer": "Paul repeats a rule he gave them in person: anyone who will not work should not eat. The key word is will -- this is about people who refuse to work, not those who cannot because of illness, disability, or lack of jobs.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -697,8 +712,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Shame as discipline', 'explanation': 'In an honor-shame culture, social exclusion was the most powerful disciplinary tool. Being publicly marked as disobedient would motivate compliance far more effectively than any private rebuke.'}"
+              "title": "Shame as discipline",
+              "note": "In an honor-shame culture, social exclusion was the most powerful disciplinary tool. Being publicly marked as disobedient would motivate change far more effectively than any private rebuke."
             }
           ],
           "crossReferences": [],
@@ -707,7 +722,7 @@
         {
           "number": 15,
           "text": "Don’t count him as an enemy, but admonish him as a brother.",
-          "explainer": "'Yet do not regard him as an enemy, but warn him as a brother.' This is the crucial qualifier. The idle are not enemies to be destroyed but family members to be corrected. Church discipline that forgets this qualifier becomes cruelty.",
+          "explainer": "Even a church member who must be disciplined is still family. The idle person is not an enemy to be pushed away but a brother to be warned and won back. Correction that forgets this becomes cruelty.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
