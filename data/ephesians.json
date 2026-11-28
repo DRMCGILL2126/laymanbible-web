@@ -12,7 +12,7 @@
     "explainer": {
       "overview": "Ephesians is the most majestic and cosmic of Paul's letters. While Galatians is a battlefield and Corinthians a courtroom, Ephesians is a cathedral. Paul soars to theological heights describing God's eternal plan to unite all things in Christ -- things in heaven and on earth. The letter divides cleanly: chapters 1-3 describe what God has done (spiritual blessings, salvation by grace, the mystery of Jew-Gentile unity in Christ); chapters 4-6 describe how believers should live in response (unity, holiness, household relationships, and spiritual warfare). The language is elevated, the sentences are long, and the vision is breathtaking.",
       "historicalContext": "Paul writes from prison in Rome (c. 60-62 AD). Ephesus was the leading city of the Roman province of Asia and one of the largest cities in the empire. Paul spent over two years there (Acts 19) and had deep relationships with the church. The letter may also have been meant to be passed around to other churches in the region; a few of the oldest manuscripts lack the words 'in Ephesus' in 1:1.",
-      "whyItMatters": "Ephesians presents the most expansive vision of the church in the New Testament. It is not a local congregation but a cosmic reality -- the body of Christ, the fullness of him who fills all in all. The letter's teaching on grace ('by grace you have been saved through faith, and this is not your own doing') is the clearest summary of the gospel in Paul's letters. Its vision of Jew-Gentile unity, household ethics, and spiritual warfare continue to shape Christian theology and practice.",
+      "whyItMatters": "Ephesians presents the most expansive vision of the church in the New Testament. It is not a local congregation but a cosmic reality -- the body of Christ, the fullness of him who fills all in all. The letter's teaching on grace ('by grace you have been saved through faith, and that not of yourselves') is the clearest summary of the gospel in Paul's letters. Its vision of Jew-Gentile unity, household ethics, and spiritual warfare continue to shape Christian theology and practice.",
       "keyThemes": [
         "Spiritual blessings in Christ",
         "Salvation by grace through faith",
@@ -27,7 +27,7 @@
         "id": "paul",
         "name": "Paul the Apostle",
         "role": "Author, apostle to the Gentiles, prisoner for Christ",
-        "bio": "Paul writes as 'a prisoner for Christ Jesus' (3:1), giving the letter a weight that comes from someone who is suffering for the very truths he proclaims. His vision of God's cosmic plan contrasts sharply with his actual circumstances -- chained to a Roman guard, awaiting trial. The letter's triumphant theology emerges from a prison cell.",
+        "bio": "Paul writes as 'the prisoner of Christ Jesus' (3:1), giving the letter a weight that comes from someone who is suffering for the very truths he proclaims. His vision of God's cosmic plan contrasts sharply with his actual circumstances -- chained to a Roman guard, awaiting trial. The letter's triumphant theology emerges from a prison cell.",
         "culturalContext": "Paul's imprisonment was not incarceration as we know it but a form of house arrest where he could receive visitors and write letters. Still, the loss of freedom was real, and the outcome of his trial was uncertain."
       }
     ],
@@ -36,7 +36,7 @@
         "id": "ephesus",
         "name": "Ephesus",
         "description": "The fourth-largest city in the Roman Empire and the capital of the province of Asia. It was home to the Temple of Artemis (one of the Seven Wonders of the Ancient World) and a major center of commerce, religion, and culture.",
-        "culturalSignificance": "Ephesus was a hub of pagan worship, magic arts (Acts 19:19), and emperor worship. The church there existed in a context of intense spiritual competition. Paul's emphasis on cosmic spiritual warfare and the power of Christ over 'every ruler, authority, power, and dominion' would have resonated powerfully in this setting.",
+        "culturalSignificance": "Ephesus was a hub of pagan worship, magic arts (Acts 19:19), and emperor worship. The church there existed in a context of intense spiritual competition. Paul's emphasis on cosmic spiritual warfare and the power of Christ over 'all rule, and authority, and power, and dominion' would have resonated powerfully in this setting.",
         "modernLocation": "Near Selcuk in western Turkey. Extensive archaeological ruins remain, including the Great Theater where the riot against Paul took place (Acts 19).",
         "latitude": 37.9414,
         "longitude": 27.3419
@@ -302,12 +302,12 @@
         {
           "number": 18,
           "text": "having the eyes of your hearts enlightened, that you may know what is the hope of his calling, and what are the riches of the glory of his inheritance in the saints,",
-          "explainer": "Paul prays for enlightened eyes of the heart, so they may know the hope to which God has called them, the riches of his glorious inheritance in the saints. 'Eyes of the heart' -- spiritual perception that goes beyond intellectual knowledge to deep, transformative understanding.",
+          "explainer": "Paul prays for enlightened eyes of the heart, so they may know the hope to which God has called them, the riches of his glorious inheritance in the saints. 'Eyes of your hearts' -- spiritual perception that goes beyond intellectual knowledge to deep, transformative understanding.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In Hebrew thought, the 'heart' was the center of the whole person -- intellect, emotion, and will. 'Enlightened eyes of the heart' means a complete transformation of perception.",
+            "then": "In Hebrew thought, the 'heart' was the center of the whole person -- intellect, emotion, and will. 'the eyes of your hearts enlightened' means a complete transformation of perception.",
             "now": "This prayer reminds us that spiritual understanding is itself a gift from God, not merely the product of study or effort."
           }
         },
@@ -343,7 +343,7 @@
           "culturalNotes": [
             {
               "title": "Christ Above Every Power",
-              "note": "In the world of Ephesus, people lived in fear of spiritual forces -- angels, demons, astrological powers, and magical beings. Paul's list of 'rule, authority, power, and dominion' covers every kind of supernatural power the Ephesians might fear. Christ is above them all."
+              "note": "In the world of Ephesus, people lived in fear of spiritual forces -- angels, demons, astrological powers, and magical beings. Paul's list of 'rule, and authority, and power, and dominion' covers every kind of supernatural power the Ephesians might fear. Christ is above them all."
             }
           ],
           "crossReferences": [],
@@ -882,7 +882,7 @@
     {
       "number": 4,
       "explainer": {
-        "summary": "Paul turns from theology to ethics with the phrase 'walk worthy of the calling.' He urges unity grounded in the seven 'ones' (one body, one Spirit, one hope, one Lord, one faith, one baptism, one God). Christ has given gifts to the church through ministers (apostles, prophets, evangelists, pastors, teachers) who equip the saints for ministry. The chapter concludes with practical instructions: put off the old self, put on the new self, and transform specific behaviors like lying, anger, stealing, and corrupt speech.",
+        "summary": "Paul turns from theology to ethics with the phrase 'walk worthily of the calling.' He urges unity grounded in the seven 'ones' (one body, one Spirit, one hope, one Lord, one faith, one baptism, one God). Christ has given gifts to the church through ministers (apostles, prophets, evangelists, pastors, teachers) who equip the saints for ministry. The chapter concludes with practical instructions: put off the old self, put on the new self, and transform specific behaviors like lying, anger, stealing, and corrupt speech.",
         "themes": [
           "Walking worthy of the calling",
           "The seven unities",
@@ -973,7 +973,7 @@
         {
           "number": 8,
           "text": "Therefore he says, “When he ascended on high, he led captivity captive, and gave gifts to men.”",
-          "explainer": "Paul quotes Psalm 68:18: 'When he ascended on high he led a host of captives, and he gave gifts to men.' Paul applies the psalm to Christ's ascension after his victory over sin and death.",
+          "explainer": "Paul quotes Psalm 68:18: 'When he ascended on high, he led captivity captive, and gave gifts to men.' Paul applies the psalm to Christ's ascension after his victory over sin and death.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1376,7 +1376,7 @@
         {
           "number": 14,
           "text": "Therefore he says, “Awake, you who sleep, and arise from the dead, and Christ will shine on you.”",
-          "explainer": "Therefore it says: 'Awake, O sleeper, and arise from the dead, and Christ will shine on you.' This appears to be an early Christian hymn, possibly sung at baptisms. The convert is called to wake from spiritual death into Christ's light.",
+          "explainer": "Therefore it says: 'Awake, you who sleep, and arise from the dead, and Christ will shine on you.' This appears to be an early Christian hymn, possibly sung at baptisms. The convert is called to wake from spiritual death into Christ's light.",
           "annotations": [],
           "culturalNotes": [
             {

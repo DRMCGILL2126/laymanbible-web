@@ -235,7 +235,7 @@
         {
           "number": 9,
           "text": "That which has been is that which shall be; and that which has been done is that which shall be done: and there is no new thing under the sun.",
-          "explainer": "This is the book's famous claim that there is 'nothing new under the sun.' Qoheleth isn't denying new inventions; he means the basic patterns of human life -- striving, gaining, losing, dying -- keep repeating. Each generation replays the same story with different props.",
+          "explainer": "This is the book's famous claim that there is 'no new thing under the sun.' Qoheleth isn't denying new inventions; he means the basic patterns of human life -- striving, gaining, losing, dying -- keep repeating. Each generation replays the same story with different props.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -247,7 +247,7 @@
         {
           "number": 10,
           "text": "Is there a thing of which it may be said, “Behold, this is new?” It has been long ago, in the ages which were before us.",
-          "explainer": "Someone might point to something and say 'Look, this is new!' But it already existed long before -- we just don't remember previous ages.",
+          "explainer": "Someone might point to something and say 'Behold, this is new?' But it already existed long before -- we just don't remember previous ages.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -380,7 +380,7 @@
         {
           "number": 1,
           "text": "I said in my heart, “Come now, I will test you with mirth: therefore enjoy pleasure”; and behold, this also was vanity.",
-          "explainer": "Qoheleth begins his pleasure experiment: 'Come now, I will test you with mirth; enjoy pleasure.' But this too proves to be vanity -- vapor that cannot be held.",
+          "explainer": "Qoheleth begins his pleasure experiment: 'Come now, I will test you with mirth: therefore enjoy pleasure.' But this too proves to be vanity -- vapor that cannot be held.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1052,7 +1052,7 @@
         {
           "number": 8,
           "text": "There is one who is alone, and he has neither son nor brother. There is no end to all of his labor, neither are his eyes satisfied with wealth. “For whom then, do I labor, and deprive my soul of enjoyment?” This also is vanity. Yes, it is a miserable business.",
-          "explainer": "Here is a man with no son or brother -- no one to share his life or inherit his wealth -- yet he never stops working and never feels he has enough. Only belatedly does he ask, 'For whom am I doing this?' Wealth with no one to share it is a miserable business.",
+          "explainer": "Here is a man with no son or brother -- no one to share his life or inherit his wealth -- yet he never stops working and never feels he has enough. Only belatedly does he ask, 'For whom then, do I labor, and deprive my soul of enjoyment?' Wealth with no one to share it is a miserable business.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1446,7 +1446,7 @@
           "greek": "Hebrew: נֶפֶשׁ (nefesh)",
           "transliteration": "nefesh",
           "translatedAs": "Soul, appetite, desire",
-          "meaning": "Soul, appetite, desire. 'The appetite is not satisfied' -- literally the soul is never full. Human desire has infinite capacity that finite pleasures cannot fill.",
+          "meaning": "Soul, appetite, desire. 'The appetite is not filled' -- literally the soul is never full. Human desire has infinite capacity that finite pleasures cannot fill.",
           "significance": "6:7"
         }
       ],
@@ -1612,7 +1612,7 @@
           "greek": "Hebrew: מְצוֹדִים (metsodim)",
           "transliteration": "metsodim",
           "translatedAs": "Hunting nets or traps",
-          "meaning": "Hunting nets or traps. The woman 'whose heart is snares and nets' represents folly personified -- not a misogynistic statement but a wisdom tradition metaphor (see Proverbs 7).",
+          "meaning": "Hunting nets or traps. The woman 'whose heart is snares and traps' represents folly personified -- not a misogynistic statement but a wisdom tradition metaphor (see Proverbs 7).",
           "significance": "7:26"
         }
       ],
@@ -1707,7 +1707,7 @@
         {
           "number": 10,
           "text": "Don’t say, “Why were the former days better than these?” For you do not ask wisely about this.",
-          "explainer": "Do not ask 'Why were the old days better than these?' This question is not prompted by wisdom. Nostalgia distorts the past and blinds us to the present.",
+          "explainer": "Do not ask 'Why were the former days better than these?' This question is not prompted by wisdom. Nostalgia distorts the past and blinds us to the present.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1891,7 +1891,7 @@
         {
           "number": 27,
           "text": "“Behold, I have found this,” says the Preacher, “to one another, to find out the scheme;",
-          "explainer": "Qoheleth says: 'Look, this is what I have discovered, adding one thing to another to find a pattern.' He is building his case piece by piece.",
+          "explainer": "Qoheleth says: 'Behold, I have found this … to one another, to find out the scheme.' He is building his case piece by piece.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1905,7 +1905,7 @@
           "culturalNotes": [
             {
               "title": "Reading a Hard Verse",
-              "note": "This verse reflects ancient patriarchal perspectives and the wisdom tradition's warnings about seduction. Many interpreters note that the 'one in a thousand' language is about human nature in general -- true integrity is vanishingly rare regardless of gender."
+              "note": "This verse reflects ancient patriarchal perspectives and the wisdom tradition's warnings about seduction. Many interpreters note that the 'one man among a thousand' language is about human nature in general -- true integrity is vanishingly rare regardless of gender."
             }
           ],
           "crossReferences": [],
@@ -2808,7 +2808,7 @@
           "greek": "Hebrew: יְרָא (yera)",
           "transliteration": "yera",
           "translatedAs": "Fear (God)",
-          "meaning": "Reverent awe and respect, not mere terror. The 'fear of the LORD' is the beginning of knowledge (Proverbs 1:7) and of wisdom (Proverbs 9:10), and here it is the conclusion of Ecclesiastes. It is the fitting human response to God's majesty.",
+          "meaning": "Reverent awe and respect, not mere terror. The 'fear of Yahweh' is the beginning of knowledge (Proverbs 1:7) and of wisdom (Proverbs 9:10), and here it is the conclusion of Ecclesiastes. It is the fitting human response to God's majesty.",
           "significance": "12:13"
         }
       ],

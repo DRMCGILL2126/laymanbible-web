@@ -27,7 +27,7 @@
         "id": "paul",
         "name": "Paul (the Apostle)",
         "role": "Author, Timothy's mentor and spiritual father",
-        "bio": "Paul writes as an aging apostle entrusting his life's work to the next generation. He calls Timothy his 'true child in the faith' and gives him the kind of direct, personal instruction a father gives a son entering the family business. Paul's tone alternates between tender encouragement and blunt commands.",
+        "bio": "Paul writes as an aging apostle entrusting his life's work to the next generation. He calls Timothy his 'true child in faith' and gives him the kind of direct, personal instruction a father gives a son entering the family business. Paul's tone alternates between tender encouragement and blunt commands.",
         "culturalContext": "Paul was likely writing after his first Roman imprisonment (Acts 28), during a period of continued missionary activity not recorded in Acts. His authority as an apostle gives weight to the organizational instructions he provides."
       },
       {
@@ -41,7 +41,7 @@
         "id": "hymenaeus",
         "name": "Hymenaeus",
         "role": "False teacher excommunicated by Paul",
-        "bio": "One of two men Paul specifically names as having 'shipwrecked their faith.' Paul says he has 'handed them over to Satan' -- a form of excommunication designed to bring them to repentance. Hymenaeus appears again in 2 Timothy 2:17, where he teaches that the resurrection has already happened.",
+        "bio": "One of two men Paul specifically names as having 'shipwrecked their faith.' Paul says he 'delivered' them 'to Satan' -- a form of excommunication designed to bring them to repentance. Hymenaeus appears again in 2 Timothy 2:17, where he teaches that the resurrection has already happened.",
         "culturalContext": "Naming false teachers publicly was a serious act in the ancient world. It permanently associated their names with shame and warned other churches about them."
       },
       {
@@ -140,7 +140,7 @@
         {
           "number": 1,
           "text": "Paul, an apostle of Jesus Christ according to the commandment of God our Savior and the Lord Jesus Christ our hope;",
-          "explainer": "Paul identifies himself as 'an apostle of Christ Jesus according to the commandment of God our Savior and of Christ Jesus our hope.' This is not just a personal greeting -- it is a credential. Timothy will need to exercise authority backed by Paul's apostleship.",
+          "explainer": "Paul identifies himself as 'an apostle of Jesus Christ according to the commandment of God our Savior and the Lord Jesus Christ our hope.' This is not just a personal greeting -- it is a credential. Timothy will need to exercise authority backed by Paul's apostleship.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -164,7 +164,7 @@
         {
           "number": 2,
           "text": "to Timothy, my true child in faith: Grace, mercy, and peace, from God our Father and Christ Jesus our Lord.",
-          "explainer": "Paul calls Timothy 'my true child in the faith.' The word 'true' (gnesios) means legitimate, genuine -- not adopted or illegitimate. Timothy is Paul's authentic spiritual offspring, carrying the family DNA of faith.",
+          "explainer": "Paul calls Timothy 'my true child in faith.' The word 'true' (gnesios) means legitimate, genuine -- not adopted or illegitimate. Timothy is Paul's authentic spiritual offspring, carrying the family DNA of faith.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -185,7 +185,7 @@
         {
           "number": 4,
           "text": "and not to pay attention to myths and endless genealogies, which cause disputes, rather than God’s stewardship, which is in faith—",
-          "explainer": "The false teachers are promoting 'myths and endless genealogies, which promote speculations rather than the stewardship from God that is by faith.' The myths and genealogies may be early forms of what later became Gnosticism -- elaborate speculative systems about spiritual beings and cosmic origins.",
+          "explainer": "The false teachers are promoting 'myths and endless genealogies, which cause disputes, rather than God’s stewardship, which is in faith.' The myths and genealogies may be early forms of what later became Gnosticism -- elaborate speculative systems about spiritual beings and cosmic origins.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -199,7 +199,7 @@
         {
           "number": 5,
           "text": "but the goal of this command is love, out of a pure heart and a good conscience and sincere faith;",
-          "explainer": "The goal of Paul's charge is 'love that issues from a pure heart and a good conscience and a sincere faith.' This is Paul's test for any teaching: does it produce love? If a theological system produces arguments, factions, and arrogance instead of love, it has failed.",
+          "explainer": "The goal of Paul's charge is 'love, out of a pure heart and a good conscience and sincere faith.' This is Paul's test for any teaching: does it produce love? If a theological system produces arguments, factions, and arrogance instead of love, it has failed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -226,7 +226,7 @@
         {
           "number": 8,
           "text": "But we know that the law is good, if a person uses it lawfully,",
-          "explainer": "Paul affirms that the law is good 'if one uses it lawfully.' The law has a proper function, but the false teachers are misusing it -- turning it into a tool for speculation rather than its intended purpose.",
+          "explainer": "Paul affirms that the law is good 'if a person uses it lawfully.' The law has a proper function, but the false teachers are misusing it -- turning it into a tool for speculation rather than its intended purpose.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -250,7 +250,7 @@
         {
           "number": 10,
           "text": "for the sexually immoral, for homosexuals, for slave-traders, for liars, for perjurers, and for any other thing contrary to the sound doctrine;",
-          "explainer": "The list continues with slave traders, liars, perjurers, and 'whatever else is contrary to sound doctrine.' The inclusion of slave traders (andrapodistes -- those who kidnap people for slavery) is notable given Paul's first-century context.",
+          "explainer": "The list continues with slave traders, liars, perjurers, and 'any other thing contrary to the sound doctrine.' The inclusion of slave traders (andrapodistes -- those who kidnap people for slavery) is notable given Paul's first-century context.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -259,7 +259,7 @@
         {
           "number": 11,
           "text": "according to the Good News of the glory of the blessed God, which was committed to my trust.",
-          "explainer": "All this is 'in accordance with the gospel of the glory of the blessed God with which I have been entrusted.' Paul connects the moral law to the gospel: both come from the same God and serve the same purpose -- human flourishing under divine grace.",
+          "explainer": "All this is 'according to the Good News of the glory of the blessed God, which was committed to my trust.' Paul connects the moral law to the gospel: both come from the same God and serve the same purpose -- human flourishing under divine grace.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -280,7 +280,7 @@
         {
           "number": 13,
           "text": "although I was before a blasphemer, a persecutor, and insolent. However, I obtained mercy, because I did it ignorantly in unbelief.",
-          "explainer": "Paul was formerly a blasphemer, persecutor, and insolent opponent of the church. But he received mercy because he 'had acted ignorantly in unbelief.' His violence against Christians was real but committed without full understanding of what he was doing.",
+          "explainer": "Paul was formerly a blasphemer, persecutor, and insolent opponent of the church. But he received mercy because he 'did it ignorantly in unbelief.' His violence against Christians was real but committed without full understanding of what he was doing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -313,7 +313,7 @@
         {
           "number": 16,
           "text": "However, for this cause I obtained mercy, that in me first, Jesus Christ might display all his patience, for an example of those who were going to believe in him for eternal life.",
-          "explainer": "Paul was shown mercy so that in him 'Jesus Christ might display his perfect patience as an example to those who were to believe in him for eternal life.' Paul's conversion is not just personal history -- it is a public demonstration of Christ's patience, a preview of what grace offers everyone.",
+          "explainer": "Paul was shown mercy so that in him 'Jesus Christ might display all his patience, for an example of those who were going to believe in him for eternal life.' Paul's conversion is not just personal history -- it is a public demonstration of Christ's patience, a preview of what grace offers everyone.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -322,7 +322,7 @@
         {
           "number": 17,
           "text": "Now to the King eternal, immortal, invisible, to God who alone is wise, be honor and glory forever and ever. Amen.",
-          "explainer": "A spontaneous doxology erupts: 'To the King of the ages, immortal, invisible, the only God, be honor and glory forever and ever. Amen.' When Paul contemplates the grace shown to him, he cannot help but worship. This is theology that overflows into praise.",
+          "explainer": "A spontaneous doxology erupts: 'To the King eternal, immortal, invisible, to God who alone is wise, be honor and glory forever and ever. Amen.' When Paul contemplates the grace shown to him, he cannot help but worship. This is theology that overflows into praise.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -331,7 +331,7 @@
         {
           "number": 18,
           "text": "This instruction I commit to you, my child Timothy, according to the prophecies which were given to you before, that by them you may wage the good warfare;",
-          "explainer": "Paul returns to his charge to Timothy, grounding it in 'the prophecies previously made about you.' Timothy's calling was confirmed by prophetic words -- his ministry is not self-appointed but divinely endorsed. Paul commands him to 'wage the good warfare.'",
+          "explainer": "Paul returns to his charge to Timothy, grounding it in 'the prophecies which were given to you before.' Timothy's calling was confirmed by prophetic words -- his ministry is not self-appointed but divinely endorsed. Paul commands him to 'wage the good warfare.'",
           "annotations": [],
           "culturalNotes": [
             {
@@ -345,7 +345,7 @@
         {
           "number": 19,
           "text": "holding faith and a good conscience; which some having thrust away made a shipwreck concerning the faith;",
-          "explainer": "Timothy must hold faith and a good conscience. Some have rejected conscience and 'made shipwreck of their faith.' The nautical metaphor is vivid: faith is a ship that can be wrecked by ignoring the conscience that steers it.",
+          "explainer": "Timothy must hold faith and a good conscience. Some have rejected conscience and 'made a shipwreck concerning the faith.' The nautical metaphor is vivid: faith is a ship that can be wrecked by ignoring the conscience that steers it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -354,7 +354,7 @@
         {
           "number": 20,
           "text": "of whom are Hymenaeus and Alexander; whom I delivered to Satan, that they might be taught not to blaspheme.",
-          "explainer": "Paul names names: Hymenaeus and Alexander, whom he has 'handed over to Satan that they may learn not to blaspheme.' This is formal excommunication -- putting them outside the church community (which Paul equates with Satan's domain) so that the consequences of their choices might bring them to repentance.",
+          "explainer": "Paul names names: Hymenaeus and Alexander, whom he has 'delivered to Satan, that they might be taught not to blaspheme.' This is formal excommunication -- putting them outside the church community (which Paul equates with Satan's domain) so that the consequences of their choices might bring them to repentance.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -414,7 +414,7 @@
         {
           "number": 2,
           "text": "for kings and all who are in high places; that we may lead a tranquil and quiet life in all godliness and reverence.",
-          "explainer": "Specifically, pray for 'kings and all who are in high positions.' The reigning emperor when Paul wrote was likely Nero -- the man who would eventually execute him. Paul is asking for prayer for his own future executioner. The purpose: 'that we may lead a peaceful and quiet life, godly and dignified in every way.'",
+          "explainer": "Specifically, pray for 'kings and all who are in high places.' The reigning emperor when Paul wrote was likely Nero -- the man who would eventually execute him. Paul is asking for prayer for his own future executioner. The purpose: 'that we may lead a tranquil and quiet life in all godliness and reverence.'",
           "annotations": [],
           "culturalNotes": [
             {
@@ -437,7 +437,7 @@
         {
           "number": 4,
           "text": "who desires all people to be saved and come to full knowledge of the truth.",
-          "explainer": "God 'desires all people to be saved and to come to the knowledge of the truth.' This is one of the clearest statements of God's universal salvific will in Scripture. Whatever else Paul teaches about election and predestination, he insists here that God's desire extends to every human being.",
+          "explainer": "God 'desires all people to be saved and come to full knowledge of the truth.' This is one of the clearest statements of God's universal salvific will in Scripture. Whatever else Paul teaches about election and predestination, he insists here that God's desire extends to every human being.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -452,7 +452,7 @@
         {
           "number": 5,
           "text": "For there is one God, and one mediator between God and men, the man Christ Jesus,",
-          "explainer": "The theological foundation: 'There is one God, and there is one mediator between God and men, the man Christ Jesus.' This creedal statement accomplishes two things: it affirms Jewish monotheism (one God) and identifies Jesus as the sole bridge between God and humanity. No other mediator is needed or available.",
+          "explainer": "The theological foundation: 'There is one God, and one mediator between God and men, the man Christ Jesus.' This creedal statement accomplishes two things: it affirms Jewish monotheism (one God) and identifies Jesus as the sole bridge between God and humanity. No other mediator is needed or available.",
           "annotations": [
             {
               "type": "word",
@@ -469,7 +469,7 @@
         {
           "number": 6,
           "text": "who gave himself as a ransom for all; the testimony in its own times;",
-          "explainer": "Christ Jesus 'gave himself as a ransom for all.' The ransom metaphor comes from the slave market -- a price paid to free someone from bondage. Jesus paid the ultimate price (his life) for all people, not just a select group. This was 'the testimony given at the proper time.'",
+          "explainer": "Christ Jesus 'gave himself as a ransom for all.' The ransom metaphor comes from the slave market -- a price paid to free someone from bondage. Jesus paid the ultimate price (his life) for all people, not just a select group. This was 'the testimony in its own times.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -478,7 +478,7 @@
         {
           "number": 7,
           "text": "to which I was appointed a preacher and an apostle (I am telling the truth in Christ, not lying), a teacher of the Gentiles in faith and truth.",
-          "explainer": "Paul was appointed a preacher, apostle, and teacher of the Gentiles 'in faith and truth.' He adds emphatically: 'I am telling the truth; I am not lying.' This strong affirmation suggests his authority was being challenged, possibly by the false teachers in Ephesus.",
+          "explainer": "Paul was appointed a preacher, apostle, and teacher of the Gentiles 'in faith and truth.' He adds emphatically: 'I am telling the truth in Christ, not lying.' This strong affirmation suggests his authority was being challenged, possibly by the false teachers in Ephesus.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -487,7 +487,7 @@
         {
           "number": 8,
           "text": "I desire therefore that the men in every place pray, lifting up holy hands without anger and doubting.",
-          "explainer": "Paul desires that 'in every place the men should pray, lifting up holy hands without anger or quarreling.' Lifted hands was a common Jewish and early Christian prayer posture. The emphasis is not on the physical posture but on the moral condition: hands must be 'holy' -- free from the anger and conflict that were apparently plaguing the Ephesian church.",
+          "explainer": "Paul desires that 'the men in every place pray, lifting up holy hands without anger and doubting.' Lifted hands was a common Jewish and early Christian prayer posture. The emphasis is not on the physical posture but on the moral condition: hands must be 'holy' -- free from the anger and conflict that were apparently plaguing the Ephesian church.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -501,7 +501,7 @@
         {
           "number": 9,
           "text": "In the same way, that women also adorn themselves in decent clothing, with modesty and propriety; not just with braided hair, gold, pearls, or expensive clothing;",
-          "explainer": "Women should adorn themselves 'in respectable apparel, with modesty and self-control, not with braided hair and gold or pearls or costly attire.' Paul is addressing a specific cultural problem: wealthy women using worship as a fashion show.",
+          "explainer": "Women should adorn themselves 'in decent clothing, with modesty and propriety; not just with braided hair, gold, pearls, or expensive clothing.' Paul is addressing a specific cultural problem: wealthy women using worship as a fashion show.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -515,7 +515,7 @@
         {
           "number": 10,
           "text": "but (which becomes women professing godliness) with good works.",
-          "explainer": "Instead, women should adorn themselves 'with what is proper for women who profess godliness -- with good works.' The true adornment is character expressed through action. This was countercultural in a world that judged women primarily by appearance and family connections.",
+          "explainer": "Instead, women should adorn themselves '(which becomes women professing godliness) with good works.' The true adornment is character expressed through action. This was countercultural in a world that judged women primarily by appearance and family connections.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -555,7 +555,7 @@
               "views": [
                 {
                   "label": "Complementarian view",
-                  "text": "Many Christians note that Paul bases this instruction on creation, \"Adam was formed first\" (2:13), rather than on local custom. They hold that the office of pastor or elder, and authoritative teaching of the whole church, belongs to qualified men. Women are equally valued and gifted, serving and teaching in many other ways, as Priscilla and the older women of Titus 2:3-5 did."
+                  "text": "Many Christians note that Paul bases this instruction on creation, \"Adam was first formed\" (2:13), rather than on local custom. They hold that the office of pastor or elder, and authoritative teaching of the whole church, belongs to qualified men. Women are equally valued and gifted, serving and teaching in many other ways, as Priscilla and the older women of Titus 2:3-5 did."
                 },
                 {
                   "label": "Egalitarian view",
@@ -568,7 +568,7 @@
         {
           "number": 13,
           "text": "For Adam was first formed, then Eve.",
-          "explainer": "Paul grounds his argument in creation order: 'Adam was formed first, then Eve.' This appeal to Genesis suggests Paul sees a principle that predates and transcends any specific cultural situation.",
+          "explainer": "Paul grounds his argument in creation order: 'Adam was first formed, then Eve.' This appeal to Genesis suggests Paul sees a principle that predates and transcends any specific cultural situation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -598,7 +598,7 @@
         {
           "number": 15,
           "text": "but she will be saved through her childbearing, if they continue in faith, love, and sanctification with sobriety.",
-          "explainer": "Paul ends with hope for women: though Eve fell, women 'will be saved through childbearing' as they continue in faith, love, and holiness. Paul does not spell out exactly what he means, but salvation here is clearly tied to continuing in faith, not to childbearing alone. Many Christians also hear an echo of the promised child of the woman (Genesis 3:15), fulfilled in Jesus.",
+          "explainer": "Paul ends with hope for women: though Eve fell, women 'will be saved through her childbearing' as they continue in faith, love, and holiness. Paul does not spell out exactly what he means, but salvation here is clearly tied to continuing in faith, not to childbearing alone. Many Christians also hear an echo of the promised child of the woman (Genesis 3:15), fulfilled in Jesus.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -640,7 +640,7 @@
         {
           "number": 1,
           "text": "This is a faithful saying: if a man seeks the office of an overseer, he desires a good work.",
-          "explainer": "'The saying is trustworthy: If anyone aspires to the office of overseer, he desires a noble task.' Another 'trustworthy saying' formula. Paul affirms that wanting to lead the church is a good desire -- leadership is not something to be ashamed of pursuing.",
+          "explainer": "'This is a faithful saying: if a man seeks the office of an overseer, he desires a good work.' Another 'trustworthy saying' formula. Paul affirms that wanting to lead the church is a good desire -- leadership is not something to be ashamed of pursuing.",
           "annotations": [
             {
               "type": "word",
@@ -671,7 +671,7 @@
         {
           "number": 3,
           "text": "not a drinker, not violent, not greedy for money, but gentle, not quarrelsome, not covetous;",
-          "explainer": "'Not a drunkard, not violent but gentle, not quarrelsome, not a lover of money.' Four negatives define the overseer by what he must not be. The list targets specific temptations of leadership: substance abuse, aggression, combativeness, and greed.",
+          "explainer": "'not a drinker, not violent, not greedy for money, but gentle, not quarrelsome, not covetous.' Four negatives define the overseer by what he must not be. The list targets specific temptations of leadership: substance abuse, aggression, combativeness, and greed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -701,7 +701,7 @@
         {
           "number": 6,
           "text": "not a new convert, lest being puffed up he fall into the same condemnation as the devil.",
-          "explainer": "He must not be a recent convert, 'or he may become puffed up with conceit and fall into the condemnation of the devil.' New Christians promoted too quickly can develop spiritual arrogance. The 'condemnation of the devil' may mean the same kind of pride that led to Satan's fall.",
+          "explainer": "He must not be a recent convert, 'lest being puffed up he fall into the same condemnation as the devil.' New Christians promoted too quickly can develop spiritual arrogance. The 'the same condemnation as the devil' may mean the same kind of pride that led to Satan's fall.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -710,7 +710,7 @@
         {
           "number": 7,
           "text": "Moreover he must have good testimony from those who are outside, to avoid falling into reproach and the snare of the devil.",
-          "explainer": "He must be well thought of by outsiders, 'so that he may not fall into disgrace, into a snare of the devil.' A leader's reputation with non-Christians matters. A church led by someone the broader community regards as disreputable discredits the gospel.",
+          "explainer": "He must be well thought of by outsiders, 'to avoid falling into reproach and the snare of the devil.' A leader's reputation with non-Christians matters. A church led by someone the broader community regards as disreputable discredits the gospel.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -719,7 +719,7 @@
         {
           "number": 8,
           "text": "Servants, in the same way, must be reverent, not double-tongued, not addicted to much wine, not greedy for money;",
-          "explainer": "Deacons likewise must be 'dignified, not double-tongued, not addicted to much wine, not greedy for dishonest gain.' The qualifications overlap with those for overseers, emphasizing that all church leaders, regardless of their specific role, must meet high moral standards.",
+          "explainer": "Deacons likewise must be 'reverent, not double-tongued, not addicted to much wine, not greedy for money.' The qualifications overlap with those for overseers, emphasizing that all church leaders, regardless of their specific role, must meet high moral standards.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -733,7 +733,7 @@
         {
           "number": 9,
           "text": "holding the mystery of the faith in a pure conscience.",
-          "explainer": "Deacons must hold 'the mystery of the faith with a clear conscience.' They need both right belief (the mystery of the faith) and right character (a clear conscience). Doctrine and integrity cannot be separated.",
+          "explainer": "Deacons must hold 'the mystery of the faith in a pure conscience.' They need both right belief (the mystery of the faith) and right character (a clear conscience). Doctrine and integrity cannot be separated.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -775,7 +775,7 @@
         {
           "number": 13,
           "text": "For those who have served well gain for themselves a good standing, and great boldness in the faith which is in Christ Jesus.",
-          "explainer": "Those who serve well as deacons 'gain a good standing for themselves and also great confidence in the faith that is in Christ Jesus.' Faithful service produces both social credibility and spiritual boldness.",
+          "explainer": "Those who serve well as deacons 'gain for themselves a good standing, and great boldness in the faith which is in Christ Jesus.' Faithful service produces both social credibility and spiritual boldness.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -793,7 +793,7 @@
         {
           "number": 15,
           "text": "but if I wait long, that you may know how men ought to behave themselves in God’s house, which is the assembly of the living God, the pillar and ground of the truth.",
-          "explainer": "Paul wants Timothy to know how to behave 'in the household of God, which is the church of the living God, a pillar and buttress of the truth.' The church is described with three images: God's household (family), the living God's church (assembly), and a pillar and buttress of truth (structural support for divine truth in the world).",
+          "explainer": "Paul wants Timothy to know how to behave 'in God’s house, which is the assembly of the living God, the pillar and ground of the truth.' The church is described with three images: God's household (family), the living God's church (assembly), and a pillar and buttress of truth (structural support for divine truth in the world).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -816,7 +816,7 @@
     {
       "number": 4,
       "explainer": {
-        "summary": "Paul warns that in later times some will abandon the faith for 'deceitful spirits and teachings of demons,' specifically promoting asceticism -- forbidding marriage and demanding abstinence from certain foods. Paul counters that everything God created is good and should be received with thanksgiving. He then turns to Timothy personally: train yourself in godliness, do not let anyone despise your youth, be an example, devote yourself to Scripture, and use the gift you were given through prophecy and the laying on of hands.",
+        "summary": "Paul warns that in later times some will abandon the faith for 'seducing spirits and doctrines of demons,' specifically promoting asceticism -- forbidding marriage and demanding abstinence from certain foods. Paul counters that everything God created is good and should be received with thanksgiving. He then turns to Timothy personally: train yourself in godliness, do not let anyone despise your youth, be an example, devote yourself to Scripture, and use the gift you were given through prophecy and the laying on of hands.",
         "themes": [
           "Apostasy and demonic teaching",
           "Creation is good -- against false asceticism",
@@ -848,7 +848,7 @@
         {
           "number": 1,
           "text": "But the Spirit says expressly that in later times some will fall away from the faith, paying attention to seducing spirits and doctrines of demons,",
-          "explainer": "The Spirit 'expressly says' that in later times some will depart from the faith, 'devoting themselves to deceitful spirits and teachings of demons.' This is a direct prophetic warning. The false teaching in Ephesus is not merely human error -- it has demonic origins.",
+          "explainer": "The Spirit 'expressly says' that in later times some will depart from the faith, 'paying attention to seducing spirits and doctrines of demons.' This is a direct prophetic warning. The false teaching in Ephesus is not merely human error -- it has demonic origins.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -863,7 +863,7 @@
         {
           "number": 2,
           "text": "through the hypocrisy of men who speak lies, branded in their own conscience as with a hot iron;",
-          "explainer": "These teachings come through 'the hypocrisy of liars whose consciences are seared.' The image is of a branding iron that has cauterized the conscience -- burned it so badly that it no longer feels pain. These teachers have lost the ability to distinguish truth from falsehood.",
+          "explainer": "These teachings come through 'the hypocrisy of men who speak lies, branded in their own conscience as with a hot iron.' The image is of a branding iron that has cauterized the conscience -- burned it so badly that it no longer feels pain. These teachers have lost the ability to distinguish truth from falsehood.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -899,7 +899,7 @@
         {
           "number": 5,
           "text": "For it is sanctified through the word of God and prayer.",
-          "explainer": "Food is 'made holy by the word of God and prayer.' Thanksgiving transforms ordinary meals into sacred acts. The word of God and prayer do not change the food chemically but change the eater's relationship to it.",
+          "explainer": "Food is 'sanctified through the word of God and prayer.' Thanksgiving transforms ordinary meals into sacred acts. The word of God and prayer do not change the food chemically but change the eater's relationship to it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -908,7 +908,7 @@
         {
           "number": 6,
           "text": "If you instruct the brothers of these things, you will be a good servant of Christ Jesus, nourished in the words of the faith, and of the good doctrine which you have followed.",
-          "explainer": "If Timothy puts these things before the brothers, he will be 'a good servant of Christ Jesus, being trained in the words of the faith and of the good doctrine that you have followed.' Timothy's primary tool against false teaching is positive instruction in true doctrine.",
+          "explainer": "If Timothy puts these things before the brothers, he will be 'a good servant of Christ Jesus, nourished in the words of the faith, and of the good doctrine which you have followed.' Timothy's primary tool against false teaching is positive instruction in true doctrine.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -917,7 +917,7 @@
         {
           "number": 7,
           "text": "But refuse profane and old wives’ fables. Exercise yourself toward godliness.",
-          "explainer": "'Have nothing to do with irreverent, silly myths. Rather train yourself for godliness.' The contrast is between wasting time on speculative nonsense and investing in spiritual discipline. 'Train yourself' uses gymnasium language -- godliness requires the same rigor as athletic training.",
+          "explainer": "'But refuse profane and old wives’ fables. Exercise yourself toward godliness.' The contrast is between wasting time on speculative nonsense and investing in spiritual discipline. 'Train yourself' uses gymnasium language -- godliness requires the same rigor as athletic training.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -926,7 +926,7 @@
         {
           "number": 8,
           "text": "For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now, and of that which is to come.",
-          "explainer": "'Bodily training is of some value, but godliness has value in every way, as it holds promise for the present life and also for the life to come.' Paul does not dismiss physical discipline -- it has 'some value.' But spiritual discipline has unlimited returns, paying dividends in both this life and the next.",
+          "explainer": "'For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now, and of that which is to come.' Paul does not dismiss physical discipline -- it has 'some value.' But spiritual discipline has unlimited returns, paying dividends in both this life and the next.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -938,7 +938,7 @@
         {
           "number": 9,
           "text": "This saying is faithful and worthy of all acceptance.",
-          "explainer": "'The saying is trustworthy and deserving of full acceptance.' Another trustworthy saying formula, either pointing back to verse 8 or forward to verse 10.",
+          "explainer": "'This saying is faithful and worthy of all acceptance.' Another trustworthy saying formula, either pointing back to verse 8 or forward to verse 10.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -979,7 +979,7 @@
         {
           "number": 13,
           "text": "Until I come, pay attention to reading, to exhortation, and to teaching.",
-          "explainer": "'Until I come, devote yourself to the public reading of Scripture, to exhortation, to teaching.' Three activities define Timothy's ministry: reading Scripture aloud in worship, encouraging the congregation, and instructing them in doctrine.",
+          "explainer": "'Until I come, pay attention to reading, to exhortation, and to teaching.' Three activities define Timothy's ministry: reading Scripture aloud in worship, encouraging the congregation, and instructing them in doctrine.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1000,7 +1000,7 @@
         {
           "number": 15,
           "text": "Be diligent in these things. Give yourself wholly to them, that your progress may be revealed to all.",
-          "explainer": "'Practice these things, immerse yourself in them, so that all may see your progress.' The Greek for 'immerse yourself' literally means 'be in them.' Paul wants Timothy to live inside his calling, not just visit it occasionally. His growth should be visible to everyone.",
+          "explainer": "'Be diligent in these things. Give yourself wholly to them, that your progress may be revealed to all.' The Greek for 'immerse yourself' literally means 'be in them.' Paul wants Timothy to live inside his calling, not just visit it occasionally. His growth should be visible to everyone.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1009,7 +1009,7 @@
         {
           "number": 16,
           "text": "Pay attention to yourself, and to your teaching. Continue in these things, for in doing this you will save both yourself and those who hear you.",
-          "explainer": "'Keep a close watch on yourself and on the teaching. Persist in this, for by so doing you will save both yourself and your hearers.' The stakes are ultimate: faithful ministry saves both the minister and the congregation. Unfaithful ministry endangers both.",
+          "explainer": "'Pay attention to yourself, and to your teaching. Continue in these things, for in doing this you will save both yourself and those who hear you.' The stakes are ultimate: faithful ministry saves both the minister and the congregation. Unfaithful ministry endangers both.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1044,7 +1044,7 @@
           "greek": "Greek: διπλῆς τιμῆς (diplēs timēs)",
           "transliteration": "diplēs timēs",
           "translatedAs": "double honor",
-          "meaning": "Double the standard compensation or respect. When applied to elders who 'labor in preaching and teaching,' this likely means financial remuneration -- they should be paid for their work.",
+          "meaning": "Double the standard compensation or respect. When applied to elders who 'labor in the word and in teaching,' this likely means financial remuneration -- they should be paid for their work.",
           "significance": "5:17"
         }
       ],
@@ -1075,7 +1075,7 @@
         {
           "number": 3,
           "text": "Honor widows who are widows indeed.",
-          "explainer": "'Honor widows who are truly widows.' The word 'honor' (timao) includes financial support. 'Truly' widows are those with no family to care for them. The church steps in where family is absent.",
+          "explainer": "'Honor widows who are widows indeed.' The word 'honor' (timao) includes financial support. 'Truly' widows are those with no family to care for them. The church steps in where family is absent.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1096,7 +1096,7 @@
         {
           "number": 5,
           "text": "Now she who is a widow indeed, and desolate, has her hope set on God, and continues in petitions and prayers night and day.",
-          "explainer": "A true widow is one who is 'left all alone' and 'has set her hope on God and continues in supplications and prayers night and day.' The qualifying marks are both social (no family) and spiritual (devoted to prayer).",
+          "explainer": "A true widow is one who is 'left all alone' and 'has her hope set on God, and continues in petitions and prayers night and day.' The qualifying marks are both social (no family) and spiritual (devoted to prayer).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1105,7 +1105,7 @@
         {
           "number": 6,
           "text": "But she who gives herself to pleasure is dead while she lives.",
-          "explainer": "But a widow who lives 'self-indulgently is dead even while she lives.' The contrast is stark: a widow devoted to prayer is alive in every sense; one devoted to pleasure is spiritually dead.",
+          "explainer": "But a widow who lives 'gives herself to pleasure is dead while she lives.' The contrast is stark: a widow devoted to prayer is alive in every sense; one devoted to pleasure is spiritually dead.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1132,7 +1132,7 @@
         {
           "number": 9,
           "text": "Let no one be enrolled as a widow under sixty years old, having been the wife of one man,",
-          "explainer": "A widow may be enrolled on the church's support list if she is over sixty, 'having been the wife of one husband.' Like the requirement for elders, this emphasizes marital faithfulness.",
+          "explainer": "A widow may be enrolled on the church's support list if she is over sixty, 'having been the wife of one man.' Like the requirement for elders, this emphasizes marital faithfulness.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -1155,7 +1155,7 @@
         {
           "number": 11,
           "text": "But refuse younger widows, for when they have grown wanton against Christ, they desire to marry;",
-          "explainer": "Younger widows should not be enrolled, because 'when their passions draw them away from Christ, they desire to marry.' Paul is practical: younger women may want to remarry, which would create complications with their commitment to the enrolled widows' ministry.",
+          "explainer": "Younger widows should not be enrolled, because 'when they have grown wanton against Christ, they desire to marry.' Paul is practical: younger women may want to remarry, which would create complications with their commitment to the enrolled widows' ministry.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1164,7 +1164,7 @@
         {
           "number": 12,
           "text": "having condemnation, because they have rejected their first pledge.",
-          "explainer": "By remarrying, they incur condemnation 'for having abandoned their former pledge.' Enrollment apparently involved a pledge of devoted service. Breaking that pledge was the problem, not remarriage itself.",
+          "explainer": "By remarrying, they incur condemnation 'because they have rejected their first pledge.' Enrollment apparently involved a pledge of devoted service. Breaking that pledge was the problem, not remarriage itself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1182,7 +1182,7 @@
         {
           "number": 14,
           "text": "I desire therefore that the younger widows marry, bear children, rule the household, and give no occasion to the adversary for insulting.",
-          "explainer": "So Paul's counsel: younger widows should 'marry, bear children, manage their households, and give the adversary no occasion for slander.' This is practical advice, not a universal theological statement about women's roles.",
+          "explainer": "So Paul's counsel: younger widows should 'marry, bear children, rule the household, and give no occasion to the adversary for insulting.' This is practical advice, not a universal theological statement about women's roles.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1241,7 +1241,7 @@
         {
           "number": 19,
           "text": "Don’t receive an accusation against an elder, except at the word of two or three witnesses.",
-          "explainer": "'Do not admit a charge against an elder except on the evidence of two or three witnesses.' Elders are protected from frivolous or malicious accusations. The two-or-three-witness rule comes from Deuteronomy 19:15.",
+          "explainer": "'Don’t receive an accusation against an elder, except at the word of two or three witnesses.' Elders are protected from frivolous or malicious accusations. The two-or-three-witness rule comes from Deuteronomy 19:15.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1265,7 +1265,7 @@
         {
           "number": 21,
           "text": "I command you in the sight of God, and the Lord Jesus Christ, and the chosen angels, that you observe these things without prejudice, doing nothing by partiality.",
-          "explainer": "Paul charges Timothy 'before God and Christ Jesus and the elect angels' to observe these rules without prejudging or showing partiality. The invocation of God, Christ, and angels as witnesses underscores the seriousness of impartial leadership.",
+          "explainer": "Paul charges Timothy 'in the sight of God, and the Lord Jesus Christ, and the chosen angels' to observe these rules without prejudging or showing partiality. The invocation of God, Christ, and angels as witnesses underscores the seriousness of impartial leadership.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1274,7 +1274,7 @@
         {
           "number": 22,
           "text": "Lay hands hastily on no one, neither be a participant in other men’s sins. Keep yourself pure.",
-          "explainer": "'Do not be hasty in the laying on of hands.' Ordination should not be rushed. Premature appointment of leaders is the source of many of the problems Paul has been addressing. 'Do not share in the sins of others; keep yourself pure.'",
+          "explainer": "'Lay hands hastily on no one.' Ordination should not be rushed. Premature appointment of leaders is the source of many of the problems Paul has been addressing. 'Neither be a participant in other men’s sins. Keep yourself pure.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1283,7 +1283,7 @@
         {
           "number": 23,
           "text": "Be no longer a drinker of water only, but use a little wine for your stomach’s sake and your frequent infirmities.",
-          "explainer": "'No longer drink only water, but use a little wine for the sake of your stomach and your frequent ailments.' This personal health note is striking in the middle of church administration instructions. Timothy apparently has stomach problems, and Paul recommends moderate wine as a remedy.",
+          "explainer": "'No longer a drinker of water only, but use a little wine for your stomach’s sake and your frequent infirmities.' This personal health note is striking in the middle of church administration instructions. Timothy apparently has stomach problems, and Paul recommends moderate wine as a remedy.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -1297,7 +1297,7 @@
         {
           "number": 24,
           "text": "Some men’s sins are evident, preceding them to judgment, and some also follow later.",
-          "explainer": "'The sins of some people are conspicuous, going before them to judgment, but the sins of others appear later.' Some sins are immediately obvious; others are hidden and only emerge over time. This is why Paul warns against hasty ordination -- character takes time to reveal.",
+          "explainer": "'Some men’s sins are evident, preceding them to judgment, and some also follow later.' Some sins are immediately obvious; others are hidden and only emerge over time. This is why Paul warns against hasty ordination -- character takes time to reveal.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1306,7 +1306,7 @@
         {
           "number": 25,
           "text": "In the same way also there are good works that are obvious, and those that are otherwise can’t be hidden.",
-          "explainer": "Likewise, good works are sometimes conspicuous, and even when they are not, 'they cannot remain hidden.' Both sin and virtue eventually come to light. Time reveals character.",
+          "explainer": "Likewise, good works are sometimes conspicuous, and even when they are not, 'those that are otherwise can’t be hidden.' Both sin and virtue eventually come to light. Time reveals character.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1317,7 +1317,7 @@
     {
       "number": 6,
       "explainer": {
-        "summary": "The final chapter addresses slaves' conduct, returns to the problem of false teachers who use religion for profit, delivers the famous warning that 'the love of money is a root of all kinds of evil,' and closes with a magnificent charge to Timothy to 'fight the good fight of the faith.' Paul instructs the wealthy to be generous and store up treasure in heaven. The letter ends with a final plea to guard the deposit of faith entrusted to Timothy.",
+        "summary": "The final chapter addresses slaves' conduct, returns to the problem of false teachers who use religion for profit, delivers the famous warning that 'the love of money is a root of all kinds of evil,' and closes with a magnificent charge to Timothy to 'fight the good fight of faith.' Paul instructs the wealthy to be generous and store up treasure in heaven. The letter ends with a final plea to guard the deposit of faith entrusted to Timothy.",
         "themes": [
           "Slaves and masters in the church",
           "False teaching as a business",
@@ -1350,7 +1350,7 @@
         {
           "number": 1,
           "text": "Let as many as are bondservants under the yoke count their own masters worthy of all honor, that the name of God and the doctrine not be blasphemed.",
-          "explainer": "Slaves should regard their masters as worthy of all honor, 'so that the name of God and the teaching may not be reviled.' Paul does not challenge the institution of slavery here but focuses on how Christian slaves can witness to their faith through exemplary service.",
+          "explainer": "Slaves should regard their masters as worthy of all honor, 'that the name of God and the doctrine not be blasphemed.' Paul does not challenge the institution of slavery here but focuses on how Christian slaves can witness to their faith through exemplary service.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -1376,7 +1376,7 @@
         {
           "number": 3,
           "text": "If anyone teaches a different doctrine, and doesn’t consent to sound words, the words of our Lord Jesus Christ, and to the doctrine which is according to godliness,",
-          "explainer": "Anyone who teaches 'a different doctrine' and does not agree with 'the sound words of our Lord Jesus Christ and the teaching that accords with godliness' is the problem. Paul returns to his central concern: false teaching that deviates from the apostolic gospel.",
+          "explainer": "Anyone who teaches 'a different doctrine' and does not agree with 'sound words, the words of our Lord Jesus Christ, and … the doctrine which is according to godliness' is the problem. Paul returns to his central concern: false teaching that deviates from the apostolic gospel.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1385,7 +1385,7 @@
         {
           "number": 4,
           "text": "he is conceited, knowing nothing, but obsessed with arguments, disputes, and word battles, from which come envy, strife, insulting, evil suspicions,",
-          "explainer": "Such a person is 'puffed up with conceit and understands nothing.' He has 'an unhealthy craving for controversy and for quarrels about words.' The false teacher's disease is intellectual arrogance combined with a love of argument. Paul diagnoses it as a spiritual pathology.",
+          "explainer": "Such a person is 'conceited, knowing nothing.' He has 'obsessed with arguments, disputes, and word battles.' The false teacher's disease is intellectual arrogance combined with a love of argument. Paul diagnoses it as a spiritual pathology.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1420,7 +1420,7 @@
         {
           "number": 7,
           "text": "For we brought nothing into the world, and we certainly can’t carry anything out.",
-          "explainer": "'For we brought nothing into the world, and we cannot take anything out of the world.' A universal truth: every human enters and leaves the world empty-handed. Possessions are temporary; only what is invested in God's kingdom endures.",
+          "explainer": "'For we brought nothing into the world, and we certainly can’t carry anything out.' A universal truth: every human enters and leaves the world empty-handed. Possessions are temporary; only what is invested in God's kingdom endures.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1429,7 +1429,7 @@
         {
           "number": 8,
           "text": "But having food and clothing, we will be content with that.",
-          "explainer": "'If we have food and clothing, with these we will be content.' Paul reduces human material needs to the absolute basics. This is not a call to asceticism (he rejected that in chapter 4) but a recalibration of expectations away from luxury toward sufficiency.",
+          "explainer": "'But having food and clothing, we will be content with that.' Paul reduces human material needs to the absolute basics. This is not a call to asceticism (he rejected that in chapter 4) but a recalibration of expectations away from luxury toward sufficiency.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1438,7 +1438,7 @@
         {
           "number": 9,
           "text": "But those who are determined to be rich fall into a temptation and a snare and many foolish and harmful lusts, such as drown men in ruin and destruction.",
-          "explainer": "'Those who desire to be rich fall into temptation, into a snare, into many senseless and harmful desires that plunge people into ruin and destruction.' The progression is vivid: desire leads to temptation, temptation to a trap, the trap to destruction. Wealth-seeking is portrayed as a downward spiral.",
+          "explainer": "'Those who are determined to be rich fall into a temptation and a snare and many foolish and harmful lusts, such as drown men in ruin and destruction.' The progression is vivid: desire leads to temptation, temptation to a trap, the trap to destruction. Wealth-seeking is portrayed as a downward spiral.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1447,7 +1447,7 @@
         {
           "number": 10,
           "text": "For the love of money is a root of all kinds of evil. Some have been led astray from the faith in their greed, and have pierced themselves through with many sorrows.",
-          "explainer": "'For the love of money is a root of all kinds of evils.' One of the most quoted (and misquoted) verses in the Bible. Note: Paul does not say money is evil but that the love of money is a root of evil. Money is morally neutral; obsession with it is spiritually lethal. 'Through this craving, some have wandered away from the faith and pierced themselves with many pangs.'",
+          "explainer": "'For the love of money is a root of all kinds of evil.' One of the most quoted (and misquoted) verses in the Bible. Note: Paul does not say money is evil but that the love of money is a root of evil. Money is morally neutral; obsession with it is spiritually lethal. 'Some have been led astray from the faith in their greed, and have pierced themselves through with many sorrows.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1459,7 +1459,7 @@
         {
           "number": 11,
           "text": "But you, man of God, flee these things, and follow after righteousness, godliness, faith, love, perseverance, and gentleness.",
-          "explainer": "'But as for you, O man of God, flee these things. Pursue righteousness, godliness, faith, love, steadfastness, gentleness.' Paul contrasts Timothy with the money-lovers: flee what they pursue, pursue what they neglect. 'Man of God' is an Old Testament title for prophets -- Paul applies it to Timothy.",
+          "explainer": "'But you, man of God, flee these things, and follow after righteousness, godliness, faith, love, perseverance, and gentleness.' Paul contrasts Timothy with the money-lovers: flee what they pursue, pursue what they neglect. 'Man of God' is an Old Testament title for prophets -- Paul applies it to Timothy.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1483,7 +1483,7 @@
         {
           "number": 13,
           "text": "I command you before God, who gives life to all things, and before Christ Jesus, who before Pontius Pilate testified the good confession,",
-          "explainer": "Paul charges Timothy 'in the presence of God, who gives life to all things, and of Christ Jesus, who in his testimony before Pontius Pilate made the good confession.' Timothy's witness is linked to Jesus' own witness before Pilate. Both involve standing firm under pressure.",
+          "explainer": "Paul charges Timothy 'before God, who gives life to all things, and before Christ Jesus, who before Pontius Pilate testified the good confession.' Timothy's witness is linked to Jesus' own witness before Pilate. Both involve standing firm under pressure.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1498,7 +1498,7 @@
         {
           "number": 14,
           "text": "that you keep the commandment without spot, blameless, until the appearing of our Lord Jesus Christ;",
-          "explainer": "Timothy must keep this commandment 'unstained and free from reproach until the appearing of our Lord Jesus Christ.' The timeline extends to Christ's return. Timothy's faithfulness is not a short-term project but a lifelong commitment.",
+          "explainer": "Timothy must keep this commandment 'without spot, blameless, until the appearing of our Lord Jesus Christ.' The timeline extends to Christ's return. Timothy's faithfulness is not a short-term project but a lifelong commitment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1507,7 +1507,7 @@
         {
           "number": 15,
           "text": "which in its own times he will show, who is the blessed and only Ruler, the King of kings, and Lord of lords;",
-          "explainer": "Christ's appearing will happen at 'the proper time' -- determined by the 'blessed and only Sovereign, the King of kings and Lord of lords.' This title, applied to God, directly challenged the Roman emperor's claim to supreme sovereignty.",
+          "explainer": "Christ's appearing will happen at 'the proper time' -- determined by the 'blessed and only Ruler, the King of kings, and Lord of lords.' This title, applied to God, directly challenged the Roman emperor's claim to supreme sovereignty.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -1521,7 +1521,7 @@
         {
           "number": 16,
           "text": "who alone has immortality, dwelling in unapproachable light; whom no man has seen, nor can see: to whom be honor and eternal power. Amen.",
-          "explainer": "God 'alone has immortality, who dwells in unapproachable light, whom no one has ever seen or can see.' Paul emphasizes God's radical transcendence. God is not one being among many but the source of all being, dwelling in light so intense that no created being can approach it.",
+          "explainer": "God 'alone has immortality, dwelling in unapproachable light; whom no man has seen, nor can see.' Paul emphasizes God's radical transcendence. God is not one being among many but the source of all being, dwelling in light so intense that no created being can approach it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1530,7 +1530,7 @@
         {
           "number": 17,
           "text": "Charge those who are rich in this present world that they not be haughty, nor have their hope set on the uncertainty of riches, but on the living God, who richly provides us with everything to enjoy;",
-          "explainer": "Paul turns to the wealthy: 'As for the rich in this present age, charge them not to be haughty, nor to set their hopes on the uncertainty of riches, but on God, who richly provides us with everything to enjoy.' The rich are not condemned for being rich but warned against arrogance and misplaced trust.",
+          "explainer": "Paul turns to the wealthy: 'Charge those who are rich in this present world that they not be haughty, nor have their hope set on the uncertainty of riches, but on the living God, who richly provides us with everything to enjoy.' The rich are not condemned for being rich but warned against arrogance and misplaced trust.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1542,7 +1542,7 @@
         {
           "number": 18,
           "text": "that they do good, that they be rich in good works, that they be ready to distribute, willing to share;",
-          "explainer": "The rich should 'do good, be rich in good works, be generous and ready to share.' Paul redefines wealth: the truly rich are those rich in good works. Financial wealth is a tool for generosity, not an end in itself.",
+          "explainer": "The rich should 'do good, that they be rich in good works, that they be ready to distribute, willing to share.' Paul redefines wealth: the truly rich are those rich in good works. Financial wealth is a tool for generosity, not an end in itself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1551,7 +1551,7 @@
         {
           "number": 19,
           "text": "laying up in store for themselves a good foundation against the time to come, that they may lay hold of eternal life.",
-          "explainer": "By being generous, they are 'storing up treasure for themselves as a good foundation for the future, so that they may take hold of that which is truly life.' Generosity is not losing money -- it is investing it in eternal returns.",
+          "explainer": "By being generous, they are 'laying up in store for themselves a good foundation against the time to come, that they may lay hold of eternal life.' Generosity is not losing money -- it is investing it in eternal returns.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [

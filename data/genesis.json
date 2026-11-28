@@ -138,7 +138,7 @@
       {
         "id": "moriah",
         "name": "Mount Moriah",
-        "description": "The mountain where God tested Abraham by commanding him to sacrifice Isaac. Abraham named the place 'The LORD will provide.' Jewish tradition identifies this as the site where Solomon later built the Temple.",
+        "description": "The mountain where God tested Abraham by commanding him to sacrifice Isaac. Abraham named the place 'Yahweh Will Provide.' Jewish tradition identifies this as the site where Solomon later built the Temple.",
         "culturalSignificance": "Mount Moriah connects the patriarchal story to the Temple in Jerusalem. The idea that the place of Abraham's greatest test became the place of Israel's greatest worship creates a profound theological arc from sacrifice to worship, from individual faith to national identity.",
         "modernLocation": "Traditionally identified with the Temple Mount in Jerusalem.",
         "latitude": 31.7781,
@@ -290,7 +290,7 @@
                 },
                 {
                   "label": "Critical scholars' view",
-                  "text": "Many critical scholars see the Torah as woven together over centuries from several sources and traditions, reaching its final form around or after the Babylonian exile (6th–5th centuries BC). They point to stories told twice, different names for God (Elohim and Yahweh), shifts in style, and notes that seem to look back from a later time, such as 'the Canaanite was then in the land' (Genesis 12:6)."
+                  "text": "Many critical scholars see the Torah as woven together over centuries from several sources and traditions, reaching its final form around or after the Babylonian exile (6th–5th centuries BC). They point to stories told twice, different names for God (Elohim and Yahweh), shifts in style, and notes that seem to look back from a later time, such as 'At that time, Canaanites were in the land' (Genesis 12:6)."
                 }
               ]
             }
@@ -588,7 +588,7 @@
         {
           "number": 27,
           "text": "God created man in his own image. In God’s image he created him; male and female he created them.",
-          "explainer": "God creates humanity in his image -- male and female. Both sexes equally bear the image of God. This is stated with poetic emphasis: 'in the image of God he created him; male and female he created them.' There is no hierarchy in the image.",
+          "explainer": "God creates humanity in his image -- male and female. Both sexes equally bear the image of God. This is stated with poetic emphasis: 'in God’s image he created him; male and female he created them.' There is no hierarchy in the image.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -824,7 +824,7 @@
         {
           "number": 15,
           "text": "Yahweh God took the man, and put him into the garden of Eden to cultivate and keep it.",
-          "explainer": "God puts the man in the garden to 'work it and keep it.' Work is not a curse -- it precedes the fall. Humans were designed for productive, meaningful labor. The Hebrew words (abad and shamar) are the same words later used for priestly service in the Tabernacle.",
+          "explainer": "God puts the man in the garden to 'cultivate and keep it.' Work is not a curse -- it precedes the fall. Humans were designed for productive, meaningful labor. The Hebrew words (abad and shamar) are the same words later used for priestly service in the Tabernacle.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -845,7 +845,7 @@
         {
           "number": 17,
           "text": "but you shall not eat of the tree of the knowledge of good and evil; for in the day that you eat of it, you will surely die.”",
-          "explainer": "The one prohibition: do not eat from the Tree of the Knowledge of Good and Evil, because 'in the day you eat of it you shall surely die.' The command establishes that human freedom has a boundary, and that boundary is set by God, not by human preference.",
+          "explainer": "The one prohibition: do not eat from the Tree of the Knowledge of Good and Evil, because 'in the day that you eat of it, you will surely die.' The command establishes that human freedom has a boundary, and that boundary is set by God, not by human preference.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -878,7 +878,7 @@
         {
           "number": 20,
           "text": "The man gave names to all livestock, and to the birds of the sky, and to every animal of the field; but for man there was not found a helper comparable to him.",
-          "explainer": "Adam names all the livestock, birds, and wild animals, but 'for Adam no suitable helper was found.' The parade of animals highlights what is missing: there is no creature that matches Adam, that corresponds to him as an equal partner.",
+          "explainer": "Adam names all the livestock, birds, and wild animals, but 'for man there was not found a helper comparable to him.' The parade of animals highlights what is missing: there is no creature that matches Adam, that corresponds to him as an equal partner.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -980,7 +980,7 @@
         {
           "number": 1,
           "text": "Now the serpent was more subtle than any animal of the field which Yahweh God had made. He said to the woman, “Has God really said, ‘You shall not eat of any tree of the garden?’”",
-          "explainer": "The serpent is introduced as the craftiest of all wild animals God had made. The text does not identify the serpent as Satan -- that identification develops later in Jewish and Christian tradition. In the original context, it is a creature that speaks and tempts. Its first move is a question that subtly distorts God's command: 'Did God really say you shall not eat of any tree?'",
+          "explainer": "The serpent is introduced as the craftiest of all wild animals God had made. The text does not identify the serpent as Satan -- that identification develops later in Jewish and Christian tradition. In the original context, it is a creature that speaks and tempts. Its first move is a question that subtly distorts God's command: 'Has God really said, “You shall not eat of any tree of the garden?”'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1007,7 +1007,7 @@
         {
           "number": 4,
           "text": "The serpent said to the woman, “You won’t really die,",
-          "explainer": "The serpent flatly contradicts God: 'You will not surely die.' This is the first lie recorded in Scripture. It directly denies the consequence God stated in 2:17.",
+          "explainer": "The serpent flatly contradicts God: 'You won’t really die.' This is the first lie recorded in Scripture. It directly denies the consequence God stated in 2:17.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1035,7 +1035,7 @@
             {
               "reference": "1 John 2:16",
               "text": "For all that is in the world, the lust of the flesh, the lust of the eyes, and the pride of life, isn’t the Father’s, but is the world’s.",
-              "connection": "John's 'lust of the flesh, lust of the eyes, and pride of life' closely matches the fruit's three appeals: good for food, pleasing to the eye, and desirable for wisdom."
+              "connection": "John's 'lust of the flesh, the lust of the eyes, and the pride of life' closely matches the fruit's three appeals: good for food, pleasing to the eye, and desirable for wisdom."
             }
           ],
           "thenVsNow": null
@@ -1078,7 +1078,7 @@
         {
           "number": 10,
           "text": "The man said, “I heard your voice in the garden, and I was afraid, because I was naked; and I hid myself.”",
-          "explainer": "Adam answers: 'I heard you in the garden, and I was afraid because I was naked.' Fear and shame have replaced trust and openness. These are the first emotions named after the fall.",
+          "explainer": "Adam answers: 'I heard your voice in the garden, and I was afraid, because I was naked.' Fear and shame have replaced trust and openness. These are the first emotions named after the fall.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1087,7 +1087,7 @@
         {
           "number": 11,
           "text": "God said, “Who told you that you were naked? Have you eaten from the tree that I commanded you not to eat from?”",
-          "explainer": "God asks: 'Who told you that you were naked? Have you eaten from the tree I commanded you not to eat from?' God already knows the answer. The questions are for Adam's benefit -- an invitation to confess rather than hide.",
+          "explainer": "God asks: 'Who told you that you were naked? Have you eaten from the tree that I commanded you not to eat from?' God already knows the answer. The questions are for Adam's benefit -- an invitation to confess rather than hide.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1096,7 +1096,7 @@
         {
           "number": 12,
           "text": "The man said, “The woman whom you gave to be with me, she gave me fruit from the tree, and I ate it.”",
-          "explainer": "Adam blames both Eve and God: 'The woman you put here with me -- she gave me some fruit.' It is Eve's fault for giving it, and God's fault for giving Eve. Blame-shifting is the first instinct of the guilty heart.",
+          "explainer": "Adam blames both Eve and God: 'The woman whom you gave to be with me, she gave me fruit from the tree.' It is Eve's fault for giving it, and God's fault for giving Eve. Blame-shifting is the first instinct of the guilty heart.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1130,7 +1130,7 @@
             {
               "reference": "Romans 16:20",
               "text": "And the God of peace will quickly crush Satan under your feet. The grace of our Lord Jesus Christ be with you.",
-              "connection": "Paul promises that 'the God of peace will soon crush Satan under your feet,' echoing the serpent-crushing promise of Genesis 3:15."
+              "connection": "Paul promises that 'the God of peace will quickly crush Satan under your feet,' echoing the serpent-crushing promise of Genesis 3:15."
             },
             {
               "reference": "Revelation 12:9",
@@ -1282,7 +1282,7 @@
         {
           "number": 1,
           "text": "The man knew Eve his wife. She conceived, and gave birth to Cain, and said, “I have gotten a man with Yahweh’s help.”",
-          "explainer": "Adam and Eve have their first son, Cain. Eve says 'I have gotten a man with the help of the LORD.' The Hebrew is ambiguous -- she may be saying 'I have acquired a man, the LORD' -- perhaps thinking Cain is the promised deliverer of 3:15. If so, she will be tragically disappointed.",
+          "explainer": "Adam and Eve have their first son, Cain. Eve says 'I have gotten a man with Yahweh’s help.' The Hebrew is ambiguous -- she may be saying 'I have acquired a man, Yahweh' -- perhaps thinking Cain is the promised deliverer of 3:15. If so, she will be tragically disappointed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1342,7 +1342,7 @@
         {
           "number": 7,
           "text": "If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it.”",
-          "explainer": "God warns Cain: 'If you do well, will you not be accepted? And if you do not do well, sin is crouching at the door. Its desire is for you, but you must rule over it.' This is the first use of the word 'sin' in the Bible, and it is personified as a predatory animal waiting to devour.",
+          "explainer": "God warns Cain: 'If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it.' This is the first use of the word 'sin' in the Bible, and it is personified as a predatory animal waiting to devour.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1363,7 +1363,7 @@
         {
           "number": 9,
           "text": "Yahweh said to Cain, “Where is Abel, your brother?”\nHe said, “I don’t know. Am I my brother’s keeper?”",
-          "explainer": "God asks Cain: 'Where is your brother Abel?' echoing 'Where are you?' from 3:9. Cain's response is a defiant lie: 'I don't know. Am I my brother's keeper?' The answer, according to the rest of the Bible, is an emphatic yes.",
+          "explainer": "God asks Cain: 'Where is Abel, your brother?' echoing 'Where are you?' from 3:9. Cain's response is a defiant lie: 'I don't know. Am I my brother's keeper?' The answer, according to the rest of the Bible, is an emphatic yes.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1847,7 +1847,7 @@
         {
           "number": 29,
           "text": "He named him Noah, saying, “This one will comfort us in our work and in the toil of our hands, caused by the ground which Yahweh has cursed.”",
-          "explainer": "Lamech names his son Noah, saying 'This one will comfort us concerning our work and the toil of our hands, arising from the ground which the LORD has cursed.' Noah's name sounds like the Hebrew word for rest/comfort (nacham). His father sees in him a hope that the curse of chapter 3 might be lifted.",
+          "explainer": "Lamech names his son Noah, saying 'This one will comfort us in our work and in the toil of our hands, caused by the ground which Yahweh has cursed.' Noah's name sounds like the Hebrew word for rest/comfort (nacham). His father sees in him a hope that the curse of chapter 3 might be lifted.",
           "annotations": [
             {
               "type": "person",
@@ -1917,7 +1917,7 @@
           "greek": "Hebrew: חֵן (chen)",
           "transliteration": "chen",
           "translatedAs": "favor; grace",
-          "meaning": "Unmerited favor, kindness shown to someone who has not earned it. Noah 'found grace in the eyes of the LORD.' This is the first occurrence of grace in the Bible, and it appears in the context of universal judgment.",
+          "meaning": "Unmerited favor, kindness shown to someone who has not earned it. Noah 'found favor in Yahweh’s eyes.' This is the first occurrence of grace in the Bible, and it appears in the context of universal judgment.",
           "significance": "6:8"
         }
       ],
@@ -2066,7 +2066,7 @@
         {
           "number": 13,
           "text": "God said to Noah, “I will bring an end to all flesh, for the earth is filled with violence through them. Behold, I will destroy them and the earth.",
-          "explainer": "God tells Noah: 'I have determined to make an end of all flesh.' The creator who declared everything 'very good' now sees something so corrupt it must be destroyed. This is not a capricious deity but a righteous one responding to pervasive evil.",
+          "explainer": "God tells Noah: 'I will bring an end to all flesh.' The creator who declared everything 'very good' now sees something so corrupt it must be destroyed. This is not a capricious deity but a righteous one responding to pervasive evil.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2467,7 +2467,7 @@
         {
           "number": 2,
           "text": "The deep’s fountains and the sky’s windows were also stopped, and the rain from the sky was restrained.",
-          "explainer": "The flood's two sources -- the 'fountains of the deep' below and the 'windows' of the sky above -- are now sealed. What burst open in 7:11 is shut again, showing that the waters, however vast, never slipped outside God's control.",
+          "explainer": "The flood's two sources -- the 'fountains of the great deep' below and the 'windows' of the sky above -- are now sealed. What burst open in 7:11 is shut again, showing that the waters, however vast, never slipped outside God's control.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2592,7 +2592,7 @@
         {
           "number": 15,
           "text": "God spoke to Noah, saying,",
-          "explainer": "God speaks to Noah: 'Go out of the ark.' Just as God invited Noah in (7:1), he now commands him to come out.",
+          "explainer": "God speaks to Noah: 'Go out of the ship.' Just as God invited Noah in (7:1), he now commands him to come out.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2946,7 +2946,7 @@
         {
           "number": 26,
           "text": "He said,\n“Blessed be Yahweh, the God of Shem.\nLet Canaan be his servant.",
-          "explainer": "Noah blesses Shem: 'Blessed be the LORD, the God of Shem.' Shem's line will carry the covenant relationship with God. Abraham, Israel, and ultimately Jesus come from Shem -- hence the term 'Semitic.'",
+          "explainer": "Noah blesses Shem: 'Blessed be Yahweh, the God of Shem.' Shem's line will carry the covenant relationship with God. Abraham, Israel, and ultimately Jesus come from Shem -- hence the term 'Semitic.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2999,7 +2999,7 @@
           "greek": "Hebrew: נִמְרֹד (Nimrod)",
           "transliteration": "Nimrod",
           "translatedAs": "Nimrod (a personal name)",
-          "meaning": "A name possibly meaning 'rebel' or 'we shall rebel.' Nimrod is described as a 'mighty hunter before the LORD' and the founder of Babel and Nineveh -- the two empires (Babylon and Assyria) that would become Israel's greatest enemies.",
+          "meaning": "A name possibly meaning 'rebel' or 'we shall rebel.' Nimrod is described as a 'mighty hunter before Yahweh' and the founder of Babel and Nineveh -- the two empires (Babylon and Assyria) that would become Israel's greatest enemies.",
           "significance": "10:8"
         }
       ],
@@ -3079,7 +3079,7 @@
         {
           "number": 9,
           "text": "He was a mighty hunter before Yahweh. Therefore it is said, “like Nimrod, a mighty hunter before Yahweh”.",
-          "explainer": "Nimrod is a mighty hunter before the LORD. The phrase 'before the LORD' may mean 'in God's presence' or 'in defiance of God.' Ancient tradition generally viewed Nimrod negatively -- as a tyrant who built his power in opposition to God.",
+          "explainer": "Nimrod is a mighty hunter before the LORD. The phrase 'before Yahweh' may mean 'in God's presence' or 'in defiance of God.' Ancient tradition generally viewed Nimrod negatively -- as a tyrant who built his power in opposition to God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3348,7 +3348,7 @@
         {
           "number": 3,
           "text": "They said to one another, “Come, let’s make bricks, and burn them thoroughly.” They had brick for stone, and they used tar for mortar.",
-          "explainer": "They say to one another: 'Come, let us make bricks and burn them thoroughly.' The technology of brick-making enabled the construction of massive structures. Human ingenuity is not the problem -- its purpose is.",
+          "explainer": "They say to one another: 'Come, let’s make bricks, and burn them thoroughly.' The technology of brick-making enabled the construction of massive structures. Human ingenuity is not the problem -- its purpose is.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -3362,7 +3362,7 @@
         {
           "number": 4,
           "text": "They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered abroad on the surface of the whole earth.”",
-          "explainer": "They say: 'Come, let us build ourselves a city and a tower with its top in the heavens, and let us make a name for ourselves, lest we be scattered.' Three motivations: reach heaven, achieve fame, and prevent scattering. All three oppose God's design: God dwells in heaven, God gives names and reputation, and God commanded humanity to fill the earth.",
+          "explainer": "They say: 'Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered.' Three motivations: reach heaven, achieve fame, and prevent scattering. All three oppose God's design: God dwells in heaven, God gives names and reputation, and God commanded humanity to fill the earth.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3392,7 +3392,7 @@
         {
           "number": 7,
           "text": "Come, let’s go down, and there confuse their language, that they may not understand one another’s speech.”",
-          "explainer": "God says 'Come, let us go down and confuse their language.' The 'let us' mirrors 1:26. The plural may reflect the divine council or the Trinity. God's 'let us' at creation (1:26) brought order; here it brings confusion.",
+          "explainer": "God says 'Come, let’s go down, and there confuse their language.' The 'let us' mirrors 1:26. The plural may reflect the divine council or the Trinity. God's 'let us' at creation (1:26) brought order; here it brings confusion.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3470,7 +3470,7 @@
         {
           "number": 15,
           "text": "Shelah lived four hundred three years after he became the father of Eber, and became the father of more sons and daughters.",
-          "explainer": "Shelah lives another 403 years, the same figure given for his father. The steady rhythm of 'lived... fathered... had other children' shows God's promise being carried quietly through ordinary family life.",
+          "explainer": "Shelah lives another 403 years, the same figure given for his father. The steady rhythm of 'lived … became the father of … became the father of more sons and daughters' shows God's promise being carried quietly through ordinary family life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3739,7 +3739,7 @@
         {
           "number": 7,
           "text": "Yahweh appeared to Abram and said, “I will give this land to your offspring.”\n\nHe built an altar there to Yahweh, who had appeared to him.",
-          "explainer": "The LORD appears to Abram and says: 'To your offspring I will give this land.' Abram builds an altar there. This is the first altar Abram builds and the first explicit promise that the land belongs to his descendants. Altar-building marks the land as belonging to YHWH.",
+          "explainer": "The LORD appears to Abram and says: 'I will give this land to your offspring.' Abram builds an altar there. This is the first altar Abram builds and the first explicit promise that the land belongs to his descendants. Altar-building marks the land as belonging to YHWH.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3847,7 +3847,7 @@
         {
           "number": 18,
           "text": "Pharaoh called Abram and said, “What is this that you have done to me? Why didn’t you tell me that she was your wife?",
-          "explainer": "Pharaoh summons Abram and confronts him: 'What have you done to me? Why did you not tell me she was your wife?' A pagan king rebukes the man of God for lying. Pharaoh has higher ethical standards than Abraham.",
+          "explainer": "Pharaoh summons Abram and confronts him: 'What is this that you have done to me? Why didn’t you tell me that she was your wife?' A pagan king rebukes the man of God for lying. Pharaoh has higher ethical standards than Abraham.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3958,7 +3958,7 @@
         {
           "number": 8,
           "text": "Abram said to Lot, “Please, let there be no strife between you and me, and between your herdsmen and my herdsmen; for we are relatives.",
-          "explainer": "Abram says to Lot: 'Let there be no strife between us, for we are kinsmen.' Family unity matters more than economic advantage.",
+          "explainer": "Abram says to Lot: 'Please, let there be no strife between you and me … for we are relatives.' Family unity matters more than economic advantage.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3967,7 +3967,7 @@
         {
           "number": 9,
           "text": "Isn’t the whole land before you? Please separate yourself from me. If you go to the left hand, then I will go to the right. Or if you go to the right hand, then I will go to the left.”",
-          "explainer": "Abram offers Lot the choice: 'If you go left, I will go right. If you go right, I will go left.' The senior partner gives the junior first choice -- an act of stunning generosity that only makes sense if you believe God controls the outcome.",
+          "explainer": "Abram offers Lot the choice: 'If you go to the left hand, then I will go to the right. Or if you go to the right hand, then I will go to the left.' The senior partner gives the junior first choice -- an act of stunning generosity that only makes sense if you believe God controls the outcome.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4015,7 +4015,7 @@
         {
           "number": 14,
           "text": "Yahweh said to Abram, after Lot was separated from him, “Now, lift up your eyes, and look from the place where you are, northward and southward and eastward and westward,",
-          "explainer": "After Lot leaves, God speaks to Abram: 'Lift up your eyes and look in every direction.' Lot looked and chose for himself; God tells Abram to look and promises to give.",
+          "explainer": "After Lot leaves, God speaks to Abram: 'Now, lift up your eyes, and look from the place where you are, northward and southward and eastward and westward.' Lot looked and chose for himself; God tells Abram to look and promises to give.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4267,7 +4267,7 @@
         {
           "number": 19,
           "text": "He blessed him, and said, “Blessed be Abram of God Most High, possessor of heaven and earth:",
-          "explainer": "Melchizedek blesses Abram: 'Blessed be Abram by God Most High, Possessor of heaven and earth.' The blessing recognizes Abram's God as the supreme deity.",
+          "explainer": "Melchizedek blesses Abram: 'Blessed be Abram of God Most High, possessor of heaven and earth.' The blessing recognizes Abram's God as the supreme deity.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4355,7 +4355,7 @@
         {
           "number": 1,
           "text": "After these things Yahweh’s word came to Abram in a vision, saying, “Don’t be afraid, Abram. I am your shield, your exceedingly great reward.”",
-          "explainer": "After these things, the word of the LORD comes to Abram in a vision: 'Fear not, Abram, I am your shield; your reward shall be very great.' After the battle with the kings and the refusal of Sodom's wealth, God assures Abram that he has not lost out -- God himself is the reward.",
+          "explainer": "After these things, the word of the LORD comes to Abram in a vision: 'Don’t be afraid, Abram. I am your shield, your exceedingly great reward.' After the battle with the kings and the refusal of Sodom's wealth, God assures Abram that he has not lost out -- God himself is the reward.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4364,7 +4364,7 @@
         {
           "number": 2,
           "text": "Abram said, “Lord Yahweh, what will you give me, since I go childless, and he who will inherit my estate is Eliezer of Damascus?”",
-          "explainer": "Abram responds with raw honesty: 'O Lord GOD, what will you give me, for I continue childless, and the heir of my house is Eliezer of Damascus?' The promise of a great nation means nothing without an heir. Abram names the problem that haunts him.",
+          "explainer": "Abram responds with raw honesty: 'Lord Yahweh, what will you give me, since I go childless, and he who will inherit my estate is Eliezer of Damascus?' The promise of a great nation means nothing without an heir. Abram names the problem that haunts him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4373,7 +4373,7 @@
         {
           "number": 3,
           "text": "Abram said, “Behold, to me you have given no children: and, behold, one born in my house is my heir.”",
-          "explainer": "Abram says: 'You have given me no offspring, and a servant born in my house will be my heir.' He assumes God's promise will be fulfilled through adoption rather than biology. His expectations are too small.",
+          "explainer": "Abram says: 'Behold, to me you have given no children: and, behold, one born in my house is my heir.' He assumes God's promise will be fulfilled through adoption rather than biology. His expectations are too small.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4382,7 +4382,7 @@
         {
           "number": 4,
           "text": "Behold, Yahweh’s word came to him, saying, “This man will not be your heir, but he who will come out of your own body will be your heir.”",
-          "explainer": "The word of the LORD comes: 'This man shall not be your heir; your very own son shall be your heir.' God corrects Abram's assumption. The promise is for a biological son.",
+          "explainer": "The word of the LORD comes: 'This man will not be your heir, but he who will come out of your own body will be your heir.' God corrects Abram's assumption. The promise is for a biological son.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4391,7 +4391,7 @@
         {
           "number": 5,
           "text": "Yahweh brought him outside, and said, “Look now toward the sky, and count the stars, if you are able to count them.” He said to Abram, “So will your offspring be.”",
-          "explainer": "God takes Abram outside and says: 'Look toward heaven and number the stars, if you are able to number them. So shall your offspring be.' Under the vast ancient sky, unpolluted by light, the stars would have been staggering. God asks an old, childless man to believe that his descendants will be uncountable.",
+          "explainer": "God takes Abram outside and says: 'Look now toward the sky, and count the stars, if you are able to count them. … So will your offspring be.' Under the vast ancient sky, unpolluted by light, the stars would have been staggering. God asks an old, childless man to believe that his descendants will be uncountable.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4423,7 +4423,7 @@
         {
           "number": 7,
           "text": "He said to Abram, “I am Yahweh who brought you out of Ur of the Chaldees, to give you this land to inherit it.”",
-          "explainer": "God identifies himself: 'I am the LORD who brought you out of Ur of the Chaldeans to give you this land to possess it.' The self-identification echoes the later formula 'I am the LORD who brought you out of Egypt.'",
+          "explainer": "God identifies himself: 'I am Yahweh who brought you out of Ur of the Chaldees, to give you this land to inherit it.' The self-identification echoes the later formula 'I am Yahweh your God, who brought you out of the land of Egypt.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4432,7 +4432,7 @@
         {
           "number": 8,
           "text": "He said, “Lord Yahweh, how will I know that I will inherit it?”",
-          "explainer": "Abram asks: 'O Lord GOD, how am I to know that I shall possess it?' This is not doubt but a request for assurance. Abram believed about the offspring; now he asks for confirmation about the land.",
+          "explainer": "Abram asks: 'Lord Yahweh, how will I know that I will inherit it?' This is not doubt but a request for assurance. Abram believed about the offspring; now he asks for confirmation about the land.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4515,7 +4515,7 @@
         {
           "number": 16,
           "text": "In the fourth generation they will come here again, for the iniquity of the Amorite is not yet full.”",
-          "explainer": "In the fourth generation, his descendants will return, for 'the iniquity of the Amorites is not yet complete.' God delays giving Israel the land because the current inhabitants have not yet exhausted his patience. Even judgment on Canaan is measured and just.",
+          "explainer": "In the fourth generation, his descendants will return, for 'the iniquity of the Amorite is not yet full.' God delays giving Israel the land because the current inhabitants have not yet exhausted his patience. Even judgment on Canaan is measured and just.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4574,7 +4574,7 @@
     {
       "number": 16,
       "explainer": {
-        "summary": "Ten years in Canaan and still no child. Sarai proposes that Abram have a child through her Egyptian servant Hagar -- a culturally acceptable surrogate arrangement. Abram agrees, Hagar conceives, and the household explodes. Hagar despises Sarai, Sarai blames Abram, Abram deflects, and Sarai mistreats Hagar until she flees. God finds Hagar in the wilderness, commands her to return, and promises that her son Ishmael will father a great nation. Hagar names God 'the God who sees me.'",
+        "summary": "Ten years in Canaan and still no child. Sarai proposes that Abram have a child through her Egyptian servant Hagar -- a culturally acceptable surrogate arrangement. Abram agrees, Hagar conceives, and the household explodes. Hagar despises Sarai, Sarai blames Abram, Abram deflects, and Sarai mistreats Hagar until she flees. God finds Hagar in the wilderness, commands her to return, and promises that her son Ishmael will father a great nation. Hagar names God 'You are a God who sees.'",
         "themes": [
           "Human impatience with God's timing",
           "Surrogate motherhood in the ancient world",
@@ -4607,7 +4607,7 @@
         {
           "number": 2,
           "text": "Sarai said to Abram, “See now, Yahweh has restrained me from bearing. Please go in to my servant. It may be that I will obtain children by her.” Abram listened to the voice of Sarai.",
-          "explainer": "Sarai says to Abram: 'The LORD has prevented me from having children. Go in to my servant; perhaps I shall obtain children through her.' This is not adultery in the ancient context -- it was a legal and culturally accepted practice for obtaining an heir through a servant.",
+          "explainer": "Sarai says to Abram: 'See now, Yahweh has restrained me from bearing. Please go in to my servant. It may be that I will obtain children by her.' This is not adultery in the ancient context -- it was a legal and culturally accepted practice for obtaining an heir through a servant.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -4639,7 +4639,7 @@
         {
           "number": 5,
           "text": "Sarai said to Abram, “This wrong is your fault. I gave my servant into your bosom, and when she saw that she had conceived, I was despised in her eyes. Yahweh judge between me and you.”",
-          "explainer": "Sarai blames Abram: 'May the wrong done to me be on you!' She proposed the arrangement, but now that it has backfired, she holds Abram responsible. The blame-shifting echoes Genesis 3.",
+          "explainer": "Sarai blames Abram: 'This wrong is your fault.' She proposed the arrangement, but now that it has backfired, she holds Abram responsible. The blame-shifting echoes Genesis 3.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4657,7 +4657,7 @@
         {
           "number": 7,
           "text": "Yahweh’s angel found her by a fountain of water in the wilderness, by the fountain on the way to Shur.",
-          "explainer": "The angel of the LORD finds Hagar by a spring of water in the wilderness, on the way to Shur (toward Egypt). She is heading home. This is the first appearance of the 'angel of the LORD' in the Bible, and remarkably, it is to an Egyptian slave woman, not to a patriarch.",
+          "explainer": "The angel of the LORD finds Hagar by a spring of water in the wilderness, on the way to Shur (toward Egypt). She is heading home. This is the first appearance of 'Yahweh’s angel' in the Bible, and remarkably, it is to an Egyptian slave woman, not to a patriarch.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4702,7 +4702,7 @@
         {
           "number": 12,
           "text": "He will be like a wild donkey among men. His hand will be against every man, and every man’s hand against him. He will live opposite all of his brothers.”",
-          "explainer": "Ishmael will be a 'wild donkey of a man' -- free, untamed, independent. He will live in conflict with his brothers. This is not a curse but a description of a nomadic warrior people.",
+          "explainer": "Ishmael will be a 'like a wild donkey among men' -- free, untamed, independent. He will live in conflict with his brothers. This is not a curse but a description of a nomadic warrior people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4714,7 +4714,7 @@
         {
           "number": 13,
           "text": "She called the name of Yahweh who spoke to her, “You are a God who sees,” for she said, “Have I even stayed alive after seeing him?”",
-          "explainer": "Hagar gives God a name: El Roi, 'the God who sees.' She marvels that she has seen the One who sees her and lived. An Egyptian slave woman becomes the first person in the Bible to give God a name -- a remarkable honor for someone with so little status.",
+          "explainer": "Hagar gives God a name: El Roi, 'a God who sees.' She marvels that she has seen the One who sees her and lived. An Egyptian slave woman becomes the first person in the Bible to give God a name -- a remarkable honor for someone with so little status.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4779,7 +4779,7 @@
         {
           "number": 1,
           "text": "When Abram was ninety-nine years old, Yahweh appeared to Abram and said to him, “I am God Almighty. Walk before me, and be blameless.",
-          "explainer": "When Abram is 99, the LORD appears and says: 'I am God Almighty (El Shaddai). Walk before me and be blameless.' After thirteen years of silence, God returns with both a name and a command. The name reveals power; the command requires integrity.",
+          "explainer": "When Abram is 99, the LORD appears and says: 'I am God Almighty. Walk before me, and be blameless.' After thirteen years of silence, God returns with both a name and a command. The name reveals power; the command requires integrity.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4806,7 +4806,7 @@
         {
           "number": 4,
           "text": "“As for me, behold, my covenant is with you. You will be the father of a multitude of nations.",
-          "explainer": "God says: 'As for me, my covenant is with you, and you shall be the father of a multitude of nations.' God states his obligation first. The covenant begins with what God commits to do.",
+          "explainer": "God says: 'As for me, behold, my covenant is with you. You will be the father of a multitude of nations.' God states his obligation first. The covenant begins with what God commits to do.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5082,7 +5082,7 @@
         {
           "number": 3,
           "text": "and said, “My lord, if now I have found favor in your sight, please don’t go away from your servant.",
-          "explainer": "Abraham says: 'My lord, if I have found favor in your eyes, do not pass by your servant.' He begs them to stay. In the ancient world, offering hospitality to travelers was a sacred obligation.",
+          "explainer": "Abraham says: 'My lord, if now I have found favor in your sight, please don’t go away from your servant.' He begs them to stay. In the ancient world, offering hospitality to travelers was a sacred obligation.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -5114,7 +5114,7 @@
         {
           "number": 6,
           "text": "Abraham hurried into the tent to Sarah, and said, “Quickly prepare three seahs of fine meal, knead it, and make cakes.”",
-          "explainer": "Abraham rushes to Sarah and says: 'Quick! Three seahs of fine flour -- knead it and make cakes!' Three seahs is about 20 quarts -- an enormous amount of bread for three guests. The urgency and excess reveal Abraham's generous heart.",
+          "explainer": "Abraham rushes to Sarah and says: 'Quickly prepare three seahs of fine meal, knead it, and make cakes.' Three seahs is about 20 quarts -- an enormous amount of bread for three guests. The urgency and excess reveal Abraham's generous heart.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5168,7 +5168,7 @@
         {
           "number": 12,
           "text": "Sarah laughed within herself, saying, “After I have grown old will I have pleasure, my lord being old also?”",
-          "explainer": "Sarah laughs to herself, thinking: 'After I am worn out and my lord is old, shall I have pleasure?' Her laughter is internal, private, and deeply human. She finds the idea absurd.",
+          "explainer": "Sarah laughs to herself, thinking: 'After I have grown old will I have pleasure, my lord being old also?' Her laughter is internal, private, and deeply human. She finds the idea absurd.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5186,7 +5186,7 @@
         {
           "number": 14,
           "text": "Is anything too hard for Yahweh? At the set time I will return to you, when the season comes round, and Sarah will have a son.”",
-          "explainer": "The LORD asks: 'Is anything too hard for the LORD?' This rhetorical question is the theological center of the chapter. The answer shapes everything that follows: nothing is too hard for God.",
+          "explainer": "The LORD asks: 'Is anything too hard for Yahweh?' This rhetorical question is the theological center of the chapter. The answer shapes everything that follows: nothing is too hard for God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -5219,7 +5219,7 @@
         {
           "number": 17,
           "text": "Yahweh said, “Will I hide from Abraham what I do,",
-          "explainer": "The LORD asks himself: 'Shall I hide from Abraham what I am about to do?' God deliberates about whether to tell Abraham about Sodom's judgment. He decides Abraham deserves to know.",
+          "explainer": "The LORD asks himself: 'Will I hide from Abraham what I do?' God deliberates about whether to tell Abraham about Sodom's judgment. He decides Abraham deserves to know.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5246,7 +5246,7 @@
         {
           "number": 20,
           "text": "Yahweh said, “Because the cry of Sodom and Gomorrah is great, and because their sin is very grievous,",
-          "explainer": "The LORD says: 'The outcry against Sodom and Gomorrah is great, and their sin is very grave.' The language of 'outcry' is legal -- it describes the cry of victims reaching heaven.",
+          "explainer": "The LORD says: 'the cry of Sodom and Gomorrah is great, and … their sin is very grievous.' The language of 'outcry' is legal -- it describes the cry of victims reaching heaven.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5273,7 +5273,7 @@
         {
           "number": 23,
           "text": "Abraham came near, and said, “Will you consume the righteous with the wicked?",
-          "explainer": "Abraham steps forward and asks: 'Will you indeed sweep away the righteous with the wicked?' He challenges God's justice -- not impertinently but boldly.",
+          "explainer": "Abraham steps forward and asks: 'Will you consume the righteous with the wicked?' He challenges God's justice -- not impertinently but boldly.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5291,7 +5291,7 @@
         {
           "number": 25,
           "text": "Be it far from you to do things like that, to kill the righteous with the wicked, so that the righteous should be like the wicked. May that be far from you. Shouldn’t the Judge of all the earth do right?”",
-          "explainer": "'Far be it from you to do such a thing, to kill the righteous with the wicked! Shall not the Judge of all the earth do right?' This is one of the great theological questions in the Bible: does God's justice require distinguishing between the guilty and the innocent?",
+          "explainer": "'Be it far from you to do things like that, to kill the righteous with the wicked … Shouldn’t the Judge of all the earth do right?' This is one of the great theological questions in the Bible: does God's justice require distinguishing between the guilty and the innocent?",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5312,7 +5312,7 @@
         {
           "number": 27,
           "text": "Abraham answered, “See now, I have taken it on myself to speak to the Lord, although I am dust and ashes.",
-          "explainer": "Abraham acknowledges his audacity: 'I am but dust and ashes.' Humility frames the boldness.",
+          "explainer": "Abraham acknowledges his audacity: 'I am dust and ashes.' Humility frames the boldness.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5428,7 +5428,7 @@
         {
           "number": 5,
           "text": "They called to Lot, and said to him, “Where are the men who came in to you this night? Bring them out to us, that we may have sex with them.”",
-          "explainer": "They demand: 'Where are the men who came to you tonight? Bring them out to us so that we may know them.' The Hebrew word 'know' (yada) here clearly means sexual assault. The sin of Sodom is not mere inhospitality but violent sexual aggression against vulnerable strangers.",
+          "explainer": "They demand: 'Where are the men who came in to you this night? Bring them out to us, that we may have sex with them.' The Hebrew word 'know' (yada) here clearly means sexual assault. The sin of Sodom is not mere inhospitality but violent sexual aggression against vulnerable strangers.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -5451,7 +5451,7 @@
         {
           "number": 7,
           "text": "He said, “Please, my brothers, don’t act so wickedly.",
-          "explainer": "Lot begs: 'Do not act so wickedly.' He recognizes the evil of what they are proposing.",
+          "explainer": "Lot begs: 'Don’t act so wickedly.' He recognizes the evil of what they are proposing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5469,7 +5469,7 @@
         {
           "number": 9,
           "text": "They said, “Stand back!” Then they said, “This one fellow came in to live as a foreigner, and he appoints himself a judge. Now will we deal worse with you, than with them!” They pressed hard on the man Lot, and came near to break the door.",
-          "explainer": "The mob threatens Lot: 'This fellow came to sojourn, and he would play the judge!' They turn on him and press hard against the door. Lot's outsider status is thrown in his face.",
+          "explainer": "The mob threatens Lot: 'This one fellow came in to live as a foreigner, and he appoints himself a judge.' They turn on him and press hard against the door. Lot's outsider status is thrown in his face.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5553,7 +5553,7 @@
         {
           "number": 18,
           "text": "Lot said to them, “Oh, not so, my lord.",
-          "explainer": "Lot says: 'Oh, no, my lords.' Even while being rescued, he negotiates.",
+          "explainer": "Lot says: 'Oh, not so, my lord.' Even while being rescued, he negotiates.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5676,7 +5676,7 @@
         {
           "number": 31,
           "text": "The firstborn said to the younger, “Our father is old, and there is not a man in the earth to come in to us in the way of all the earth.",
-          "explainer": "The firstborn daughter says to the younger: 'Our father is old, and there is no man on earth to come in to us.' She may believe the destruction was global, or she may simply mean no man will marry daughters of Sodom.",
+          "explainer": "The firstborn daughter says to the younger: 'Our father is old, and there is not a man in the earth to come in to us.' She may believe the destruction was global, or she may simply mean no man will marry daughters of Sodom.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5839,7 +5839,7 @@
         {
           "number": 9,
           "text": "Then Abimelech called Abraham, and said to him, “What have you done to us? How have I sinned against you, that you have brought on me and on my kingdom a great sin? You have done deeds to me that ought not to be done!”",
-          "explainer": "Abimelech summons Abraham and confronts him: 'What have you done to us? What have I done to you that you have brought such great guilt on me and my kingdom?' The rebuke is deserved.",
+          "explainer": "Abimelech summons Abraham and confronts him: 'What have you done to us? How have I sinned against you, that you have brought on me and on my kingdom a great sin?' The rebuke is deserved.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5893,7 +5893,7 @@
         {
           "number": 15,
           "text": "Abimelech said, “Behold, my land is before you. Dwell where it pleases you.”",
-          "explainer": "Abimelech offers Abraham the run of his land: 'Dwell wherever you please.' The pagan king is more generous than Abraham has been honest.",
+          "explainer": "Abimelech offers Abraham the run of his land: 'Dwell where it pleases you.' The pagan king is more generous than Abraham has been honest.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6000,7 +6000,7 @@
         {
           "number": 6,
           "text": "Sarah said, “God has made me laugh. Everyone who hears will laugh with me.”",
-          "explainer": "Sarah says: 'God has made laughter for me; everyone who hears will laugh with me.' The laughter of doubt (18:12) has become the laughter of joy. What was ridiculous has become real.",
+          "explainer": "Sarah says: 'God has made me laugh. Everyone who hears will laugh with me.' The laughter of doubt (18:12) has become the laughter of joy. What was ridiculous has become real.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6039,7 +6039,7 @@
         {
           "number": 10,
           "text": "Therefore she said to Abraham, “Cast out this servant and her son! For the son of this servant will not be heir with my son, Isaac.”",
-          "explainer": "Sarah tells Abraham: 'Cast out this slave woman with her son, for the son of this slave woman shall not be heir with my son Isaac.' The demand is brutal: exile Hagar and Ishmael to protect Isaac's inheritance.",
+          "explainer": "Sarah tells Abraham: 'Cast out this servant and her son! For the son of this servant will not be heir with my son, Isaac.' The demand is brutal: exile Hagar and Ishmael to protect Isaac's inheritance.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6057,7 +6057,7 @@
         {
           "number": 12,
           "text": "God said to Abraham, “Don’t let it be grievous in your sight because of the boy, and because of your servant. In all that Sarah says to you, listen to her voice. For your offspring will be named through Isaac.",
-          "explainer": "God tells Abraham: 'Do not be distressed. Listen to Sarah, because through Isaac your offspring shall be named.' God confirms Sarah's demand, not because it is kind but because the covenant must go through Isaac.",
+          "explainer": "God tells Abraham: 'Don’t let it be grievous in your sight because of the boy … listen to her voice. For your offspring will be named through Isaac.' God confirms Sarah's demand, not because it is kind but because the covenant must go through Isaac.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -6153,7 +6153,7 @@
         {
           "number": 22,
           "text": "At that time, Abimelech and Phicol the captain of his army spoke to Abraham, saying, “God is with you in all that you do.",
-          "explainer": "Abimelech and Phicol his commander say to Abraham: 'God is with you in everything you do.' Even pagans recognize God's blessing on Abraham.",
+          "explainer": "Abimelech and Phicol his commander say to Abraham: 'God is with you in all that you do.' Even pagans recognize God's blessing on Abraham.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6272,7 +6272,7 @@
     {
       "number": 22,
       "explainer": {
-        "summary": "The most dramatic and theologically dense chapter in Genesis. God tests Abraham by commanding him to sacrifice Isaac -- the son of promise, the child they waited twenty-five years for. Abraham obeys without protest, journeys three days to Mount Moriah, binds Isaac on an altar, and raises the knife. At the last moment, God stops him and provides a ram as a substitute. Abraham has proven that he fears God above all else. God reaffirms his covenant with an oath, and Abraham names the place 'The LORD will provide.'",
+        "summary": "The most dramatic and theologically dense chapter in Genesis. God tests Abraham by commanding him to sacrifice Isaac -- the son of promise, the child they waited twenty-five years for. Abraham obeys without protest, journeys three days to Mount Moriah, binds Isaac on an altar, and raises the knife. At the last moment, God stops him and provides a ram as a substitute. Abraham has proven that he fears God above all else. God reaffirms his covenant with an oath, and Abraham names the place 'Yahweh Will Provide.'",
         "themes": [
           "The supreme test of faith",
           "Obedience unto death",
@@ -6296,7 +6296,7 @@
           "greek": "Hebrew: מֹרִיָּה (Moriyyah)",
           "transliteration": "Moriyyah",
           "translatedAs": "Moriah",
-          "meaning": "The name's meaning is uncertain; suggestions include 'seen by the LORD' or 'the LORD provides.' 2 Chronicles 3:1 places Solomon's Temple on 'Mount Moriah,' and Jewish tradition identifies Abraham's mountain with the Temple Mount in Jerusalem, linking this sacrifice to all the sacrifices later offered there.",
+          "meaning": "The name's meaning is uncertain; suggestions include 'seen by Yahweh' or 'Yahweh provides.' 2 Chronicles 3:1 places Solomon's Temple on 'Mount Moriah,' and Jewish tradition identifies Abraham's mountain with the Temple Mount in Jerusalem, linking this sacrifice to all the sacrifices later offered there.",
           "significance": "22:2"
         }
       ],
@@ -6351,7 +6351,7 @@
         {
           "number": 5,
           "text": "Abraham said to his young men, “Stay here with the donkey. The boy and I will go yonder. We will worship, and come back to you.”",
-          "explainer": "Abraham tells the servants: 'Stay here. I and the boy will go over there and worship and come back to you.' He says 'we will come back.' Either Abraham is lying to the servants, or he believes that somehow, even through death, God will return Isaac. Hebrews 11:19 says he believed God could raise Isaac from the dead.",
+          "explainer": "Abraham tells the servants: 'Stay here with the donkey. The boy and I will go yonder. We will worship, and come back to you.' He says 'we will come back.' Either Abraham is lying to the servants, or he believes that somehow, even through death, God will return Isaac. Hebrews 11:19 says he believed God could raise Isaac from the dead.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -6384,7 +6384,7 @@
         {
           "number": 8,
           "text": "Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together.",
-          "explainer": "Abraham says: 'God will provide for himself the lamb for the burnt offering, my son.' This is either the greatest statement of faith or the most desperate hope in the Bible. It turns out to be prophetic.",
+          "explainer": "Abraham says: 'God will provide himself the lamb for a burnt offering, my son.' This is either the greatest statement of faith or the most desperate hope in the Bible. It turns out to be prophetic.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6427,7 +6427,7 @@
             {
               "reference": "Romans 8:32",
               "text": "He who didn’t spare his own Son, but delivered him up for us all, how would he not also with him freely give us all things?",
-              "connection": "Paul echoes this verse: God 'did not spare his own Son' -- the sacrifice God stopped Abraham from making, God himself made for us."
+              "connection": "Paul echoes this verse: God 'didn’t spare his own Son' -- the sacrifice God stopped Abraham from making, God himself made for us."
             }
           ],
           "thenVsNow": null
@@ -6447,7 +6447,7 @@
         {
           "number": 14,
           "text": "Abraham called the name of that place Yahweh Will Provide. As it is said to this day, “On Yahweh’s mountain, it will be provided.”",
-          "explainer": "Abraham names the place 'The LORD will provide' (YHWH Yireh). The saying continues: 'On the mount of the LORD it shall be provided.' If Moriah is the Temple Mount, then sacrificial provision will continue there for a thousand years.",
+          "explainer": "Abraham names the place 'Yahweh Will Provide' (YHWH Yireh). The saying continues: 'On Yahweh’s mountain, it will be provided.' If Moriah is the Temple Mount, then sacrificial provision will continue there for a thousand years.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6663,7 +6663,7 @@
         {
           "number": 11,
           "text": "“No, my lord, hear me. I give you the field, and I give you the cave that is in it. In the presence of the children of my people I give it to you. Bury your dead.”",
-          "explainer": "Ephron says: 'No, my lord, hear me: I give you the field and the cave. In the presence of my people I give it to you.' This 'free' offer is actually a negotiating tactic -- accepting it would create an obligation; insisting on paying establishes clear ownership.",
+          "explainer": "Ephron says: 'No, my lord, hear me. I give you the field, and I give you the cave that is in it. In the presence of the children of my people I give it to you.' This 'free' offer is actually a negotiating tactic -- accepting it would create an obligation; insisting on paying establishes clear ownership.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6684,7 +6684,7 @@
         {
           "number": 13,
           "text": "He spoke to Ephron in the audience of the people of the land, saying, “But if you will, please hear me. I will give the price of the field. Take it from me, and I will bury my dead there.”",
-          "explainer": "Abraham says: 'I will give the price of the field. Accept it from me so that I may bury my dead there.' He insists on paying.",
+          "explainer": "Abraham says: 'I will give the price of the field. Take it from me, and I will bury my dead there.' He insists on paying.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7132,7 +7132,7 @@
         {
           "number": 40,
           "text": "He said to me, ‘Yahweh, before whom I walk, will send his angel with you, and prosper your way. You shall take a wife for my son from my relatives, and of my father’s house.",
-          "explainer": "Abraham assured him: 'The LORD, before whom I have walked, will send his angel with you and prosper your way.'",
+          "explainer": "Abraham assured him: 'Yahweh, before whom I walk, will send his angel with you, and prosper your way.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7213,7 +7213,7 @@
         {
           "number": 49,
           "text": "Now if you will deal kindly and truly with my master, tell me. If not, tell me, that I may turn to the right hand, or to the left.”",
-          "explainer": "The servant asks for a clear answer: will they show loyalty and good faith to Abraham? 'Turn to the right or the left' means he will look elsewhere if they say no.",
+          "explainer": "The servant asks for a clear answer: will they show loyalty and good faith to Abraham? 'Turn to the right hand, or to the left' means he will look elsewhere if they say no.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7285,7 +7285,7 @@
         {
           "number": 57,
           "text": "They said, “We will call the young lady, and ask her.”",
-          "explainer": "They say: 'Let us call the young woman and ask her.' Remarkably, Rebekah is given a choice.",
+          "explainer": "They say: 'We will call the young lady, and ask her.' Remarkably, Rebekah is given a choice.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7593,7 +7593,7 @@
         {
           "number": 22,
           "text": "The children struggled together within her. She said, “If it is so, why do I live?” She went to inquire of Yahweh.",
-          "explainer": "Rebekah's pregnancy is so painful that she wonders why she should go on living. She takes her question straight to God -- an early example of 'inquiring of the LORD' for a word from him.",
+          "explainer": "Rebekah's pregnancy is so painful that she wonders why she should go on living. She takes her question straight to God -- an early example of 'inquiring of Yahweh' for a word from him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7668,7 +7668,7 @@
         {
           "number": 30,
           "text": "Esau said to Jacob, “Please feed me with that same red stew, for I am famished.” Therefore his name was called Edom.",
-          "explainer": "Esau says: 'Let me eat some of that red stew, for I am exhausted!' He is called Edom ('red') because of this. He identifies himself by his appetite.",
+          "explainer": "Esau says: 'Please feed me with that same red stew, for I am famished!' He is called Edom ('red') because of this. He identifies himself by his appetite.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7677,7 +7677,7 @@
         {
           "number": 31,
           "text": "Jacob said, “First, sell me your birthright.”",
-          "explainer": "Jacob says: 'Sell me your birthright first.' Jacob is calculating -- he sees an opportunity and pounces.",
+          "explainer": "Jacob says: 'First, sell me your birthright.' Jacob is calculating -- he sees an opportunity and pounces.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7686,7 +7686,7 @@
         {
           "number": 32,
           "text": "Esau said, “Behold, I am about to die. What good is the birthright to me?”",
-          "explainer": "Esau says: 'I am about to die; of what use is a birthright to me?' He trades his future for his present hunger. The birthright included a double portion of inheritance and family leadership.",
+          "explainer": "Esau says: 'Behold, I am about to die. What good is the birthright to me?' He trades his future for his present hunger. The birthright included a double portion of inheritance and family leadership.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7704,7 +7704,7 @@
         {
           "number": 34,
           "text": "Jacob gave Esau bread and stew of lentils. He ate and drank, rose up, and went his way. So Esau despised his birthright.",
-          "explainer": "Jacob gives Esau bread and lentil stew. He eats and drinks, rises and goes his way. 'Thus Esau despised his birthright.' The narrator's verdict is devastating: Esau did not lose his birthright; he despised it.",
+          "explainer": "Jacob gives Esau bread and lentil stew. He eats and drinks, rises and goes his way. 'So Esau despised his birthright.' The narrator's verdict is devastating: Esau did not lose his birthright; he despised it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -7808,7 +7808,7 @@
         {
           "number": 9,
           "text": "Abimelech called Isaac, and said, “Behold, surely she is your wife. Why did you say, ‘She is my sister?’”\nIsaac said to him, “Because I said, ‘Lest I die because of her.’”",
-          "explainer": "Abimelech confronts Isaac: 'She is your wife! Why did you say she is your sister?' Again, a pagan king has better ethics than a patriarch.",
+          "explainer": "Abimelech confronts Isaac: 'Behold, surely she is your wife. Why did you say, “She is my sister?”' Again, a pagan king has better ethics than a patriarch.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7979,7 +7979,7 @@
         {
           "number": 28,
           "text": "They said, “We saw plainly that Yahweh was with you. We said, ‘Let there now be an oath between us, even between us and you, and let us make a covenant with you,",
-          "explainer": "They say: 'We see plainly that the LORD has been with you.' God's blessing on Isaac is so visible that even his enemies acknowledge it.",
+          "explainer": "They say: 'We saw plainly that Yahweh was with you.' God's blessing on Isaac is so visible that even his enemies acknowledge it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7988,7 +7988,7 @@
         {
           "number": 29,
           "text": "that you will do us no harm, as we have not touched you, and as we have done to you nothing but good, and have sent you away in peace.’ You are now the blessed of Yahweh.”",
-          "explainer": "They propose an oath of peace, acknowledging that Isaac is 'the blessed of the LORD.'",
+          "explainer": "They propose an oath of peace, acknowledging that Isaac is 'the blessed of Yahweh.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8158,7 +8158,7 @@
         {
           "number": 11,
           "text": "Jacob said to Rebekah his mother, “Behold, Esau my brother is a hairy man, and I am a smooth man.",
-          "explainer": "Jacob objects -- not morally but practically: 'Esau is hairy and I am smooth. Father might touch me and discover the fraud.'",
+          "explainer": "Jacob objects -- not morally but practically: 'Behold, Esau my brother is a hairy man, and I am a smooth man.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8167,7 +8167,7 @@
         {
           "number": 12,
           "text": "What if my father touches me? I will seem to him as a deceiver, and I would bring a curse on myself, and not a blessing.”",
-          "explainer": "Jacob fears: 'I shall bring a curse upon myself, not a blessing.' His concern is consequences, not ethics.",
+          "explainer": "Jacob fears: 'I would bring a curse on myself, and not a blessing.' His concern is consequences, not ethics.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8244,7 +8244,7 @@
         {
           "number": 20,
           "text": "Isaac said to his son, “How is it that you have found it so quickly, my son?”\nHe said, “Because Yahweh your God gave me success.”",
-          "explainer": "Isaac asks: 'How did you find it so quickly, my son?' Jacob lies again: 'The LORD your God granted me success.' He invokes God to support his deception -- perhaps the worst moment in the scene.",
+          "explainer": "Isaac asks: 'How is it that you have found it so quickly, my son?' Jacob lies again: 'Yahweh your God gave me success.' He invokes God to support his deception -- perhaps the worst moment in the scene.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8253,7 +8253,7 @@
         {
           "number": 21,
           "text": "Isaac said to Jacob, “Please come near, that I may feel you, my son, whether you are really my son Esau or not.”",
-          "explainer": "Isaac is suspicious: 'Come near, so I may feel you.' Touch will be the test.",
+          "explainer": "Isaac is suspicious: 'Please come near, that I may feel you.' Touch will be the test.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8391,7 +8391,7 @@
         {
           "number": 36,
           "text": "He said, “Isn’t he rightly named Jacob? For he has supplanted me these two times. He took away my birthright. See, now he has taken away my blessing.” He said, “Haven’t you reserved a blessing for me?”",
-          "explainer": "Esau says: 'Is he not rightly named Jacob? For he has cheated me these two times. He took my birthright, and now he has taken my blessing.' The name Jacob (heel-grabber/supplanter) proves prophetic.",
+          "explainer": "Esau says: 'Isn’t he rightly named Jacob? For he has supplanted me these two times. He took away my birthright. See, now he has taken away my blessing.' The name Jacob (heel-grabber/supplanter) proves prophetic.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8543,7 +8543,7 @@
         {
           "number": 4,
           "text": "and give you the blessing of Abraham, to you, and to your offspring with you, that you may inherit the land where you travel, which God gave to Abraham.”",
-          "explainer": "Isaac explicitly transfers the blessing of Abraham to Jacob: 'May he give the blessing of Abraham to you and your offspring, that you may take possession of the land.' The covenant passes from Abraham to Isaac to Jacob.",
+          "explainer": "Isaac explicitly transfers the blessing of Abraham to Jacob: 'give you the blessing of Abraham, to you, and to your offspring with you, that you may inherit the land.' The covenant passes from Abraham to Isaac to Jacob.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8621,7 +8621,7 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "Mesopotamian ziggurats were designed as stairways between earth and heaven. At Babel, humans tried to build one. Here God reveals his own stairway, freely given to a sleeping fugitive.",
-            "now": "Jesus identifies himself as the true fulfillment of Jacob's ladder: 'You will see heaven open and the angels of God ascending and descending on the Son of Man' (John 1:51). Christ is the connection point between heaven and earth."
+            "now": "Jesus identifies himself as the true fulfillment of Jacob's ladder: 'you will see heaven opened, and the angels of God ascending and descending on the Son of Man' (John 1:51). Christ is the connection point between heaven and earth."
           }
         },
         {
@@ -8660,7 +8660,7 @@
         {
           "number": 16,
           "text": "Jacob awakened out of his sleep, and he said, “Surely Yahweh is in this place, and I didn’t know it.”",
-          "explainer": "Jacob wakes up and says: 'Surely the LORD is in this place, and I did not know it.' The fugitive discovers that God is present in the wilderness, not just in sacred spaces.",
+          "explainer": "Jacob wakes up and says: 'Surely Yahweh is in this place, and I didn’t know it.' The fugitive discovers that God is present in the wilderness, not just in sacred spaces.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8785,7 +8785,7 @@
         {
           "number": 6,
           "text": "He said to them, “Is it well with him?”\nThey said, “It is well. See, Rachel, his daughter, is coming with the sheep.”",
-          "explainer": "Jacob asks about Laban's welfare -- literally 'Is there peace (shalom) with him?' -- and as if on cue, Rachel appears with the sheep. The story moves quickly from greeting to the woman who will shape Jacob's life.",
+          "explainer": "Jacob asks about Laban's welfare -- literally 'Is it well with him?' -- and as if on cue, Rachel appears with the sheep. The story moves quickly from greeting to the woman who will shape Jacob's life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8973,7 +8973,7 @@
         {
           "number": 26,
           "text": "Laban said, “It is not done so in our place, to give the younger before the firstborn.",
-          "explainer": "Laban says: 'It is not the custom in our country to give the younger before the firstborn.' The defense is culturally sound but deliberately ironic: the man who stole the firstborn's rights is now told the firstborn comes first.",
+          "explainer": "Laban says: 'It is not done so in our place, to give the younger before the firstborn.' The defense is culturally sound but deliberately ironic: the man who stole the firstborn's rights is now told the firstborn comes first.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9036,7 +9036,7 @@
         {
           "number": 33,
           "text": "She conceived again, and bore a son, and said, “Because Yahweh has heard that I am hated, he has therefore given me this son also.” She named him Simeon.",
-          "explainer": "She bears Simeon ('hearing'): 'The LORD has heard that I am hated.'",
+          "explainer": "She bears Simeon ('hearing'): 'Yahweh has heard that I am hated.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9054,7 +9054,7 @@
         {
           "number": 35,
           "text": "She conceived again, and bore a son. She said, “This time will I praise Yahweh.” Therefore she named him Judah. Then she stopped bearing.",
-          "explainer": "She bears Judah ('praise'): 'This time I will praise the LORD.' With Judah, Leah stops looking to Jacob for validation and turns to God. The shift from 'my husband will love me' to 'I will praise the LORD' is her spiritual breakthrough. Then she ceases bearing.",
+          "explainer": "She bears Judah ('praise'): 'This time will I praise Yahweh.' With Judah, Leah stops looking to Jacob for validation and turns to God. The shift from 'my husband will love me' to 'This time will I praise Yahweh' is her spiritual breakthrough. Then she ceases bearing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -9086,7 +9086,7 @@
         {
           "number": 1,
           "text": "When Rachel saw that she bore Jacob no children, Rachel envied her sister. She said to Jacob, “Give me children, or else I will die.”",
-          "explainer": "Rachel, seeing she bears no children, is jealous of Leah. She says to Jacob: 'Give me children, or I shall die!' The desperation of barrenness in the ancient world was existential.",
+          "explainer": "Rachel, seeing she bears no children, is jealous of Leah. She says to Jacob: 'Give me children, or else I will die!' The desperation of barrenness in the ancient world was existential.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9095,7 +9095,7 @@
         {
           "number": 2,
           "text": "Jacob’s anger burned against Rachel, and he said, “Am I in God’s place, who has withheld from you the fruit of the womb?”",
-          "explainer": "Jacob's anger burns: 'Am I in the place of God, who has withheld from you the fruit of the womb?' Jacob rightly identifies that fertility is God's domain, but his anger shows little compassion.",
+          "explainer": "Jacob's anger burns: 'Am I in God’s place, who has withheld from you the fruit of the womb?' Jacob rightly identifies that fertility is God's domain, but his anger shows little compassion.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9104,7 +9104,7 @@
         {
           "number": 3,
           "text": "She said, “Behold, my maid Bilhah. Go in to her, that she may bear on my knees, and I also may obtain children by her.”",
-          "explainer": "Rachel gives Jacob her servant Bilhah as a wife: 'She may bear on my behalf, that through her I also may have children.' The Sarah-Hagar pattern repeats.",
+          "explainer": "Rachel gives Jacob her servant Bilhah as a wife: 'that she may bear on my knees, and I also may obtain children by her.' The Sarah-Hagar pattern repeats.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9149,7 +9149,7 @@
         {
           "number": 8,
           "text": "Rachel said, “I have wrestled with my sister with mighty wrestlings, and have prevailed.” She named him Naphtali.",
-          "explainer": "Rachel names him Naphtali ('my wrestling'): 'With great wrestlings I have wrestled with my sister and have prevailed.' The competition is explicit.",
+          "explainer": "Rachel names him Naphtali ('my wrestling'): 'I have wrestled with my sister with mighty wrestlings, and have prevailed.' The competition is explicit.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9194,7 +9194,7 @@
         {
           "number": 13,
           "text": "Leah said, “Happy am I, for the daughters will call me happy.” She named him Asher.",
-          "explainer": "Leah names him Asher ('happy'): 'Women will call me happy.'",
+          "explainer": "Leah names him Asher ('happy'): 'the daughters will call me happy.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9298,7 +9298,7 @@
         {
           "number": 24,
           "text": "She named him Joseph, saying, “May Yahweh add another son to me.”",
-          "explainer": "She names him Joseph ('may he add'): 'May the LORD add to me another son.' Even in the moment of fulfillment, she looks forward to more. Joseph will become the most prominent of Jacob's sons.",
+          "explainer": "She names him Joseph ('may he add'): 'May Yahweh add another son to me.' Even in the moment of fulfillment, she looks forward to more. Joseph will become the most prominent of Jacob's sons.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9307,7 +9307,7 @@
         {
           "number": 25,
           "text": "When Rachel had borne Joseph, Jacob said to Laban, “Send me away, that I may go to my own place, and to my country.",
-          "explainer": "After Joseph is born, Jacob asks Laban to send him away: 'Give me my wives and children, and let me go.'",
+          "explainer": "After Joseph is born, Jacob asks Laban to send him away: 'Give me my wives and my children … and let me go.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9325,7 +9325,7 @@
         {
           "number": 27,
           "text": "Laban said to him, “If now I have found favor in your eyes, stay here, for I have divined that Yahweh has blessed me for your sake.”",
-          "explainer": "Laban says: 'I have learned by divination that the LORD has blessed me because of you.' Even Laban recognizes God's blessing on Jacob.",
+          "explainer": "Laban says: 'I have divined that Yahweh has blessed me for your sake.' Even Laban recognizes God's blessing on Jacob.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9594,7 +9594,7 @@
         {
           "number": 12,
           "text": "He said, ‘Now lift up your eyes, and behold, all the male goats which leap on the flock are streaked, speckled, and grizzled, for I have seen all that Laban does to you.",
-          "explainer": "The angel said: 'I have seen everything Laban has been doing to you.' God was the one directing the breeding, not Jacob's trick with the rods.",
+          "explainer": "The angel said: 'I have seen all that Laban does to you.' God was the one directing the breeding, not Jacob's trick with the rods.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9621,7 +9621,7 @@
         {
           "number": 15,
           "text": "Aren’t we considered as foreigners by him? For he has sold us, and has also used up our money.",
-          "explainer": "They say: 'Are we not regarded by him as foreigners? He sold us and has used up the money paid for us.' Laban treated his daughters' bride-price as profit rather than holding it in trust for them.",
+          "explainer": "They say: 'Aren’t we considered as foreigners by him? For he has sold us, and has also used up our money.' Laban treated his daughters' bride-price as profit rather than holding it in trust for them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9779,7 +9779,7 @@
         {
           "number": 32,
           "text": "Anyone you find your gods with shall not live. Before our relatives, discern what is yours with me, and take it.” For Jacob didn’t know that Rachel had stolen them.",
-          "explainer": "Jacob says: 'Anyone with whom you find your gods shall not live.' He does not know Rachel took them. The declaration is rash and dangerous.",
+          "explainer": "Jacob says: 'Anyone you find your gods with shall not live.' He does not know Rachel took them. The declaration is rash and dangerous.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9869,7 +9869,7 @@
         {
           "number": 42,
           "text": "Unless the God of my father, the God of Abraham, and the fear of Isaac, had been with me, surely now you would have sent me away empty. God has seen my affliction and the labor of my hands, and rebuked you last night.”",
-          "explainer": "Jacob says: 'If the God of my father -- the God of Abraham and the Fear of Isaac -- had not been on my side, you would have sent me away empty-handed. God saw my affliction and the labor of my hands and rebuked you last night.'",
+          "explainer": "Jacob says: 'Unless the God of my father, the God of Abraham, and the fear of Isaac, had been with me, surely now you would have sent me away empty. God has seen my affliction and the labor of my hands, and rebuked you last night.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9878,7 +9878,7 @@
         {
           "number": 43,
           "text": "Laban answered Jacob, “The daughters are my daughters, the children are my children, the flocks are my flocks, and all that you see is mine: and what can I do today to these my daughters, or to their children whom they have borne?",
-          "explainer": "Laban claims: 'The daughters are my daughters, the children are my children, the flocks are my flocks. Everything you see is mine.' He is delusional about his ownership.",
+          "explainer": "Laban claims: 'The daughters are my daughters, the children are my children, the flocks are my flocks, and all that you see is mine.' He is delusional about his ownership.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9941,7 +9941,7 @@
         {
           "number": 50,
           "text": "If you afflict my daughters, or if you take wives besides my daughters, no man is with us; behold, God is witness between me and you.”",
-          "explainer": "Laban stipulates: 'If you mistreat my daughters or take other wives, God is witness.' He does not trust Jacob.",
+          "explainer": "Laban stipulates: 'If you afflict my daughters, or if you take wives besides my daughters … God is witness between me and you.' He does not trust Jacob.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10048,7 +10048,7 @@
         {
           "number": 4,
           "text": "He commanded them, saying, “This is what you shall tell my lord, Esau: ‘This is what your servant, Jacob, says. I have lived as a foreigner with Laban, and stayed until now.",
-          "explainer": "He instructs the messengers: 'Say to my lord Esau: thus says your servant Jacob...' The man who stole the lordship now calls Esau 'my lord' and himself 'your servant.'",
+          "explainer": "He instructs the messengers: 'This is what you shall tell my lord, Esau: “This is what your servant, Jacob, says …”' The man who stole the lordship now calls Esau 'my lord' and himself 'your servant.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10102,7 +10102,7 @@
         {
           "number": 10,
           "text": "I am not worthy of the least of all the loving kindnesses, and of all the truth, which you have shown to your servant; for with just my staff I crossed over this Jordan; and now I have become two companies.",
-          "explainer": "Jacob confesses: 'I am not worthy of the least of all the steadfast love and all the faithfulness that you have shown to your servant.' This is the first time Jacob has expressed humility before God. He crossed the Jordan with nothing but a staff; now he has two camps of wealth.",
+          "explainer": "Jacob confesses: 'I am not worthy of the least of all the loving kindnesses, and of all the truth, which you have shown to your servant.' This is the first time Jacob has expressed humility before God. He crossed the Jordan with nothing but a staff; now he has two camps of wealth.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10370,7 +10370,7 @@
         {
           "number": 5,
           "text": "He lifted up his eyes, and saw the women and the children; and said, “Who are these with you?”\nHe said, “The children whom God has graciously given your servant.”",
-          "explainer": "Esau asks: 'Who are these with you?' Jacob says: 'The children God has graciously given your servant.' Jacob credits God and uses the language of servitude.",
+          "explainer": "Esau asks: 'Who are these with you?' Jacob says: 'The children whom God has graciously given your servant.' Jacob credits God and uses the language of servitude.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10406,7 +10406,7 @@
         {
           "number": 9,
           "text": "Esau said, “I have enough, my brother; let that which you have be yours.”",
-          "explainer": "Esau says: 'I have enough, my brother. Keep what you have for yourself.' The man who sold his birthright for stew says he has enough. Esau has prospered on his own.",
+          "explainer": "Esau says: 'I have enough, my brother; let that which you have be yours.' The man who sold his birthright for stew says he has enough. Esau has prospered on his own.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10424,7 +10424,7 @@
         {
           "number": 11,
           "text": "Please take the gift that I brought to you, because God has dealt graciously with me, and because I have enough.” He urged him, and he took it.",
-          "explainer": "Jacob presses Esau to accept the gifts: 'God has dealt graciously with me, and I have enough.' The word 'enough' echoes Esau's. Both brothers have prospered. Esau accepts.",
+          "explainer": "Jacob presses Esau to accept the gifts: 'God has dealt graciously with me, and because I have enough.' The word 'enough' echoes Esau's. Both brothers have prospered. Esau accepts.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10460,7 +10460,7 @@
         {
           "number": 15,
           "text": "Esau said, “Let me now leave with you some of the folk who are with me.”\nHe said, “Why? Let me find favor in the sight of my lord.”",
-          "explainer": "Esau offers to leave some of his men with Jacob. Jacob declines: 'There is no need.'",
+          "explainer": "Esau offers to leave some of his men with Jacob. Jacob declines: 'Why?'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10516,7 +10516,7 @@
     {
       "number": 34,
       "explainer": {
-        "summary": "Dinah, Jacob's daughter by Leah, visits the women of the land. Shechem, the prince of the region, rapes her and then falls in love and wants to marry her. His father Hamor proposes a marriage alliance between the two peoples. Simeon and Levi, Dinah's full brothers, deceive the Shechemites into getting circumcised, then slaughter them while they are recovering. Jacob rebukes his sons for endangering the family, but they retort: 'Should he treat our sister like a prostitute?'",
+        "summary": "Dinah, Jacob's daughter by Leah, visits the women of the land. Shechem, the prince of the region, rapes her and then falls in love and wants to marry her. His father Hamor proposes a marriage alliance between the two peoples. Simeon and Levi, Dinah's full brothers, deceive the Shechemites into getting circumcised, then slaughter them while they are recovering. Jacob rebukes his sons for endangering the family, but they retort: 'Should he deal with our sister as with a prostitute?'",
         "themes": [
           "Sexual violence and its aftermath",
           "Deceptive negotiation",
@@ -10711,7 +10711,7 @@
         {
           "number": 21,
           "text": "“These men are peaceful with us. Therefore let them live in the land and trade in it. For behold, the land is large enough for them. Let us take their daughters to us for wives, and let us give them our daughters.",
-          "explainer": "They tell the townspeople: 'These men are at peace with us. Let them live and trade in the land. There is plenty of room.'",
+          "explainer": "They tell the townspeople: 'These men are peaceful with us. Therefore let them live in the land and trade in it. For behold, the land is large enough for them.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10792,7 +10792,7 @@
         {
           "number": 30,
           "text": "Jacob said to Simeon and Levi, “You have troubled me, to make me odious to the inhabitants of the land, among the Canaanites and the Perizzites. I am few in number. They will gather themselves together against me and strike me, and I will be destroyed, I and my house.”",
-          "explainer": "Jacob rebukes Simeon and Levi: 'You have brought trouble on me by making me stink to the inhabitants of the land. We are few in number; if they gather against me, I shall be destroyed.' Jacob's concern is practical, not moral.",
+          "explainer": "Jacob rebukes Simeon and Levi: 'You have troubled me, to make me odious to the inhabitants of the land … I am few in number. They will gather themselves together against me and strike me, and I will be destroyed.' Jacob's concern is practical, not moral.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10801,7 +10801,7 @@
         {
           "number": 31,
           "text": "They said, “Should he deal with our sister as with a prostitute?”",
-          "explainer": "They answer: 'Should he treat our sister like a prostitute?' The chapter ends with this unanswered question. No one comes out well: Shechem was a rapist, Jacob was passive, and Simeon and Levi were murderers.",
+          "explainer": "They answer: 'Should he deal with our sister as with a prostitute?' The chapter ends with this unanswered question. No one comes out well: Shechem was a rapist, Jacob was passive, and Simeon and Levi were murderers.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10908,7 +10908,7 @@
         {
           "number": 10,
           "text": "God said to him, “Your name is Jacob. Your name shall not be Jacob any more, but your name will be Israel.” He named him Israel.",
-          "explainer": "God says: 'Your name is Jacob; no longer shall your name be called Jacob, but Israel shall be your name.' The renaming is confirmed by God directly, not just by the wrestler at Peniel.",
+          "explainer": "God says: 'Your name is Jacob. Your name shall not be Jacob any more, but your name will be Israel.' The renaming is confirmed by God directly, not just by the wrestler at Peniel.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -11604,7 +11604,7 @@
         {
           "number": 10,
           "text": "He told it to his father and to his brothers. His father rebuked him, and said to him, “What is this dream that you have dreamed? Will I and your mother and your brothers indeed come to bow ourselves down to you to the earth?”",
-          "explainer": "Jacob rebukes him: 'Shall I and your mother and your brothers indeed come to bow before you?' Even Jacob is startled. But the narrator adds that Jacob 'kept the matter in mind.'",
+          "explainer": "Jacob rebukes him: 'Will I and your mother and your brothers indeed come to bow ourselves down to you?' Even Jacob is startled. But the narrator adds that Jacob 'kept this saying in mind.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -11631,7 +11631,7 @@
         {
           "number": 13,
           "text": "Israel said to Joseph, “Aren’t your brothers feeding the flock in Shechem? Come, and I will send you to them.” He said to him, “Here I am.”",
-          "explainer": "Jacob sends Joseph to check on them: 'Go and see if it is well with your brothers and the flock.' Joseph answers: 'Here I am.' The same hinneni of Abraham.",
+          "explainer": "Jacob sends Joseph to check on them: 'Go now, see whether it is well with your brothers, and well with the flock.' Joseph answers: 'Here I am.' The same hinneni of Abraham.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12073,7 +12073,7 @@
         {
           "number": 23,
           "text": "Judah said, “Let her keep it, lest we be shamed. Behold, I sent this young goat, and you haven’t found her.”",
-          "explainer": "Judah says: 'Let her keep the things, lest we be laughed at.' He would rather lose his identity tokens than face public embarrassment.",
+          "explainer": "Judah says: 'Let her keep it, lest we be shamed.' He would rather lose his identity tokens than face public embarrassment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12082,7 +12082,7 @@
         {
           "number": 24,
           "text": "About three months later, Judah was told, “Tamar, your daughter-in-law, has played the prostitute. Moreover, behold, she is with child by prostitution.”\nJudah said, “Bring her out, and let her be burned.”",
-          "explainer": "About three months later, Judah is told: 'Your daughter-in-law Tamar has been immoral, and she is pregnant.' Judah says: 'Bring her out, and let her be burned.' His moral outrage is hypocritical -- he is the father.",
+          "explainer": "About three months later, Judah is told: 'Tamar, your daughter-in-law, has played the prostitute. Moreover, behold, she is with child by prostitution.' Judah says: 'Bring her out, and let her be burned.' His moral outrage is hypocritical -- he is the father.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12091,7 +12091,7 @@
         {
           "number": 25,
           "text": "When she was brought out, she sent to her father-in-law, saying, “By the man, whose these are, I am with child.” She also said, “Please discern whose are these—the signet, and the cords, and the staff.”",
-          "explainer": "As she is being brought out, Tamar sends the signet, cord, and staff to Judah: 'The man to whom these belong made me pregnant. Please identify whose these are.' The same words the brothers used when presenting Joseph's coat: 'Please identify.' Judah is forced to recognize himself.",
+          "explainer": "As she is being brought out, Tamar sends the signet, cord, and staff to Judah: 'By the man, whose these are, I am with child. … Please discern whose are these.' The same words the brothers used when presenting Joseph's coat: 'Please identify.' Judah is forced to recognize himself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12103,7 +12103,7 @@
         {
           "number": 26,
           "text": "Judah acknowledged them, and said, “She is more righteous than I, because I didn’t give her to Shelah, my son.”\nHe knew her again no more.",
-          "explainer": "Judah recognizes them and says: 'She is more righteous than I, because I did not give her to my son Shelah.' He confesses publicly. This is a turning point for Judah -- the first time he takes responsibility for his actions.",
+          "explainer": "Judah recognizes them and says: 'She is more righteous than I, because I didn’t give her to Shelah, my son.' He confesses publicly. This is a turning point for Judah -- the first time he takes responsibility for his actions.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12130,7 +12130,7 @@
         {
           "number": 29,
           "text": "As he drew back his hand, behold, his brother came out, and she said, “Why have you made a breach for yourself?” Therefore his name was called Perez.",
-          "explainer": "But the hand is drawn back, and his brother comes out first. She says: 'What a breach you have made!' He is named Perez ('breach' or 'breaking out').",
+          "explainer": "But the hand is drawn back, and his brother comes out first. She says: 'Why have you made a breach for yourself?' He is named Perez ('breach' or 'breaking out').",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12161,7 +12161,7 @@
     {
       "number": 39,
       "explainer": {
-        "summary": "Joseph arrives in Egypt as a slave in the house of Potiphar, captain of Pharaoh's guard. The LORD is with Joseph, and everything he touches prospers. Potiphar puts him in charge of his entire household. But Potiphar's wife repeatedly tries to seduce Joseph. He refuses on moral and theological grounds: 'How can I do this great wickedness and sin against God?' When she grabs his garment and he flees, she accuses him of attempted rape. Potiphar imprisons Joseph. But even in prison, the LORD is with him.",
+        "summary": "Joseph arrives in Egypt as a slave in the house of Potiphar, captain of Pharaoh's guard. The LORD is with Joseph, and everything he touches prospers. Potiphar puts him in charge of his entire household. But Potiphar's wife repeatedly tries to seduce Joseph. He refuses on moral and theological grounds: 'How then can I do this great wickedness, and sin against God?' When she grabs his garment and he flees, she accuses him of attempted rape. Potiphar imprisons Joseph. But even in prison, the LORD is with him.",
         "themes": [
           "God's presence with Joseph in adversity",
           "Faithfulness despite temptation",
@@ -12185,7 +12185,7 @@
         {
           "number": 2,
           "text": "Yahweh was with Joseph, and he was a prosperous man. He was in the house of his master the Egyptian.",
-          "explainer": "The LORD is with Joseph, and he becomes a successful man. He is in the house of his Egyptian master. The key phrase of the chapter: 'The LORD was with Joseph.' It appears four times.",
+          "explainer": "The LORD is with Joseph, and he becomes a successful man. He is in the house of his Egyptian master. The key phrase of the chapter: 'Yahweh was with Joseph.' It appears four times.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12217,7 +12217,7 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The idea that God would bless a pagan household because of a Hebrew slave was remarkable. It fulfills the Abrahamic promise: 'In you all families of the earth shall be blessed.'",
+            "then": "The idea that God would bless a pagan household because of a Hebrew slave was remarkable. It fulfills the Abrahamic promise: 'In you and in your offspring will all the families of the earth be blessed.'",
             "now": "The principle that God's people can be a source of blessing to their surrounding communities -- even when those communities do not share their faith -- remains a powerful motivation for civic engagement."
           }
         },
@@ -12520,7 +12520,7 @@
         {
           "number": 14,
           "text": "But remember me when it will be well with you, and please show kindness to me, and make mention of me to Pharaoh, and bring me out of this house.",
-          "explainer": "Joseph asks: 'When it goes well with you, remember me. Mention me to Pharaoh and get me out of this prison.' A reasonable request from an unjustly imprisoned man.",
+          "explainer": "Joseph asks: 'But remember me when it will be well with you … and make mention of me to Pharaoh, and bring me out of this house.' A reasonable request from an unjustly imprisoned man.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12529,7 +12529,7 @@
         {
           "number": 15,
           "text": "For indeed, I was stolen away out of the land of the Hebrews, and here also I have done nothing that they should put me into the dungeon.”",
-          "explainer": "Joseph explains: 'I was stolen out of the land of the Hebrews, and here also I have done nothing that they should put me into the pit.' He uses the word 'pit' -- the same word used for the cistern his brothers threw him into.",
+          "explainer": "Joseph explains: 'I was stolen away out of the land of the Hebrews, and here also I have done nothing that they should put me into the dungeon.' He uses the word 'pit' -- the same word used for the cistern his brothers threw him into.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12708,7 +12708,7 @@
         {
           "number": 9,
           "text": "Then the chief cup bearer spoke to Pharaoh, saying, “I remember my faults today.",
-          "explainer": "The chief cupbearer says: 'I remember my offenses today.' Two years too late, he remembers Joseph.",
+          "explainer": "The chief cupbearer says: 'I remember my faults today.' Two years too late, he remembers Joseph.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12924,7 +12924,7 @@
         {
           "number": 33,
           "text": "“Now therefore let Pharaoh look for a discreet and wise man, and set him over the land of Egypt.",
-          "explainer": "Joseph offers unsolicited advice: 'Let Pharaoh select a discerning and wise man and set him over the land of Egypt.' He transitions from interpreter to consultant.",
+          "explainer": "Joseph offers unsolicited advice: 'Let Pharaoh look for a discreet and wise man, and set him over the land of Egypt.' He transitions from interpreter to consultant.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -12987,7 +12987,7 @@
         {
           "number": 40,
           "text": "You shall be over my house, and according to your word will all my people be ruled. Only in the throne I will be greater than you.”",
-          "explainer": "Pharaoh says: 'You shall be over my house, and all my people shall order themselves as you command. Only in regard to the throne will I be greater than you.' From prisoner to prime minister in a single conversation.",
+          "explainer": "Pharaoh says: 'You shall be over my house, and according to your word will all my people be ruled. Only in the throne I will be greater than you.' From prisoner to prime minister in a single conversation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13310,7 +13310,7 @@
         {
           "number": 16,
           "text": "Send one of you, and let him get your brother, and you shall be bound, that your words may be tested, whether there is truth in you, or else by the life of Pharaoh surely you are spies.”",
-          "explainer": "He says: 'Send one of you to get your brother. The rest of you will remain in prison.' This is the test: will they sacrifice Benjamin to save themselves?",
+          "explainer": "He says: 'Send one of you, and let him get your brother, and you shall be bound.' This is the test: will they sacrifice Benjamin to save themselves?",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13355,7 +13355,7 @@
         {
           "number": 21,
           "text": "They said to one another, “We are certainly guilty concerning our brother, in that we saw the distress of his soul, when he begged us, and we wouldn’t listen. Therefore this distress has come upon us.”",
-          "explainer": "The brothers say to one another: 'We are paying for what we did to Joseph. We saw his distress when he pleaded with us, but we would not listen. That is why this distress has come upon us.' After twenty years, guilt surfaces.",
+          "explainer": "The brothers say to one another: 'We are certainly guilty concerning our brother, in that we saw the distress of his soul, when he begged us, and we wouldn’t listen. Therefore this distress has come upon us.' After twenty years, guilt surfaces.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13364,7 +13364,7 @@
         {
           "number": 22,
           "text": "Reuben answered them, saying, “Didn’t I tell you, saying, ‘Don’t sin against the child,’ and you wouldn’t listen? Therefore also, behold, his blood is required.”",
-          "explainer": "Reuben says: 'Did I not tell you not to sin against the boy? But you would not listen. Now comes the reckoning for his blood.' Reuben reminds them of his earlier protest (37:22).",
+          "explainer": "Reuben says: 'Didn’t I tell you, saying, ‘Don’t sin against the child,’ and you wouldn’t listen? Therefore also, behold, his blood is required.' Reuben reminds them of his earlier protest (37:22).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13499,7 +13499,7 @@
         {
           "number": 37,
           "text": "Reuben spoke to his father, saying, “Kill my two sons, if I don’t bring him to you. Entrust him to my care, and I will bring him to you again.”",
-          "explainer": "Reuben offers: 'Kill my two sons if I do not bring Benjamin back to you.' It is a desperate pledge that Jacob cannot take seriously -- killing his own grandchildren would add grief to grief.",
+          "explainer": "Reuben offers: 'Kill my two sons, if I don’t bring him to you.' It is a desperate pledge that Jacob cannot take seriously -- killing his own grandchildren would add grief to grief.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13508,7 +13508,7 @@
         {
           "number": 38,
           "text": "He said, “My son shall not go down with you; for his brother is dead, and he only is left. If harm happens to him along the way in which you go, then you will bring down my gray hairs with sorrow to Sheol.”",
-          "explainer": "Jacob refuses: 'My son shall not go down with you, for his brother is dead, and he alone is left. If harm should come to him, you would bring down my gray hairs with sorrow to Sheol.' Jacob clings to Benjamin.",
+          "explainer": "Jacob refuses: 'My son shall not go down with you; for his brother is dead, and he only is left. If harm happens to him along the way in which you go, then you will bring down my gray hairs with sorrow to Sheol.' Jacob clings to Benjamin.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13588,7 +13588,7 @@
         {
           "number": 7,
           "text": "They said, “The man asked directly concerning ourselves, and concerning our relatives, saying, ‘Is your father still alive? Have you another brother?’ We just answered his questions. Is there any way we could know that he would say, ‘Bring your brother down?’”",
-          "explainer": "They explain: 'The man questioned us directly: Is your father still alive? Do you have another brother? We answered his questions. How could we know he would say bring your brother?'",
+          "explainer": "They explain: 'The man asked directly concerning ourselves, and concerning our relatives, saying, “Is your father still alive? Have you another brother?” We just answered his questions. Is there any way we could know that he would say, “Bring your brother down?”'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13606,7 +13606,7 @@
         {
           "number": 9,
           "text": "I’ll be collateral for him. From my hand will you require him. If I don’t bring him to you, and set him before you, then let me bear the blame forever,",
-          "explainer": "Judah pledges: 'I will be a guarantee for him. If I do not bring him back, let me bear the blame forever.' This is a personal guarantee that puts Judah's honor on the line.",
+          "explainer": "Judah pledges: 'I’ll be collateral for him … If I don’t bring him to you, and set him before you, then let me bear the blame forever.' This is a personal guarantee that puts Judah's honor on the line.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13627,7 +13627,7 @@
         {
           "number": 11,
           "text": "Their father, Israel, said to them, “If it must be so, then do this. Take from the choice fruits of the land in your bags, and carry down a present for the man, a little balm, a little honey, spices and myrrh, nuts, and almonds;",
-          "explainer": "Jacob relents: 'If it must be so, then take the best products of the land as a gift: balm, honey, gum, myrrh, pistachios, and almonds.'",
+          "explainer": "Jacob relents: 'If it must be so, then do this. Take from the choice fruits of the land in your bags, and carry down a present for the man, a little balm, a little honey, spices and myrrh, nuts, and almonds.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13654,7 +13654,7 @@
         {
           "number": 14,
           "text": "May God Almighty give you mercy before the man, that he may release to you your other brother and Benjamin. If I am bereaved of my children, I am bereaved.”",
-          "explainer": "'God Almighty' translates El Shaddai, the name God used when renewing his promises to Jacob (35:11). Jacob prays for mercy, then lets go: 'If I am bereaved, I am bereaved' -- a resigned kind of faith.",
+          "explainer": "'God Almighty' translates El Shaddai, the name God used when renewing his promises to Jacob (35:11). Jacob prays for mercy, then lets go: 'If I am bereaved of my children, I am bereaved' -- a resigned kind of faith.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -13690,7 +13690,7 @@
         {
           "number": 18,
           "text": "The men were afraid, because they were brought to Joseph’s house; and they said, “Because of the money that was returned in our sacks the first time, we’re brought in; that he may seek occasion against us, attack us, and seize us as slaves, along with our donkeys.”",
-          "explainer": "The brothers are afraid: 'We are brought in because of the money returned in our sacks. He will attack us, seize us as slaves, and take our donkeys.'",
+          "explainer": "The brothers are afraid: 'Because of the money that was returned in our sacks the first time, we’re brought in; that he may seek occasion against us, attack us, and seize us as slaves, along with our donkeys.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14153,19 +14153,19 @@
         {
           "number": 33,
           "text": "Now therefore, please let your servant stay instead of the boy, my lord’s slave; and let the boy go up with his brothers.",
-          "explainer": "The climax: 'Now therefore, please let your servant remain instead of the boy as a slave to my lord, and let the boy go back with his brothers.' Judah offers himself as a substitute. The man who sold Joseph into slavery now offers to become a slave to save Joseph's brother.",
+          "explainer": "The climax: 'Now therefore, please let your servant stay instead of the boy, my lord’s slave; and let the boy go up with his brothers.' Judah offers himself as a substitute. The man who sold Joseph into slavery now offers to become a slave to save Joseph's brother.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
             "then": "Judah's offer of self-substitution is the most dramatic moment of character transformation in the Old Testament. The man who profited from selling one brother now sacrifices himself for another.",
-            "now": "Christians see in Judah's substitution a foreshadowing of Christ's atonement: the guilty one offering himself in place of the innocent. It is from Judah's line that Jesus -- 'the Lion of the tribe of Judah' -- will come."
+            "now": "Christians see in Judah's substitution a foreshadowing of Christ's atonement: the guilty one offering himself in place of the innocent. It is from Judah's line that Jesus -- 'the Lion who is of the tribe of Judah' -- will come."
           }
         },
         {
           "number": 34,
           "text": "For how will I go up to my father, if the boy isn’t with me?—lest I see the evil that will come on my father.”",
-          "explainer": "Judah says: 'For how can I go back to my father if the boy is not with me? I could not bear to see the suffering that would come on my father.' Judah has learned to feel his father's pain. The test is over.",
+          "explainer": "Judah says: 'For how will I go up to my father, if the boy isn’t with me?—lest I see the evil that will come on my father.' Judah has learned to feel his father's pain. The test is over.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14191,7 +14191,7 @@
         {
           "number": 1,
           "text": "Then Joseph couldn’t control himself before all those who stood before him, and he cried, “Cause everyone to go out from me!” No one else stood with him, while Joseph made himself known to his brothers.",
-          "explainer": "Joseph cannot control himself before all his attendants. He cries: 'Make everyone go out!' No one else is present when he reveals himself. This is a private family moment.",
+          "explainer": "Joseph cannot control himself before all his attendants. He cries: 'Cause everyone to go out from me!' No one else is present when he reveals himself. This is a private family moment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14227,7 +14227,7 @@
         {
           "number": 5,
           "text": "Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.",
-          "explainer": "He says: 'Do not be distressed or angry with yourselves because you sold me here, for God sent me before you to preserve life.' This is the theological key to the entire narrative. Joseph does not deny their guilt but reframes it within God's larger purpose.",
+          "explainer": "He says: 'Don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.' This is the theological key to the entire narrative. Joseph does not deny their guilt but reframes it within God's larger purpose.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14257,7 +14257,7 @@
         {
           "number": 8,
           "text": "So now it wasn’t you who sent me here, but God, and he has made me a father to Pharaoh, lord of all his house, and ruler over all the land of Egypt.",
-          "explainer": "Joseph says: 'It was not you who sent me here, but God.' He does not excuse what they did; he transcends it. God's purpose does not eliminate human responsibility, but it does give the suffering meaning.",
+          "explainer": "Joseph says: 'It wasn’t you who sent me here, but God.' He does not excuse what they did; he transcends it. God's purpose does not eliminate human responsibility, but it does give the suffering meaning.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14401,7 +14401,7 @@
         {
           "number": 24,
           "text": "So he sent his brothers away, and they departed. He said to them, “See that you don’t quarrel on the way.”",
-          "explainer": "He sends his brothers off: 'Do not quarrel on the way.' He knows his brothers. The admonition is practical wisdom.",
+          "explainer": "He sends his brothers off: 'Don’t quarrel on the way.' He knows his brothers. The admonition is practical wisdom.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14480,7 +14480,7 @@
         {
           "number": 3,
           "text": "He said, “I am God, the God of your father. Don’t be afraid to go down into Egypt, for there I will make of you a great nation.",
-          "explainer": "God says: 'I am God, the God of your father. Do not be afraid to go down to Egypt, for there I will make you into a great nation.' The fear is reasonable -- leaving the Promised Land feels like abandoning the promise. God says it is part of the plan.",
+          "explainer": "God says: 'I am God, the God of your father. Don’t be afraid to go down into Egypt, for there I will make of you a great nation.' The fear is reasonable -- leaving the Promised Land feels like abandoning the promise. God says it is part of the plan.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -14735,7 +14735,7 @@
         {
           "number": 30,
           "text": "Israel said to Joseph, “Now let me die, since I have seen your face, that you are still alive.”",
-          "explainer": "Israel says to Joseph: 'Now let me die, since I have seen your face and know that you are still alive.' The grief of twenty-two years is finally released.",
+          "explainer": "Israel says to Joseph: 'Now let me die, since I have seen your face, that you are still alive.' The grief of twenty-two years is finally released.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14744,7 +14744,7 @@
         {
           "number": 31,
           "text": "Joseph said to his brothers, and to his father’s house, “I will go up, and speak with Pharaoh, and will tell him, ‘My brothers, and my father’s house, who were in the land of Canaan, have come to me.",
-          "explainer": "Joseph tells his brothers: 'I will go up and tell Pharaoh that my family has come from Canaan.'",
+          "explainer": "Joseph tells his brothers: 'I will go up, and speak with Pharaoh, and will tell him, “My brothers, and my father’s house, who were in the land of Canaan, have come to me.”'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14797,7 +14797,7 @@
         {
           "number": 1,
           "text": "Then Joseph went in and told Pharaoh, and said, “My father and my brothers, with their flocks, their herds, and all that they own, have come out of the land of Canaan; and behold, they are in the land of Goshen.”",
-          "explainer": "Joseph tells Pharaoh: 'My father and brothers, with their flocks, herds, and all they possess, have come from Canaan. They are in the land of Goshen.'",
+          "explainer": "Joseph tells Pharaoh: 'My father and my brothers, with their flocks, their herds, and all that they own, have come out of the land of Canaan; and behold, they are in the land of Goshen.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14833,7 +14833,7 @@
         {
           "number": 5,
           "text": "Pharaoh spoke to Joseph, saying, “Your father and your brothers have come to you.",
-          "explainer": "Pharaoh tells Joseph: 'Your father and brothers have come to you. The land of Egypt is before you. Settle them in the best of the land.'",
+          "explainer": "Pharaoh tells Joseph: 'Your father and your brothers have come to you. The land of Egypt is before you. Make your father and your brothers dwell in the best of the land.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14842,7 +14842,7 @@
         {
           "number": 6,
           "text": "The land of Egypt is before you. Make your father and your brothers dwell in the best of the land. Let them dwell in the land of Goshen. If you know any able men among them, then put them in charge of my livestock.”",
-          "explainer": "Pharaoh adds: 'If you know any capable men among them, put them in charge of my livestock.' The family is welcomed and employed.",
+          "explainer": "Pharaoh adds: 'If you know any able men among them, then put them in charge of my livestock.' The family is welcomed and employed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14875,7 +14875,7 @@
         {
           "number": 9,
           "text": "Jacob said to Pharaoh, “The days of the years of my pilgrimage are one hundred thirty years. Few and evil have been the days of the years of my life, and they have not attained to the days of the years of the life of my fathers in the days of their pilgrimage.”",
-          "explainer": "Jacob answers: 'The years of my sojourning are 130. Few and evil have been the years of my life, and they have not attained to the years of my fathers.' Jacob sees his life as brief and difficult compared to Abraham (175) and Isaac (180). His honesty is disarming.",
+          "explainer": "Jacob answers: 'The days of the years of my pilgrimage are one hundred thirty years. Few and evil have been the days of the years of my life, and they have not attained to the days of the years of the life of my fathers.' Jacob sees his life as brief and difficult compared to Abraham (175) and Isaac (180). His honesty is disarming.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14956,7 +14956,7 @@
         {
           "number": 18,
           "text": "When that year was ended, they came to him the second year, and said to him, “We will not hide from my lord how our money is all spent, and the herds of livestock are my lord’s. There is nothing left in the sight of my lord, but our bodies, and our lands.",
-          "explainer": "The next year they come again: 'Our money is gone, our herds belong to my lord. We have nothing left but our bodies and our land.'",
+          "explainer": "The next year they come again: 'We will not hide from my lord how our money is all spent, and the herds of livestock are my lord’s. There is nothing left in the sight of my lord, but our bodies, and our lands.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -14965,7 +14965,7 @@
         {
           "number": 19,
           "text": "Why should we die before your eyes, both we and our land? Buy us and our land for bread, and we and our land will be servants to Pharaoh. Give us seed, that we may live, and not die, and that the land won’t be desolate.”",
-          "explainer": "They offer: 'Buy us and our land in exchange for food. We will be servants to Pharaoh.' Famine drives people to surrender everything.",
+          "explainer": "They offer: 'Buy us and our land for bread, and we and our land will be servants to Pharaoh.' Famine drives people to surrender everything.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15055,7 +15055,7 @@
         {
           "number": 29,
           "text": "The time came near that Israel must die, and he called his son Joseph, and said to him, “If now I have found favor in your sight, please put your hand under my thigh, and deal kindly and truly with me. Please don’t bury me in Egypt,",
-          "explainer": "As death approaches, Jacob calls Joseph and says: 'Put your hand under my thigh and promise me: do not bury me in Egypt.'",
+          "explainer": "As death approaches, Jacob calls Joseph and says: 'Please put your hand under my thigh, and deal kindly and truly with me. Please don’t bury me in Egypt.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15064,7 +15064,7 @@
         {
           "number": 30,
           "text": "but when I sleep with my fathers, you shall carry me out of Egypt, and bury me in their burying place.”\nHe said, “I will do as you have said.”",
-          "explainer": "Jacob says: 'Carry me out of Egypt and bury me in my fathers' burial place.' Even in death, Jacob belongs to the Promised Land.",
+          "explainer": "Jacob says: 'carry me out of Egypt, and bury me in their burying place' burial place.' Even in death, Jacob belongs to the Promised Land.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15192,7 +15192,7 @@
         {
           "number": 11,
           "text": "Israel said to Joseph, “I didn’t think I would see your face, and behold, God has let me see your offspring also.”",
-          "explainer": "Jacob says: 'I never expected to see your face, and now God has let me see your children also.' Joy beyond imagination.",
+          "explainer": "Jacob says: 'I didn’t think I would see your face, and behold, God has let me see your offspring also.' Joy beyond imagination.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15237,7 +15237,7 @@
         {
           "number": 16,
           "text": "the angel who has redeemed me from all evil, bless the lads, and let my name be named on them, and the name of my fathers Abraham and Isaac. Let them grow into a multitude upon the earth.”",
-          "explainer": "'...the angel who has redeemed me from all evil, bless the boys.' Jacob calls God his shepherd and redeemer. After a life of struggle, he trusts the God who guided him.",
+          "explainer": "'the angel who has redeemed me from all evil, bless the lads.' Jacob calls God his shepherd and redeemer. After a life of struggle, he trusts the God who guided him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15264,7 +15264,7 @@
         {
           "number": 19,
           "text": "His father refused, and said, “I know, my son, I know. He also will become a people, and he also will be great. However, his younger brother will be greater than he, and his offspring will become a multitude of nations.”",
-          "explainer": "Jacob refuses: 'I know, my son, I know. Manasseh too shall become a people. But his younger brother shall be greater.' The pattern of Genesis: the younger is chosen over the older. Isaac over Ishmael, Jacob over Esau, now Ephraim over Manasseh.",
+          "explainer": "Jacob refuses: 'I know, my son, I know. He also will become a people, and he also will be great. However, his younger brother will be greater than he.' The pattern of Genesis: the younger is chosen over the older. Isaac over Ishmael, Jacob over Esau, now Ephraim over Manasseh.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15273,7 +15273,7 @@
         {
           "number": 20,
           "text": "He blessed them that day, saying, “In you will Israel bless, saying, ‘God make you as Ephraim and as Manasseh’” He set Ephraim before Manasseh.",
-          "explainer": "Jacob's words became a living blessing. To this day many Jewish parents bless their sons on Sabbath evenings with, 'May God make you like Ephraim and Manasseh.'",
+          "explainer": "Jacob's words became a living blessing. To this day many Jewish parents bless their sons on Sabbath evenings with, 'God make you as Ephraim and as Manasseh.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15363,7 +15363,7 @@
         {
           "number": 5,
           "text": "“Simeon and Levi are brothers.\nTheir swords are weapons of violence.",
-          "explainer": "Simeon and Levi: 'Weapons of violence are their swords.' Jacob recalls the Shechem massacre.",
+          "explainer": "Simeon and Levi: 'Their swords are weapons of violence.' Jacob recalls the Shechem massacre.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15372,7 +15372,7 @@
         {
           "number": 6,
           "text": "My soul, don’t come into their council.\nMy glory, don’t be united to their assembly;\nfor in their anger they killed men.\nIn their self-will they hamstrung cattle.",
-          "explainer": "'Let my soul not enter their council.' Jacob distances himself from their violence.",
+          "explainer": "'My soul, don’t come into their council.' Jacob distances himself from their violence.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15390,7 +15390,7 @@
         {
           "number": 8,
           "text": "“Judah, your brothers will praise you.\nYour hand will be on the neck of your enemies.\nYour father’s sons will bow down before you.",
-          "explainer": "Judah: 'Your brothers shall praise you.' The name Judah (yehudah) is related to 'praise' (yadah). His brothers will bow before him.",
+          "explainer": "Judah: 'Your brothers will praise you.' The name Judah (yehudah) is related to 'praise' (yadah). His brothers will bow before him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15399,14 +15399,14 @@
         {
           "number": 9,
           "text": "Judah is a lion’s cub.\nFrom the prey, my son, you have gone up.\nHe stooped down, he crouched as a lion,\nas a lioness.\nWho will rouse him up?",
-          "explainer": "'Judah is a lion's cub.' The lion becomes the symbol of Judah's tribe and, later, of David's dynasty and Jesus Christ ('the Lion of the tribe of Judah').",
+          "explainer": "'Judah is a lion's cub.' The lion becomes the symbol of Judah's tribe and, later, of David's dynasty and Jesus Christ ('the Lion who is of the tribe of Judah').",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Revelation 5:5",
               "text": "One of the elders said to me, “Don’t weep. Behold, the Lion who is of the tribe of Judah, the Root of David, has overcome; he who opens the book and its seven seals.”",
-              "connection": "Revelation calls Jesus 'the Lion of the tribe of Judah,' drawing directly on Jacob's picture of Judah as a lion."
+              "connection": "Revelation calls Jesus 'the Lion who is of the tribe of Judah,' drawing directly on Jacob's picture of Judah as a lion."
             }
           ],
           "thenVsNow": null
@@ -15420,7 +15420,7 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "This oracle establishes Judah as the royal tribe. David, a descendant of Judah, becomes Israel's greatest king. The promise extends beyond David to an ultimate figure to whom all peoples give obedience.",
-            "now": "The promise points to Jesus Christ, the descendant of Judah and the 'Lion of the tribe of Judah' (Revelation 5:5), to whom all nations will give obedience. The scepter never finally departs from Judah, because Jesus reigns forever."
+            "now": "The promise points to Jesus Christ, the descendant of Judah and the 'Lion who is of the tribe of Judah' (Revelation 5:5), to whom all nations will give obedience. The scepter never finally departs from Judah, because Jesus reigns forever."
           },
           "twoViews": [
             {
@@ -15504,7 +15504,7 @@
         {
           "number": 18,
           "text": "I have waited for your salvation, Yahweh.",
-          "explainer": "Jacob interjects: 'I wait for your salvation, O LORD.' A prayer amid the blessings.",
+          "explainer": "Jacob interjects: 'I have waited for your salvation, Yahweh.' A prayer amid the blessings.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15513,7 +15513,7 @@
         {
           "number": 19,
           "text": "“A troop will press on Gad,\nbut he will press on their heel.",
-          "explainer": "Gad: 'Raiders shall raid him, but he shall raid at their heels.' Gad's territory (east of the Jordan) will face constant border attacks.",
+          "explainer": "Gad: 'A troop will press on Gad, but he will press on their heel.' Gad's territory (east of the Jordan) will face constant border attacks.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15522,7 +15522,7 @@
         {
           "number": 20,
           "text": "“Asher’s food will be rich.\nHe will produce royal dainties.",
-          "explainer": "Asher: 'His food shall be rich, and he shall yield royal delicacies.' Asher's coastal territory will produce fine food.",
+          "explainer": "Asher: 'Asher’s food will be rich. He will produce royal dainties.' Asher's coastal territory will produce fine food.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15585,7 +15585,7 @@
         {
           "number": 27,
           "text": "“Benjamin is a ravenous wolf.\nIn the morning he will devour the prey.\nAt evening he will divide the plunder.”",
-          "explainer": "Benjamin: 'A ravenous wolf; in the morning devouring the prey, in the evening dividing the spoil.' Benjamin's tribe will be fierce warriors. King Saul and the apostle Paul both come from Benjamin.",
+          "explainer": "Benjamin: 'A ravenous wolf. In the morning he will devour the prey. At evening he will divide the plunder.' Benjamin's tribe will be fierce warriors. King Saul and the apostle Paul both come from Benjamin.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15650,7 +15650,7 @@
     {
       "number": 50,
       "explainer": {
-        "summary": "Joseph weeps over his father, has him embalmed according to Egyptian custom, and leads a massive funeral procession to Canaan to bury Jacob in the cave of Machpelah. After the burial, the brothers fear that Joseph will now take revenge. Joseph delivers the theological climax of the entire book: 'You meant evil against me, but God meant it for good, to bring it about that many people should be kept alive.' Joseph dies at 110, is embalmed in Egypt, and makes his family swear to carry his bones back to the Promised Land when God visits them.",
+        "summary": "Joseph weeps over his father, has him embalmed according to Egyptian custom, and leads a massive funeral procession to Canaan to bury Jacob in the cave of Machpelah. After the burial, the brothers fear that Joseph will now take revenge. Joseph delivers the theological climax of the entire book: 'You meant evil against me, but God meant it for good, to bring to pass, as it is today, to save many people alive.' Joseph dies at 110, is embalmed in Egypt, and makes his family swear to carry his bones back to the Promised Land when God visits them.",
         "themes": [
           "Mourning and burial in the Promised Land",
           "The brothers' lingering fear",
@@ -15697,7 +15697,7 @@
         {
           "number": 4,
           "text": "When the days of weeping for him were past, Joseph spoke to the house of Pharaoh, saying, “If now I have found favor in your eyes, please speak in the ears of Pharaoh, saying,",
-          "explainer": "After the mourning period, Joseph asks Pharaoh's household to intercede: 'My father made me swear to bury him in Canaan.'",
+          "explainer": "After the mourning period, Joseph asks Pharaoh's household to intercede: 'My father made me swear, saying, “Behold, I am dying. Bury me in my grave which I have dug for myself in the land of Canaan.”'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15706,7 +15706,7 @@
         {
           "number": 5,
           "text": "‘My father made me swear, saying, “Behold, I am dying. Bury me in my grave which I have dug for myself in the land of Canaan.” Now therefore, please let me go up and bury my father, and I will come again.’”",
-          "explainer": "Joseph relays Jacob's dying wish: 'In my tomb that I hewed out for myself in Canaan, there shall you bury me.'",
+          "explainer": "Joseph relays Jacob's dying wish: 'Bury me in my grave which I have dug for myself in the land of Canaan.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15796,7 +15796,7 @@
         {
           "number": 15,
           "text": "When Joseph’s brothers saw that their father was dead, they said, “It may be that Joseph will hate us, and will fully pay us back for all the evil which we did to him.”",
-          "explainer": "Joseph's brothers fear: 'What if Joseph holds a grudge and pays us back for all the wrong we did to him?' The brothers have not fully grasped the depth of Joseph's forgiveness.",
+          "explainer": "Joseph's brothers fear: 'It may be that Joseph will hate us, and will fully pay us back for all the evil which we did to him?' The brothers have not fully grasped the depth of Joseph's forgiveness.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15832,7 +15832,7 @@
         {
           "number": 19,
           "text": "Joseph said to them, “Don’t be afraid, for am I in the place of God?",
-          "explainer": "Joseph says: 'Do not fear, for am I in the place of God?' Vengeance belongs to God, not to Joseph. He refuses to usurp God's prerogative.",
+          "explainer": "Joseph says: 'Don’t be afraid, for am I in the place of God?' Vengeance belongs to God, not to Joseph. He refuses to usurp God's prerogative.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -15841,7 +15841,7 @@
         {
           "number": 20,
           "text": "As for you, you meant evil against me, but God meant it for good, to bring to pass, as it is today, to save many people alive.",
-          "explainer": "Joseph delivers the theological summary of the entire book: 'As for you, you meant evil against me, but God meant it for good, to bring it about that many people should be kept alive, as they are today.' Two intentions existed simultaneously: human evil and divine good. God did not cause the evil but sovereignly directed it toward a redemptive outcome.",
+          "explainer": "Joseph delivers the theological summary of the entire book: 'As for you, you meant evil against me, but God meant it for good, to bring to pass, as it is today, to save many people alive.' Two intentions existed simultaneously: human evil and divine good. God did not cause the evil but sovereignly directed it toward a redemptive outcome.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -15859,7 +15859,7 @@
         {
           "number": 21,
           "text": "Now therefore don’t be afraid. I will nourish you and your little ones.” He comforted them, and spoke kindly to them.",
-          "explainer": "Joseph reassures them: 'Do not fear. I will provide for you and your little ones.' He speaks kindly to them. The forgiveness is complete and practical.",
+          "explainer": "Joseph reassures them: 'Don’t be afraid. I will nourish you and your little ones.' He speaks kindly to them. The forgiveness is complete and practical.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

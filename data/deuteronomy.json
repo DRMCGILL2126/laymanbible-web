@@ -12,7 +12,7 @@
     "explainer": {
       "overview": "Deuteronomy is Moses' farewell address to Israel, delivered on the plains of Moab as the nation prepares to cross the Jordan into the Promised Land. The title means 'second law' (from the Greek deuteronomion), but it is less a repetition of laws than a passionate sermon about what those laws mean and why they matter. Moses knows he will not cross the Jordan. He has one last chance to shape the hearts of the generation that will inherit what their parents forfeited. The book is structured as three speeches interwoven with laws, songs, and blessings, all building toward a single question: will this generation choose life or death, blessing or curse?",
       "historicalContext": "The setting is the final weeks of Moses' life, forty years after the Exodus. The entire adult generation that left Egypt has died in the wilderness, and their children now stand on the threshold of Canaan. Moses speaks as a dying father to his children -- with urgency, tenderness, and unflinching honesty about the past. The book's literary form closely resembles ancient Near Eastern treaty documents, with their structure of historical prologue, stipulations, blessings and curses, and witnesses. Its closest parallels are Hittite treaties of the second millennium BC, the era of Moses himself.",
-      "whyItMatters": "Deuteronomy is one of the Old Testament books most often quoted in the New Testament, alongside Psalms and Isaiah. Jesus uses it to rebuke Satan in the wilderness temptation (Matthew 4), citing Deuteronomy 8:3, 6:16, and 6:13. The Shema (6:4-5, 'Hear, O Israel: The Lord our God, the Lord is one') became the central confession of Jewish faith, and Jesus named its command to love God as the greatest commandment. Paul, Peter, and the author of Hebrews all draw heavily from Deuteronomy. Its vision of a society shaped by justice, compassion, and exclusive loyalty to God has influenced Western legal and ethical traditions for thousands of years.",
+      "whyItMatters": "Deuteronomy is one of the Old Testament books most often quoted in the New Testament, alongside Psalms and Isaiah. Jesus uses it to rebuke Satan in the wilderness temptation (Matthew 4), citing Deuteronomy 8:3, 6:16, and 6:13. The Shema (6:4-5, 'Hear, Israel, the Lord our God, the Lord is one') became the central confession of Jewish faith, and Jesus named its command to love God as the greatest commandment. Paul, Peter, and the author of Hebrews all draw heavily from Deuteronomy. Its vision of a society shaped by justice, compassion, and exclusive loyalty to God has influenced Western legal and ethical traditions for thousands of years.",
       "keyThemes": [
         "The Shema -- exclusive love for the one God",
         "Remember and do not forget -- memory as the foundation of faithfulness",
@@ -28,7 +28,7 @@
         "name": "Moses",
         "role": "Lawgiver, prophet, leader of Israel, preacher of Deuteronomy",
         "bio": "In Deuteronomy, Moses is primarily a preacher. Having led Israel for forty years, he delivers his final sermons with the passion and urgency of a man who knows he is about to die. He recounts history, restates the law, pleads for faithfulness, and confronts his people with the ultimate choice between life and death. His own exclusion from the Promised Land gives his words a poignant authority -- he asks them to do what he himself cannot.",
-        "culturalContext": "Deuteronomy 34:10 declares that 'no prophet has risen in Israel like Moses, whom the Lord knew face to face.' This assessment, written after Moses' death, establishes him as the standard against which all future prophets are measured."
+        "culturalContext": "Deuteronomy 34:10 declares that 'there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face.' This assessment, written after Moses' death, establishes him as the standard against which all future prophets are measured."
       },
       {
         "id": "joshua",
@@ -59,7 +59,7 @@
         "id": "mount_nebo",
         "name": "Mount Nebo",
         "description": "The mountain in the Abarim range from which Moses viewed the Promised Land before his death. From its summit, Moses could see Canaan spread out before him -- the land he had spent forty years leading Israel toward but would never enter.",
-        "culturalSignificance": "Mount Nebo became a symbol of unfulfilled longing -- seeing the goal but not reaching it. Moses' death there, with 'his eye undimmed and his vigor unabated,' adds to the pathos. He did not die of old age but by divine decree.",
+        "culturalSignificance": "Mount Nebo became a symbol of unfulfilled longing -- seeing the goal but not reaching it. Moses' death there, with 'his eye was not dim, nor his strength gone,' adds to the pathos. He did not die of old age but by divine decree.",
         "modernLocation": "Mount Nebo (Arabic Jabal Nibu) in modern Jordan, about 10 km northwest of Madaba.",
         "latitude": 31.767,
         "longitude": 35.726
@@ -68,7 +68,7 @@
         "id": "horeb",
         "name": "Horeb (Sinai)",
         "description": "Deuteronomy consistently uses 'Horeb' rather than 'Sinai' for the mountain where God gave the law. This is where the covenant was first established, where the Ten Commandments were spoken from the fire, and where Israel made and worshiped the golden calf.",
-        "culturalSignificance": "Horeb is the reference point for everything in Deuteronomy. Moses repeatedly says 'the Lord spoke to you at Horeb' -- making the current generation present at the original covenant event, even though most of them were children at the time.",
+        "culturalSignificance": "Horeb is the reference point for everything in Deuteronomy. Moses repeatedly says 'Yahweh spoke to you in Horeb' -- making the current generation present at the original covenant event, even though most of them were children at the time.",
         "modernLocation": "Traditionally identified with Jebel Musa in the southern Sinai Peninsula, Egypt.",
         "latitude": 28.54,
         "longitude": 33.97
@@ -116,7 +116,7 @@
       },
       {
         "date": "c. 1406 BC",
-        "event": "The Shema declared: 'Hear, O Israel: The Lord our God, the Lord is one'",
+        "event": "The Shema declared: 'Hear, Israel, the Lord our God, the Lord is one'",
         "isThisBook": true
       },
       {
@@ -177,7 +177,7 @@
           "transliteration": "devarim",
           "translatedAs": "Words / things / matters",
           "meaning": "Plural of davar, which can mean a spoken word, a matter, or an event; here it names Moses' spoken addresses, and it became the book's Hebrew title.",
-          "significance": "The Hebrew title of Deuteronomy is 'Devarim' ('Words'), taken from the opening phrase 'These are the words Moses spoke.' The title captures the book's nature: it is fundamentally about words -- Moses' words, God's words, and the power of spoken commitment."
+          "significance": "The Hebrew title of Deuteronomy is 'Devarim' ('Words'), taken from the opening phrase 'These are the words which Moses spoke.' The title captures the book's nature: it is fundamentally about words -- Moses' words, God's words, and the power of spoken commitment."
         }
       ],
       "verses": [
@@ -365,7 +365,7 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "The instruction not to fear the powerful when judging was necessary because ancient courts were vulnerable to intimidation by the wealthy and connected.",
-            "now": "Judicial impartiality remains an ideal that requires constant vigilance. The principle that 'judgment belongs to God' means human judges are accountable to a higher standard."
+            "now": "Judicial impartiality remains an ideal that requires constant vigilance. The principle that 'the judgment is God’s' means human judges are accountable to a higher standard."
           }
         },
         {
@@ -407,7 +407,7 @@
         {
           "number": 22,
           "text": "You came near to me, everyone of you, and said, “Let us send men before us, that they may search the land for us, and bring us word again of the way by which we must go up, and the cities to which we shall come.”",
-          "explainer": "The people propose: 'Let us send men ahead to spy out the land and bring back a report about the route and the towns we will come to.'",
+          "explainer": "The people propose: 'Let us send men before us, that they may search the land for us, and bring us word again of the way by which we must go up, and the cities to which we shall come.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -434,7 +434,7 @@
         {
           "number": 25,
           "text": "They took some of the fruit of the land in their hands, and brought it down to us, and brought us word again, and said, “It is a good land which Yahweh our God gives to us.”",
-          "explainer": "They bring back fruit from the land and report: 'It is a good land that the Lord our God is giving us.'",
+          "explainer": "They bring back fruit from the land and report: 'It is a good land which Yahweh our God gives to us.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -461,7 +461,7 @@
         {
           "number": 28,
           "text": "Where are we going up? Our brothers have made our heart melt, saying, ‘The people are greater and taller than we. The cities are great and fortified up to the sky. Moreover we have seen the sons of the Anakim there!’”",
-          "explainer": "The people's fear: 'Where can we go? Our brothers have made our hearts melt, saying the people are stronger and taller, the cities are large with walls up to the sky, and we even saw the Anakites there.'",
+          "explainer": "The people's fear: 'Where are we going up? Our brothers have made our heart melt, saying, The people are greater and taller than we. The cities are great and fortified up to the sky. Moreover we have seen the sons of the Anakim there!'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -499,7 +499,7 @@
             }
           ],
           "thenVsNow": {
-            "then": "The image of God carrying Israel 'as a father carries his son' is one of the most tender descriptions of God in the Old Testament. It contrasts starkly with the people's accusation that God hates them.",
+            "then": "The image of God carrying Israel 'as a man does bear his son' is one of the most tender descriptions of God in the Old Testament. It contrasts starkly with the people's accusation that God hates them.",
             "now": "The paternal imagery challenges both sentimental and harsh views of God. A father who carries his child also disciplines, corrects, and sometimes allows the child to face consequences."
           }
         },
@@ -557,7 +557,7 @@
         {
           "number": 37,
           "text": "Also Yahweh was angry with me for your sakes, saying, “You also shall not go in there.",
-          "explainer": "Because of you the Lord became angry with me also and said: 'You shall not enter it either.'",
+          "explainer": "Because of you the Lord became angry with me also and said: 'You also shall not go in there.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -596,7 +596,7 @@
         {
           "number": 41,
           "text": "Then you answered and said to me, “We have sinned against Yahweh, we will go up and fight, according to all that Yahweh our God commanded us.” Every man of you put on his weapons of war, and presumed to go up into the hill country.",
-          "explainer": "Then the people confess: 'We have sinned against the Lord.' They arm themselves and rashly try to march up into the hill country.",
+          "explainer": "Then the people confess: 'We have sinned against Yahweh.' They arm themselves and rashly try to march up into the hill country.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -907,7 +907,7 @@
         {
           "number": 24,
           "text": "“Rise up, take your journey, and pass over the valley of the Arnon: behold, I have given into your hand Sihon the Amorite, king of Heshbon, and his land; begin to possess it, and contend with him in battle.",
-          "explainer": "God commands: 'Set out now and cross the Arnon Gorge. I have given into your hand Sihon the Amorite, king of Heshbon. Begin to take possession and engage him in battle.'",
+          "explainer": "God commands: 'Rise up, take your journey, and pass over the valley of the Arnon: behold, I have given into your hand Sihon the Amorite, king of Heshbon, and his land; begin to possess it, and contend with him in battle.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1061,7 +1061,7 @@
           "transliteration": "rav-lakh",
           "translatedAs": "Enough for you / it is sufficient",
           "meaning": "Literally 'much to you' -- an idiom for 'you have had plenty' or 'that is enough,' used to close a subject firmly.",
-          "significance": "God's answer to Moses' plea is 'rav-lakh' -- 'enough!' A plural form of the same idiom appears in Korah's rebellion: the rebels threw it at Moses and Aaron ('You take too much on yourselves,' Numbers 16:3), and Moses threw it back at them (16:7). Now God uses it to close the matter with Moses himself."
+          "significance": "God's answer to Moses' plea is 'rav-lakh' -- 'enough!' A plural form of the same idiom appears in Korah's rebellion: the rebels threw it at Moses and Aaron ('You take too much on yourself,' Numbers 16:3), and Moses threw it back at them (16:7). Now God uses it to close the matter with Moses himself."
         }
       ],
       "verses": [
@@ -1181,7 +1181,7 @@
         {
           "number": 13,
           "text": "and the rest of Gilead, and all Bashan, the kingdom of Og, I gave to the half-tribe of Manasseh; all the region of Argob, even all Bashan. (The same is called the land of Rephaim.",
-          "explainer": "The rest of Gilead and all of Bashan went to half the tribe of Manasseh. The note that Bashan was 'called the land of the Rephaim' reminds readers that God gave Israel territory once linked with fearsome giants.",
+          "explainer": "The rest of Gilead and all of Bashan went to half the tribe of Manasseh. The note that Bashan was 'called the land of Rephaim' reminds readers that God gave Israel territory once linked with fearsome giants.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1226,7 +1226,7 @@
         {
           "number": 18,
           "text": "I commanded you at that time, saying, “Yahweh your God has given you this land to possess it. You shall pass over armed before your brothers the children of Israel, all the men of valor.",
-          "explainer": "Moses commands these tribes: 'The Lord your God has given you this land. But all your armed men must cross over ahead of your fellow Israelites.'",
+          "explainer": "Moses commands these tribes: 'Yahweh your God has given you this land to possess it. You shall pass over armed before your brothers the children of Israel, all the men of valor.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1307,14 +1307,14 @@
         {
           "number": 26,
           "text": "But Yahweh was angry with me for your sakes, and didn’t listen to me. Yahweh said to me, “Let this satisfy you. Speak no more to me of this matter.",
-          "explainer": "But because of you the Lord was angry with me and would not listen. 'That is enough,' the Lord says. 'Do not speak to me anymore about this matter.'",
+          "explainer": "But because of you the Lord was angry with me and would not listen. 'That is enough,' the Lord says. 'Speak no more to me of this matter.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Numbers 20:12",
               "text": "Yahweh said to Moses and Aaron, “Because you didn’t believe in me, to sanctify me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them.”",
-              "connection": "The original verdict at Meribah. God's finality here -- 'do not speak to me anymore about this' -- closes the door permanently."
+              "connection": "The original verdict at Meribah. God's finality here -- 'Speak no more to me of this matter' -- closes the door permanently."
             }
           ],
           "thenVsNow": null
@@ -1473,7 +1473,7 @@
         {
           "number": 10,
           "text": "the day that you stood before Yahweh your God in Horeb, when Yahweh said to me, “Assemble the people to me, and I will make them hear my words, that they may learn to fear me all the days that they live on the earth, and that they may teach their children.”",
-          "explainer": "Remember the day you stood before the Lord your God at Horeb, when he said: 'Assemble the people before me to hear my words so that they may learn to revere me as long as they live and may teach their children.'",
+          "explainer": "Remember the day you stood before the Lord your God at Horeb, when he said: 'Assemble the people to me, and I will make them hear my words, that they may learn to fear me all the days that they live on the earth, and that they may teach their children.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1906,7 +1906,7 @@
         {
           "number": 3,
           "text": "Yahweh didn’t make this covenant with our fathers, but with us, even us, who are all of us here alive today.",
-          "explainer": "Moses makes a striking claim: the covenant was made not just with the parents, but with 'us, who are all here alive today.' Every generation must see itself as standing at Sinai, personally responsible to God.",
+          "explainer": "Moses makes a striking claim: the covenant was made not just with the parents, but with 'us, who are all of us here alive today.' Every generation must see itself as standing at Sinai, personally responsible to God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2125,7 +2125,7 @@
         {
           "number": 24,
           "text": "and you said, “Behold, Yahweh our God has shown us his glory and his greatness, and we have heard his voice out of the middle of the fire. We have seen today that God does speak with man, and he lives.",
-          "explainer": "You said: 'The Lord our God has shown us his glory and majesty, and we have heard his voice from the fire. Today we have seen that a person can live even if God speaks with them.'",
+          "explainer": "You said: 'Behold, Yahweh our God has shown us his glory and his greatness, and we have heard his voice out of the middle of the fire. We have seen today that God does speak with man, and he lives.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2161,7 +2161,7 @@
         {
           "number": 28,
           "text": "Yahweh heard the voice of your words, when you spoke to me; and Yahweh said to me, “I have heard the voice of the words of this people, which they have spoken to you. They have well said all that they have spoken.",
-          "explainer": "The Lord hears their words and says to Moses: 'I have heard what this people said to you. Everything they said was good.'",
+          "explainer": "The Lord hears their words and says to Moses: 'I have heard the voice of the words of this people, which they have spoken to you. They have well said all that they have spoken.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2223,7 +2223,7 @@
     {
       "number": 6,
       "explainer": {
-        "summary": "Chapter 6 contains the Shema -- the most important declaration in Jewish faith: 'Hear, O Israel: The Lord our God, the Lord is one. Love the Lord your God with all your heart and with all your soul and with all your strength.' Moses commands that these words be taught constantly, bound on hands and foreheads, written on doorframes. He warns against forgetting God in prosperity and testing God as they did at Massah. The chapter defines the heart of Deuteronomy: total, undivided love for God.",
+        "summary": "Chapter 6 contains the Shema -- the most important declaration in Jewish faith: 'Hear, Israel: Yahweh is our God. Yahweh is one. You shall love Yahweh your God with all your heart, with all your soul, and with all your might.' Moses commands that these words be taught constantly, bound on hands and foreheads, written on doorframes. He warns against forgetting God in prosperity and testing God as they did at Massah. The chapter defines the heart of Deuteronomy: total, undivided love for God.",
         "themes": [
           "The Shema as Israel's central confession",
           "Love God with all heart, soul, and strength",
@@ -2289,7 +2289,7 @@
             {
               "reference": "Mark 12:29",
               "text": "Jesus answered, “The greatest is, ‘Hear, Israel, the Lord our God, the Lord is one:",
-              "connection": "When asked which commandment is the greatest, Jesus quotes the Shema: 'The most important one is this: Hear, O Israel: The Lord our God, the Lord is one.'"
+              "connection": "When asked which commandment is the greatest, Jesus quotes the Shema: 'The greatest is, ‘Hear, Israel, the Lord our God, the Lord is one.’'"
             }
           ],
           "thenVsNow": null
@@ -2304,7 +2304,7 @@
             {
               "reference": "Matthew 22:37-38",
               "text": "Jesus said to him, “‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’ This is the first and great commandment.",
-              "connection": "Jesus calls this 'the first and greatest commandment,' placing it above all other obligations."
+              "connection": "Jesus calls this 'the first and great commandment,' placing it above all other obligations."
             }
           ],
           "thenVsNow": null
@@ -2398,7 +2398,7 @@
             {
               "reference": "Matthew 4:10",
               "text": "Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”",
-              "connection": "Jesus quotes this verse to Satan: 'Worship the Lord your God, and serve him only.' It was Jesus' final defense against temptation."
+              "connection": "Jesus quotes this verse to Satan: 'You shall worship the Lord your God, and you shall serve him only.' It was Jesus' final defense against temptation."
             }
           ],
           "thenVsNow": null
@@ -2431,7 +2431,7 @@
             {
               "reference": "Matthew 4:7",
               "text": "Jesus said to him, “Again, it is written, ‘You shall not test the Lord, your God.’”",
-              "connection": "Jesus quotes this verse when Satan tempts him to throw himself from the temple: 'Do not put the Lord your God to the test.'"
+              "connection": "Jesus quotes this verse when Satan tempts him to throw himself from the temple: 'You shall not test the Lord, your God.'"
             }
           ],
           "thenVsNow": null
@@ -2818,7 +2818,7 @@
     {
       "number": 8,
       "explainer": {
-        "summary": "Moses commands Israel to remember the forty years of wilderness testing, where God humbled them and fed them manna to teach them that 'man does not live on bread alone but on every word that comes from the mouth of the Lord.' He warns that prosperity in the Promised Land will tempt them to forget God and believe their wealth is self-made. The chapter is Deuteronomy's most sustained meditation on the spiritual danger of material abundance.",
+        "summary": "Moses commands Israel to remember the forty years of wilderness testing, where God humbled them and fed them manna to teach them that 'man does not live by bread only, but man lives by every word that proceeds out of Yahweh’s mouth.' He warns that prosperity in the Promised Land will tempt them to forget God and believe their wealth is self-made. The chapter is Deuteronomy's most sustained meditation on the spiritual danger of material abundance.",
         "themes": [
           "Wilderness as divine testing ground",
           "Man does not live on bread alone",
@@ -3010,7 +3010,7 @@
         {
           "number": 17,
           "text": "and lest you say in your heart, “My power and the might of my hand has gotten me this wealth.”",
-          "explainer": "This is the self-made boast Moses fears most: 'My own power got me this.' It is the natural conclusion of a heart that has forgotten God. Moses puts the thought into words so Israel can recognize it when it rises in them.",
+          "explainer": "This is the self-made boast Moses fears most: 'My power and the might of my hand has gotten me this wealth.' It is the natural conclusion of a heart that has forgotten God. Moses puts the thought into words so Israel can recognize it when it rises in them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3026,7 +3026,7 @@
             {
               "reference": "James 1:17",
               "text": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation, nor turning shadow.",
-              "connection": "'Every good and perfect gift is from above, coming down from the Father of the heavenly lights.' The New Testament affirms this principle."
+              "connection": "'Every good gift and every perfect gift is from above, coming down from the Father of lights.' The New Testament affirms this principle."
             }
           ],
           "thenVsNow": null
@@ -3057,7 +3057,7 @@
     {
       "number": 9,
       "explainer": {
-        "summary": "Moses demolishes any notion that Israel deserves the Promised Land. He declares emphatically: 'It is not because of your righteousness or your integrity that you are going in to take their land.' The Canaanites are being driven out because of their wickedness, and the land is given to fulfill God's oath to the patriarchs. Moses then recounts Israel's long history of rebellion -- the golden calf, Taberah, Massah, Kibroth-hattaavah, and Kadesh-barnea -- to prove that Israel is a 'stiff-necked people.'",
+        "summary": "Moses demolishes any notion that Israel deserves the Promised Land. He declares emphatically: 'Not for your righteousness, or for the uprightness of your heart, do you go in to possess their land.' The Canaanites are being driven out because of their wickedness, and the land is given to fulfill God's oath to the patriarchs. Moses then recounts Israel's long history of rebellion -- the golden calf, Taberah, Massah, Kibroth-hattaavah, and Kadesh-barnea -- to prove that Israel is a 'stiff-necked people.'",
         "themes": [
           "Not because of your righteousness -- grace, not merit",
           "The Canaanites expelled for their wickedness",
@@ -3178,7 +3178,7 @@
             {
               "reference": "Exodus 31:18",
               "text": "He gave to Moses, when he finished speaking with him on Mount Sinai, the two tablets of the testimony, stone tablets, written with God’s finger.",
-              "connection": "The tablets 'written by the finger of God' emphasize the divine origin of the commandments. No human hand was involved in producing them."
+              "connection": "The tablets 'written with God’s finger' emphasize the divine origin of the commandments. No human hand was involved in producing them."
             }
           ],
           "thenVsNow": null
@@ -3514,7 +3514,7 @@
             {
               "reference": "Micah 6:8",
               "text": "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?",
-              "connection": "The prophet Micah offers a similar distillation: 'What does the Lord require of you? To act justly, love mercy, and walk humbly with your God.'"
+              "connection": "The prophet Micah offers a similar distillation: 'What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?'"
             }
           ],
           "thenVsNow": null
@@ -3559,7 +3559,7 @@
             {
               "reference": "Romans 2:28-29",
               "text": "For he is not a Jew who is one outwardly, neither is that circumcision which is outward in the flesh; but he is a Jew who is one inwardly, and circumcision is that of the heart, in the spirit not in the letter; whose praise is not from men, but from God.",
-              "connection": "Paul develops this concept: 'A person is not a Jew who is one only outwardly, nor is circumcision merely outward and physical. A person is a Jew who is one inwardly, and circumcision is circumcision of the heart.'"
+              "connection": "Paul develops this concept: 'For he is not a Jew who is one outwardly, neither is that circumcision which is outward in the flesh; but he is a Jew who is one inwardly, and circumcision is that of the heart.'"
             }
           ],
           "thenVsNow": null
@@ -3583,7 +3583,7 @@
             {
               "reference": "James 1:27",
               "text": "Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world.",
-              "connection": "James defines pure religion as caring for 'orphans and widows in their distress' -- directly echoing this verse's priority for the vulnerable."
+              "connection": "James defines pure religion as caring for 'the fatherless and widows in their affliction' -- directly echoing this verse's priority for the vulnerable."
             }
           ],
           "thenVsNow": null
@@ -3749,7 +3749,7 @@
         {
           "number": 10,
           "text": "For the land, where you go in to possess, isn’t like the land of Egypt, that you came out of, where you sowed your seed, and watered it with your foot, as a garden of herbs;",
-          "explainer": "Egypt's farming depended on the Nile and irrigation channels. 'Watering with your foot' probably refers to opening and closing small mud channels with the foot, or treading a water wheel. Farming there was predictable and largely under human control.",
+          "explainer": "Egypt's farming depended on the Nile and irrigation channels. 'watered it with your foot' probably refers to opening and closing small mud channels with the foot, or treading a water wheel. Farming there was predictable and largely under human control.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3827,7 +3827,7 @@
             {
               "reference": "1 Kings 17:1",
               "text": "Elijah the Tishbite, who was one of the settlers of Gilead, said to Ahab, “As Yahweh, the God of Israel, lives, before whom I stand, there shall not be dew nor rain these years, but according to my word.”",
-              "connection": "Elijah's announcement of drought fulfills this warning: 'As the Lord, the God of Israel, lives, there will be neither dew nor rain in the next few years except at my word.'"
+              "connection": "Elijah's announcement of drought fulfills this warning: 'As Yahweh, the God of Israel, lives, before whom I stand, there shall not be dew nor rain these years, but according to my word.'"
             }
           ],
           "thenVsNow": null
@@ -3995,7 +3995,7 @@
           "transliteration": "hammaqom",
           "translatedAs": "the place",
           "meaning": "The one sanctuary God himself would select 'to put his name there' -- the only legitimate site for Israel's sacrifices.",
-          "significance": "The phrase 'the place the Lord your God will choose' appears over twenty times in Deuteronomy. This unnamed place will eventually be Jerusalem, but Moses does not name it. The ambiguity maintains divine prerogative: God chooses where to be worshiped, not the people."
+          "significance": "The phrase 'the place which Yahweh your God shall choose' appears over twenty times in Deuteronomy. This unnamed place will eventually be Jerusalem, but Moses does not name it. The ambiguity maintains divine prerogative: God chooses where to be worshiped, not the people."
         }
       ],
       "verses": [
@@ -4079,7 +4079,7 @@
         {
           "number": 8,
           "text": "You shall not do all the things that we do here today, every man whatever is right in his own eyes;",
-          "explainer": "In the wilderness, worship had been irregular, with 'every man doing whatever is right in his own eyes.' The same phrase later describes the chaos of the Judges era (Judges 21:25).",
+          "explainer": "In the wilderness, worship had been irregular, with 'every man whatever is right in his own eyes.' The same phrase later describes the chaos of the Judges era (Judges 21:25).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4238,7 +4238,7 @@
         {
           "number": 25,
           "text": "You shall not eat it; that it may go well with you, and with your children after you, when you shall do that which is right in Yahweh’s eyes.",
-          "explainer": "Keeping this rule is tied to blessing -- 'that it may go well with you and your children.' Faithfulness in what might seem a small matter shows a heart set on doing what is right in God's eyes.",
+          "explainer": "Keeping this rule is tied to blessing -- 'that it may go well with you, and with your children.' Faithfulness in what might seem a small matter shows a heart set on doing what is right in God's eyes.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4361,7 +4361,7 @@
             {
               "reference": "Matthew 7:22-23",
               "text": "Many will tell me in that day, ‘Lord, Lord, didn’t we prophesy in your name, in your name cast out demons, and in your name do many mighty works?’ Then I will tell them, ‘I never knew you. Depart from me, you who work iniquity.’",
-              "connection": "Jesus warns: 'Many will say to me on that day, Lord, Lord, did we not prophesy in your name and perform many miracles? Then I will tell them plainly, I never knew you.'"
+              "connection": "Jesus warns: 'Many will tell me in that day, ‘Lord, Lord, didn’t we prophesy in your name, in your name cast out demons, and in your name do many mighty works?’ Then I will tell them, ‘I never knew you.’'"
             }
           ],
           "thenVsNow": null
@@ -4467,7 +4467,7 @@
           "culturalNotes": [
             {
               "title": "Investigation Before Judgment",
-              "note": "The requirement to 'inquire, probe, and investigate thoroughly' before acting establishes due process even in cases of communal apostasy. No town can be destroyed on rumor alone -- evidence must be verified."
+              "note": "The requirement to 'inquire, and make search, and ask diligently' before acting establishes due process even in cases of communal apostasy. No town can be destroyed on rumor alone -- evidence must be verified."
             }
           ],
           "crossReferences": [],
@@ -4874,8 +4874,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The bold declaration that there 'need be no poor' among God's people is aspirational: if Israel obeys fully, God's blessing will be so abundant that poverty will be eliminated.",
-            "now": "This verse has been cited throughout history as the standard against which economic systems are measured. The New Testament echoes it in Acts 4:34: 'There were no needy persons among them.'"
+            "then": "The bold declaration that there 'there shall be no poor' among God's people is aspirational: if Israel obeys fully, God's blessing will be so abundant that poverty will be eliminated.",
+            "now": "This verse has been cited throughout history as the standard against which economic systems are measured. The New Testament echoes it in Acts 4:34: 'neither was there among them any who lacked.'"
           }
         },
         {
@@ -5016,7 +5016,7 @@
             {
               "reference": "Psalm 40:6",
               "text": "Sacrifice and offering you didn’t desire. You have opened my ears. You have not required burnt offering and sin offering.",
-              "connection": "'My ears you have opened' (literally 'dug') may allude to this ceremony, with the psalmist expressing voluntary dedication to God's service."
+              "connection": "'You have opened my ears' (literally 'dug') may allude to this ceremony, with the psalmist expressing voluntary dedication to God's service."
             }
           ],
           "thenVsNow": null
@@ -5403,7 +5403,7 @@
             {
               "reference": "Matthew 18:16",
               "text": "But if he doesn’t listen, take one or two more with you, that at the mouth of two or three witnesses every word may be established.",
-              "connection": "Jesus incorporates the two-witness principle into church discipline: 'Take one or two others along, so that every matter may be established by the testimony of two or three witnesses.'"
+              "connection": "Jesus incorporates the two-witness principle into church discipline: 'take one or two more with you, that at the mouth of two or three witnesses every word may be established.'"
             }
           ],
           "thenVsNow": null
@@ -5429,7 +5429,7 @@
         {
           "number": 9,
           "text": "You shall come to the priests who are Levites, and to the judge who shall be in those days. You shall inquire, and they shall give you the verdict.",
-          "explainer": "Hard cases went to a central court staffed by Levitical priests and a presiding judge. The priests brought knowledge of God's law, and the judge brought legal experience. 'The judge in those days' means whoever held the office at the time -- the system did not depend on Moses personally.",
+          "explainer": "Hard cases went to a central court staffed by Levitical priests and a presiding judge. The priests brought knowledge of God's law, and the judge brought legal experience. 'The judge who shall be in those days' means whoever held the office at the time -- the system did not depend on Moses personally.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5438,7 +5438,7 @@
         {
           "number": 10,
           "text": "You shall do according to the decisions of the verdict which they shall give you from that place which Yahweh chooses. You shall observe to do according to all that they shall teach you:",
-          "explainer": "Rulings from the central court were final and binding. Without such an authority, difficult disputes could drag on forever or end in private revenge. Placing the court at 'the place Yahweh chooses' linked the nation's highest justice with God's own sanctuary.",
+          "explainer": "Rulings from the central court were final and binding. Without such an authority, difficult disputes could drag on forever or end in private revenge. Placing the court at 'the place which Yahweh your God chooses' linked the nation's highest justice with God's own sanctuary.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5747,7 +5747,7 @@
         {
           "number": 16,
           "text": "This is according to all that you desired of Yahweh your God in Horeb in the day of the assembly, saying, “Let me not hear again Yahweh my God’s voice, neither let me see this great fire any more, that I not die.”",
-          "explainer": "For this is what you asked of the Lord your God at Horeb on the day of the assembly when you said, 'Let us not hear the voice of the Lord our God nor see this great fire anymore, or we will die.'",
+          "explainer": "For this is what you asked of the Lord your God at Horeb on the day of the assembly when you said, 'Let me not hear again Yahweh my God’s voice, neither let me see this great fire any more, that I not die.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5992,7 +5992,7 @@
             {
               "reference": "2 Corinthians 13:1",
               "text": "This is the third time I am coming to you. “At the mouth of two or three witnesses shall every word be established.”",
-              "connection": "Paul applies this principle to church discipline: 'Every matter must be established by the testimony of two or three witnesses.'"
+              "connection": "Paul applies this principle to church discipline: 'At the mouth of two or three witnesses shall every word be established.'"
             }
           ],
           "thenVsNow": null
@@ -6052,7 +6052,7 @@
             {
               "reference": "Matthew 5:38-39",
               "text": "“You have heard that it was said, ‘An eye for an eye, and a tooth for a tooth.’ But I tell you, don’t resist him who is evil; but whoever strikes you on your right cheek, turn to him the other also.",
-              "connection": "Jesus cites and reinterprets this principle: 'You have heard that it was said, Eye for eye, and tooth for tooth. But I tell you, do not resist an evil person.'"
+              "connection": "Jesus cites and reinterprets this principle: 'You have heard that it was said, ‘An eye for an eye, and a tooth for a tooth.’ But I tell you, don’t resist him who is evil.'"
             }
           ],
           "thenVsNow": null
@@ -6122,7 +6122,7 @@
         {
           "number": 5,
           "text": "The officers shall speak to the people, saying, “What man is there who has built a new house, and has not dedicated it? Let him go and return to his house, lest he die in the battle, and another man dedicate it.",
-          "explainer": "The officers shall say to the army: 'Has anyone built a new house and not yet begun to live in it? Let him go home, or he may die in battle and someone else may begin to live in it.'",
+          "explainer": "The officers shall say to the army: 'What man is there who has built a new house, and has not dedicated it? Let him go and return to his house, lest he die in the battle, and another man dedicate it.'",
           "annotations": [],
           "culturalNotes": [
             {
@@ -6157,7 +6157,7 @@
         {
           "number": 8,
           "text": "The officers shall speak further to the people, and they shall say, “What man is there who is fearful and faint-hearted? Let him go and return to his house, lest his brother’s heart melt as his heart.”",
-          "explainer": "Then the officers shall add: 'Is anyone afraid or fainthearted? Let him go home so that his fellow soldiers will not become disheartened too.'",
+          "explainer": "Then the officers shall add: 'What man is there who is fearful and faint-hearted? Let him go and return to his house, lest his brother’s heart melt as his heart.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -6208,7 +6208,7 @@
         {
           "number": 13,
           "text": "When Yahweh your God delivers it into your hand, you shall strike every male of it with the edge of the sword;",
-          "explainer": "If a distant city refused peace and fought, its fighting men were to be killed once it fell. The phrase 'when Yahweh delivers it' frames the victory as God's doing. The practice was severe, yet in line with ancient warfare -- and women and children were spared, as the next verse shows.",
+          "explainer": "If a distant city refused peace and fought, its fighting men were to be killed once it fell. The phrase 'when Yahweh your God delivers it' frames the victory as God's doing. The practice was severe, yet in line with ancient warfare -- and women and children were spared, as the next verse shows.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6307,7 +6307,7 @@
           "transliteration": "talah",
           "translatedAs": "Hang / suspend",
           "meaning": "To hang or suspend. In verses 22-23 it describes displaying the body of an executed criminal on a tree or pole as a public warning -- a display that had to end by sundown.",
-          "significance": "The command that a hanged person's body must not remain overnight is connected to the declaration that such a person is 'under God's curse.' Paul quotes this in Galatians 3:13 to explain Christ's crucifixion: 'Christ redeemed us from the curse of the law by becoming a curse for us.'"
+          "significance": "The command that a hanged person's body must not remain overnight is connected to the declaration that such a person is 'under God's curse.' Paul quotes this in Galatians 3:13 to explain Christ's crucifixion: 'Christ redeemed us from the curse of the law, having become a curse for us.'"
         }
       ],
       "verses": [
@@ -6532,7 +6532,7 @@
             {
               "reference": "Galatians 3:13",
               "text": "Christ redeemed us from the curse of the law, having become a curse for us. For it is written, “Cursed is everyone who hangs on a tree,”",
-              "connection": "Paul quotes this verse: 'Christ redeemed us from the curse of the law by becoming a curse for us, for it is written: Cursed is everyone who is hung on a pole.'"
+              "connection": "Paul quotes this verse: 'Christ redeemed us from the curse of the law, having become a curse for us. For it is written, Cursed is everyone who hangs on a tree.'"
             }
           ],
           "thenVsNow": null
@@ -6668,7 +6668,7 @@
             {
               "reference": "2 Corinthians 6:14",
               "text": "Don’t be unequally yoked with unbelievers, for what fellowship have righteousness and iniquity? Or what fellowship has light with darkness?",
-              "connection": "Paul applies this image metaphorically: 'Do not be yoked together with unbelievers.' The unequal yoke represents a mismatch that harms both parties."
+              "connection": "Paul applies this image metaphorically: 'Don’t be unequally yoked with unbelievers.' The unequal yoke represents a mismatch that harms both parties."
             }
           ],
           "thenVsNow": null
@@ -6692,7 +6692,7 @@
             {
               "reference": "Matthew 9:20",
               "text": "Behold, a woman who had an issue of blood for twelve years came behind him, and touched the fringe of his garment;",
-              "connection": "The woman with the hemorrhage touched 'the edge of his cloak' -- likely the tassels (tzitzit) prescribed here, which represented covenant commitment."
+              "connection": "The woman with the hemorrhage touched 'the fringe of his garment' -- likely the tassels (tzitzit) prescribed here, which represented covenant commitment."
             }
           ],
           "thenVsNow": null
@@ -6736,7 +6736,7 @@
         {
           "number": 17,
           "text": "Behold, he has accused her of shameful things, saying, ‘I didn’t find in your daughter the tokens of virginity;’ and yet these are the tokens of my daughter’s virginity.” They shall spread the cloth before the elders of the city.",
-          "explainer": "Now he has slandered her and said, 'I did not find your daughter to be a virgin.' But here is the proof of my daughter's virginity. Then her parents shall display the cloth before the elders of the town.",
+          "explainer": "Now he has slandered her and said, 'I didn’t find in your daughter the tokens of virginity.' But here is the proof of my daughter's virginity. Then her parents shall display the cloth before the elders of the town.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -7183,7 +7183,7 @@
             {
               "reference": "Matthew 19:7-8",
               "text": "They asked him, “Why then did Moses command us to give her a bill of divorce, and divorce her?” He said to them, “Moses, because of the hardness of your hearts, allowed you to divorce your wives, but from the beginning it has not been so.",
-              "connection": "Jesus explains: 'Moses permitted you to divorce your wives because your hearts were hard. But it was not this way from the beginning.'"
+              "connection": "Jesus explains: 'Moses, because of the hardness of your hearts, allowed you to divorce your wives, but from the beginning it has not been so.'"
             }
           ],
           "thenVsNow": null
@@ -7427,7 +7427,7 @@
           "greek": "Hebrew: יִבּוּם (yibbum)",
           "transliteration": "yibbum",
           "translatedAs": "Levirate marriage",
-          "meaning": "Levirate marriage, from the verb yabam, 'to perform the duty of a brother-in-law.' When a man died childless, his brother married the widow so that a son could carry on the dead man's name and inheritance.",
+          "meaning": "Levirate marriage, from the verb yabam, 'perform the duty of a husband’s brother.' When a man died childless, his brother married the widow so that a son could carry on the dead man's name and inheritance.",
           "significance": "Levirate marriage (from Latin 'levir,' brother-in-law) required a man to marry his deceased brother's childless widow and produce an heir in the dead brother's name. The practice preserved the family name, kept land within the family, and provided for the widow."
         }
       ],
@@ -7460,7 +7460,7 @@
             {
               "reference": "2 Corinthians 11:24",
               "text": "Five times from the Jews I received forty stripes minus one.",
-              "connection": "Paul received 'forty lashes minus one' five times. Jewish practice reduced the maximum to thirty-nine to ensure the limit was never accidentally exceeded."
+              "connection": "Paul received 'forty stripes minus one' five times. Jewish practice reduced the maximum to thirty-nine to ensure the limit was never accidentally exceeded."
             }
           ],
           "thenVsNow": null
@@ -7475,7 +7475,7 @@
             {
               "reference": "1 Corinthians 9:9-10",
               "text": "For it is written in the law of Moses, “You shall not muzzle an ox while it treads out the grain.” Is it for the oxen that God cares, or does he say it assuredly for our sake? Yes, it was written for our sake, because he who plows ought to plow in hope, and he who threshes in hope should partake of his hope.",
-              "connection": "Paul applies this law to church ministry: 'Is it about oxen that God is concerned? Surely he says this for us, because those who plow and thresh should share in the harvest.'"
+              "connection": "Paul applies this law to church ministry: 'Is it for the oxen that God cares, or does he say it assuredly for our sake?'"
             }
           ],
           "thenVsNow": null
@@ -7597,7 +7597,7 @@
             {
               "reference": "Proverbs 11:1",
               "text": "A false balance is an abomination to Yahweh, but accurate weights are his delight.",
-              "connection": "'Dishonest scales are an abomination to the Lord, but accurate weights find his favor.' The prophets and wisdom literature repeatedly echo this concern."
+              "connection": "'A false balance is an abomination to Yahweh, but accurate weights are his delight.' The prophets and wisdom literature repeatedly echo this concern."
             }
           ],
           "thenVsNow": null
@@ -7640,7 +7640,7 @@
     {
       "number": 26,
       "explainer": {
-        "summary": "Moses concludes the law section with two liturgical declarations. First, when presenting firstfruits, the worshiper recites a creed beginning 'My father was a wandering Aramean' -- a compressed version of Israel's history from Jacob through the Exodus to the present. Second, every third year, the worshiper declares that tithes have been properly distributed to the Levite, foreigner, orphan, and widow. The chapter ends with a mutual declaration: Israel declares God as their God, and God declares Israel as his people.",
+        "summary": "Moses concludes the law section with two liturgical declarations. First, when presenting firstfruits, the worshiper recites a creed beginning 'My father was a Syrian ready to perish' -- a compressed version of Israel's history from Jacob through the Exodus to the present. Second, every third year, the worshiper declares that tithes have been properly distributed to the Levite, foreigner, orphan, and widow. The chapter ends with a mutual declaration: Israel declares God as their God, and God declares Israel as his people.",
         "themes": [
           "The firstfruits creed -- historical identity through worship",
           "Proper tithe distribution declared before God",
@@ -7682,7 +7682,7 @@
         {
           "number": 3,
           "text": "You shall come to the priest who shall be in those days, and tell him, “I profess today to Yahweh your God, that I have come to the land which Yahweh swore to our fathers to give us.”",
-          "explainer": "The worshiper's first words are a personal testimony: 'I have come into the land.' Generations later, each Israelite speaks as if he himself received God's ancient promise to Abraham, Isaac, and Jacob. Worship turns shared history into personal experience.",
+          "explainer": "The worshiper's first words are a personal testimony: 'I have come to the land.' Generations later, each Israelite speaks as if he himself received God's ancient promise to Abraham, Isaac, and Jacob. Worship turns shared history into personal experience.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7700,7 +7700,7 @@
         {
           "number": 5,
           "text": "You shall answer and say before Yahweh your God, “My father was a Syrian ready to perish. He went down into Egypt, and lived there, few in number. There he became a great, mighty, and populous nation.",
-          "explainer": "Then you shall declare before the Lord your God: 'My father was a wandering Aramean, and he went down into Egypt with a few people and lived there and became a great nation, powerful and numerous.'",
+          "explainer": "Then you shall declare before the Lord your God: 'My father was a Syrian ready to perish. He went down into Egypt, and lived there, few in number. There he became a great, mighty, and populous nation.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7781,7 +7781,7 @@
         {
           "number": 13,
           "text": "You shall say before Yahweh your God, “I have put away the holy things out of my house, and also have given them to the Levite, to the foreigner, to the fatherless, and to the widow, according to all your commandment which you have commanded me. I have not transgressed any of your commandments, neither have I forgotten them.",
-          "explainer": "Then say to the Lord your God: 'I have removed from my house the sacred portion and have given it to the Levite, the foreigner, the fatherless and the widow, according to all you commanded. I have not turned aside from your commands nor have I forgotten any of them.'",
+          "explainer": "Then say to the Lord your God: 'I have put away the holy things out of my house, and also have given them to the Levite, to the foreigner, to the fatherless, and to the widow, according to all your commandment which you have commanded me. I have not transgressed any of your commandments, neither have I forgotten them.'",
           "annotations": [],
           "culturalNotes": [
             {
@@ -7813,7 +7813,7 @@
         {
           "number": 16,
           "text": "Today Yahweh your God commands you to do these statutes and ordinances. You shall therefore keep and do them with all your heart and with all your soul.",
-          "explainer": "Moses closes the whole law code (chapters 12-26) with a final charge. 'Today' adds urgency, and 'all your heart and all your soul' insists that obedience must come from inner devotion, not mere box-checking.",
+          "explainer": "Moses closes the whole law code (chapters 12-26) with a final charge. 'Today' adds urgency, and 'all your heart and with all your soul' insists that obedience must come from inner devotion, not mere box-checking.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7953,7 +7953,7 @@
         {
           "number": 9,
           "text": "Moses and the priests the Levites spoke to all Israel, saying, “Be silent, and listen, Israel! Today you have become the people of Yahweh your God.",
-          "explainer": "Moses and the priests call for silence before a solemn announcement: 'Today you have become the people of the Lord.' Israel already belonged to God, but each covenant renewal is a fresh moment of belonging and commitment.",
+          "explainer": "Moses and the priests call for silence before a solemn announcement: 'Today you have become the people of Yahweh.' Israel already belonged to God, but each covenant renewal is a fresh moment of belonging and commitment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8121,7 +8121,7 @@
             {
               "reference": "Galatians 3:10",
               "text": "For as many as are of the works of the law are under a curse. For it is written, “Cursed is everyone who doesn’t continue in all things that are written in the book of the law, to do them.”",
-              "connection": "Paul quotes this verse: 'Cursed is everyone who does not continue to do everything written in the Book of the Law.' He then argues that Christ redeemed us from this curse."
+              "connection": "Paul quotes this verse: 'Cursed is everyone who doesn’t continue in all things that are written in the book of the law.' He then argues that Christ redeemed us from this curse."
             }
           ],
           "thenVsNow": null
@@ -8761,7 +8761,7 @@
         {
           "number": 67,
           "text": "In the morning you will say, “I wish it were evening!” and at evening you will say, “I wish it were morning!” for the fear of your heart which you will fear, and for the sights which your eyes will see.",
-          "explainer": "In the morning you will say, 'If only it were evening!' and in the evening, 'If only it were morning!' -- because of the terror that will fill your hearts and the sights that your eyes will see.",
+          "explainer": "In the morning you will say, 'I wish it were evening!' and in the evening, 'I wish it were morning!' -- because of the terror that will fill your hearts and the sights that your eyes will see.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8781,7 +8781,7 @@
     {
       "number": 29,
       "explainer": {
-        "summary": "Moses begins his third and final speech by renewing the covenant with the generation on the plains of Moab. He recounts God's faithfulness through forty years of wilderness, reminds them that God gave them eyes to see but they have not yet truly perceived. He warns against anyone who thinks they can privately violate the covenant while publicly appearing faithful. The chapter concludes with one of the most quoted statements in Deuteronomy: 'The secret things belong to the Lord our God, but the things revealed belong to us and to our children forever.'",
+        "summary": "Moses begins his third and final speech by renewing the covenant with the generation on the plains of Moab. He recounts God's faithfulness through forty years of wilderness, reminds them that God gave them eyes to see but they have not yet truly perceived. He warns against anyone who thinks they can privately violate the covenant while publicly appearing faithful. The chapter concludes with one of the most quoted statements in Deuteronomy: 'The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever.'",
         "themes": [
           "Covenant renewal for the current generation",
           "Seeing without perceiving -- spiritual blindness",
@@ -8839,7 +8839,7 @@
             {
               "reference": "Isaiah 6:9-10",
               "text": "He said, “Go, and tell this people, ‘You hear indeed, but don’t understand; and you see indeed, but don’t perceive.’ Make the heart of this people fat. Make their ears heavy, and shut their eyes; lest they see with their eyes, and hear with their ears, and understand with their heart, and turn again, and be healed.”",
-              "connection": "Isaiah's commission echoes this: 'Be ever hearing, but never understanding; be ever seeing, but never perceiving.' Jesus quotes this in Matthew 13:14-15."
+              "connection": "Isaiah's commission echoes this: 'You hear indeed, but don’t understand; and you see indeed, but don’t perceive.' Jesus quotes this in Matthew 13:14-15."
             },
             {
               "reference": "Romans 11:8",
@@ -8984,7 +8984,7 @@
             {
               "reference": "Hebrews 12:15",
               "text": "looking carefully lest there be any man who falls short of the grace of God; lest any root of bitterness springing up trouble you, and many be defiled by it;",
-              "connection": "The author of Hebrews alludes to this verse: 'See to it that no one falls short of the grace of God and that no bitter root grows up to cause trouble and defile many.'"
+              "connection": "The author of Hebrews alludes to this verse: 'looking carefully lest there be any man who falls short of the grace of God; lest any root of bitterness springing up trouble you, and many be defiled by it.'"
             }
           ],
           "thenVsNow": null
@@ -8992,7 +8992,7 @@
         {
           "number": 19,
           "text": "and it happen, when he hears the words of this curse, that he bless himself in his heart, saying, “I shall have peace, though I walk in the stubbornness of my heart, to destroy the moist with the dry.”",
-          "explainer": "When such a person hears the words of this oath and they invoke a blessing on themselves, thinking, 'I will be safe, even though I persist in going my own way,' they will bring disaster on the watered land as well as the dry.",
+          "explainer": "When such a person hears the words of this oath and they invoke a blessing on themselves, thinking, 'I shall have peace, though I walk in the stubbornness of my heart,' they will bring disaster on the watered land as well as the dry.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9079,7 +9079,7 @@
         {
           "number": 28,
           "text": "Yahweh rooted them out of their land in anger, in wrath, and in great indignation, and thrust them into another land, as it is today.”",
-          "explainer": "Being 'rooted out' and 'thrust into another land' describes exile. 'As it is today' belongs to the imagined future speakers, who are looking at a land already emptied of its people.",
+          "explainer": "Being 'rooted out' and 'thrust them into another land' describes exile. 'As it is today' belongs to the imagined future speakers, who are looking at a land already emptied of its people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9102,7 +9102,7 @@
     {
       "number": 30,
       "explainer": {
-        "summary": "Moses delivers the most hopeful chapter in Deuteronomy. Even after exile, if Israel returns to the Lord, God will restore them, gather them from the nations, and circumcise their hearts so they can truly love him. The command is not too difficult or far away -- it is near, in their mouths and hearts. Moses concludes with the ultimate choice: 'I have set before you life and death, blessings and curses. Now choose life.'",
+        "summary": "Moses delivers the most hopeful chapter in Deuteronomy. Even after exile, if Israel returns to the Lord, God will restore them, gather them from the nations, and circumcise their hearts so they can truly love him. The command is not too difficult or far away -- it is near, in their mouths and hearts. Moses concludes with the ultimate choice: 'I have set before you life and death, the blessing and the curse. Therefore choose life.'",
         "themes": [
           "Restoration after exile -- hope beyond judgment",
           "God will circumcise their hearts",
@@ -9151,7 +9151,7 @@
             {
               "reference": "Jeremiah 29:14",
               "text": "I will be found by you,” says Yahweh, “and I will turn again your captivity, and I will gather you from all the nations, and from all the places where I have driven you, says Yahweh. I will bring you again to the place from where I caused you to be carried away captive.”",
-              "connection": "'I will be found by you, declares the Lord, and will bring you back from captivity. I will gather you from all the nations and places where I have banished you.'"
+              "connection": "'I will be found by you,” says Yahweh, “and I will turn again your captivity, and I will gather you from all the nations, and from all the places where I have driven you.'"
             }
           ],
           "thenVsNow": null
@@ -9184,12 +9184,12 @@
             {
               "reference": "Jeremiah 31:33",
               "text": "“But this is the covenant that I will make with the house of Israel after those days,” says Yahweh: I will put my law in their inward parts, and I will write it in their heart. I will be their God, and they shall be my people.",
-              "connection": "'I will put my law in their minds and write it on their hearts.' God solves the problem of disobedience not by changing the law but by changing the heart."
+              "connection": "'I will put my law in their inward parts, and I will write it in their heart.' God solves the problem of disobedience not by changing the law but by changing the heart."
             },
             {
               "reference": "Ezekiel 36:26",
               "text": "I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh.",
-              "connection": "'I will give you a new heart and put a new spirit in you; I will remove from you your heart of stone and give you a heart of flesh.'"
+              "connection": "'I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh.'"
             }
           ],
           "thenVsNow": null
@@ -9252,7 +9252,7 @@
             {
               "reference": "Romans 10:6-8",
               "text": "But the righteousness which is of faith says this, “Don’t say in your heart, ‘Who will ascend into heaven?’ (that is, to bring Christ down); or, ‘Who will descend into the abyss?’ (that is, to bring Christ up from the dead.)” But what does it say? “The word is near you, in your mouth, and in your heart”; that is,…",
-              "connection": "Paul applies these verses to the gospel: 'The word is near you; it is in your mouth and in your heart.' He interprets the accessible command as the message of faith in Christ."
+              "connection": "Paul applies these verses to the gospel: 'The word is near you, in your mouth, and in your heart.' He interprets the accessible command as the message of faith in Christ."
             }
           ],
           "thenVsNow": null
@@ -9328,7 +9328,7 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The final equation is stunning: 'The Lord is your life.' Not 'the Lord gives you life' (though that is true) but 'the Lord IS your life.' God himself, not the land or the law, is the ultimate good.",
+            "then": "The final equation is stunning: 'He is your life.' Not 'the Lord gives you life' (though that is true) but 'he IS your life.' God himself, not the land or the law, is the ultimate good.",
             "now": "The identification of God with life itself transforms every theological discussion. The choice is not between rules and freedom but between God (who is life) and everything else (which leads to death)."
           }
         }
@@ -9413,7 +9413,7 @@
             {
               "reference": "Hebrews 13:5-6",
               "text": "Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.” So that with good courage we say, “The Lord is my helper. I will not fear. What can man do to me?”",
-              "connection": "The author of Hebrews quotes this promise: 'God has said, Never will I leave you; never will I forsake you. So we say with confidence, The Lord is my helper; I will not be afraid.'"
+              "connection": "The author of Hebrews quotes this promise: 'He has said, I will in no way leave you, neither will I in any way forsake you. So that with good courage we say, The Lord is my helper. I will not fear.'"
             }
           ],
           "thenVsNow": null
@@ -9421,7 +9421,7 @@
         {
           "number": 7,
           "text": "Moses called to Joshua, and said to him in the sight of all Israel, “Be strong and courageous, for you shall go with this people into the land which Yahweh has sworn to their fathers to give them; and you shall cause them to inherit it.",
-          "explainer": "Then Moses summoned Joshua and said to him in the presence of all Israel, 'Be strong and courageous, for you must go with this people into the land that the Lord swore to their ancestors to give them, and you must divide it among them as their inheritance.'",
+          "explainer": "Then Moses summoned Joshua and said to him in the presence of all Israel, 'Be strong and courageous, for you shall go with this people into the land which Yahweh has sworn to their fathers to give them; and you shall cause them to inherit it.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9492,7 +9492,7 @@
         {
           "number": 14,
           "text": "Yahweh said to Moses, “Behold, your days approach that you must die. Call Joshua, and present yourselves in the Tent of Meeting, that I may commission him.”\nMoses and Joshua went, and presented themselves in the Tent of Meeting.",
-          "explainer": "The Lord says to Moses: 'The day of your death is near. Call Joshua and present yourselves at the tent of meeting, where I will commission him.' So Moses and Joshua come and present themselves at the tent of meeting.",
+          "explainer": "The Lord says to Moses: 'Behold, your days approach that you must die. Call Joshua, and present yourselves in the Tent of Meeting, that I may commission him.' So Moses and Joshua come and present themselves at the tent of meeting.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9510,7 +9510,7 @@
         {
           "number": 16,
           "text": "Yahweh said to Moses, “Behold, you shall sleep with your fathers. This people will rise up, and play the prostitute after the strange gods of the land, where they go to be among them, and will forsake me, and break my covenant which I have made with them.",
-          "explainer": "And the Lord says to Moses: 'You are going to rest with your ancestors, and these people will soon prostitute themselves to the foreign gods of the land they are entering. They will forsake me and break the covenant I made with them.'",
+          "explainer": "And the Lord says to Moses: 'Behold, you shall sleep with your fathers. This people will rise up, and play the prostitute after the strange gods of the land, where they go to be among them, and will forsake me, and break my covenant which I have made with them.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9519,7 +9519,7 @@
         {
           "number": 17,
           "text": "Then my anger shall be kindled against them in that day, and I will forsake them, and I will hide my face from them, and they shall be devoured, and many evils and troubles shall come on them; so that they will say in that day, ‘Haven’t these evils come on us because our God is not among us?’",
-          "explainer": "And in that day I will become angry with them and forsake them; I will hide my face from them, and they will be destroyed. Many disasters and calamities will come on them, and in that day they will ask, 'Have not these disasters come on us because our God is not among us?'",
+          "explainer": "And in that day I will become angry with them and forsake them; I will hide my face from them, and they will be destroyed. Many disasters and calamities will come on them, and in that day they will ask, 'Haven’t these evils come on us because our God is not among us?'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -9735,8 +9735,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The contrast between God's perfection (v.4) and Israel's corruption (v.5) is immediate and devastating. The 'warped and crooked generation' language echoes throughout the prophets.",
-            "now": "Philippians 2:15 borrows this language: Paul urges believers to 'become blameless and pure, children of God without fault in a warped and crooked generation.'"
+            "then": "The contrast between God's perfection (v.4) and Israel's corruption (v.5) is immediate and devastating. The 'perverse and crooked generation' language echoes throughout the prophets.",
+            "now": "Philippians 2:15 borrows this language: Paul urges believers to 'become blameless and harmless, children of God without defect in the middle of a crooked and perverse generation.'"
           }
         },
         {
@@ -9781,7 +9781,7 @@
             {
               "reference": "Psalm 33:12",
               "text": "Blessed is the nation whose God is Yahweh, the people whom he has chosen for his own inheritance.",
-              "connection": "'Blessed is the nation whose God is the Lord, the people he chose for his inheritance.'"
+              "connection": "'Blessed is the nation whose God is Yahweh, the people whom he has chosen for his own inheritance.'"
             }
           ],
           "thenVsNow": null
@@ -9859,7 +9859,7 @@
             {
               "reference": "1 Corinthians 10:20",
               "text": "But I say that the things which the Gentiles sacrifice, they sacrifice to demons, and not to God, and I don’t desire that you would have fellowship with demons.",
-              "connection": "Paul cites this concept: 'The sacrifices of pagans are offered to demons, not to God, and I do not want you to be participants with demons.'"
+              "connection": "Paul cites this concept: 'But I say that the things which the Gentiles sacrifice, they sacrifice to demons, and not to God, and I don’t desire that you would have fellowship with demons.'"
             }
           ],
           "thenVsNow": null
@@ -10154,7 +10154,7 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Moses' final characterization of the law: 'they are your life.' Not a burden, not an abstract obligation, but life itself. The law is the means by which God communicates life to his people.",
+            "then": "Moses' final characterization of the law: 'it is your life.' Not a burden, not an abstract obligation, but life itself. The law is the means by which God communicates life to his people.",
             "now": "The identification of God's words with life transforms how we approach Scripture. It is not merely informative but life-giving. Reading and obeying are acts of self-preservation."
           }
         },
@@ -10362,7 +10362,7 @@
           "culturalNotes": [
             {
               "title": "Benjamin and Jerusalem",
-              "note": "Benjamin is called 'beloved of the Lord.' Many interpreters connect the picture of God dwelling 'between his shoulders' with Jerusalem, which lay on the border between Benjamin and Judah (Joshua 18:16, 28) and later became the site of the temple."
+              "note": "Benjamin is called 'beloved of Yahweh.' Many interpreters connect the picture of God dwelling 'between his shoulders' with Jerusalem, which lay on the border between Benjamin and Judah (Joshua 18:16, 28) and later became the site of the temple."
             }
           ],
           "crossReferences": [],
@@ -10461,7 +10461,7 @@
         {
           "number": 23,
           "text": "About Naphtali he said,\n“Naphtali, satisfied with favor,\nfull of Yahweh’s blessing,\nPossess the west and the south.”",
-          "explainer": "Naphtali is pictured as full and satisfied with God's favor. The tribe settled around the Sea of Galilee in fertile country. 'West and south' may also be read 'the sea and the south,' likely referring to the lake region and lands nearby.",
+          "explainer": "Naphtali is pictured as full and satisfied with God's favor. The tribe settled around the Sea of Galilee in fertile country. 'West and south' may also be read 'the west and the south,' likely referring to the lake region and lands nearby.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10526,7 +10526,7 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Moses' final words to Israel are words of praise and hope: 'Blessed are you, Israel!' Despite everything he knows about their future failure, his last act is blessing. Grace has the final word.",
+            "then": "Moses' final words to Israel are words of praise and hope: 'You are happy, Israel!' Despite everything he knows about their future failure, his last act is blessing. Grace has the final word.",
             "now": "The principle that blessing speaks the final word -- even when judgment has been predicted and warning given -- reflects the character of the God who, as Paul says, 'is rich in mercy' (Ephesians 2:4)."
           }
         }
@@ -10596,7 +10596,7 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "God's words are both merciful and final: 'I have let you see it' (mercy) 'but you will not cross over' (judgment). The seeing is itself a gift -- God did not have to show Moses the land. But the exclusion stands.",
+            "then": "God's words are both merciful and final: 'I have caused you to see it' (mercy) 'but you shall not go over there' (judgment). The seeing is itself a gift -- God did not have to show Moses the land. But the exclusion stands.",
             "now": "Moses' experience of seeing without entering has become a metaphor for unfulfilled longing in every tradition. Martin Luther King Jr.'s 'I've been to the mountaintop' speech drew directly on this passage."
           }
         },
@@ -10647,7 +10647,7 @@
           "culturalNotes": [
             {
               "title": "Death Not From Decline",
-              "note": "'His eyes were not weak nor his strength gone.' Moses did not die from physical decline. He died at the time God set, outside the land because of what happened at Meribah (Deuteronomy 32:50-51). His vigor at 120 underscores that his death came by God's word, not by weakness."
+              "note": "'His eye was not dim, nor his strength gone.' Moses did not die from physical decline. He died at the time God set, outside the land because of what happened at Meribah (Deuteronomy 32:50-51). His vigor at 120 underscores that his death came by God's word, not by weakness."
             }
           ],
           "crossReferences": [],

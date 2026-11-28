@@ -27,7 +27,7 @@
         "id": "jesus_hebrews",
         "name": "Jesus Christ",
         "role": "Son of God, high priest, mediator of the new covenant",
-        "bio": "Hebrews presents the most exalted portrait of Jesus in the New Testament epistles. He is the radiance of God's glory and the exact imprint of his nature, sustaining all things by the word of his power. He is simultaneously the eternal Son through whom God created the worlds and the human brother who was 'made like his brothers in every respect' so he could serve as a merciful and faithful high priest. His sacrifice of himself is the one perfect offering that accomplishes what the endless animal sacrifices of the old covenant never could.",
+        "bio": "Hebrews presents the most exalted portrait of Jesus in the New Testament epistles. He is the radiance of God's glory and the exact imprint of his nature, sustaining all things by the word of his power. He is simultaneously the eternal Son through whom God created the worlds and the human brother who was 'made like his brothers' so he could serve as a merciful and faithful high priest. His sacrifice of himself is the one perfect offering that accomplishes what the endless animal sacrifices of the old covenant never could.",
         "culturalContext": "For Jewish Christians familiar with the Temple system, the claim that Jesus replaced the entire sacrificial apparatus was both liberating and terrifying. It meant freedom from an elaborate ritual system but also a complete break with the religious institution that defined Jewish identity."
       },
       {
@@ -59,7 +59,7 @@
         "id": "mount_sinai_hebrews",
         "name": "Mount Sinai",
         "description": "The mountain where God gave the law to Moses and established the old covenant with Israel. Hebrews contrasts the terrifying experience of Sinai with the joyful approach to Mount Zion, the heavenly Jerusalem.",
-        "culturalSignificance": "Sinai represented the awesome, terrifying holiness of God. Even Moses said 'I am trembling with fear' (12:21). The old covenant was established in terror; the new covenant is established in grace.",
+        "culturalSignificance": "Sinai represented the awesome, terrifying holiness of God. Even Moses said 'I am terrified and trembling' (12:21). The old covenant was established in terror; the new covenant is established in grace.",
         "modernLocation": "Traditionally identified as Jebel Musa in the Sinai Peninsula, Egypt.",
         "latitude": 28.5394,
         "longitude": 33.9753
@@ -203,7 +203,7 @@
         {
           "number": 5,
           "text": "For to which of the angels did he say at any time,\n“You are my Son.\nToday I have become your father?”\nand again,\n“I will be to him a Father,\nand he will be to me a Son?”",
-          "explainer": "For to which of the angels did God ever say, 'You are my Son, today I have begotten you'? Or again, 'I will be to him a father, and he shall be to me a son'? Two quotations (Psalm 2:7 and 2 Samuel 7:14) establish a father-son relationship that God never offered to any angel. Angels are servants; the Son is family.",
+          "explainer": "For to which of the angels did God ever say, 'You are my Son. Today I have become your father'? Or again, 'I will be to him a Father, and he will be to me a Son'? Two quotations (Psalm 2:7 and 2 Samuel 7:14) establish a father-son relationship that God never offered to any angel. Angels are servants; the Son is family.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -238,7 +238,7 @@
         {
           "number": 7,
           "text": "Of the angels he says,\n“Who makes his angels winds,\nand his servants a flame of fire.”",
-          "explainer": "Of the angels he says, 'He makes his angels winds, and his ministers a flame of fire.' Angels are described in the language of nature: wind and fire. They are powerful but created and mutable -- they serve at God's direction.",
+          "explainer": "Of the angels he says, 'Who makes his angels winds, and his servants a flame of fire.' Angels are described in the language of nature: wind and fire. They are powerful but created and mutable -- they serve at God's direction.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -271,7 +271,7 @@
         {
           "number": 10,
           "text": "And,\n“You, Lord, in the beginning, laid the foundation of the earth.\nThe heavens are the works of your hands.",
-          "explainer": "And, 'You, Lord, laid the foundation of the earth in the beginning, and the heavens are the work of your hands.' Now Psalm 102:25-27, addressed to Yahweh the creator, is applied to the Son. The Son is the one who laid the earth's foundation. This is a direct claim of deity.",
+          "explainer": "And, 'You, Lord, in the beginning, laid the foundation of the earth. The heavens are the works of your hands.' Now Psalm 102:25-27, addressed to Yahweh the creator, is applied to the Son. The Son is the one who laid the earth's foundation. This is a direct claim of deity.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -304,7 +304,7 @@
         {
           "number": 13,
           "text": "But which of the angels has he told at any time,\n“Sit at my right hand,\nuntil I make your enemies the footstool of your feet?”",
-          "explainer": "And to which of the angels has he ever said, 'Sit at my right hand until I make your enemies a footstool for your feet'? The chain of quotations ends where it began: at God's right hand. No angel has ever been invited to share God's throne. The Son alone occupies this position.",
+          "explainer": "And to which of the angels has he ever said, 'Sit at my right hand, until I make your enemies your footstool for your feet'? The chain of quotations ends where it began: at God's right hand. No angel has ever been invited to share God's throne. The Son alone occupies this position.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -330,7 +330,7 @@
     {
       "number": 2,
       "explainer": {
-        "summary": "Chapter 2 contains the first of five warning passages ('pay attention lest we drift away'), then makes a surprising move: after establishing the Son's superiority over angels, the author now emphasizes his full humanity. Jesus was made lower than the angels for a time, sharing in flesh and blood so he could die and thereby destroy the devil's power over death. He had to be made like his brothers 'in every respect' to become a merciful and faithful high priest.",
+        "summary": "Chapter 2 contains the first of five warning passages ('pay greater attention … lest perhaps we drift away'), then makes a surprising move: after establishing the Son's superiority over angels, the author now emphasizes his full humanity. Jesus was made lower than the angels for a time, sharing in flesh and blood so he could die and thereby destroy the devil's power over death. He had to be made like his brothers 'in every respect' to become a merciful and faithful high priest.",
         "themes": [
           "Warning: do not drift away",
           "Jesus made lower than angels temporarily",
@@ -402,7 +402,7 @@
         {
           "number": 6,
           "text": "But one has somewhere testified, saying,\n“What is man, that you think of him?\nOr the son of man, that you care for him?",
-          "explainer": "It has been testified somewhere, 'What is man, that you are mindful of him, or the son of man, that you care for him?' The author quotes Psalm 8, which marvels at human dignity: despite our smallness, God has given humanity authority over creation.",
+          "explainer": "It has been testified somewhere, 'What is man, that you think of him? Or the son of man, that you care for him?' The author quotes Psalm 8, which marvels at human dignity: despite our smallness, God has given humanity authority over creation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -462,7 +462,7 @@
         {
           "number": 12,
           "text": "saying,\n“I will declare your name to my brothers.\nAmong of the congregation I will sing your praise.”",
-          "explainer": "Saying, 'I will tell of your name to my brothers; in the midst of the congregation I will sing your praise.' Psalm 22:22 is placed on Jesus' lips: he proclaims God's name among his 'brothers.' The psalm that begins with 'My God, my God, why have you forsaken me' ends in praise -- the same trajectory Hebrews traces for Christ.",
+          "explainer": "Saying, 'I will declare your name to my brothers. Among the congregation I will sing your praise.' Psalm 22:22 is placed on Jesus' lips: he proclaims God's name among his 'brothers.' The psalm that begins with 'My God, my God, why have you forsaken me' ends in praise -- the same trajectory Hebrews traces for Christ.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -477,7 +477,7 @@
         {
           "number": 13,
           "text": "Again, “I will put my trust in him.” Again, “Behold, here I am with the children whom God has given me.”",
-          "explainer": "And again, 'I will put my trust in him.' And again, 'Behold, I and the children God has given me.' Two more quotations (Isaiah 8:17-18) placed on Jesus' lips. Christ trusts God as we must, and he presents himself along with his spiritual children. He is not a distant savior but a brother who stands with us before the Father.",
+          "explainer": "And again, 'I will put my trust in him.' And again, 'Behold, here I am with the children whom God has given me.' Two more quotations (Isaiah 8:17-18) placed on Jesus' lips. Christ trusts God as we must, and he presents himself along with his spiritual children. He is not a distant savior but a brother who stands with us before the Father.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -536,7 +536,7 @@
     {
       "number": 3,
       "explainer": {
-        "summary": "Chapter 3 compares Jesus to Moses: both were faithful, but Jesus deserves more glory as the builder of the house exceeds the house itself, and as a son exceeds a servant. The chapter then launches into a sustained warning drawn from Psalm 95: do not harden your hearts as Israel did in the wilderness. That entire generation missed God's rest because of unbelief. The warning is directed at the present community: 'Today, if you hear his voice, do not harden your hearts.'",
+        "summary": "Chapter 3 compares Jesus to Moses: both were faithful, but Jesus deserves more glory as the builder of the house exceeds the house itself, and as a son exceeds a servant. The chapter then launches into a sustained warning drawn from Psalm 95: do not harden your hearts as Israel did in the wilderness. That entire generation missed God's rest because of unbelief. The warning is directed at the present community: 'Today if you will hear his voice, don’t harden your hearts.'",
         "themes": [
           "Jesus greater than Moses",
           "The builder vs. the house",
@@ -611,7 +611,7 @@
         {
           "number": 6,
           "text": "but Christ is faithful as a Son over his house; whose house we are, if we hold fast our confidence and the glorying of our hope firm to the end.",
-          "explainer": "But Christ is faithful over God's house as a son. And we are his house, if indeed we hold fast our confidence and our boasting in our hope. The contrast is clear: servant vs. son. And the 'house' is not a building but the community of believers -- 'we are his house.' The 'if' matters: those who belong to God's household are the ones who keep holding on to their hope in Christ.",
+          "explainer": "But Christ is faithful over God's house as a son. And we are his house, if indeed we hold fast our confidence and our boasting in our hope. The contrast is clear: servant vs. son. And the 'house' is not a building but the community of believers -- 'whose house we are.' The 'if' matters: those who belong to God's household are the ones who keep holding on to their hope in Christ.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -623,7 +623,7 @@
         {
           "number": 7,
           "text": "Therefore, even as the Holy Spirit says,\n“Today if you will hear his voice,",
-          "explainer": "Therefore, as the Holy Spirit says, 'Today, if you hear his voice...' The extended quotation from Psalm 95 begins. The author attributes it to the Holy Spirit, affirming the divine origin of Scripture.",
+          "explainer": "Therefore, as the Holy Spirit says, 'Today if you will hear his voice...' The extended quotation from Psalm 95 begins. The author attributes it to the Holy Spirit, affirming the divine origin of Scripture.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -661,7 +661,7 @@
         {
           "number": 10,
           "text": "Therefore I was displeased with that generation,\nand said, ‘They always err in their heart,\nbut they didn’t know my ways;’",
-          "explainer": "Therefore I was provoked with that generation, and said, 'They always go astray in their heart; they have not known my ways.' God was 'provoked' -- genuinely angered -- by their persistent waywardness. Their problem was not ignorance but a heart condition: they 'always go astray.'",
+          "explainer": "Therefore I was provoked with that generation, and said, 'They always err in their heart, but they didn’t know my ways.' God was 'provoked' -- genuinely angered -- by their persistent waywardness. Their problem was not ignorance but a heart condition: they 'always go astray.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -670,7 +670,7 @@
         {
           "number": 11,
           "text": "as I swore in my wrath,\n‘They will not enter into my rest.’”",
-          "explainer": "As I swore in my wrath, 'They shall not enter my rest.' God's oath is irreversible: the rebellious generation was permanently excluded from the promised land. God's rest was available but forfeited through unbelief.",
+          "explainer": "As I swore in my wrath, 'They will not enter into my rest.' God's oath is irreversible: the rebellious generation was permanently excluded from the promised land. God's rest was available but forfeited through unbelief.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -706,7 +706,7 @@
         {
           "number": 15,
           "text": "while it is said,\n“Today if you will hear his voice,\ndon’t harden your hearts, as in the rebellion.”",
-          "explainer": "As it is said, 'Today, if you hear his voice, do not harden your hearts as in the rebellion.' The Psalm 95 refrain returns. The emphasis on 'today' creates urgency: the window of opportunity is now, not indefinitely open.",
+          "explainer": "As it is said, 'Today if you will hear his voice, don’t harden your hearts, as in the rebellion.' The Psalm 95 refrain returns. The emphasis on 'today' creates urgency: the window of opportunity is now, not indefinitely open.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -811,7 +811,7 @@
         {
           "number": 4,
           "text": "For he has said this somewhere about the seventh day, “God rested on the seventh day from all his works”;",
-          "explainer": "For he has somewhere spoken of the seventh day in this way: 'And God rested on the seventh day from all his works.' God's Sabbath rest after creation is the original rest. The rest offered to believers participates in God's own rest -- not inactivity but the settled satisfaction of completed work.",
+          "explainer": "For he has somewhere spoken of the seventh day in this way: 'God rested on the seventh day from all his works.' God's Sabbath rest after creation is the original rest. The rest offered to believers participates in God's own rest -- not inactivity but the settled satisfaction of completed work.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -826,7 +826,7 @@
         {
           "number": 5,
           "text": "and in this place again, “They will not enter into my rest.”",
-          "explainer": "And again in this passage he said, 'They shall not enter my rest.' The psalmist's warning (Psalm 95) repeats the exclusion. But since God's rest exists and some were excluded from it, the offer must remain open for others.",
+          "explainer": "And again in this passage he said, 'They will not enter into my rest.' The psalmist's warning (Psalm 95) repeats the exclusion. But since God's rest exists and some were excluded from it, the offer must remain open for others.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -844,7 +844,7 @@
         {
           "number": 7,
           "text": "he again defines a certain day, today, saying through David so long a time afterward (just as has been said),\n“Today if you will hear his voice,\ndon’t harden your hearts.”",
-          "explainer": "Again he appoints a certain day, 'Today,' saying through David so long afterward, in the words already quoted, 'Today, if you hear his voice, do not harden your hearts.' The word 'today' in Psalm 95, written centuries after Joshua, proves the rest was still being offered long after the conquest of Canaan. If Joshua had provided the ultimate rest, there would be no need for David to renew the invitation.",
+          "explainer": "Again he appoints a certain day, 'Today,' saying through David so long afterward, in the words already quoted, 'Today if you will hear his voice, don’t harden your hearts.' The word 'today' in Psalm 95, written centuries after Joshua, proves the rest was still being offered long after the conquest of Canaan. If Joshua had provided the ultimate rest, there would be no need for David to renew the invitation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1016,7 +1016,7 @@
         {
           "number": 5,
           "text": "So also Christ didn’t glorify himself to be made a high priest, but it was he who said to him,\n“You are my Son.\nToday I have become your father.”",
-          "explainer": "So also Christ did not exalt himself to be made a high priest, but was appointed by him who said to him, 'You are my Son, today I have begotten you.' Christ, like Aaron, was appointed by God. The author quotes Psalm 2:7 again, connecting the Son's identity to his priestly appointment.",
+          "explainer": "So also Christ did not exalt himself to be made a high priest, but was appointed by him who said to him, 'You are my Son. Today I have become your father.' Christ, like Aaron, was appointed by God. The author quotes Psalm 2:7 again, connecting the Son's identity to his priestly appointment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1132,7 +1132,7 @@
     {
       "number": 6,
       "explainer": {
-        "summary": "Chapter 6 contains the most sobering warning in Hebrews: it is 'impossible to restore again to repentance' those who have been enlightened, tasted the heavenly gift, shared in the Holy Spirit, and then fallen away. The chapter then pivots from warning to encouragement: God's promise to Abraham, confirmed by an oath, provides an anchor for the soul. The recipients have shown love and service that give the author confidence, and God's faithfulness is guaranteed by his unchangeable nature.",
+        "summary": "Chapter 6 contains the most sobering warning in Hebrews: it is 'impossible to renew them again to repentance' those who have been enlightened, tasted the heavenly gift, shared in the Holy Spirit, and then fallen away. The chapter then pivots from warning to encouragement: God's promise to Abraham, confirmed by an oath, provides an anchor for the soul. The recipients have shown love and service that give the author confidence, and God's faithfulness is guaranteed by his unchangeable nature.",
         "themes": [
           "The severe warning about falling away",
           "The impossibility of re-repentance for apostates",
@@ -1303,7 +1303,7 @@
         {
           "number": 14,
           "text": "saying, “Surely blessing I will bless you, and multiplying I will multiply you.”",
-          "explainer": "Saying, 'Surely I will bless you and multiply you.' God's promise to Abraham: blessing and multiplication. The promise was unconditional and confirmed by divine oath.",
+          "explainer": "Saying, 'Surely blessing I will bless you, and multiplying I will multiply you.' God's promise to Abraham: blessing and multiplication. The promise was unconditional and confirmed by divine oath.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1597,7 +1597,7 @@
         {
           "number": 21,
           "text": "(for they indeed have been made priests without an oath), but he with an oath by him that says of him,\n“The Lord swore and will not change his mind,\n‘You are a priest forever,\naccording to the order of Melchizedek.’”",
-          "explainer": "But this one was made a priest with an oath by the one who said to him, 'The Lord has sworn and will not change his mind, You are a priest forever.' The oath is irrevocable: 'The Lord has sworn and will not change his mind.' This makes Christ's priesthood unalterable by divine decree.",
+          "explainer": "But this one was made a priest with an oath by the one who said to him, 'The Lord swore and will not change his mind, You are a priest forever.' The oath is irrevocable: 'The Lord swore and will not change his mind.' This makes Christ's priesthood unalterable by divine decree.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1734,7 +1734,7 @@
         {
           "number": 5,
           "text": "who serve a copy and shadow of the heavenly things, even as Moses was warned by God when he was about to make the tabernacle, for he said, “See, you shall make everything according to the pattern that was shown to you on the mountain.”",
-          "explainer": "They serve a copy and shadow of the heavenly things. For when Moses was about to erect the tent, he was instructed by God, saying, 'See that you make everything according to the pattern that was shown you on the mountain.' The earthly tabernacle was built according to a heavenly pattern shown to Moses on Sinai. This proves that the earthly version was derivative -- a copy of the true original.",
+          "explainer": "They serve a copy and shadow of the heavenly things. For when Moses was about to erect the tent, he was instructed by God, saying, 'See, you shall make everything according to the pattern that was shown to you on the mountain.' The earthly tabernacle was built according to a heavenly pattern shown to Moses on Sinai. This proves that the earthly version was derivative -- a copy of the true original.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1767,7 +1767,7 @@
         {
           "number": 8,
           "text": "For finding fault with them, he said,\n“Behold, the days come”, says the Lord,\n“that I will make a new covenant with the house of Israel and with the house of Judah;",
-          "explainer": "For he finds fault with them when he says: 'Behold, the days are coming, declares the Lord, when I will establish a new covenant with the house of Israel and with the house of Judah.' The longest Old Testament quotation in the New Testament begins. God himself declared the old covenant insufficient and promised a new one.",
+          "explainer": "For he finds fault with them when he says: 'Behold, the days come\", says the Lord, \"that I will make a new covenant with the house of Israel and with the house of Judah.' The longest Old Testament quotation in the New Testament begins. God himself declared the old covenant insufficient and promised a new one.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1782,7 +1782,7 @@
         {
           "number": 9,
           "text": "not according to the covenant that I made with their fathers,\nin the day that I took them by the hand to lead them out of the land of Egypt;\nfor they didn’t continue in my covenant,\nand I disregarded them,” says the Lord.",
-          "explainer": "Not like the covenant that I made with their fathers on the day when I took them by the hand to lead them out of the land of Egypt. For they did not continue in my covenant, and so I showed no concern for them, declares the Lord. The new covenant is explicitly contrasted with the Sinai covenant. The problem was not the covenant itself but Israel's inability to keep it.",
+          "explainer": "Not like the covenant that I made with their fathers on the day when I took them by the hand to lead them out of the land of Egypt. For they did not continue in my covenant, and so I showed no concern for them, says the Lord. The new covenant is explicitly contrasted with the Sinai covenant. The problem was not the covenant itself but Israel's inability to keep it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1818,7 +1818,7 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "In the Levitical system, sacrifices had to be repeated because they could not permanently deal with sin. The Day of Atonement was annual, not final. The new covenant promises what the old system could never deliver: sins remembered no more.",
-            "now": "The promise that God 'remembers sins no more' has been a source of profound comfort and theological reflection for two millennia. It does not mean God literally forgets (omniscience cannot forget) but that he chooses not to hold forgiven sins against us."
+            "now": "The promise that God 'I will remember their sins and lawless deeds no more' has been a source of profound comfort and theological reflection for two millennia. It does not mean God literally forgets (omniscience cannot forget) but that he chooses not to hold forgiven sins against us."
           }
         },
         {
@@ -1970,7 +1970,7 @@
         {
           "number": 10,
           "text": "being only (with meats and drinks and various washings) fleshly ordinances, imposed until a time of reformation.",
-          "explainer": "But deal only with food and drink and various washings, regulations for the body imposed until the time of reformation. The old regulations were external and temporary -- 'imposed until the time of reformation.' They were always meant to be replaced by something better.",
+          "explainer": "But deal only with food and drink and various washings, regulations for the body imposed until the time of reformation. The old regulations were external and temporary -- 'imposed until a time of reformation.' They were always meant to be replaced by something better.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2069,7 +2069,7 @@
         {
           "number": 20,
           "text": "saying, “This is the blood of the covenant which God has commanded you.”",
-          "explainer": "Saying, 'This is the blood of the covenant that God commanded for you.' Moses' words at Sinai. Jesus echoed these words at the Last Supper: 'This is my blood of the new covenant.' The parallel is deliberate.",
+          "explainer": "Saying, 'This is the blood of the covenant which God has commanded you.' Moses' words at Sinai. Jesus echoed these words at the Last Supper: 'This is my blood of the new covenant.' The parallel is deliberate.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2222,7 +2222,7 @@
         {
           "number": 5,
           "text": "Therefore when he comes into the world, he says,\n“Sacrifice and offering you didn’t desire,\nbut you prepared a body for me.",
-          "explainer": "Consequently, when Christ came into the world, he said, 'Sacrifices and offerings you have not desired, but a body you have prepared for me.' The author places Psalm 40:6-8 on Christ's lips: God did not ultimately want animal sacrifices but a body -- the incarnation. Christ came to do with his body what animals could never do with theirs.",
+          "explainer": "Consequently, when Christ came into the world, he said, 'Sacrifice and offering you didn’t desire, but you prepared a body for me.' The author places Psalm 40:6-8 on Christ's lips: God did not ultimately want animal sacrifices but a body -- the incarnation. Christ came to do with his body what animals could never do with theirs.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2246,7 +2246,7 @@
         {
           "number": 7,
           "text": "Then I said, ‘Behold, I have come (in the scroll of the book it is written of me)\nto do your will, O God.’”",
-          "explainer": "Then I said, 'Behold, I have come to do your will, O God, as it is written of me in the scroll of the book.' Christ's mission statement: he came to do God's will. The entire Old Testament ('the scroll of the book') pointed to this moment.",
+          "explainer": "Then I said, 'Behold, I have come (in the scroll of the book it is written of me) to do your will, O God.' Christ's mission statement: he came to do God's will. The entire Old Testament ('the scroll of the book') pointed to this moment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2255,7 +2255,7 @@
         {
           "number": 8,
           "text": "Previously saying, “Sacrifices and offerings and whole burnt offerings and sacrifices for sin you didn’t desire, neither had pleasure in them” (those which are offered according to the law),",
-          "explainer": "When he said above, 'You have neither desired nor taken pleasure in sacrifices and offerings and burnt offerings and sin offerings' (these are offered according to the law)... The author draws out the implication: God was not satisfied with the law's sacrifices.",
+          "explainer": "When he said above, 'You had no pleasure in whole burnt offerings and sacrifices for sin' (these are offered according to the law)... The author draws out the implication: God was not satisfied with the law's sacrifices.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2345,7 +2345,7 @@
         {
           "number": 17,
           "text": "“I will remember their sins and their iniquities no more.”",
-          "explainer": "Then he adds, 'I will remember their sins and their lawless deeds no more.' The clinching quotation: if God remembers sins no more, then the basis for further sacrifice is eliminated.",
+          "explainer": "Then he adds, 'I will remember their sins and lawless deeds no more.' The clinching quotation: if God remembers sins no more, then the basis for further sacrifice is eliminated.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2420,7 +2420,7 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "In small house churches where every member was known, mutual encouragement was both possible and essential. There was no anonymity -- everyone knew who was growing and who was flagging.",
-            "now": "The instruction to 'stir one another up' challenges individualistic spirituality. Faith is not a solo project; it requires a community that notices, cares, and actively encourages."
+            "now": "The instruction to 'provoke one another' challenges individualistic spirituality. Faith is not a solo project; it requires a community that notices, cares, and actively encourages."
           }
         },
         {
@@ -2477,7 +2477,7 @@
         {
           "number": 30,
           "text": "For we know him who said, “Vengeance belongs to me,” says the Lord, “I will repay.” Again, “The Lord will judge his people.”",
-          "explainer": "For we know him who said, 'Vengeance is mine; I will repay.' And again, 'The Lord will judge his people.' God is the judge. The quotations from Deuteronomy 32 remind readers that divine judgment is real and personal -- God himself administers it.",
+          "explainer": "For we know him who said, 'Vengeance belongs to me … I will repay.' And again, 'The Lord will judge his people.' God is the judge. The quotations from Deuteronomy 32 remind readers that divine judgment is real and personal -- God himself administers it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2549,7 +2549,7 @@
         {
           "number": 37,
           "text": "“In a very little while,\nhe who comes will come, and will not wait.",
-          "explainer": "For, 'Yet a little while, and the coming one will come and will not delay.' A quotation from Habakkuk 2:3-4 promises that the wait will not last forever. The one who is coming will arrive on schedule.",
+          "explainer": "For, 'In a very little while, he who comes will come, and will not wait.' A quotation from Habakkuk 2:3-4 promises that the wait will not last forever. The one who is coming will arrive on schedule.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2667,7 +2667,7 @@
             {
               "reference": "Genesis 5:24",
               "text": "Enoch walked with God, and he was not found, for God took him.",
-              "connection": "Enoch walked with God, 'and he was not, for God took him' -- he was taken without dying."
+              "connection": "Enoch walked with God, 'and he was not found, for God took him' -- he was taken without dying."
             }
           ],
           "thenVsNow": null
@@ -2804,7 +2804,7 @@
         {
           "number": 18,
           "text": "to whom it was said, “your offspring will be accounted as from Isaac”;",
-          "explainer": "Of whom it was said, 'Through Isaac shall your offspring be named.' The contradiction is explicit: God promised descendants through Isaac, then told Abraham to kill Isaac. Faith holds onto both promises even when they appear mutually exclusive.",
+          "explainer": "Of whom it was said, 'your offspring will be accounted as from Isaac.' The contradiction is explicit: God promised descendants through Isaac, then told Abraham to kill Isaac. Faith holds onto both promises even when they appear mutually exclusive.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3112,7 +3112,7 @@
         {
           "number": 5,
           "text": "and you have forgotten the exhortation which reasons with you as with children,\n“My son, don’t take lightly the chastening of the Lord,\nnor faint when you are reproved by him;",
-          "explainer": "And have you forgotten the exhortation that addresses you as sons? 'My son, do not regard lightly the discipline of the Lord, nor be weary when reproved by him.' The author quotes Proverbs 3:11-12 to reframe suffering as discipline. The word 'son' is key: only sons receive discipline. Suffering is evidence of God's fatherly care, not his absence.",
+          "explainer": "And have you forgotten the exhortation that addresses you as sons? 'My son, don’t take lightly the chastening of the Lord, nor faint when you are reproved by him.' The author quotes Proverbs 3:11-12 to reframe suffering as discipline. The word 'son' is key: only sons receive discipline. Suffering is evidence of God's fatherly care, not his absence.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -3262,7 +3262,7 @@
         {
           "number": 20,
           "text": "for they could not stand that which was commanded, “If even an animal touches the mountain, it shall be stoned”;",
-          "explainer": "For they could not endure the order that was given, 'If even a beast touches the mountain, it shall be stoned.' The holiness of Sinai was so intense that even an animal touching it would die. The mountain was a zone of lethal sanctity.",
+          "explainer": "For they could not endure the order that was given, 'If even an animal touches the mountain, it shall be stoned.' The holiness of Sinai was so intense that even an animal touching it would die. The mountain was a zone of lethal sanctity.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3271,7 +3271,7 @@
         {
           "number": 21,
           "text": "and so fearful was the appearance that Moses said, “I am terrified and trembling.”",
-          "explainer": "Indeed, so terrifying was the sight that Moses said, 'I tremble with fear.' Even Moses was terrified. The greatest figure of the old covenant was shaking with fear at Sinai.",
+          "explainer": "Indeed, so terrifying was the sight that Moses said, 'I am terrified and trembling.' Even Moses was terrified. The greatest figure of the old covenant was shaking with fear at Sinai.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3365,7 +3365,7 @@
             {
               "reference": "Deuteronomy 4:24",
               "text": "For Yahweh your God is a devouring fire, a jealous God.",
-              "connection": "Moses warns Israel that 'the Lord your God is a devouring fire' -- the line Hebrews repeats."
+              "connection": "Moses warns Israel that 'for Yahweh your God is a devouring fire' -- the line Hebrews repeats."
             }
           ],
           "thenVsNow": null
@@ -3423,7 +3423,7 @@
         {
           "number": 3,
           "text": "Remember those who are in bonds, as bound with them; and those who are ill-treated, since you are also in the body.",
-          "explainer": "Remember those who are in prison, as though in prison with them, and those who are mistreated, since you also are in the body. Solidarity with the imprisoned is not optional. The instruction 'as though in prison with them' demands imaginative empathy -- putting yourself in their place.",
+          "explainer": "Remember those who are in prison, as though in prison with them, and those who are mistreated, since you also are in the body. Solidarity with the imprisoned is not optional. The instruction 'as bound with them' demands imaginative empathy -- putting yourself in their place.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -3446,7 +3446,7 @@
         {
           "number": 5,
           "text": "Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.”",
-          "explainer": "Keep your life free from love of money, and be content with what you have, for he has said, 'I will never leave you nor forsake you.' Contentment is grounded in God's promise of permanent presence. If God never abandons you, anxiety about material provision is unnecessary.",
+          "explainer": "Keep your life free from love of money, and be content with what you have, for he has said, 'I will in no way leave you, neither will I in any way forsake you.' Contentment is grounded in God's promise of permanent presence. If God never abandons you, anxiety about material provision is unnecessary.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -3468,7 +3468,7 @@
             {
               "reference": "Psalm 118:6",
               "text": "Yahweh is on my side. I will not be afraid. What can man do to me?",
-              "connection": "The psalm Hebrews quotes: 'The Lord is on my side. I will not be afraid. What can man do to me?'"
+              "connection": "The psalm Hebrews quotes: 'Yahweh is on my side. I will not be afraid. What can man do to me?'"
             }
           ],
           "thenVsNow": null
@@ -3490,7 +3490,7 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a community where founding leaders were dying and false teachers were offering 'diverse and strange teachings,' the assertion of Christ's unchangeability provided the fixed point everything else could orbit.",
+            "then": "In a community where founding leaders were dying and false teachers were offering 'various and strange teachings,' the assertion of Christ's unchangeability provided the fixed point everything else could orbit.",
             "now": "This verse is one of the most quoted in Hebrews. It affirms that the Christ who acted in history continues to act in the present and will act in the future. His character, power, and faithfulness do not fluctuate."
           }
         },

@@ -27,8 +27,8 @@
         "id": "job",
         "name": "Job",
         "description": "A wealthy, righteous man from the land of Uz. God Himself calls him 'blameless and upright, one who fears God and turns away from evil.' He loses his ten children, his wealth, and his health in rapid succession, then spends the book demanding to understand why.",
-        "role": "A wealthy, righteous man from the land of Uz. God Himself calls him 'blameless and upright, one who fears God and turns away from evil.' He loses his ten children, his wealth, and his health in rapid succession, then spends the book demanding to understand why.",
-        "bio": "A wealthy, righteous man from the land of Uz. God Himself calls him 'blameless and upright, one who fears God and turns away from evil.' He loses his ten children, his wealth, and his health in rapid succession, then spends the book demanding to understand why.",
+        "role": "A wealthy, righteous man from the land of Uz. God Himself calls him 'blameless and an upright man, one who fears God, and turns away from evil.' He loses his ten children, his wealth, and his health in rapid succession, then spends the book demanding to understand why.",
+        "bio": "A wealthy, righteous man from the land of Uz. God Himself calls him 'blameless and an upright man, one who fears God, and turns away from evil.' He loses his ten children, his wealth, and his health in rapid succession, then spends the book demanding to understand why.",
         "culturalContext": ""
       },
       {
@@ -115,7 +115,7 @@
     {
       "number": 1,
       "explainer": {
-        "summary": "Job is introduced as blameless and prosperous -- the greatest man in the East. In the heavenly court, the Satan challenges God: does Job fear God for nothing? God permits the Satan to destroy Job's possessions and children. Messengers arrive one after another with catastrophic news: livestock stolen, servants killed, and all ten children dead when a wind collapsed the house. Job tears his robe, shaves his head, falls to the ground in worship, and declares: 'The LORD gave and the LORD has taken away; blessed be the name of the LORD.'",
+        "summary": "Job is introduced as blameless and prosperous -- the greatest man in the East. In the heavenly court, the Satan challenges God: does Job fear God for nothing? God permits the Satan to destroy Job's possessions and children. Messengers arrive one after another with catastrophic news: livestock stolen, servants killed, and all ten children dead when a wind collapsed the house. Job tears his robe, shaves his head, falls to the ground in worship, and declares: 'Yahweh gave, and Yahweh has taken away. Blessed be Yahweh’s name.'",
         "themes": [
           "The heavenly court",
           "Disinterested righteousness",
@@ -372,7 +372,7 @@
         {
           "number": 21,
           "text": "He said, “Naked I came out of my mother’s womb, and naked shall I return there. Yahweh gave, and Yahweh has taken away. Blessed be Yahweh’s name.”",
-          "explainer": "Job's response to losing everything -- children, wealth, livestock -- is worship, not cursing. 'The LORD gave and the LORD has taken away; blessed be the name of the LORD.' This is one of the Bible's greatest statements of faith under pressure.",
+          "explainer": "Job's response to losing everything -- children, wealth, livestock -- is worship, not cursing. 'Yahweh gave, and Yahweh has taken away. Blessed be Yahweh’s name.' This is one of the Bible's greatest statements of faith under pressure.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -444,7 +444,7 @@
         {
           "number": 3,
           "text": "Yahweh said to Satan, “Have you considered my servant Job? For there is no one like him in the earth, a blameless and an upright man, one who fears God, and turns away from evil. He still maintains his integrity, although you incited me against him, to ruin him without cause.”",
-          "explainer": "God tells the Satan that Job 'maintains his integrity, though you incited me against him to ruin him without reason.' God Himself acknowledges that Job's suffering has no moral cause -- it is 'without reason.'",
+          "explainer": "God tells the Satan that Job 'maintains his integrity, although you incited me against him, to ruin him without cause.' God Himself acknowledges that Job's suffering has no moral cause -- it is 'without reason.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -498,7 +498,7 @@
         {
           "number": 9,
           "text": "Then his wife said to him, “Do you still maintain your integrity? Renounce God, and die.”",
-          "explainer": "Job's wife tells him to 'curse God and die' -- do exactly what the Satan predicted. Her advice, born from watching her husband's agony (she lost the same children), represents the path of abandoning faith when God seems unjust.",
+          "explainer": "Job's wife tells him to 'Renounce God, and die' -- do exactly what the Satan predicted. Her advice, born from watching her husband's agony (she lost the same children), represents the path of abandoning faith when God seems unjust.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -507,7 +507,7 @@
         {
           "number": 10,
           "text": "But he said to her, “You speak as one of the foolish women would speak. What? Shall we receive good at the hand of God, and shall we not receive evil?”\nIn all this Job didn’t sin with his lips.",
-          "explainer": "Job's refusal: 'Shall we accept good from God and not trouble?' He maintains faith despite everything. The narrator again confirms: 'In all this, Job did not sin with his lips.'",
+          "explainer": "Job's refusal: 'Shall we receive good at the hand of God, and shall we not receive evil?' He maintains faith despite everything. The narrator again confirms: 'In all this Job didn’t sin with his lips.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1599,7 +1599,7 @@
           "Questioning God's attention",
           "Why won't God leave him alone?"
         ],
-        "contextInBook": "Job begins addressing God directly -- a bold move. His complaint shifts from 'Why am I suffering?' to 'Why do you care about me so much that you torment me?' He questions whether divine attention is always a blessing."
+        "contextInBook": "Job begins addressing God directly -- a bold move. His complaint shifts from 'Why am I suffering?' to 'Why have you set me as a mark for you, so that I am a burden to myself?' He questions whether divine attention is always a blessing."
       },
       "wordStudies": [
         {
@@ -1750,7 +1750,7 @@
         {
           "number": 16,
           "text": "I loathe my life.\nI don’t want to live forever.\nLeave me alone, for my days are but a breath.",
-          "explainer": "Job loathes his life and has no wish to live forever. 'Leave me alone,' he begs, 'for my days are a breath.' That word for breath (hevel) is the one Ecclesiastes uses for 'vanity' or 'meaninglessness.'",
+          "explainer": "Job loathes his life and has no wish to live forever. 'Leave me alone,' he begs, 'for my days are but a breath.' That word for breath (hevel) is the one Ecclesiastes uses for 'vanity' or 'meaninglessness.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1982,7 +1982,7 @@
         {
           "number": 18,
           "text": "If he is destroyed from his place,\nthen it shall deny him, saying, ‘I have not seen you.’",
-          "explainer": "Yet when it is torn from its place, the ground disowns it: 'I have never seen you.' Even the memory of the uprooted person disappears. Success without God, Bildad says, does not last.",
+          "explainer": "Yet when it is torn from its place, the ground disowns it: 'I have not seen you.' Even the memory of the uprooted person disappears. Success without God, Bildad says, does not last.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2259,7 +2259,7 @@
         {
           "number": 24,
           "text": "The earth is given into the hand of the wicked.\nHe covers the faces of its judges.\nIf not he, then who is it?",
-          "explainer": "The earth is handed over to the wicked, and the judges are blindfolded. 'If not God, then who?' Job sees injustice everywhere and holds God responsible as the one in charge of the world.",
+          "explainer": "The earth is handed over to the wicked, and the judges are blindfolded. 'If not he, then who is it?' Job sees injustice everywhere and holds God responsible as the one in charge of the world.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2797,7 +2797,7 @@
     {
       "number": 12,
       "explainer": {
-        "summary": "Job responds with biting sarcasm: 'No doubt you are the people, and wisdom will die with you!' He argues that even animals know God controls everything. God is sovereign over both prosperity and destruction, over nations and individuals. He strips leaders of judgment, makes counselors foolish, and leads nations to greatness then destroys them.",
+        "summary": "Job responds with biting sarcasm: 'No doubt, but you are the people, and wisdom shall die with you!' He argues that even animals know God controls everything. God is sovereign over both prosperity and destruction, over nations and individuals. He strips leaders of judgment, makes counselors foolish, and leads nations to greatness then destroys them.",
         "themes": [
           "Sarcasm toward the friends",
           "God's absolute sovereignty",
@@ -4483,7 +4483,7 @@
     {
       "number": 19,
       "explainer": {
-        "summary": "Job accuses his friends of tormenting him. God has wronged him (he says) -- surrounded him with a net, stripped him of honor. Family, friends, servants, and even children despise him. Then, from the depths of despair, Job makes his greatest declaration of faith: 'I know that my Redeemer lives, and at the last he will stand upon the earth. After my skin has been destroyed, yet in my flesh I will see God.'",
+        "summary": "Job accuses his friends of tormenting him. God has wronged him (he says) -- surrounded him with a net, stripped him of honor. Family, friends, servants, and even children despise him. Then, from the depths of despair, Job makes his greatest declaration of faith: 'I know that my Redeemer lives. In the end, he will stand upon the earth. After my skin is destroyed, then in my flesh shall I see God.'",
         "themes": [
           "Total social rejection",
           "Accusation against God",
@@ -4685,7 +4685,7 @@
         {
           "number": 20,
           "text": "My bones stick to my skin and to my flesh.\nI have escaped by the skin of my teeth.",
-          "explainer": "Job is reduced to skin and bones. He has escaped 'by the skin of his teeth' -- a phrase that became a common English idiom for a narrow escape, though its exact meaning here is uncertain.",
+          "explainer": "Job is reduced to skin and bones. He has escaped 'by the skin of my teeth' -- a phrase that became a common English idiom for a narrow escape, though its exact meaning here is uncertain.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4856,7 +4856,7 @@
         {
           "number": 7,
           "text": "yet he shall perish forever like his own dung.\nThose who have seen him shall say, ‘Where is he?’",
-          "explainer": "The wicked will perish like their own dung -- a crude but forceful image of worthlessness. Those who once knew him will ask, 'Where did he go?'",
+          "explainer": "The wicked will perish like their own dung -- a crude but forceful image of worthlessness. Those who once knew him will ask, 'Where is he?'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5205,7 +5205,7 @@
         {
           "number": 15,
           "text": "What is the Almighty, that we should serve him?\nWhat profit should we have, if we pray to him?’",
-          "explainer": "They ask, 'Who is the Almighty, that we should serve him? What do we gain by praying?' They see no benefit in faith, and their comfortable lives seem to prove them right.",
+          "explainer": "They ask, 'What is the Almighty, that we should serve him? What profit should we have, if we pray to him?' They see no benefit in faith, and their comfortable lives seem to prove them right.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5322,7 +5322,7 @@
         {
           "number": 28,
           "text": "For you say, ‘Where is the house of the prince?\nWhere is the tent in which the wicked lived?’",
-          "explainer": "The friends ask, 'Where is the house of the prince? Where are the tents of the wicked?' They mean that the homes of the wicked are always destroyed -- an indirect jab at Job's own lost household.",
+          "explainer": "The friends ask, 'Where is the house of the prince? Where is the tent in which the wicked lived?' They mean that the homes of the wicked are always destroyed -- an indirect jab at Job's own lost household.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5509,7 +5509,7 @@
         {
           "number": 13,
           "text": "You say, ‘What does God know?\nCan he judge through the thick darkness?",
-          "explainer": "Eliphaz puts words in Job's mouth: 'What does God know? Can He see through the darkness to judge?' He accuses Job of thinking God is too far away to notice sin.",
+          "explainer": "Eliphaz puts words in Job's mouth: 'What does God know? Can he judge through the thick darkness?' He accuses Job of thinking God is too far away to notice sin.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5572,7 +5572,7 @@
         {
           "number": 20,
           "text": "saying, ‘Surely those who rose up against us are cut off.\nThe fire has consumed their remnant.’",
-          "explainer": "The righteous will say, 'Our enemies are destroyed, and fire has consumed what was left of them.' Eliphaz insists the wicked are always brought down in the end.",
+          "explainer": "The righteous will say, 'Surely those who rose up against us are cut off. The fire has consumed their remnant.' Eliphaz insists the wicked are always brought down in the end.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6799,7 +6799,7 @@
         {
           "number": 28,
           "text": "To man he said,\n‘Behold, the fear of the Lord, that is wisdom.\nTo depart from evil is understanding.’”",
-          "explainer": "The wisdom poem's conclusion: 'the fear of the Lord, that is wisdom, and to depart from evil is understanding.' After searching the entire creation for wisdom, the answer is the same as Proverbs 1:7 -- a reverent relationship with God that shows itself in turning away from evil.",
+          "explainer": "The wisdom poem's conclusion: 'the fear of the Lord, that is wisdom. To depart from evil is understanding.' After searching the entire creation for wisdom, the answer is the same as Proverbs 1:7 -- a reverent relationship with God that shows itself in turning away from evil.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7639,7 +7639,7 @@
         {
           "number": 31,
           "text": "if the men of my tent have not said,\n‘Who can find one who has not been filled with his meat?’",
-          "explainer": "The men of Job's household could ask, \"Who hasn't been filled with his meat?\" Everyone around Job could testify to his generous hospitality -- no one left his table hungry.",
+          "explainer": "The men of Job's household could ask, \"Who has not been filled with his meat?\" Everyone around Job could testify to his generous hospitality -- no one left his table hungry.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7675,7 +7675,7 @@
         {
           "number": 35,
           "text": "oh that I had one to hear me!\nBehold, here is my signature! Let the Almighty answer me!\nLet the accuser write my indictment!",
-          "explainer": "At the climax Job cries out for a hearing. He \"signs\" his statement -- literally \"here is my mark,\" the Hebrew letter taw, used as a signature -- and challenges God to answer and his accuser to put the charges in writing.",
+          "explainer": "At the climax Job cries out for a hearing. He \"signs\" his statement -- literally \"here is my signature,\" the Hebrew letter taw, used as a signature -- and challenges God to answer and his accuser to put the charges in writing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7862,7 +7862,7 @@
         {
           "number": 13,
           "text": "Beware lest you say, ‘We have found wisdom,\nGod may refute him, not man;’",
-          "explainer": "Elihu warns the friends not to say, \"We have found wisdom -- only God can defeat him, not man.\" He refuses to give up on the argument and leave Job's case entirely to God.",
+          "explainer": "Elihu warns the friends not to say, \"We have found wisdom, God may refute him, not man.\" He refuses to give up on the argument and leave Job's case entirely to God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8049,7 +8049,7 @@
         {
           "number": 9,
           "text": "‘I am clean, without disobedience.\nI am innocent, neither is there iniquity in me.",
-          "explainer": "Elihu summarizes Job's claim as \"I am pure and innocent.\" Job had insisted on his innocence (9:21; 16:17; 23:10-12), though he never claimed to be entirely without sin (13:26).",
+          "explainer": "Elihu summarizes Job's claim as \"I am clean, without disobedience. I am innocent.\" Job had insisted on his innocence (9:21; 16:17; 23:10-12), though he never claimed to be entirely without sin (13:26).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8326,7 +8326,7 @@
         {
           "number": 5,
           "text": "For Job has said, ‘I am righteous,\nGod has taken away my right:",
-          "explainer": "Elihu quotes Job: \"I am righteous, but God has taken away my right\" (compare 27:2). He lays out Job's claims before setting out to refute them.",
+          "explainer": "Elihu quotes Job: \"I am righteous, God has taken away my right\" (compare 27:2). He lays out Job's claims before setting out to refute them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8560,7 +8560,7 @@
         {
           "number": 31,
           "text": "“For has any said to God,\n‘I am guilty, but I will not offend any more.",
-          "explainer": "Elihu imagines someone saying to God, \"I've borne my punishment; I won't offend anymore.\" The Hebrew is difficult, but he seems to be steering Job toward a humble response.",
+          "explainer": "Elihu imagines someone saying to God, \"I am guilty, but I will not offend any more.\" The Hebrew is difficult, but he seems to be steering Job toward a humble response.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8569,7 +8569,7 @@
         {
           "number": 32,
           "text": "Teach me that which I don’t see.\nIf I have done iniquity, I will do it no more’?",
-          "explainer": "\"Teach me what I can't see\" is the prayer of someone open to correction for faults he may not recognize. Elihu offers Job this as a model of humble repentance.",
+          "explainer": "\"Teach me that which I don’t see\" is the prayer of someone open to correction for faults he may not recognize. Elihu offers Job this as a model of humble repentance.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10029,7 +10029,7 @@
     {
       "number": 40,
       "explainer": {
-        "summary": "God challenges Job: 'Will the one who contends with the Almighty correct Him?' Job puts his hand over his mouth: 'I am unworthy. I spoke once, but I have no answer.' God speaks again: 'Would you discredit my justice? Would you condemn me to justify yourself?' Then God describes Behemoth -- a massive creature of immense power, possibly the hippopotamus or an extinct beast.",
+        "summary": "God challenges Job: 'Shall he who argues contend with the Almighty?' Job puts his hand over his mouth: 'Behold, I am of small account … I have spoken once, and I will not answer.' God speaks again: 'Will you even annul my judgment? Will you condemn me, that you may be justified?' Then God describes Behemoth -- a massive creature of immense power, possibly the hippopotamus or an extinct beast.",
         "themes": [
           "Job's first response -- silence",
           "God's challenge to Job's justice claims",
@@ -10079,7 +10079,7 @@
         {
           "number": 4,
           "text": "“Behold, I am of small account. What shall I answer you?\nI lay my hand on my mouth.",
-          "explainer": "Job's first response to God: 'I am unworthy -- how can I reply to you? I put my hand over my mouth.' Silence replaces demand. But this is not yet the full transformation -- God continues speaking.",
+          "explainer": "Job's first response to God: 'Behold, I am of small account. What shall I answer you? I lay my hand on my mouth.' Silence replaces demand. But this is not yet the full transformation -- God continues speaking.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10601,7 +10601,7 @@
     {
       "number": 42,
       "explainer": {
-        "summary": "Job's final response: 'I know you can do all things. I spoke of things I did not understand, things too wonderful for me. My ears had heard of you, but now my eyes have seen you. Therefore I repent in dust and ashes.' God rebukes the friends: they did not speak rightly, unlike Job. Job prays for them. God restores Job to double his former prosperity: 14,000 sheep, 6,000 camels, 1,000 yoke of oxen, 1,000 female donkeys, and again seven sons and three daughters.",
+        "summary": "Job's final response: 'I know that you can do all things … I have uttered that which I did not understand, things too wonderful for me … I had heard of you by the hearing of the ear, but now my eye sees you. Therefore I abhor myself, and repent in dust and ashes.' God rebukes the friends: they did not speak rightly, unlike Job. Job prays for them. God restores Job to double his former prosperity: 14,000 sheep, 6,000 camels, 1,000 yoke of oxen, 1,000 female donkeys, and again seven sons and three daughters.",
         "themes": [
           "Job's repentance and transformation",
           "Seeing God changes everything",
@@ -10624,7 +10624,7 @@
           "greek": "Hebrew: נְכוֹנָה (nekhonah)",
           "transliteration": "nekhonah",
           "translatedAs": "the thing that is right",
-          "meaning": "From a root meaning firm, established, or true. Astonishingly, God says Job spoke rightly but the friends did not (literally 'you have not spoken of me what is right,' lo dibbartem elay nekhonah). Job's honest complaints were more truthful than the friends' tidy theology.",
+          "meaning": "From a root meaning firm, established, or true. Astonishingly, God says Job spoke rightly but the friends did not (literally 'you have not spoken of me the thing that is right,' lo dibbartem elay nekhonah). Job's honest complaints were more truthful than the friends' tidy theology.",
           "significance": "42:7"
         },
         {
@@ -10649,7 +10649,7 @@
         {
           "number": 2,
           "text": "“I know that you can do all things,\nand that no purpose of yours can be restrained.",
-          "explainer": "Job's final response begins: 'I know that you can do everything and that no purpose of yours can be thwarted.' This is not abstract theology but personal confession -- Job now knows God's sovereignty experientially.",
+          "explainer": "Job's final response begins: 'I know that you can do all things, and that no purpose of yours can be restrained.' This is not abstract theology but personal confession -- Job now knows God's sovereignty experientially.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10676,7 +10676,7 @@
         {
           "number": 5,
           "text": "I had heard of you by the hearing of the ear,\nbut now my eye sees you.",
-          "explainer": "The book's pivotal verse: 'My ears had heard of you, but now my eyes have seen you.' Job's transformation is from secondhand knowledge to firsthand encounter. Seeing God changes everything -- questions remain but the questioner is transformed.",
+          "explainer": "The book's pivotal verse: 'I had heard of you by the hearing of the ear, but now my eye sees you.' Job's transformation is from secondhand knowledge to firsthand encounter. Seeing God changes everything -- questions remain but the questioner is transformed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -10697,7 +10697,7 @@
         {
           "number": 7,
           "text": "It was so, that after Yahweh had spoken these words to Job, Yahweh said to Eliphaz the Temanite, “My wrath is kindled against you, and against your two friends; for you have not spoken of me the thing that is right, as my servant Job has.",
-          "explainer": "Astonishingly, God rebukes the friends, not Job: 'You have not spoken of me what is right, as my servant Job has.' Job's honest wrestling, raw complaints, and even accusations were MORE truthful than the friends' neat theology.",
+          "explainer": "Astonishingly, God rebukes the friends, not Job: 'You have not spoken of me the thing that is right, as my servant Job has.' Job's honest wrestling, raw complaints, and even accusations were MORE truthful than the friends' neat theology.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

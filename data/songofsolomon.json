@@ -43,8 +43,8 @@
         "id": "daughters_jerusalem",
         "name": "Daughters of Jerusalem",
         "description": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'awaken love until it pleases.' They may represent court women or a literary device for advancing the poem.",
-        "role": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'awaken love until it pleases.' They may represent court women or a literary device for advancing the poem.",
-        "bio": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'awaken love until it pleases.' They may represent court women or a literary device for advancing the poem.",
+        "role": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'nor awaken love, until it so desires.' They may represent court women or a literary device for advancing the poem.",
+        "bio": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'nor awaken love, until it so desires.' They may represent court women or a literary device for advancing the poem.",
         "culturalContext": ""
       }
     ],
@@ -356,7 +356,7 @@
         {
           "number": 16,
           "text": "Behold, you are beautiful, my beloved, yes, pleasant;\nand our couch is verdant.",
-          "explainer": "She returns the compliment with equal directness: 'You are handsome, my beloved, and so pleasant.' Their bed is surrounded by the lush greenery of nature itself.",
+          "explainer": "She returns the compliment with equal directness: 'Behold, you are beautiful, my beloved, yes, pleasant; and our couch is verdant.' Their bed is surrounded by the lush greenery of nature itself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -758,7 +758,7 @@
         {
           "number": 8,
           "text": "They all handle the sword, and are expert in war.\nEvery man has his sword on his thigh,\nbecause of fear in the night.",
-          "explainer": "Every warrior carries a sword and is trained for battle. They guard against 'terrors of the night' -- bandits, wild animals, or supernatural fears that haunted travelers.",
+          "explainer": "Every warrior carries a sword and is trained for battle. They guard against 'because of fear in the night' -- bandits, wild animals, or supernatural fears that haunted travelers.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -915,7 +915,7 @@
         {
           "number": 7,
           "text": "You are all beautiful, my love.\nThere is no spot in you.",
-          "explainer": "The wasf concludes: 'You are altogether beautiful, my love. There is no flaw in you.' Complete, unreserved acceptance of the whole person.",
+          "explainer": "The wasf concludes: 'You are all beautiful, my love. There is no spot in you.' Complete, unreserved acceptance of the whole person.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -979,7 +979,7 @@
         {
           "number": 12,
           "text": "A locked up garden is my sister, my bride;\na locked up spring,\na sealed fountain.",
-          "explainer": "She is a 'garden locked, a spring shut up, a fountain sealed.' These images all convey exclusive access -- her intimacy is reserved and protected.",
+          "explainer": "She is a 'a locked up garden is my sister, my bride; a locked up spring, a sealed fountain.' These images all convey exclusive access -- her intimacy is reserved and protected.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1023,7 +1023,7 @@
         {
           "number": 16,
           "text": "Awake, north wind; and come, you south!\nBlow on my garden, that its spices may flow out.\nLet my beloved come into his garden,\nand taste his precious fruits.",
-          "explainer": "The bride responds to all this praise by opening her garden: let the winds blow and carry its fragrance to her beloved. 'Let my beloved come into his garden and eat his precious fruits.' The garden is unlocked -- consummation is invited.",
+          "explainer": "The bride responds to all this praise by opening her garden: let the winds blow and carry its fragrance to her beloved. 'Let my beloved come into his garden, and taste his precious fruits.' The garden is unlocked -- consummation is invited.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1088,7 +1088,7 @@
         {
           "number": 2,
           "text": "I was asleep, but my heart was awake.\nIt is the voice of my beloved who knocks:\n“Open to me, my sister, my love, my dove, my undefiled;\nfor my head is filled with dew,\nand my hair with the dampness of the night.”",
-          "explainer": "She sleeps, but her heart is awake -- a dream state. Her beloved knocks, calling her 'my sister, my love, my dove, my perfect one.' His head is wet with dew from waiting outside.",
+          "explainer": "She sleeps, but her heart is awake -- a dream state. Her beloved knocks, calling her 'my sister, my love, my dove, my undefiled.' His head is wet with dew from waiting outside.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -1167,7 +1167,7 @@
         {
           "number": 9,
           "text": "How is your beloved better than another beloved,\nyou fairest among women?\nHow is your beloved better than another beloved,\nthat you do so adjure us?",
-          "explainer": "The daughters ask the pivotal question: 'What makes your beloved better than any other? Why should we help you find him?' This prompts her famous response.",
+          "explainer": "The daughters ask the pivotal question: 'How is your beloved better than another beloved, you fairest among women? How is your beloved better than another beloved, that you do so adjure us?' This prompts her famous response.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1398,7 +1398,7 @@
         {
           "number": 9,
           "text": "My dove, my perfect one, is unique.\nShe is her mother’s only daughter.\nShe is the favorite one of her who bore her.\nThe daughters saw her, and called her blessed;\nthe queens and the concubines, and they praised her.",
-          "explainer": "She is unique: 'My dove, my perfect one, is the only one.' Even the other queens and concubines praise her. Her own mother considers her the favored one.",
+          "explainer": "She is unique: 'My dove, my perfect one, is unique.' Even the other queens and concubines praise her. Her own mother considers her the favored one.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1407,7 +1407,7 @@
         {
           "number": 10,
           "text": "Who is she who looks out as the morning,\nbeautiful as the moon,\nclear as the sun,\nand awesome as an army with banners?",
-          "explainer": "Others ask: 'Who is this who looks down like the dawn, fair as the moon, clear as the sun, awesome as an army with banners?' She is compared to celestial bodies -- beyond earthly comparison.",
+          "explainer": "Others ask: 'Who is she who looks out as the morning, beautiful as the moon, clear as the sun, and awesome as an army with banners?' She is compared to celestial bodies -- beyond earthly comparison.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1539,7 +1539,7 @@
         {
           "number": 6,
           "text": "How beautiful and how pleasant you are,\nlove, for delights!",
-          "explainer": "He summarizes: 'How beautiful and how pleasant you are, O love, for delights!' She is the embodiment of both beauty and pleasure.",
+          "explainer": "He summarizes: 'How beautiful and how pleasant you are, love, for delights!' She is the embodiment of both beauty and pleasure.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1586,14 +1586,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Her three statements of belonging (2:16, 6:3, 7:10) shift from 'mine...his' to 'his...mine' to simply 'I am his, and he desires me,' which many readers see as love maturing.",
+            "then": "Her three statements of belonging (2:16, 6:3, 7:10) shift from 'mine...his' to 'his...mine' to simply 'I am my beloved’s. His desire is toward me,' which many readers see as love maturing.",
             "now": "Growing love may focus less on possessing the other and more on resting secure in being wanted."
           }
         },
         {
           "number": 11,
           "text": "Come, my beloved, let us go out into the field.\nLet us lodge in the villages.",
-          "explainer": "She takes the initiative: 'Come, my beloved, let us go out into the field and lodge in the villages.' She plans a romantic escape to the countryside.",
+          "explainer": "She takes the initiative: 'Come, my beloved, let us go out into the field. Let us lodge in the villages.' She plans a romantic escape to the countryside.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1638,7 +1638,7 @@
     {
       "number": 8,
       "explainer": {
-        "summary": "The final chapter brings the Song to its climax and resolution. The Shulamite wishes she could display affection publicly. The refrain about not awakening love appears for the last time. The poem reaches its theological peak: 'Love is as strong as death... many waters cannot quench love.' The brothers from chapter 1 reappear, and the book closes as it began -- with the Shulamite in her vineyard, freely giving her love.",
+        "summary": "The final chapter brings the Song to its climax and resolution. The Shulamite wishes she could display affection publicly. The refrain about not awakening love appears for the last time. The poem reaches its theological peak: 'love is strong as death … Many waters can’t quench love.' The brothers from chapter 1 reappear, and the book closes as it began -- with the Shulamite in her vineyard, freely giving her love.",
         "themes": [
           "Love's supreme power",
           "Love stronger than death",
@@ -1712,7 +1712,7 @@
         {
           "number": 4,
           "text": "I adjure you, daughters of Jerusalem,\nthat you not stir up, nor awaken love,\nuntil it so desires.",
-          "explainer": "The refrain appears for the final time: 'Do not awaken love until it pleases.' Three times this warning has sounded (2:7, 3:5, 8:4), framing the entire Song with the counsel of patience.",
+          "explainer": "The refrain appears for the final time: 'that you not stir up, nor awaken love, until it so desires.' Three times this warning has sounded (2:7, 3:5, 8:4), framing the entire Song with the counsel of patience.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1730,7 +1730,7 @@
         {
           "number": 6,
           "text": "Set me as a seal on your heart,\nas a seal on your arm;\nfor love is strong as death.\nJealousy is as cruel as Sheol.\nIts flashes are flashes of fire,\na very flame of Yahweh.",
-          "explainer": "Here the Song reaches its high point. She asks to be his seal, worn over his heart and on his arm like a signet that marks identity and ownership. Love is as unyielding as death, its devotion as relentless as the grave (Sheol), and its fire burns like 'the flame of Yahweh' -- or simply a mighty blaze.",
+          "explainer": "Here the Song reaches its high point. She asks to be his seal, worn over his heart and on his arm like a signet that marks identity and ownership. Love is as unyielding as death, its devotion as relentless as the grave (Sheol), and its fire burns like 'a very flame of Yahweh' -- or simply a mighty blaze.",
           "annotations": [
             {
               "type": "word",
@@ -1790,7 +1790,7 @@
         {
           "number": 10,
           "text": "I am a wall, and my breasts like towers,\nthen I was in his eyes like one who found peace.",
-          "explainer": "The Shulamite asserts herself: 'I am a wall, and my breasts are like towers.' She has guarded herself. In his eyes, she has found peace (shalom). She doesn't need their protection -- she has matured into her own strength.",
+          "explainer": "The Shulamite asserts herself: 'I am a wall, and my breasts like towers.' She has guarded herself. In his eyes, she has found peace (shalom). She doesn't need their protection -- she has matured into her own strength.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1811,7 +1811,7 @@
         {
           "number": 12,
           "text": "My own vineyard is before me.\nThe thousand are for you, Solomon;\ntwo hundred for those who tend its fruit.",
-          "explainer": "She declares: 'My vineyard is my own. The thousand silver pieces are yours, Solomon, and two hundred for the tenant farmers.' She has something Solomon's wealth cannot buy.",
+          "explainer": "She declares: 'My own vineyard is before me. The thousand are for you, Solomon; two hundred for those who tend its fruit.' She has something Solomon's wealth cannot buy.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1823,7 +1823,7 @@
         {
           "number": 13,
           "text": "You who dwell in the gardens, with friends in attendance,\nlet me hear your voice!",
-          "explainer": "The beloved speaks last to the Shulamite: 'You who dwell in the gardens, the companions listen for your voice. Let me hear it.' He still longs to hear her speak.",
+          "explainer": "The beloved speaks last to the Shulamite: 'You who dwell in the gardens, with friends in attendance, let me hear your voice!' He still longs to hear her speak.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1835,7 +1835,7 @@
         {
           "number": 14,
           "text": "Come away, my beloved!\nBe like a gazelle or a young stag on the mountains of spices!",
-          "explainer": "Her final words mirror her first: 'Hurry, my beloved! Be like a gazelle or a young stag on the mountains of spices.' The Song ends as it began -- with longing, desire, and joyful invitation.",
+          "explainer": "Her final words mirror her first: 'Come away, my beloved! Be like a gazelle or a young stag on the mountains of spices.' The Song ends as it began -- with longing, desire, and joyful invitation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

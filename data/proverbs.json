@@ -10,7 +10,7 @@
     "chapterCount": 31,
     "verseCount": 915,
     "explainer": {
-      "overview": "Proverbs is the Bible's primary handbook for practical wisdom. It teaches how to live skillfully -- making good decisions in relationships, work, speech, finances, and character. The book opens with extended speeches from a father to a son (chapters 1-9), personifying Wisdom as a woman calling out in the streets and Folly as a seductress luring the naive. Chapters 10-29 are collections of short, pithy sayings covering every aspect of daily life. Chapter 30 contains the mysterious words of Agur, and chapter 31 includes the famous poem about the 'virtuous woman.' The book's foundation is clear: 'The fear of the LORD is the beginning of knowledge' (1:7).",
+      "overview": "Proverbs is the Bible's primary handbook for practical wisdom. It teaches how to live skillfully -- making good decisions in relationships, work, speech, finances, and character. The book opens with extended speeches from a father to a son (chapters 1-9), personifying Wisdom as a woman calling out in the streets and Folly as a seductress luring the naive. Chapters 10-29 are collections of short, pithy sayings covering every aspect of daily life. Chapter 30 contains the mysterious words of Agur, and chapter 31 includes the famous poem about the 'virtuous woman.' The book's foundation is clear: 'The fear of Yahweh is the beginning of knowledge' (1:7).",
       "historicalContext": "Solomon composed 3,000 proverbs (1 Kings 4:32), and this book preserves a curated selection. Proverbs belong to the international 'wisdom literature' tradition -- similar collections existed in Egypt (Instruction of Amenemope), Mesopotamia, and other ancient cultures. Israel's distinctive contribution was grounding wisdom in the fear of Yahweh rather than in human observation alone. The book was compiled over centuries, with Hezekiah's scribes (c. 700 BC) adding a final collection of Solomonic sayings.",
       "whyItMatters": "Proverbs offers time-tested wisdom for navigating the complexities of human life. Its observations about laziness, speech, anger, relationships, and money are as accurate today as when they were written. The book insists that there is a moral order to the universe -- choices have consequences, character determines destiny, and wisdom is the most valuable possession one can acquire. While it acknowledges exceptions (as Ecclesiastes and Job explore), its general principles provide a reliable framework for decision-making.",
       "keyThemes": [
@@ -109,7 +109,7 @@
           "Resisting sinful enticement",
           "Wisdom's public invitation"
         ],
-        "contextInBook": "Chapter 1 is the gateway to the entire book. Verse 7 ('The fear of the LORD is the beginning of knowledge') is the book's thesis statement. The personification of Wisdom as a woman calling publicly introduces a major motif of chapters 1-9."
+        "contextInBook": "Chapter 1 is the gateway to the entire book. Verse 7 ('The fear of Yahweh is the beginning of knowledge') is the book's thesis statement. The personification of Wisdom as a woman calling publicly introduces a major motif of chapters 1-9."
       },
       "wordStudies": [
         {
@@ -414,7 +414,7 @@
         {
           "number": 31,
           "text": "Therefore they will eat of the fruit of their own way,\nand be filled with their own schemes.",
-          "explainer": "'Eat the fruit of their own way' means living with the results of their choices. God does not need to invent a punishment -- folly carries its own harvest.",
+          "explainer": "'Eat of the fruit of their own way' means living with the results of their choices. God does not need to invent a punishment -- folly carries its own harvest.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -696,7 +696,7 @@
           "greek": "Hebrew: דָּעֵהוּ (da'ehu, from yada)",
           "transliteration": "da'ehu",
           "translatedAs": "acknowledge him",
-          "meaning": "From 'yada' -- to know intimately, to recognize and involve. 'Acknowledge Him in all your ways' means involving God in every decision, not just religious ones.",
+          "meaning": "From 'yada' -- to know intimately, to recognize and involve. 'In all your ways acknowledge him' means involving God in every decision, not just religious ones.",
           "significance": "3:6"
         },
         {
@@ -1329,7 +1329,7 @@
           "greek": "Hebrew: בּוֹר (bor)",
           "transliteration": "bor",
           "translatedAs": "cistern",
-          "meaning": "A water storage pit. 'Drink water from your own cistern' is a metaphor for sexual faithfulness -- find satisfaction in your own marriage, not elsewhere.",
+          "meaning": "A water storage pit. 'Drink water out of your own cistern' is a metaphor for sexual faithfulness -- find satisfaction in your own marriage, not elsewhere.",
           "significance": "5:15"
         },
         {
@@ -1561,7 +1561,7 @@
           "Things God hates",
           "The devastating cost of adultery"
         ],
-        "contextInBook": "Chapter 6 covers practical dangers: financial entanglements, laziness, and sexual sin. The 'six things the LORD hates' passage (6:16-19) provides a moral compass for the entire book."
+        "contextInBook": "Chapter 6 covers practical dangers: financial entanglements, laziness, and sexual sin. The 'six things which Yahweh hates' passage (6:16-19) provides a moral compass for the entire book."
       },
       "wordStudies": [
         {
@@ -2416,7 +2416,7 @@
               "views": [
                 {
                   "label": "Christian reading",
-                  "text": "Wisdom here foreshadows the eternal Son, through whom God made all things (John 1:1-3; Colossians 1:15-17). Paul calls Christ \"the wisdom of God\" (1 Corinthians 1:24), and Wisdom is beside God at creation \"as a master workman\" (8:30). Many church fathers read the chapter this way, while debating how verse 22 should be understood."
+                  "text": "Wisdom here foreshadows the eternal Son, through whom God made all things (John 1:1-3; Colossians 1:15-17). Paul calls Christ \"the wisdom of God\" (1 Corinthians 1:24), and Wisdom is beside God at creation \"the craftsman by his side\" (8:30). Many church fathers read the chapter this way, while debating how verse 22 should be understood."
                 },
                 {
                   "label": "Personified wisdom view",
@@ -2557,13 +2557,13 @@
     {
       "number": 9,
       "explainer": {
-        "summary": "Two women extend invitations: Lady Wisdom has built her house with seven pillars and prepared a feast -- 'Come, eat my bread and drink my wine.' Lady Folly sits at her door offering stolen water and secret bread. Wisdom's feast leads to life; Folly's feast leads to death and Sheol.",
+        "summary": "Two women extend invitations: Lady Wisdom has built her house with seven pillars and prepared a feast -- 'Come, eat some of my bread, Drink some of the wine.' Lady Folly sits at her door offering stolen water and secret bread. Wisdom's feast leads to life; Folly's feast leads to death and Sheol.",
         "themes": [
           "Two invitations: Wisdom and Folly",
           "The choice everyone must make",
           "The fear of the LORD restated"
         ],
-        "contextInBook": "Chapter 9 concludes the extended introduction (chs. 1-9) with a dramatic choice: two houses, two feasts, two outcomes. The 'fear of the LORD is the beginning of wisdom' reappears (9:10), bracketing the entire introduction with this theme."
+        "contextInBook": "Chapter 9 concludes the extended introduction (chs. 1-9) with a dramatic choice: two houses, two feasts, two outcomes. The 'fear of Yahweh is the beginning of wisdom' reappears (9:10), bracketing the entire introduction with this theme."
       },
       "wordStudies": [
         {
@@ -3934,7 +3934,7 @@
           "greek": "Hebrew: דֶּרֶךְ (derekh)",
           "transliteration": "derekh",
           "translatedAs": "Way",
-          "meaning": "Road, path, manner of life. The 'way that seems right' is the path of self-deception -- feeling certain while heading toward destruction.",
+          "meaning": "Road, path, manner of life. The 'way which seems right' is the path of self-deception -- feeling certain while heading toward destruction.",
           "significance": "14:12"
         }
       ],
@@ -6385,7 +6385,7 @@
         {
           "number": 6,
           "text": "Train up a child in the way he should go,\nand when he is old he will not depart from it.",
-          "explainer": "One of the most quoted parenting verses: dedicate a child to the right path, and even in old age they will not permanently depart from it. The 'way they should go' may also mean 'according to their nature' -- respecting each child's unique design.",
+          "explainer": "One of the most quoted parenting verses: dedicate a child to the right path, and even in old age they will not permanently depart from it. The 'way he should go' may also mean 'according to their nature' -- respecting each child's unique design.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7167,7 +7167,7 @@
         {
           "number": 23,
           "text": "These also are sayings of the wise.\nTo show partiality in judgment is not good.",
-          "explainer": "A heading marks a short new collection, \"also sayings of the wise\" (24:23-34). Its first lesson is about justice: judges must not show favoritism. In court, everyone deserves the same fair hearing.",
+          "explainer": "A heading marks a short new collection, \"also are sayings of the wise\" (24:23-34). Its first lesson is about justice: judges must not show favoritism. In court, everyone deserves the same fair hearing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7221,7 +7221,7 @@
         {
           "number": 29,
           "text": "Don’t say, “I will do to him as he has done to me;\nI will render to the man according to his work.”",
-          "explainer": "The urge to repay wrong with wrong is natural, but the wise refuse it. Don't say \"I'll treat him the way he treated me.\" Leave justice to God (20:22). Jesus later took this teaching further in Matthew 5:38-44.",
+          "explainer": "The urge to repay wrong with wrong is natural, but the wise refuse it. Don't say \"I will do to him as he has done to me.\" Leave justice to God (20:22). Jesus later took this teaching further in Matthew 5:38-44.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7569,7 +7569,7 @@
           "The damage of gossip",
           "Deception and flattery"
         ],
-        "contextInBook": "Chapter 26 clusters proverbs by topic: fools (1-12), sluggards (13-16), and troublemakers (17-28). The famous 'dog returns to its vomit' proverb (26:11) appears here."
+        "contextInBook": "Chapter 26 clusters proverbs by topic: fools (1-12), sluggards (13-16), and troublemakers (17-28). The famous 'dog that returns to his vomit' proverb (26:11) appears here."
       },
       "wordStudies": [
         {
@@ -7747,7 +7747,7 @@
         {
           "number": 19,
           "text": "is the man who deceives his neighbor and says, “Am I not joking?”",
-          "explainer": "The deceiver who hurts his neighbor and then claims \"I was only joking\" is just as dangerous as the madman with the arrows. Calling harm a joke doesn't undo the damage.",
+          "explainer": "The deceiver who hurts his neighbor and then claims \"Am I not joking?\" is just as dangerous as the madman with the arrows. Calling harm a joke doesn't undo the damage.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -8394,7 +8394,7 @@
           "Fear of people vs. trust in God",
           "Justice and leadership"
         ],
-        "contextInBook": "Chapter 29 concludes the Hezekiah collection. 'Where there is no vision, the people perish' (29:18) is frequently quoted regarding leadership and purpose, though its original meaning is about prophetic revelation."
+        "contextInBook": "Chapter 29 concludes the Hezekiah collection. 'Where there is no revelation, the people cast off restraint' (29:18) is frequently quoted regarding leadership and purpose, though its original meaning is about prophetic revelation."
       },
       "wordStudies": [
         {
@@ -9105,7 +9105,7 @@
         {
           "number": 10,
           "text": "Who can find a worthy woman?\nFor her price is far above rubies.",
-          "explainer": "The opening of the famous acrostic poem: 'Who can find a woman of valor? Her worth is far above rubies.' The Hebrew 'chayil' (valor, strength) is the same word used for mighty warriors -- this is not a delicate, passive woman.",
+          "explainer": "The opening of the famous acrostic poem: 'Who can find a worthy woman? For her price is far above rubies.' The Hebrew 'chayil' (valor, strength) is the same word used for mighty warriors -- this is not a delicate, passive woman.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

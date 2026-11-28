@@ -11,7 +11,7 @@
     "verseCount": 678,
     "explainer": {
       "overview": "Mark is the shortest of the four Gospels, and it reads like an action movie. The word 'immediately' appears over forty times -- everything happens fast. Mark wastes no time on a birth story or genealogy; he opens with Jesus as an adult, being baptized and launching straight into ministry. The book emphasizes what Jesus did more than what he said. It presents Jesus as the suffering servant -- powerful enough to heal the sick, calm storms, and raise the dead, yet choosing to suffer and die. Mark's Jesus repeatedly tells people to keep his identity quiet (often called the 'Messianic Secret'), because he knows they expect a conquering king, not a crucified savior.",
-      "historicalContext": "Mark likely wrote from Rome during or shortly before the persecution of Christians under Emperor Nero (c. 64-68 AD). Roman Christians were being arrested, tortured, and killed for their faith. Mark's emphasis on Jesus' suffering and his call to 'take up your cross and follow me' would have spoken directly to a community facing martyrdom. The book explains Jewish customs and translates Aramaic words, confirming it was written for non-Jewish readers.",
+      "historicalContext": "Mark likely wrote from Rome during or shortly before the persecution of Christians under Emperor Nero (c. 64-68 AD). Roman Christians were being arrested, tortured, and killed for their faith. Mark's emphasis on Jesus' suffering and his call to 'take up his cross, and follow me' would have spoken directly to a community facing martyrdom. The book explains Jewish customs and translates Aramaic words, confirming it was written for non-Jewish readers.",
       "whyItMatters": "Mark gives us the story of Jesus as a fast-moving narrative, and the early church held that it preserves the preaching and eyewitness memories of the apostle Peter. Nearly all of Mark's material also appears in Matthew or Luke, so the Gospels confirm and fill out one another. The book's raw, unpolished style feels authentic and immediate. Mark's portrayal of the disciples as confused, afraid, and frequently failing is surprisingly honest and relatable. His emphasis on the cost of following Jesus continues to challenge readers who want comfortable religion.",
       "keyThemes": [
         "Jesus as the suffering servant",
@@ -69,7 +69,7 @@
         "id": "bartimaeus",
         "name": "Bartimaeus",
         "role": "Blind beggar healed by Jesus",
-        "bio": "A blind beggar sitting by the road near Jericho who cried out 'Jesus, Son of David, have mercy on me!' despite the crowd trying to silence him. Jesus healed him, and he immediately followed Jesus on the road to Jerusalem. He is one of the few healed people named in Mark.",
+        "bio": "A blind beggar sitting by the road near Jericho who cried out 'Jesus, you son of David, have mercy on me!' despite the crowd trying to silence him. Jesus healed him, and he immediately followed Jesus on the road to Jerusalem. He is one of the few healed people named in Mark.",
         "culturalContext": "In the ancient world, blindness usually meant a life of begging. By calling Jesus 'Son of David,' Bartimaeus was publicly declaring Jesus to be the Messiah. That a blind beggar 'saw' what the sighted disciples could not is classic Markan irony."
       },
       {
@@ -283,7 +283,7 @@
             {
               "reference": "Isaiah 40:3",
               "text": "The voice of one who calls out, “Prepare the way of Yahweh in the wilderness! Make a level highway in the desert for our God.",
-              "connection": "Mark joins Isaiah's 'voice crying in the wilderness' (quoted in verse 3) to Malachi's messenger, so both prophecies point to John preparing the way for Jesus."
+              "connection": "Mark joins Isaiah's 'voice of one crying in the wilderness' (quoted in verse 3) to Malachi's messenger, so both prophecies point to John preparing the way for Jesus."
             },
             {
               "reference": "Malachi 3:1",
@@ -296,7 +296,7 @@
         {
           "number": 3,
           "text": "the voice of one crying in the wilderness,\n‘Make ready the way of the Lord!\nMake his paths straight!’”",
-          "explainer": "The 'voice crying in the wilderness' is John the Baptist. In Isaiah's original context, this was about preparing for God's return to Israel after exile. Mark applies it to Jesus' coming -- implying that Jesus' arrival is equivalent to God himself showing up.",
+          "explainer": "The 'voice of one crying in the wilderness' is John the Baptist. In Isaiah's original context, this was about preparing for God's return to Israel after exile. Mark applies it to Jesus' coming -- implying that Jesus' arrival is equivalent to God himself showing up.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -455,7 +455,7 @@
         {
           "number": 15,
           "text": "and saying,\n“The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News.”",
-          "explainer": "Jesus' first message in Mark is short and packed. 'The time is fulfilled' means God's long-promised moment has arrived. 'The kingdom is at hand' means God's reign is breaking in. The response he asks for is to repent -- turn around -- and trust the good news.",
+          "explainer": "Jesus' first message in Mark is short and packed. 'The time is fulfilled' means God's long-promised moment has arrived. 'God’s Kingdom is at hand' means God's reign is breaking in. The response he asks for is to repent -- turn around -- and trust the good news.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -481,7 +481,7 @@
         {
           "number": 17,
           "text": "Jesus said to them,\n“Come after me, and I will make you into fishers for men.”",
-          "explainer": "'Follow me, and I will make you fishers of men.' Jesus uses their existing skill set as a metaphor. They know how to find, attract, and gather fish; he will teach them to do the same with people.",
+          "explainer": "'Come after me, and I will make you into fishers for men.' Jesus uses their existing skill set as a metaphor. They know how to find, attract, and gather fish; he will teach them to do the same with people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -534,7 +534,7 @@
         {
           "number": 22,
           "text": "They were astonished at his teaching, for he taught them as having authority, and not as the scribes.",
-          "explainer": "The people are astonished because Jesus teaches 'as one having authority, and not as the scribes.' Scribes taught by citing previous rabbis -- 'Rabbi So-and-so says...' Jesus speaks on his own authority, as if he has the right to declare what God means.",
+          "explainer": "The people are astonished because Jesus teaches 'as having authority, and not as the scribes.' Scribes taught by citing previous rabbis -- 'Rabbi So-and-so says...' Jesus speaks on his own authority, as if he has the right to declare what God means.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -689,7 +689,7 @@
         {
           "number": 38,
           "text": "He said to them,\n“Let’s go elsewhere into the next towns, that I may preach there also, because I came out for this reason.”",
-          "explainer": "Jesus says they need to move on to other towns because 'that is why I came out.' He will not be trapped by local popularity. His mission is to spread the message of God's kingdom everywhere, not to become a local celebrity healer.",
+          "explainer": "Jesus says they need to move on to other towns because 'I came out for this reason.' He will not be trapped by local popularity. His mission is to spread the message of God's kingdom everywhere, not to become a local celebrity healer.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -867,7 +867,7 @@
         {
           "number": 7,
           "text": "“Why does this man speak blasphemies like that? Who can forgive sins but God alone?”",
-          "explainer": "The scribes think: 'This is blasphemy! Who can forgive sins but God alone?' Their theology is actually correct -- only God can forgive sins. The question is whether they are willing to consider the implication: if Jesus forgives sins, what does that make him?",
+          "explainer": "The scribes think: 'Why does this man speak blasphemies like that? Who can forgive sins but God alone?' Their theology is actually correct -- only God can forgive sins. The question is whether they are willing to consider the implication: if Jesus forgives sins, what does that make him?",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1048,7 +1048,7 @@
         {
           "number": 24,
           "text": "The Pharisees said to him, “Behold, why do they do that which is not lawful on the Sabbath day?”",
-          "explainer": "The Pharisees challenge Jesus: 'Why are they doing what is not lawful on the Sabbath?' This is not idle curiosity -- it is a legal accusation.",
+          "explainer": "The Pharisees challenge Jesus: 'Why do they do that which is not lawful on the Sabbath day?' This is not idle curiosity -- it is a legal accusation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1159,7 +1159,7 @@
         {
           "number": 4,
           "text": "He said to them,\n“Is it lawful on the Sabbath day to do good, or to do harm? To save a life, or to kill?” But they were silent.",
-          "explainer": "Jesus asks: 'Is it lawful on the Sabbath to do good or to do harm, to save life or to kill?' He reframes the question. The issue is not whether healing counts as 'work' but whether doing nothing while someone suffers is what God intended the Sabbath for.",
+          "explainer": "Jesus asks: 'Is it lawful on the Sabbath day to do good, or to do harm? To save a life, or to kill?' He reframes the question. The issue is not whether healing counts as 'work' but whether doing nothing while someone suffers is what God intended the Sabbath for.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1168,7 +1168,7 @@
         {
           "number": 5,
           "text": "When he had looked around at them with anger, being grieved at the hardening of their hearts, he said to the man,\n“Stretch out your hand.”\n He stretched it out, and his hand was restored as healthy as the other.",
-          "explainer": "Jesus looks at them 'with anger, grieved at their hardness of heart.' Mark is the only Gospel that describes Jesus as angry here. Their commitment to rules over people genuinely enrages him. He heals the man's hand.",
+          "explainer": "Jesus looks at them 'with anger, being grieved at the hardening of their hearts.' Mark is the only Gospel that describes Jesus as angry here. Their commitment to rules over people genuinely enrages him. He heals the man's hand.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1305,7 +1305,7 @@
         {
           "number": 19,
           "text": "and Judas Iscariot, who also betrayed him.\nThen he came into a house.",
-          "explainer": "The list ends ominously with 'Judas Iscariot, who betrayed him.' Even in the founding of the Twelve, the shadow of betrayal is present.",
+          "explainer": "The list ends ominously with 'Judas Iscariot, who also betrayed him.' Even in the founding of the Twelve, the shadow of betrayal is present.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1471,7 +1471,7 @@
     {
       "number": 4,
       "explainer": {
-        "summary": "Jesus shifts to teaching in parables -- stories from everyday life that carry deeper spiritual meaning. The Parable of the Sower is the centerpiece, explaining why people respond differently to God's message. He also teaches about a lamp under a basket, the mystery of growth, and the mustard seed. The chapter climaxes with Jesus calming a storm on the Sea of Galilee, terrifying his disciples with the question: 'Who is this, that even the wind and the sea obey him?'",
+        "summary": "Jesus shifts to teaching in parables -- stories from everyday life that carry deeper spiritual meaning. The Parable of the Sower is the centerpiece, explaining why people respond differently to God's message. He also teaches about a lamp under a basket, the mystery of growth, and the mustard seed. The chapter climaxes with Jesus calming a storm on the Sea of Galilee, terrifying his disciples with the question: 'Who then is this, that even the wind and the sea obey him?'",
         "themes": [
           "Parables as a teaching method",
           "Different responses to God's word",
@@ -1520,7 +1520,7 @@
         {
           "number": 3,
           "text": "“Listen! Behold, the farmer went out to sow,",
-          "explainer": "'Listen! A sower went out to sow.' Jesus starts with the most ordinary image imaginable. Everyone in his agrarian audience had seen a farmer scattering seed. But ordinary images are about to carry extraordinary meaning.",
+          "explainer": "'Listen! Behold, the farmer went out to sow.' Jesus starts with the most ordinary image imaginable. Everyone in his agrarian audience had seen a farmer scattering seed. But ordinary images are about to carry extraordinary meaning.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1595,7 +1595,7 @@
         {
           "number": 11,
           "text": "He said to them,\n“To you is given the mystery of God’s Kingdom, but to those who are outside, all things are done in parables,",
-          "explainer": "Jesus tells them the 'mystery of the kingdom of God' has been given to them, but for outsiders everything comes in parables. The kingdom is not a public lecture -- it is a revealed secret for those who want to go deeper.",
+          "explainer": "Jesus tells them the 'mystery of God’s Kingdom' has been given to them, but for outsiders everything comes in parables. The kingdom is not a public lecture -- it is a revealed secret for those who want to go deeper.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1619,7 +1619,7 @@
         {
           "number": 13,
           "text": "He said to them,\n“Don’t you understand this parable? How will you understand all of the parables?",
-          "explainer": "Jesus asks: 'Do you not understand this parable? How then will you understand all the parables?' The Sower is the foundational parable. If they miss this one, they will miss them all.",
+          "explainer": "Jesus asks: 'Don’t you understand this parable? How will you understand all of the parables?' The Sower is the foundational parable. If they miss this one, they will miss them all.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1676,7 +1676,7 @@
         {
           "number": 19,
           "text": "and the cares of this age, and the deceitfulness of riches, and the lusts of other things entering in choke the word, and it becomes unfruitful.",
-          "explainer": "The 'cares of the world, the deceitfulness of riches, and the desires for other things' choke the word. Note that these are not obviously evil things -- worrying, wanting financial security, and having desires are normal. The danger is that normal things can crowd out the ultimate thing.",
+          "explainer": "The 'cares of this age, and the deceitfulness of riches, and the lusts of other things' choke the word. Note that these are not obviously evil things -- worrying, wanting financial security, and having desires are normal. The danger is that normal things can crowd out the ultimate thing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1781,7 +1781,7 @@
         {
           "number": 30,
           "text": "He said,\n“How will we liken God’s Kingdom? Or with what parable will we illustrate it?",
-          "explainer": "Jesus asks: 'With what can we compare the kingdom of God, or what parable shall we use for it?' He invites the audience to think about comparison -- how do you picture something that has no earthly parallel?",
+          "explainer": "Jesus asks: 'How will we liken God’s Kingdom? Or with what parable will we illustrate it?' He invites the audience to think about comparison -- how do you picture something that has no earthly parallel?",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1829,7 +1829,7 @@
         {
           "number": 35,
           "text": "On that day, when evening had come, he said to them,\n“Let’s go over to the other side.”",
-          "explainer": "That evening, Jesus says 'Let us go across to the other side.' This casual command sets up one of the most dramatic scenes in the Gospel.",
+          "explainer": "That evening, Jesus says 'Let’s go over to the other side.' This casual command sets up one of the most dramatic scenes in the Gospel.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1838,7 +1838,7 @@
         {
           "number": 36,
           "text": "Leaving the multitude, they took him with them, even as he was, in the boat. Other small boats were also with him.",
-          "explainer": "They take Jesus in the boat 'just as he was.' He has been teaching from the boat all day. He is exhausted.",
+          "explainer": "They take Jesus in the boat 'even as he was.' He has been teaching from the boat all day. He is exhausted.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1861,7 +1861,7 @@
         {
           "number": 38,
           "text": "He himself was in the stern, asleep on the cushion, and they woke him up, and told him, “Teacher, don’t you care that we are dying?”",
-          "explainer": "Jesus is asleep on a cushion in the stern. He is so exhausted from ministry that even a life-threatening storm does not wake him. The disciples wake him and ask: 'Teacher, do you not care that we are perishing?' It is a raw, honest, accusatory question.",
+          "explainer": "Jesus is asleep on a cushion in the stern. He is so exhausted from ministry that even a life-threatening storm does not wake him. The disciples wake him and ask: 'Teacher, don’t you care that we are dying?' It is a raw, honest, accusatory question.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1879,7 +1879,7 @@
         {
           "number": 40,
           "text": "He said to them,\n“Why are you so afraid? How is it that you have no faith?”",
-          "explainer": "Jesus asks: 'Why are you so afraid? Have you still no faith?' After everything they have seen, they still do not trust him.",
+          "explainer": "Jesus asks: 'Why are you so afraid? How is it that you have no faith?' After everything they have seen, they still do not trust him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1998,7 +1998,7 @@
         {
           "number": 7,
           "text": "and crying out with a loud voice, he said, “What have I to do with you, Jesus, you Son of the Most High God? I adjure you by God, don’t torment me.”",
-          "explainer": "The demon cries out: 'What have you to do with me, Jesus, Son of the Most High God? I adjure you by God, do not torment me!' The demon tries to use Jesus' name in a counter-exorcism formula -- naming someone was thought to give power over them. It does not work.",
+          "explainer": "The demon cries out: 'What have I to do with you, Jesus, you Son of the Most High God? I adjure you by God, don’t torment me!' The demon tries to use Jesus' name in a counter-exorcism formula -- naming someone was thought to give power over them. It does not work.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2117,7 +2117,7 @@
         {
           "number": 19,
           "text": "He didn’t allow him, but said to him,\n“Go to your house, to your friends, and tell them what great things the Lord has done for you, and how he had mercy on you.”",
-          "explainer": "Jesus says no. Instead: 'Go home to your friends, and tell them how much the Lord has done for you.' This is the opposite of the Messianic Secret. In Gentile territory, Jesus commissions evangelism. The man becomes the first Gentile missionary.",
+          "explainer": "Jesus says no. Instead: 'Go to your house, to your friends, and tell them what great things the Lord has done for you.' This is the opposite of the Messianic Secret. In Gentile territory, Jesus commissions evangelism. The man becomes the first Gentile missionary.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2230,7 +2230,7 @@
         {
           "number": 31,
           "text": "His disciples said to him, “You see the multitude pressing against you, and you say, ‘Who touched me?’”",
-          "explainer": "The disciples' response is almost comical: 'You see the crowd pressing around you, and yet you say who touched me?' In a mob of people all touching him, Jesus distinguishes one particular touch.",
+          "explainer": "The disciples' response is almost comical: 'You see the multitude pressing against you, and you say, Who touched me?' In a mob of people all touching him, Jesus distinguishes one particular touch.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2278,7 +2278,7 @@
         {
           "number": 36,
           "text": "But Jesus, when he heard the message spoken, immediately said to the ruler of the synagogue,\n“Don’t be afraid, only believe.”",
-          "explainer": "Jesus overhears and says to Jairus: 'Do not fear, only believe.' After watching the bleeding woman's faith rewarded, Jairus is being asked to exercise even greater faith -- believing when death has apparently won.",
+          "explainer": "Jesus overhears and says to Jairus: 'Don’t be afraid, only believe.' After watching the bleeding woman's faith rewarded, Jairus is being asked to exercise even greater faith -- believing when death has apparently won.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2310,7 +2310,7 @@
         {
           "number": 39,
           "text": "When he had entered in, he said to them,\n“Why do you make an uproar and weep? The child is not dead, but is asleep.”",
-          "explainer": "Jesus asks: 'Why are you making a commotion and weeping? The child is not dead but sleeping.' The mourners laugh at him. Their laughter shows they know death when they see it -- this is not wishful thinking.",
+          "explainer": "Jesus asks: 'Why do you make an uproar and weep? The child is not dead, but is asleep.' The mourners laugh at him. Their laughter shows they know death when they see it -- this is not wishful thinking.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2328,7 +2328,7 @@
         {
           "number": 41,
           "text": "Taking the child by the hand, he said to her,\n“Talitha cumi!”\n which means, being interpreted,\n“Girl, I tell you, get up!”",
-          "explainer": "Taking the child by the hand, Jesus says 'Talitha cumi' -- Aramaic for 'Little girl, get up.' Mark keeps the very words Jesus spoke. They are gentle, everyday words, the kind a parent uses to wake a child in the morning.",
+          "explainer": "Taking the child by the hand, Jesus says 'Talitha cumi' -- Aramaic for 'Girl, I tell you, get up!' Mark keeps the very words Jesus spoke. They are gentle, everyday words, the kind a parent uses to wake a child in the morning.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2419,7 +2419,7 @@
         {
           "number": 4,
           "text": "Jesus said to them,\n“A prophet is not without honor, except in his own country, and among his own relatives, and in his own house.”",
-          "explainer": "Jesus says: 'A prophet is not without honor, except in his hometown, among his relatives, and in his own household.' This became a proverb. Those closest to you are often the last to recognize your calling.",
+          "explainer": "Jesus says: 'A prophet is not without honor, except in his own country, and among his own relatives, and in his own house.' This became a proverb. Those closest to you are often the last to recognize your calling.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2543,7 +2543,7 @@
         {
           "number": 16,
           "text": "But Herod, when he heard this, said, “This is John, whom I beheaded. He has risen from the dead.”",
-          "explainer": "But Herod says: 'John, whom I beheaded, has been raised.' The verb 'beheaded' drops like a bomb. Mark now flashes back to tell how it happened.",
+          "explainer": "But Herod says: 'This is John, whom I beheaded. He has risen from the dead.' The verb 'beheaded' drops like a bomb. Mark now flashes back to tell how it happened.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2617,7 +2617,7 @@
         {
           "number": 23,
           "text": "He swore to her, “Whatever you shall ask of me, I will give you, up to half of my kingdom.”",
-          "explainer": "Herod makes a reckless oath: 'Ask me for whatever you wish, and I will give it to you, up to half my kingdom.' Alcohol, ego, and an audience -- a dangerous combination.",
+          "explainer": "Herod makes a reckless oath: 'Whatever you shall ask of me, I will give you, up to half of my kingdom.' Alcohol, ego, and an audience -- a dangerous combination.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2626,7 +2626,7 @@
         {
           "number": 24,
           "text": "She went out, and said to her mother, “What shall I ask?”\nShe said, “The head of John the Baptizer.”",
-          "explainer": "The girl goes out and asks her mother: 'What should I ask for?' Herodias answers instantly: 'The head of John the Baptist.' She has been waiting for this moment.",
+          "explainer": "The girl goes out and asks her mother: 'What shall I ask?' Herodias answers instantly: 'The head of John the Baptizer.' She has been waiting for this moment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2635,7 +2635,7 @@
         {
           "number": 25,
           "text": "She came in immediately with haste to the king, and asked, “I want you to give me right now the head of John the Baptizer on a platter.”",
-          "explainer": "The girl hurries back and asks for John's head 'immediately, on a platter.' The detail of the platter turns an execution into a grotesque serving of food -- a course at a banquet.",
+          "explainer": "The girl hurries back and asks for John's head 'right now … on a platter.' The detail of the platter turns an execution into a grotesque serving of food -- a course at a banquet.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2692,7 +2692,7 @@
         {
           "number": 31,
           "text": "He said to them,\n“You come apart into a deserted place, and rest awhile.” For there were many coming and going, and they had no leisure so much as to eat.",
-          "explainer": "Jesus says: 'Come away by yourselves to a desolate place and rest a while.' They have been so busy that they have not even had time to eat. Jesus recognizes the need for rest.",
+          "explainer": "Jesus says: 'You come apart into a deserted place, and rest awhile.' They have been so busy that they have not even had time to eat. Jesus recognizes the need for rest.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2761,7 +2761,7 @@
         {
           "number": 38,
           "text": "He said to them,\n“How many loaves do you have? Go see.”\nWhen they knew, they said, “Five, and two fish.”",
-          "explainer": "Jesus asks: 'How many loaves do you have? Go and see.' They find five loaves and two fish. The inventory of available resources seems laughably inadequate.",
+          "explainer": "Jesus asks: 'How many loaves do you have? Go see.' They find five loaves and two fish. The inventory of available resources seems laughably inadequate.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2860,7 +2860,7 @@
         {
           "number": 48,
           "text": "Seeing them distressed in rowing, for the wind was contrary to them, about the fourth watch of the night he came to them, walking on the sea,\n and he would have passed by them,",
-          "explainer": "He sees them straining at the rowing because the wind is against them. About the fourth watch of the night (3-6 AM), he comes to them walking on the sea and 'meant to pass by them.' The phrase 'meant to pass by' echoes Old Testament theophanies where God 'passes by' (Exodus 33:19, 1 Kings 19:11).",
+          "explainer": "He sees them straining at the rowing because the wind is against them. About the fourth watch of the night (3-6 AM), he comes to them walking on the sea and 'would have passed by them.' The phrase 'would have passed by' echoes Old Testament theophanies where God 'passes by' (Exodus 33:19, 1 Kings 19:11).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2884,7 +2884,7 @@
         {
           "number": 50,
           "text": "for they all saw him, and were troubled. But he immediately spoke with them, and said to them,\n“Cheer up! It is I!\nDon’t be afraid.”",
-          "explainer": "He speaks to them: 'Take heart; it is I. Do not be afraid.' The phrase 'it is I' in Greek is ego eimi -- the same phrase God uses to identify himself in the Old Testament ('I AM').",
+          "explainer": "He speaks to them: 'Cheer up! It is I! Don’t be afraid.' The phrase 'it is I' in Greek is ego eimi -- the same phrase God uses to identify himself in the Old Testament ('I AM').",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2902,7 +2902,7 @@
         {
           "number": 52,
           "text": "for they hadn’t understood about the loaves, but their hearts were hardened.",
-          "explainer": "Mark explains their astonishment: 'they did not understand about the loaves, but their hearts were hardened.' The feeding miracle should have shown them who Jesus was, but they missed the lesson. If they had understood the loaves, walking on water would have made sense.",
+          "explainer": "Mark explains their astonishment: 'they hadn’t understood about the loaves, but their hearts were hardened.' The feeding miracle should have shown them who Jesus was, but they missed the lesson. If they had understood the loaves, walking on water would have made sense.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2998,7 +2998,7 @@
         {
           "number": 3,
           "text": "(For the Pharisees and all the Jews, don’t eat unless they wash their hands and forearms, holding to the tradition of the elders.",
-          "explainer": "Mark explains for his Gentile readers: 'The Pharisees and all the Jews do not eat unless they wash their hands properly, holding to the tradition of the elders.' This parenthetical confirms Mark is writing for non-Jewish readers who need Jewish customs explained.",
+          "explainer": "Mark explains for his Gentile readers: 'For the Pharisees and all the Jews, don’t eat unless they wash their hands and forearms, holding to the tradition of the elders.' This parenthetical confirms Mark is writing for non-Jewish readers who need Jewish customs explained.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -3045,7 +3045,7 @@
         {
           "number": 7,
           "text": "But they worship me in vain,\nteaching as doctrines the commandments of men.’",
-          "explainer": "'In vain do they worship me, teaching as doctrines the commandments of men.' Jesus distinguishes between God's actual commands and human traditions that have been elevated to the same level.",
+          "explainer": "'But they worship me in vain, teaching as doctrines the commandments of men.' Jesus distinguishes between God's actual commands and human traditions that have been elevated to the same level.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3105,7 +3105,7 @@
         {
           "number": 13,
           "text": "making void the word of God by your tradition, which you have handed down. You do many things like this.”",
-          "explainer": "Jesus says they are 'making void the word of God by your tradition.' Human religious rules are overriding divine commands. He adds: 'And many such things you do.' This is not the only example.",
+          "explainer": "Jesus says they are 'making void the word of God by your tradition.' Human religious rules are overriding divine commands. He adds: 'You do many things like this.' This is not the only example.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3123,7 +3123,7 @@
         {
           "number": 15,
           "text": "There is nothing from outside of the man, that going into him can defile him; but the things which proceed out of the man are those that defile the man.",
-          "explainer": "'There is nothing outside a person that by going in can defile him, but the things that come out of a person are what defile him.' This is a bombshell. The entire purity system -- food laws, ritual washing, clean and unclean categories -- is being upended.",
+          "explainer": "'There is nothing from outside of the man, that going into him can defile him; but the things which proceed out of the man are those that defile the man.' This is a bombshell. The entire purity system -- food laws, ritual washing, clean and unclean categories -- is being upended.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3162,7 +3162,7 @@
         {
           "number": 19,
           "text": "because it doesn’t go into his heart, but into his stomach, then into the latrine, thus purifying all foods?”",
-          "explainer": "Food goes into the stomach, not the heart, and is expelled. Mark adds a stunning editorial comment: 'Thus he declared all foods clean.' In one parenthetical remark, Mark tells his readers that Jesus abolished the dietary laws.",
+          "explainer": "Food goes into the stomach, not the heart, and is expelled. Mark adds a stunning editorial comment: 'thus purifying all foods.' In one parenthetical remark, Mark tells his readers that Jesus abolished the dietary laws.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -3337,7 +3337,7 @@
         {
           "number": 37,
           "text": "They were astonished beyond measure, saying, “He has done all things well. He makes even the deaf hear, and the mute speak!”",
-          "explainer": "They are astonished beyond measure, saying 'He has done all things well. He even makes the deaf hear and the mute speak.' This echoes Isaiah 35:5-6, a prophecy about the messianic age when the deaf would hear and the mute would sing.",
+          "explainer": "They are astonished beyond measure, saying 'He has done all things well. He makes even the deaf hear, and the mute speak.' This echoes Isaiah 35:5-6, a prophecy about the messianic age when the deaf would hear and the mute would sing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -3404,7 +3404,7 @@
         {
           "number": 4,
           "text": "His disciples answered him, “From where could one satisfy these people with bread here in a deserted place?”",
-          "explainer": "The disciples ask: 'How can one feed these people with bread here in this desolate place?' Astonishingly, they ask this question after watching Jesus feed five thousand. Their short memory is a recurring theme in Mark.",
+          "explainer": "The disciples ask: 'From where could one satisfy these people with bread here in a deserted place?' Astonishingly, they ask this question after watching Jesus feed five thousand. Their short memory is a recurring theme in Mark.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3506,7 +3506,7 @@
         {
           "number": 15,
           "text": "He warned them, saying,\n“Take heed: beware of the yeast of the Pharisees and the yeast of Herod.”",
-          "explainer": "Jesus warns them: 'Watch out -- beware of the leaven of the Pharisees and the leaven of Herod.' Leaven (yeast) was a common Jewish metaphor for a corrupting influence that spreads through everything it touches.",
+          "explainer": "Jesus warns them: 'Take heed: beware of the yeast of the Pharisees and the yeast of Herod.' Leaven (yeast) was a common Jewish metaphor for a corrupting influence that spreads through everything it touches.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3524,7 +3524,7 @@
         {
           "number": 17,
           "text": "Jesus, perceiving it, said to them,\n“Why do you reason that it’s because you have no bread? Don’t you perceive yet, neither understand? Is your heart still hardened?",
-          "explainer": "Jesus asks: 'Why do you discuss the fact that you have no bread? Do you not yet perceive or understand? Are your hearts hardened?' The frustration is palpable. This is the same language used of the Pharisees.",
+          "explainer": "Jesus asks: 'Why do you reason that it’s because you have no bread? Don’t you perceive yet, neither understand? Is your heart still hardened?' The frustration is palpable. This is the same language used of the Pharisees.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3533,7 +3533,7 @@
         {
           "number": 18,
           "text": "Having eyes, don’t you see? Having ears, don’t you hear? Don’t you remember?",
-          "explainer": "'Having eyes do you not see, and having ears do you not hear?' Jesus quotes Jeremiah 5:21 and Ezekiel 12:2 -- prophetic indictments of spiritual blindness. He is applying them to his own disciples.",
+          "explainer": "'Having eyes, don’t you see? Having ears, don’t you hear?' Jesus quotes Jeremiah 5:21 and Ezekiel 12:2 -- prophetic indictments of spiritual blindness. He is applying them to his own disciples.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3560,7 +3560,7 @@
         {
           "number": 21,
           "text": "He asked them,\n“Don’t you understand yet?”",
-          "explainer": "'Do you not yet understand?' The question hangs in the air. Mark leaves the reader wondering: will the disciples ever get it?",
+          "explainer": "'Don’t you understand yet?' The question hangs in the air. Mark leaves the reader wondering: will the disciples ever get it?",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3587,7 +3587,7 @@
         {
           "number": 24,
           "text": "He looked up, and said, “I see men; for I see them like trees walking.”",
-          "explainer": "The man looks up and says: 'I see people, but they look like trees, walking.' The healing is partial -- he can see, but not clearly. This is the only miracle in the Gospels that happens in two stages.",
+          "explainer": "The man looks up and says: 'I see men; for I see them like trees walking.' The healing is partial -- he can see, but not clearly. This is the only miracle in the Gospels that happens in two stages.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3682,7 +3682,7 @@
         {
           "number": 33,
           "text": "But he, turning around, and seeing his disciples, rebuked Peter, and said,\n“Get behind me, Satan! For you have in mind not the things of God, but the things of men.”",
-          "explainer": "Jesus turns, looks at his disciples, and rebukes Peter: 'Get behind me, Satan! For you are not setting your mind on the things of God, but on the things of man.' The strongest rebuke in the Gospels. Peter's refusal to accept a suffering Messiah aligns him, in that moment, with Satan's agenda.",
+          "explainer": "Jesus turns, looks at his disciples, and rebukes Peter: 'Get behind me, Satan! For you have in mind not the things of God, but the things of men.' The strongest rebuke in the Gospels. Peter's refusal to accept a suffering Messiah aligns him, in that moment, with Satan's agenda.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3691,12 +3691,12 @@
         {
           "number": 34,
           "text": "He called the multitude to himself with his disciples, and said to them,\n“Whoever wants to come after me, let him deny himself, and take up his cross, and follow me.",
-          "explainer": "Jesus calls the crowd along with his disciples and says: 'If anyone would come after me, let him deny himself and take up his cross and follow me.' This is the first time Jesus mentions the cross to the general public. For Mark's audience facing Roman persecution, these words were literal, not metaphorical.",
+          "explainer": "Jesus calls the crowd along with his disciples and says: 'Whoever wants to come after me, let him deny himself, and take up his cross, and follow me.' This is the first time Jesus mentions the cross to the general public. For Mark's audience facing Roman persecution, these words were literal, not metaphorical.",
           "annotations": [],
           "culturalNotes": [
             {
               "title": "Carrying the Cross",
-              "note": "Crucifixion was the Roman Empire's most brutal form of execution, reserved for slaves, rebels, and the lowest criminals. Condemned prisoners carried their own crossbeam to the execution site. For Jesus to tell followers to 'take up their cross' was to say: be ready to die the worst death imaginable."
+              "note": "Crucifixion was the Roman Empire's most brutal form of execution, reserved for slaves, rebels, and the lowest criminals. Condemned prisoners carried their own crossbeam to the execution site. For Jesus to tell followers to 'take up his cross' was to say: be ready to die the worst death imaginable."
             }
           ],
           "crossReferences": [],
@@ -3819,7 +3819,7 @@
         {
           "number": 5,
           "text": "Peter answered Jesus, “Rabbi, it is good for us to be here. Let’s make three tents: one for you, one for Moses, and one for Elijah.”",
-          "explainer": "Peter says: 'Rabbi, it is good that we are here. Let us make three tents -- one for you, one for Moses, and one for Elijah.' Peter wants to build shelters and stay on the mountain. He is trying to make the moment permanent.",
+          "explainer": "Peter says: 'Rabbi, it is good for us to be here. Let’s make three tents: one for you, one for Moses, and one for Elijah.' Peter wants to build shelters and stay on the mountain. He is trying to make the moment permanent.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3828,7 +3828,7 @@
         {
           "number": 6,
           "text": "For he didn’t know what to say, for they were very afraid.",
-          "explainer": "Mark explains: 'he did not know what to say, for they were terrified.' Peter's suggestion is driven by fear and confusion, not insight. When Peter does not know what to say, he says something anyway.",
+          "explainer": "Mark explains: 'For he didn’t know what to say, for they were very afraid.' Peter's suggestion is driven by fear and confusion, not insight. When Peter does not know what to say, he says something anyway.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3879,7 +3879,7 @@
         {
           "number": 11,
           "text": "They asked him, saying, “Why do the scribes say that Elijah must come first?”",
-          "explainer": "They ask: 'Why do the scribes say Elijah must come first?' Having just seen Elijah, they want to understand his role in the messianic timeline.",
+          "explainer": "They ask: 'Why do the scribes say that Elijah must come first?' Having just seen Elijah, they want to understand his role in the messianic timeline.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3888,7 +3888,7 @@
         {
           "number": 12,
           "text": "He said to them,\n“Elijah indeed comes first, and restores all things. How is it written about the Son of Man, that he should suffer many things and be despised?",
-          "explainer": "Jesus confirms that Elijah does come first to restore all things. But he adds: 'How is it written of the Son of Man that he should suffer many things and be treated with contempt?' He weaves Elijah's return together with messianic suffering.",
+          "explainer": "Jesus confirms that Elijah does come first to restore all things. But he adds: 'How is it written about the Son of Man, that he should suffer many things and be despised?' He weaves Elijah's return together with messianic suffering.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3951,7 +3951,7 @@
         {
           "number": 19,
           "text": "He answered him,\n“Unbelieving generation, how long shall I be with you? How long shall I bear with you? Bring him to me.”",
-          "explainer": "Jesus exclaims: 'O faithless generation, how long am I to be with you? How long am I to bear with you?' The frustration encompasses everyone -- disciples, scribes, crowd. He tells them to bring the boy.",
+          "explainer": "Jesus exclaims: 'Unbelieving generation, how long shall I be with you? How long shall I bear with you?' The frustration encompasses everyone -- disciples, scribes, crowd. He tells them to bring the boy.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3969,7 +3969,7 @@
         {
           "number": 21,
           "text": "He asked his father,\n“How long has it been since this has come to him?”\nHe said, “From childhood.",
-          "explainer": "Jesus asks the father: 'How long has this been happening?' The father says: 'From childhood.' Jesus takes time to hear the father's story even in the middle of a crisis.",
+          "explainer": "Jesus asks the father: 'How long has it been since this has come to him?' The father says: 'From childhood.' Jesus takes time to hear the father's story even in the middle of a crisis.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3987,7 +3987,7 @@
         {
           "number": 23,
           "text": "Jesus said to him,\n“If you can believe, all things are possible to him who believes.”",
-          "explainer": "Jesus picks up on the word 'if': 'If you can! All things are possible for one who believes.' The question is not whether Jesus can but whether the father will trust him.",
+          "explainer": "Jesus picks up on the word 'if': 'If you can believe, all things are possible to him who believes.' The question is not whether Jesus can but whether the father will trust him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4035,7 +4035,7 @@
         {
           "number": 28,
           "text": "When he had come into the house, his disciples asked him privately, “Why couldn’t we cast it out?”",
-          "explainer": "Privately, the disciples ask: 'Why could we not cast it out?' They had authority (6:7) but something was missing.",
+          "explainer": "Privately, the disciples ask: 'Why couldn’t we cast it out?' They had authority (6:7) but something was missing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4146,7 +4146,7 @@
         {
           "number": 40,
           "text": "For whoever is not against us is on our side.",
-          "explainer": "'For the one who is not against us is for us.' A generous, inclusive principle. The opposite approach -- suspicion of everyone outside your group -- is the default human tendency Jesus corrects.",
+          "explainer": "'For whoever is not against us is on our side.' A generous, inclusive principle. The opposite approach -- suspicion of everyone outside your group -- is the default human tendency Jesus corrects.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4348,7 +4348,7 @@
         {
           "number": 7,
           "text": "For this cause a man will leave his father and mother, and will join to his wife,",
-          "explainer": "'Therefore a man shall leave his father and mother and hold fast to his wife.' Jesus quotes Genesis 2:24, arguing that the original design for marriage predates and supersedes Moses' divorce concession.",
+          "explainer": "'For this cause a man will leave his father and mother, and will join to his wife.' Jesus quotes Genesis 2:24, arguing that the original design for marriage predates and supersedes Moses' divorce concession.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4357,7 +4357,7 @@
         {
           "number": 8,
           "text": "and the two will become one flesh,\nso that they are no longer two, but one flesh.",
-          "explainer": "'And the two shall become one flesh.' Marriage creates a union that is not meant to be dissolved. 'So they are no longer two but one flesh.'",
+          "explainer": "'And the two shall become one flesh.' Marriage creates a union that is not meant to be dissolved. 'So that they are no longer two, but one flesh.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4366,7 +4366,7 @@
         {
           "number": 9,
           "text": "What therefore God has joined together, let no man separate.”",
-          "explainer": "'What therefore God has joined together, let not man separate.' Jesus elevates marriage to a divine institution that humans should not undo.",
+          "explainer": "'What therefore God has joined together, let no man separate.' Jesus elevates marriage to a divine institution that humans should not undo.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4414,7 +4414,7 @@
         {
           "number": 14,
           "text": "But when Jesus saw it, he was moved with indignation, and said to them,\n“Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these.",
-          "explainer": "Jesus is indignant and says: 'Let the children come to me; do not hinder them, for to such belongs the kingdom of God.' This is one of the rare times Mark says Jesus is angry, and it is directed at his own disciples for blocking access to him.",
+          "explainer": "Jesus is indignant and says: 'Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these.' This is one of the rare times Mark says Jesus is angry, and it is directed at his own disciples for blocking access to him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4423,7 +4423,7 @@
         {
           "number": 15,
           "text": "Most certainly I tell you, whoever will not receive God’s Kingdom like a little child, he will in no way enter into it.”",
-          "explainer": "'Whoever does not receive the kingdom of God like a child shall not enter it.' Children do not earn or achieve their status in a family -- they simply receive it. Entering the kingdom requires the same openness and trust.",
+          "explainer": "'Most certainly I tell you, whoever will not receive God’s Kingdom like a little child, he will in no way enter into it.' Children do not earn or achieve their status in a family -- they simply receive it. Entering the kingdom requires the same openness and trust.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4444,7 +4444,7 @@
         {
           "number": 17,
           "text": "As he was going out into the way, one ran to him, knelt before him, and asked him, “Good Teacher, what shall I do that I may inherit eternal life?”",
-          "explainer": "A man runs up, kneels before Jesus, and asks: 'Good Teacher, what must I do to inherit eternal life?' The running and kneeling show urgency and respect. The question is sincere.",
+          "explainer": "A man runs up, kneels before Jesus, and asks: 'Good Teacher, what shall I do that I may inherit eternal life?' The running and kneeling show urgency and respect. The question is sincere.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4453,7 +4453,7 @@
         {
           "number": 18,
           "text": "Jesus said to him,\n“Why do you call me good? No one is good except one—God.",
-          "explainer": "Jesus says: 'Why do you call me good? No one is good except God alone.' This is not a denial of his own goodness but a challenge: do you realize what you are saying? If only God is good and you call me good, what are you implying about me?",
+          "explainer": "Jesus says: 'Why do you call me good? No one is good except one—God.' This is not a denial of his own goodness but a challenge: do you realize what you are saying? If only God is good and you call me good, what are you implying about me?",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4471,7 +4471,7 @@
         {
           "number": 20,
           "text": "He said to him, “Teacher, I have observed all these things from my youth.”",
-          "explainer": "The man says: 'Teacher, all these I have kept from my youth.' He is sincere -- he has been morally upright his entire life. This is not arrogance but a genuine statement of faithful observance.",
+          "explainer": "The man says: 'Teacher, I have observed all these things from my youth.' He is sincere -- he has been morally upright his entire life. This is not arrogance but a genuine statement of faithful observance.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4480,7 +4480,7 @@
         {
           "number": 21,
           "text": "Jesus looking at him loved him, and said to him,\n“One thing you lack. Go, sell whatever you have, and give to the poor, and you will have treasure in heaven; and come, follow me, taking up the cross.”",
-          "explainer": "Jesus looks at him and loves him. Mark alone records this detail -- Jesus feels genuine affection for this man. Then he says: 'You lack one thing: go, sell all that you have and give to the poor, and you will have treasure in heaven; and come, follow me.' The one thing the man cannot do is let go of his wealth.",
+          "explainer": "Jesus looks at him and loves him. Mark alone records this detail -- Jesus feels genuine affection for this man. Then he says: 'One thing you lack. Go, sell whatever you have, and give to the poor, and you will have treasure in heaven; and come, follow me.' The one thing the man cannot do is let go of his wealth.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4546,7 +4546,7 @@
         {
           "number": 28,
           "text": "Peter began to tell him, “Behold, we have left all, and have followed you.”",
-          "explainer": "Peter speaks up: 'See, we have left everything and followed you.' Unlike the rich man, they did give up everything. Peter wants to know: what do they get?",
+          "explainer": "Peter speaks up: 'Behold, we have left all, and have followed you.' Unlike the rich man, they did give up everything. Peter wants to know: what do they get?",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4609,7 +4609,7 @@
         {
           "number": 35,
           "text": "James and John, the sons of Zebedee, came near to him, saying, “Teacher, we want you to do for us whatever we will ask.”",
-          "explainer": "James and John approach Jesus: 'Teacher, we want you to do for us whatever we ask of you.' This is an audacious request immediately after a passion prediction. They have heard 'death and resurrection' and focused only on the glory part.",
+          "explainer": "James and John approach Jesus: 'Teacher, we want you to do for us whatever we will ask.' This is an audacious request immediately after a passion prediction. They have heard 'death and resurrection' and focused only on the glory part.",
           "annotations": [
             {
               "type": "person",
@@ -4644,7 +4644,7 @@
         {
           "number": 38,
           "text": "But Jesus said to them,\n“You don’t know what you are asking. Are you able to drink the cup that I drink, and to be baptized with the baptism that I am baptized with?”",
-          "explainer": "Jesus asks: 'Can you drink the cup that I drink, or be baptized with the baptism with which I am baptized?' The 'cup' in the Old Testament is God's cup of wrath (Isaiah 51:17). The 'baptism' is submersion in suffering.",
+          "explainer": "Jesus asks: 'Are you able to drink the cup that I drink, and to be baptized with the baptism that I am baptized with?' The 'cup' in the Old Testament is God's cup of wrath (Isaiah 51:17). The 'baptism' is submersion in suffering.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4680,7 +4680,7 @@
         {
           "number": 42,
           "text": "Jesus summoned them, and said to them,\n“You know that they who are recognized as rulers over the nations lord it over them, and their great ones exercise authority over them.",
-          "explainer": "Jesus calls them together and gives one of his most important teachings: 'You know that those who are considered rulers of the Gentiles lord it over them, and their great ones exercise authority over them.' He describes the world's power structure -- domination from the top down.",
+          "explainer": "Jesus calls them together and gives one of his most important teachings: 'You know that they who are recognized as rulers over the nations lord it over them, and their great ones exercise authority over them.' He describes the world's power structure -- domination from the top down.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4698,7 +4698,7 @@
         {
           "number": 44,
           "text": "Whoever of you wants to become first among you, shall be bondservant of all.",
-          "explainer": "'Whoever would be first among you must be slave of all.' Not just servant but slave -- the lowest rung.",
+          "explainer": "'Whoever of you wants to become first among you, shall be bondservant of all.' Not just servant but slave -- the lowest rung.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4736,7 +4736,7 @@
         {
           "number": 47,
           "text": "When he heard that it was Jesus the Nazarene, he began to cry out, and say, “Jesus, you son of David, have mercy on me!”",
-          "explainer": "When he hears it is Jesus of Nazareth, he begins to cry out: 'Jesus, Son of David, have mercy on me!' 'Son of David' is a messianic title. A blind beggar sees what the sighted disciples struggle to grasp.",
+          "explainer": "When he hears it is Jesus of Nazareth, he begins to cry out: 'Jesus, you son of David, have mercy on me!' 'Son of David' is a messianic title. A blind beggar sees what the sighted disciples struggle to grasp.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4754,7 +4754,7 @@
         {
           "number": 49,
           "text": "Jesus stood still, and said,\n“Call him.”\nThey called the blind man, saying to him, “Cheer up! Get up. He is calling you!”",
-          "explainer": "Jesus stops and says: 'Call him.' They say to the blind man: 'Take heart. Get up; he is calling you.' The crowd's attitude shifts immediately when Jesus pays attention.",
+          "explainer": "Jesus stops and says: 'Call him.' They say to the blind man: 'Cheer up! Get up. He is calling you!' The crowd's attitude shifts immediately when Jesus pays attention.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4879,7 +4879,7 @@
             {
               "reference": "Zechariah 9:9",
               "text": "Rejoice greatly, daughter of Zion! Shout, daughter of Jerusalem! Behold, your King comes to you! He is righteous, and having salvation; lowly, and riding on a donkey, even on a colt, the foal of a donkey.",
-              "connection": "Zechariah foretold Jerusalem's king coming 'righteous and having salvation, lowly and riding on a donkey, on a colt.' Jesus fulfills it as he enters the city."
+              "connection": "Zechariah foretold Jerusalem's king coming 'righteous, and having salvation; lowly, and riding on a donkey, even on a colt.' Jesus fulfills it as he enters the city."
             }
           ],
           "thenVsNow": null
@@ -4908,7 +4908,7 @@
         {
           "number": 10,
           "text": "Blessed is the kingdom of our father David that is coming in the name of the Lord! Hosanna in the highest!”",
-          "explainer": "'Blessed is the coming kingdom of our father David!' The crowd explicitly ties Jesus to David's dynasty and expects a political restoration.",
+          "explainer": "'Blessed is the kingdom of our father David that is coming!' The crowd explicitly ties Jesus to David's dynasty and expects a political restoration.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4981,7 +4981,7 @@
         {
           "number": 17,
           "text": "He taught, saying to them,\n“Isn’t it written, ‘My house will be called a house of prayer for all the nations?’\nBut you have made it a den of robbers!”",
-          "explainer": "He teaches: 'Is it not written, \"My house shall be called a house of prayer for all the nations\"? But you have made it a den of robbers.' The quotation combines Isaiah 56:7 ('house of prayer for all nations') with Jeremiah 7:11 ('den of robbers'). The phrase 'for all nations' is key -- the Gentiles' prayer space had been converted into a market.",
+          "explainer": "He teaches: 'Isn’t it written, ‘My house will be called a house of prayer for all the nations?’ But you have made it a den of robbers.' The quotation combines Isaiah 56:7 ('house of prayer for all the nations') with Jeremiah 7:11 ('den of robbers'). The phrase 'for all nations' is key -- the Gentiles' prayer space had been converted into a market.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -5049,7 +5049,7 @@
         {
           "number": 23,
           "text": "For most certainly I tell you, whoever may tell this mountain, ‘Be taken up and cast into the sea,’ and doesn’t doubt in his heart, but believes that what he says is happening; he shall have whatever he says.",
-          "explainer": "Whoever says to this mountain 'Be taken up and thrown into the sea' and does not doubt in his heart but believes it will happen, it will be done. 'This mountain' likely refers to the Temple Mount itself. Faith can move even the most entrenched religious institutions.",
+          "explainer": "Whoever says to this mountain 'Be taken up and cast into the sea' and does not doubt in his heart but believes it will happen, it will be done. 'This mountain' likely refers to the Temple Mount itself. Faith can move even the most entrenched religious institutions.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5094,7 +5094,7 @@
         {
           "number": 28,
           "text": "and they began saying to him, “By what authority do you do these things? Or who gave you this authority to do these things?”",
-          "explainer": "They ask: 'By what authority are you doing these things, or who gave you this authority to do them?' The question is both religious and political: who authorized you to shut down Temple commerce?",
+          "explainer": "They ask: 'By what authority do you do these things? Or who gave you this authority to do these things?' The question is both religious and political: who authorized you to shut down Temple commerce?",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5139,7 +5139,7 @@
         {
           "number": 33,
           "text": "They answered Jesus, “We don’t know.”\nJesus said to them,\n“Neither do I tell you by what authority I do these things.”",
-          "explainer": "They answer: 'We do not know.' Jesus says: 'Neither will I tell you by what authority I do these things.' They refuse to be honest, so Jesus refuses to answer. Integrity is a prerequisite for dialogue.",
+          "explainer": "They answer: 'We don’t know.' Jesus says: 'Neither will I tell you by what authority I do these things.' They refuse to be honest, so Jesus refuses to answer. Integrity is a prerequisite for dialogue.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5234,7 +5234,7 @@
         {
           "number": 7,
           "text": "But those farmers said among themselves, ‘This is the heir. Come, let’s kill him, and the inheritance will be ours.’",
-          "explainer": "The tenants say: 'This is the heir. Come, let us kill him, and the inheritance will be ours.' They murder the son to seize the property. Jesus is telling the religious leaders their own plan in story form.",
+          "explainer": "The tenants say: 'This is the heir. Come, let’s kill him, and the inheritance will be ours.' They murder the son to seize the property. Jesus is telling the religious leaders their own plan in story form.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5315,7 +5315,7 @@
         {
           "number": 15,
           "text": "Shall we give, or shall we not give?”\nBut he, knowing their hypocrisy, said to them,\n“Why do you test me? Bring me a denarius, that I may see it.”",
-          "explainer": "Jesus, knowing their hypocrisy, asks: 'Why put me to the test? Bring me a denarius and let me look at it.' He does not even have a coin -- they have to produce one.",
+          "explainer": "Jesus, knowing their hypocrisy, asks: 'Why do you test me? Bring me a denarius, that I may see it.' He does not even have a coin -- they have to produce one.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5324,7 +5324,7 @@
         {
           "number": 16,
           "text": "They brought it.\nHe said to them,\n“Whose is this image and inscription?”\nThey said to him, “Caesar’s.”",
-          "explainer": "He asks: 'Whose likeness and inscription is this?' They say: 'Caesar's.' The coin bears Tiberius' image and titles including 'son of the divine Augustus.'",
+          "explainer": "He asks: 'Whose is this image and inscription?' They say: 'Caesar's.' The coin bears Tiberius' image and titles including 'son of the divine Augustus.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5396,7 +5396,7 @@
         {
           "number": 24,
           "text": "Jesus answered them,\n“Isn’t this because you are mistaken, not knowing the Scriptures, nor the power of God?",
-          "explainer": "Jesus says: 'Is this not the reason you are wrong, because you know neither the Scriptures nor the power of God?' He attacks both their biblical interpretation and their theology in one sentence.",
+          "explainer": "Jesus says: 'Isn’t this because you are mistaken, not knowing the Scriptures, nor the power of God?' He attacks both their biblical interpretation and their theology in one sentence.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5438,7 +5438,7 @@
         {
           "number": 28,
           "text": "One of the scribes came, and heard them questioning together. Knowing that he had answered them well, asked him, “Which commandment is the greatest of all?”",
-          "explainer": "A scribe who has been listening and is impressed asks: 'Which commandment is the most important of all?' Unlike the previous questions, this one is sincere.",
+          "explainer": "A scribe who has been listening and is impressed asks: 'Which commandment is the greatest of all?' Unlike the previous questions, this one is sincere.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5447,7 +5447,7 @@
         {
           "number": 29,
           "text": "Jesus answered,\n“The greatest is, ‘Hear, Israel, the Lord our God, the Lord is one:",
-          "explainer": "Jesus answers with the Shema, the foundational Jewish confession: 'Hear, O Israel: The Lord our God, the Lord is one.' He starts with monotheism -- before you can obey, you must know who you are obeying.",
+          "explainer": "Jesus answers with the Shema, the foundational Jewish confession: 'Hear, Israel, the Lord our God, the Lord is one.' He starts with monotheism -- before you can obey, you must know who you are obeying.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -5489,7 +5489,7 @@
         {
           "number": 32,
           "text": "The scribe said to him, “Truly, teacher, you have said well that he is one, and there is none other but he,",
-          "explainer": "The scribe agrees: 'You are right, Teacher.' He is the only opponent in Mark who affirms Jesus' teaching.",
+          "explainer": "The scribe agrees: 'Truly, teacher, you have said well.' He is the only opponent in Mark who affirms Jesus' teaching.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5498,7 +5498,7 @@
         {
           "number": 33,
           "text": "and to love him with all the heart, and with all the understanding, with all the soul, and with all the strength, and to love his neighbor as himself, is more important than all whole burnt offerings and sacrifices.”",
-          "explainer": "The scribe adds that love is 'much more than all whole burnt offerings and sacrifices.' Standing in the Temple, he declares that love matters more than the Temple's entire sacrificial system.",
+          "explainer": "The scribe adds that love is 'is more important than all whole burnt offerings and sacrifices.' Standing in the Temple, he declares that love matters more than the Temple's entire sacrificial system.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5507,7 +5507,7 @@
         {
           "number": 34,
           "text": "When Jesus saw that he answered wisely, he said to him,\n“You are not far from God’s Kingdom.”\nNo one dared ask him any question after that.",
-          "explainer": "Jesus says: 'You are not far from the kingdom of God.' High praise, but note: not far is not the same as in. After this, no one dares ask him any more questions.",
+          "explainer": "Jesus says: 'You are not far from God’s Kingdom.' High praise, but note: not far is not the same as in. After this, no one dares ask him any more questions.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5641,7 +5641,7 @@
         {
           "number": 1,
           "text": "As he went out of the temple, one of his disciples said to him, “Teacher, see what kind of stones and what kind of buildings!”",
-          "explainer": "As Jesus comes out of the Temple, a disciple says: 'Look, Teacher, what wonderful stones and what wonderful buildings!' Herod's Temple was one of the ancient world's architectural marvels -- white marble and gold that gleamed in the sun.",
+          "explainer": "As Jesus comes out of the Temple, a disciple says: 'Teacher, see what kind of stones and what kind of buildings!' Herod's Temple was one of the ancient world's architectural marvels -- white marble and gold that gleamed in the sun.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -5682,7 +5682,7 @@
         {
           "number": 5,
           "text": "Jesus, answering, began to tell them,\n“Be careful that no one leads you astray.",
-          "explainer": "Jesus begins: 'See that no one leads you astray.' The first warning is about deception, not persecution. False teaching is the primary danger.",
+          "explainer": "Jesus begins: 'Be careful that no one leads you astray.' The first warning is about deception, not persecution. False teaching is the primary danger.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5709,7 +5709,7 @@
         {
           "number": 8,
           "text": "For nation will rise against nation, and kingdom against kingdom. There will be earthquakes in various places. There will be famines and troubles. These things are the beginning of birth pains.",
-          "explainer": "Nation against nation, kingdom against kingdom, earthquakes, famines -- these are 'the beginning of the birth pains.' The metaphor of birth pains means the suffering has a purpose and an outcome: something new is being born.",
+          "explainer": "Nation against nation, kingdom against kingdom, earthquakes, famines -- these are 'the beginning of birth pains.' The metaphor of birth pains means the suffering has a purpose and an outcome: something new is being born.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5835,7 +5835,7 @@
         {
           "number": 21,
           "text": "Then if anyone tells you, ‘Look, here is the Christ!’ or, ‘Look, there!’ don’t believe it.",
-          "explainer": "If anyone says 'Look, here is the Christ!' or 'Look, there he is!' do not believe it. In times of crisis, false hope is as dangerous as false despair.",
+          "explainer": "If anyone says 'Look, here is the Christ!' or 'Look, there!' do not believe it. In times of crisis, false hope is as dangerous as false despair.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5952,7 +5952,7 @@
         {
           "number": 33,
           "text": "Watch, keep alert, and pray; for you don’t know when the time is.",
-          "explainer": "'Be on guard, keep awake. For you do not know when the time will come.' The practical response to not knowing the timing is constant readiness.",
+          "explainer": "'Watch, keep alert, and pray; for you don’t know when the time is.' The practical response to not knowing the timing is constant readiness.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5988,7 +5988,7 @@
         {
           "number": 37,
           "text": "What I tell you, I tell all: Watch.”",
-          "explainer": "'What I say to you I say to all: Stay awake.' The discourse ends with a command addressed not just to the four disciples but to everyone who reads Mark's Gospel. Watchfulness is the universal calling.",
+          "explainer": "'What I tell you, I tell all: Watch.' The discourse ends with a command addressed not just to the four disciples but to everyone who reads Mark's Gospel. Watchfulness is the universal calling.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6040,7 +6040,7 @@
         {
           "number": 2,
           "text": "For they said, “Not during the feast, because there might be a riot among the people.”",
-          "explainer": "They say: 'Not during the feast, lest there be an uproar from the people.' They fear the crowd's reaction more than they fear injustice.",
+          "explainer": "They say: 'Not during the feast, because there might be a riot among the people.' They fear the crowd's reaction more than they fear injustice.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6063,7 +6063,7 @@
         {
           "number": 4,
           "text": "But there were some who were indignant among themselves, saying, “Why has this ointment been wasted?",
-          "explainer": "Some are indignant: 'Why was the ointment wasted like that?' They see extravagant devotion as waste.",
+          "explainer": "Some are indignant: 'Why has this ointment been wasted?' They see extravagant devotion as waste.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6081,7 +6081,7 @@
         {
           "number": 6,
           "text": "But Jesus said,\n“Leave her alone. Why do you trouble her? She has done a good work for me.",
-          "explainer": "Jesus says: 'Leave her alone. Why do you trouble her? She has done a beautiful thing to me.' He defends the act of devotion against the critique of practicality.",
+          "explainer": "Jesus says: 'Leave her alone. Why do you trouble her? She has done a good work for me.' He defends the act of devotion against the critique of practicality.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6108,7 +6108,7 @@
         {
           "number": 9,
           "text": "Most certainly I tell you, wherever this Good News may be preached throughout the whole world, that which this woman has done will also be spoken of for a memorial of her.”",
-          "explainer": "'Wherever the gospel is preached in the whole world, what she has done will be told in memory of her.' An extraordinary promise: this anonymous woman's act will be remembered globally. And it has been, for two thousand years.",
+          "explainer": "'Most certainly I tell you, wherever this Good News is preached in the whole world, what this woman has done will also be spoken of as a memorial of her.' An extraordinary promise: this anonymous woman's act will be remembered globally. And it has been, for two thousand years.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6197,7 +6197,7 @@
         {
           "number": 18,
           "text": "As they sat and were eating, Jesus said,\n“Most certainly I tell you, one of you will betray me—he who eats with me.”",
-          "explainer": "While they are reclining at table and eating, Jesus says: 'Truly, I say to you, one of you will betray me, one who is eating with me.' Sharing a meal in the ancient world was a covenant act. Betrayal by a table companion was the deepest possible treachery.",
+          "explainer": "While they are reclining at table and eating, Jesus says: 'Most certainly I tell you, one of you will betray me—he who eats with me.' Sharing a meal in the ancient world was a covenant act. Betrayal by a table companion was the deepest possible treachery.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -6221,7 +6221,7 @@
         {
           "number": 20,
           "text": "He answered them,\n“It is one of the twelve, he who dips with me in the dish.",
-          "explainer": "Jesus says: 'It is one of the Twelve, one who is dipping bread into the dish with me.' He does not name Judas directly but narrows the identification to someone sharing the most intimate part of the meal.",
+          "explainer": "Jesus says: 'It is one of the twelve, he who dips with me in the dish.' He does not name Judas directly but narrows the identification to someone sharing the most intimate part of the meal.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6239,7 +6239,7 @@
         {
           "number": 22,
           "text": "As they were eating, Jesus took bread, and when he had blessed, he broke it, and gave to them, and said,\n“Take, eat. This is my body.”",
-          "explainer": "While eating, Jesus takes bread, blesses it, breaks it, and gives it to them: 'Take; this is my body.' The Passover bread becomes a symbol of his body about to be broken on the cross.",
+          "explainer": "While eating, Jesus takes bread, blesses it, breaks it, and gives it to them: 'Take, eat. This is my body.' The Passover bread becomes a symbol of his body about to be broken on the cross.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6260,7 +6260,7 @@
         {
           "number": 24,
           "text": "He said to them,\n“This is my blood of the new covenant, which is poured out for many.",
-          "explainer": "He says: 'This is my blood of the covenant, which is poured out for many.' The blood of the old covenant (Exodus 24:8) was animal blood splashed on the people. The new covenant is sealed with Jesus' own blood.",
+          "explainer": "He says: 'This is my blood of the new covenant, which is poured out for many.' The blood of the old covenant (Exodus 24:8) was animal blood splashed on the people. The new covenant is sealed with Jesus' own blood.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -6317,7 +6317,7 @@
         {
           "number": 29,
           "text": "But Peter said to him, “Although all will be offended, yet I will not.”",
-          "explainer": "Peter declares: 'Even though they all fall away, I will not.' Peter's self-confidence is absolute and about to be absolutely shattered.",
+          "explainer": "Peter declares: 'Although all will be offended, yet I will not.' Peter's self-confidence is absolute and about to be absolutely shattered.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6353,7 +6353,7 @@
         {
           "number": 33,
           "text": "He took with him Peter, James, and John, and began to be greatly troubled and distressed.",
-          "explainer": "He takes Peter, James, and John with him and begins to be 'greatly distressed and troubled.' The Greek words (ekthambeisthai and adēmonein) describe overwhelming horror and anguish -- a near-panic state.",
+          "explainer": "He takes Peter, James, and John with him and begins to be 'greatly troubled and distressed.' The Greek words (ekthambeisthai and adēmonein) describe overwhelming horror and anguish -- a near-panic state.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6380,7 +6380,7 @@
         {
           "number": 36,
           "text": "He said,\n“Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire.”",
-          "explainer": "'Abba, Father, all things are possible for you. Remove this cup from me. Yet not what I will, but what you will.' Three elements: intimate address (Abba), honest request (remove this cup), and ultimate submission (your will). This is the model prayer for every impossible situation.",
+          "explainer": "'Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire.' Three elements: intimate address (Abba), honest request (remove this cup), and ultimate submission (your will). This is the model prayer for every impossible situation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6392,7 +6392,7 @@
         {
           "number": 37,
           "text": "He came and found them sleeping, and said to Peter,\n“Simon, are you sleeping? Couldn’t you watch one hour?",
-          "explainer": "He returns and finds them sleeping. He says to Peter: 'Simon, are you asleep? Could you not watch one hour?' He reverts to Peter's old name 'Simon' -- the name of failure, not the name of promise.",
+          "explainer": "He returns and finds them sleeping. He says to Peter: 'Simon, are you sleeping? Couldn’t you watch one hour?' He reverts to Peter's old name 'Simon' -- the name of failure, not the name of promise.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6428,7 +6428,7 @@
         {
           "number": 41,
           "text": "He came the third time, and said to them,\n“Sleep on now, and take your rest. It is enough. The hour has come. Behold, the Son of Man is betrayed into the hands of sinners.",
-          "explainer": "He comes the third time and says: 'Are you still sleeping and taking your rest? It is enough; the hour has come. The Son of Man is being betrayed into the hands of sinners.' Three prayers, three returns to sleeping disciples, three denials coming. The pattern of three runs through the passion.",
+          "explainer": "He comes the third time and says: 'Sleep on now, and take your rest. It is enough. The hour has come. Behold, the Son of Man is betrayed into the hands of sinners.' Three prayers, three returns to sleeping disciples, three denials coming. The pattern of three runs through the passion.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6437,7 +6437,7 @@
         {
           "number": 42,
           "text": "Arise, let us be going. Behold, he who betrays me is at hand.”",
-          "explainer": "'Rise, let us be going; see, my betrayer is at hand.' Jesus does not flee. He walks toward the betrayal.",
+          "explainer": "'Arise, let us be going. Behold, he who betrays me is at hand.' Jesus does not flee. He walks toward the betrayal.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6455,7 +6455,7 @@
         {
           "number": 44,
           "text": "Now he who betrayed him had given them a sign, saying, “Whomever I will kiss, that is he. Seize him, and lead him away safely.”",
-          "explainer": "Judas has given them a signal: 'The one I will kiss is the man. Seize him and lead him away under guard.' A kiss of greeting was common among friends and disciples. Using it as a betrayal signal is particularly twisted.",
+          "explainer": "Judas has given them a signal: 'Whomever I will kiss, that is he. Seize him, and lead him away safely.' A kiss of greeting was common among friends and disciples. Using it as a betrayal signal is particularly twisted.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6491,7 +6491,7 @@
         {
           "number": 48,
           "text": "Jesus answered them,\n“Have you come out, as against a robber, with swords and clubs to seize me?",
-          "explainer": "Jesus asks: 'Have you come out as against a robber, with swords and clubs to capture me?' He points out the absurdity -- he was teaching openly in the Temple every day. They come at night because their mission cannot survive daylight.",
+          "explainer": "Jesus asks: 'Have you come out, as against a robber, with swords and clubs to seize me?' He points out the absurdity -- he was teaching openly in the Temple every day. They come at night because their mission cannot survive daylight.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6608,14 +6608,14 @@
         {
           "number": 61,
           "text": "But he stayed quiet, and answered nothing. Again the high priest asked him, “Are you the Christ, the Son of the Blessed?”",
-          "explainer": "But Jesus remains silent and makes no answer. His silence fulfills Isaiah 53:7: 'Like a sheep before its shearers is silent, so he opened not his mouth.' Then the high priest asks directly: 'Are you the Christ, the Son of the Blessed?'",
+          "explainer": "But Jesus remains silent and makes no answer. His silence fulfills Isaiah 53:7: 'As a sheep that before its shearers is silent, so he didn’t open his mouth.' Then the high priest asks directly: 'Are you the Christ, the Son of the Blessed?'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Isaiah 53:7",
               "text": "He was oppressed, yet when he was afflicted he didn’t open his mouth. As a lamb that is led to the slaughter, and as a sheep that before its shearers is silent, so he didn’t open his mouth.",
-              "connection": "Isaiah's suffering servant, who 'opened not his mouth' like a lamb led to slaughter. Jesus' silence before his accusers fulfills this prophecy."
+              "connection": "Isaiah's suffering servant, who 'didn’t open his mouth' like a lamb led to slaughter. Jesus' silence before his accusers fulfills this prophecy."
             }
           ],
           "thenVsNow": null
@@ -6623,7 +6623,7 @@
         {
           "number": 62,
           "text": "Jesus said,\n“I am. You will see the Son of Man sitting at the right hand of Power, and coming with the clouds of the sky.”",
-          "explainer": "Jesus says: 'I am, and you will see the Son of Man seated at the right hand of Power, and coming with the clouds of heaven.' The Messianic Secret is over. For the first time, Jesus publicly and unambiguously claims to be the Christ. He combines Psalm 110:1 and Daniel 7:13 in one explosive statement.",
+          "explainer": "Jesus says: 'I am. You will see the Son of Man sitting at the right hand of Power, and coming with the clouds of the sky.' The Messianic Secret is over. For the first time, Jesus publicly and unambiguously claims to be the Christ. He combines Psalm 110:1 and Daniel 7:13 in one explosive statement.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6635,7 +6635,7 @@
         {
           "number": 63,
           "text": "The high priest tore his clothes, and said, “What further need have we of witnesses?",
-          "explainer": "The high priest tears his garments and says: 'What further witnesses do we need?' Tearing garments was the prescribed response to blasphemy. The high priest considers the case closed.",
+          "explainer": "The high priest tears his garments and says: 'What further need have we of witnesses?' Tearing garments was the prescribed response to blasphemy. The high priest considers the case closed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6644,7 +6644,7 @@
         {
           "number": 64,
           "text": "You have heard the blasphemy! What do you think?” They all condemned him to be worthy of death.",
-          "explainer": "'You have heard his blasphemy. What is your decision?' They all condemn him as deserving death. The verdict is unanimous. No defense is offered, no deliberation is recorded.",
+          "explainer": "'You have heard the blasphemy! What do you think?' They all condemn him as deserving death. The verdict is unanimous. No defense is offered, no deliberation is recorded.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6671,7 +6671,7 @@
         {
           "number": 67,
           "text": "and seeing Peter warming himself, she looked at him, and said, “You were also with the Nazarene, Jesus!”",
-          "explainer": "She looks at him and says: 'You also were with the Nazarene, Jesus.' The identification is precise -- she recognizes him.",
+          "explainer": "She looks at him and says: 'You were also with the Nazarene, Jesus.' The identification is precise -- she recognizes him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6689,7 +6689,7 @@
         {
           "number": 69,
           "text": "The maid saw him, and began again to tell those who stood by, “This is one of them.”",
-          "explainer": "The servant girl sees him again and begins to say to the bystanders: 'This man is one of them.' She does not let it go.",
+          "explainer": "The servant girl sees him again and begins to say to the bystanders: 'This is one of them.' She does not let it go.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6707,7 +6707,7 @@
         {
           "number": 71,
           "text": "But he began to curse, and to swear, “I don’t know this man of whom you speak!”",
-          "explainer": "Peter begins to invoke a curse on himself and to swear: 'I do not know this man of whom you speak.' He calls down God's judgment on himself if he is lying -- and he is lying. Three denials, complete.",
+          "explainer": "Peter begins to invoke a curse on himself and to swear: 'I don’t know this man of whom you speak.' He calls down God's judgment on himself if he is lying -- and he is lying. Three denials, complete.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -6902,7 +6902,7 @@
         {
           "number": 15,
           "text": "Pilate, wishing to please the multitude, released Barabbas to them, and handed over Jesus, when he had flogged him, to be crucified.",
-          "explainer": "Pilate, 'wishing to satisfy the crowd,' releases Barabbas, has Jesus flogged, and delivers him to be crucified. Political expediency wins over justice. The governor of the most powerful empire in the world is controlled by a mob.",
+          "explainer": "Pilate, 'wishing to please the multitude,' releases Barabbas, has Jesus flogged, and delivers him to be crucified. Political expediency wins over justice. The governor of the most powerful empire in the world is controlled by a mob.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -6999,7 +6999,7 @@
         {
           "number": 24,
           "text": "Crucifying him, they parted his garments among them, casting lots on them, what each should take.",
-          "explainer": "They crucify him and divide his garments among them, casting lots for them. This echoes Psalm 22:18: 'They divide my garments among them, and for my clothing they cast lots.'",
+          "explainer": "They crucify him and divide his garments among them, casting lots for them. This echoes Psalm 22:18: 'They divide my garments among them. They cast lots for my clothing.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -7041,7 +7041,7 @@
         {
           "number": 28,
           "text": "The Scripture was fulfilled, which says, “He was counted with transgressors.”",
-          "explainer": "Isaiah foretold that God's servant would be 'numbered with the transgressors' (Isaiah 53:12), and Jesus applied those words to himself the night before (Luke 22:37). Hanging between two criminals, he is counted among lawbreakers. Many of the oldest manuscripts of Mark do not include this verse, but the fulfillment is plain in the scene itself.",
+          "explainer": "Isaiah foretold that God's servant would be 'counted with the transgressors' (Isaiah 53:12), and Jesus applied those words to himself the night before (Luke 22:37). Hanging between two criminals, he is counted among lawbreakers. Many of the oldest manuscripts of Mark do not include this verse, but the fulfillment is plain in the scene itself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7068,7 +7068,7 @@
         {
           "number": 31,
           "text": "Likewise, also the chief priests mocking among themselves with the scribes said, “He saved others. He can’t save himself.",
-          "explainer": "The chief priests and scribes mock him: 'He saved others; he cannot save himself.' Meant as sarcasm, this is the deepest truth of the gospel: he saved others precisely because he did not save himself.",
+          "explainer": "The chief priests and scribes mock him: 'He saved others. He can’t save himself.' Meant as sarcasm, this is the deepest truth of the gospel: he saved others precisely because he did not save himself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7113,7 +7113,7 @@
         {
           "number": 35,
           "text": "Some of those who stood by, when they heard it, said, “Behold, he is calling Elijah.”",
-          "explainer": "Some bystanders hear it and say: 'Look, he is calling Elijah.' They misunderstand the Aramaic 'Eloi' as a call for Elijah.",
+          "explainer": "Some bystanders hear it and say: 'Behold, he is calling Elijah.' They misunderstand the Aramaic 'Eloi' as a call for Elijah.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7286,7 +7286,7 @@
         {
           "number": 3,
           "text": "They were saying among themselves, “Who will roll away the stone from the door of the tomb for us?”",
-          "explainer": "They ask each other: 'Who will roll away the stone from the entrance of the tomb for us?' They have a practical problem -- the stone is too heavy for them to move.",
+          "explainer": "They ask each other: 'Who will roll away the stone from the door of the tomb for us?' They have a practical problem -- the stone is too heavy for them to move.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -7313,13 +7313,13 @@
         {
           "number": 6,
           "text": "He said to them, “Don’t be amazed. You seek Jesus, the Nazarene, who has been crucified. He has risen. He is not here. Behold, the place where they laid him!",
-          "explainer": "He says: 'Do not be alarmed. You seek Jesus of Nazareth, who was crucified. He has risen; he is not here. See the place where they laid him.' Three facts: you are looking for Jesus, he was crucified, he is risen. The crucified one is no longer dead.",
+          "explainer": "He says: 'Don’t be amazed. You seek Jesus, the Nazarene, who has been crucified. He has risen. He is not here. Behold, the place where they laid him.' Three facts: you are looking for Jesus, he was crucified, he is risen. The crucified one is no longer dead.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
             "then": "The announcement 'He has risen' (ēgerthē) is in the passive voice -- 'he was raised' -- indicating that God raised Jesus. The resurrection is God's vindication of everything Jesus said and did, and God's reversal of the verdict of the cross.",
-            "now": "The resurrection is the foundational claim of Christianity. Paul wrote: 'If Christ has not been raised, your faith is futile' (1 Corinthians 15:17). Everything in the Christian faith rises or falls on whether this announcement is true."
+            "now": "The resurrection is the foundational claim of Christianity. Paul wrote: 'If Christ has not been raised, your faith is vain' (1 Corinthians 15:17). Everything in the Christian faith rises or falls on whether this announcement is true."
           }
         },
         {
@@ -7423,7 +7423,7 @@
         {
           "number": 15,
           "text": "He said to them,\n“Go into all the world, and preach the Good News to the whole creation.",
-          "explainer": "He says to them: 'Go into all the world and proclaim the gospel to the whole creation.' A universal commission that matches the scope of 'all nations' throughout the New Testament.",
+          "explainer": "He says to them: 'Go into all the world, and preach the Good News to the whole creation.' A universal commission that matches the scope of 'all nations' throughout the New Testament.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

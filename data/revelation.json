@@ -49,7 +49,7 @@
         "id": "dragon",
         "name": "The Dragon (Satan)",
         "role": "The ultimate antagonist, the ancient serpent",
-        "bio": "Described as a great red dragon with seven heads and ten horns, he is explicitly identified as 'the ancient serpent, who is called the devil and Satan.' He attempts to devour the messianic child, wages war against Michael in heaven, and is cast down to earth where he empowers the two beasts. He is ultimately bound for a thousand years, released briefly, and then thrown into the lake of fire forever.",
+        "bio": "Described as a great red dragon with seven heads and ten horns, he is explicitly identified as 'the old serpent, he who is called the devil and Satan.' He attempts to devour the messianic child, wages war against Michael in heaven, and is cast down to earth where he empowers the two beasts. He is ultimately bound for a thousand years, released briefly, and then thrown into the lake of fire forever.",
         "culturalContext": "The dragon picks up Old Testament pictures of Leviathan and Rahab, the sea monsters that stand for chaos and rebellion against God (Job 26:12; Psalm 74:13-14; Isaiah 27:1). By linking Satan with these images, Revelation shows evil not as God's equal opposite but as a created being in rebellion against its Creator."
       },
       {
@@ -77,7 +77,7 @@
         "id": "babylon",
         "name": "Babylon the Great (The Prostitute)",
         "role": "Symbol of corrupt imperial civilization",
-        "bio": "Described as a great prostitute sitting on many waters, dressed in purple and scarlet, holding a golden cup full of abominations. She sits on the scarlet beast and is drunk with the blood of the saints. She is explicitly called 'the great city that rules over the kings of the earth.' Her fall is celebrated in heaven, and merchants and kings weep over the loss of her luxury trade.",
+        "bio": "Described as a great prostitute sitting on many waters, dressed in purple and scarlet, holding a golden cup full of abominations. She sits on the scarlet beast and is drunk with the blood of the saints. She is explicitly called 'the woman whom you saw is the great city, which reigns over the kings of the earth.' Her fall is celebrated in heaven, and merchants and kings weep over the loss of her luxury trade.",
         "culturalContext": "Babylon was the empire that destroyed Jerusalem and the first Temple, so its name became shorthand for proud, godless power (Peter uses it this way in 1 Peter 5:13). John's first readers would have recognized in her the wealth and luxury of Rome, the city on seven hills that controlled world trade. The prostitute imagery comes from Old Testament prophets (especially Hosea, Jeremiah, and Ezekiel), who used it for cities unfaithful to God."
       },
       {
@@ -136,7 +136,7 @@
         "id": "laodicea",
         "name": "Laodicea",
         "description": "A wealthy banking and textile center known for its lukewarm water supply. The church there receives the harshest of the seven letters -- it is 'neither hot nor cold' and will be spit out of Christ's mouth.",
-        "culturalSignificance": "Laodicea had no good water of its own. Its water was piped in by aqueduct from springs several miles away and arrived tepid and full of minerals, while nearby Hierapolis had famous hot springs and Colossae had cool, fresh water. The city was so wealthy that it refused Roman disaster aid after an earthquake in 60 AD, rebuilding with its own funds. Christ's words about being 'rich and needing nothing' were a pointed rebuke.",
+        "culturalSignificance": "Laodicea had no good water of its own. Its water was piped in by aqueduct from springs several miles away and arrived tepid and full of minerals, while nearby Hierapolis had famous hot springs and Colossae had cool, fresh water. The city was so wealthy that it refused Roman disaster aid after an earthquake in 60 AD, rebuilding with its own funds. Christ's words about being 'I am rich, and have gotten riches, and have need of nothing' were a pointed rebuke.",
         "modernLocation": "Archaeological ruins near Denizli, Turkey.",
         "latitude": 37.8361,
         "longitude": 29.1083
@@ -306,7 +306,7 @@
         {
           "number": 4,
           "text": "John, to the seven assemblies that are in Asia: Grace to you and peace, from God, who is and who was and who is to come; and from the seven Spirits who are before his throne;",
-          "explainer": "John addresses seven specific churches in the Roman province of Asia (modern western Turkey). The number seven signifies completeness -- while these are real churches with real problems, they also represent the universal church. The greeting echoes Paul's letters but adds a unique Trinitarian formula: God 'who is and was and is to come,' the seven Spirits before the throne, and Jesus Christ.",
+          "explainer": "John addresses seven specific churches in the Roman province of Asia (modern western Turkey). The number seven signifies completeness -- while these are real churches with real problems, they also represent the universal church. The greeting echoes Paul's letters but adds a unique Trinitarian formula: God 'who is and who was and who is to come,' the seven Spirits before the throne, and Jesus Christ.",
           "annotations": [
             {
               "type": "person",
@@ -391,7 +391,7 @@
         {
           "number": 9,
           "text": "I John, your brother and partner with you in the oppression, Kingdom, and perseverance in Christ Jesus, was on the isle that is called Patmos because of God’s Word and the testimony of Jesus Christ.",
-          "explainer": "John identifies himself not as an apostle or authority figure but as a 'brother and partner in the oppression.' He shares the suffering of his readers. He is on Patmos -- a small, barren island used by Rome for political exile -- 'because of God's Word and the testimony of Jesus.' His very location is proof of the persecution the book addresses.",
+          "explainer": "John identifies himself not as an apostle or authority figure but as a 'brother and partner with you in the oppression.' He shares the suffering of his readers. He is on Patmos -- a small, barren island used by Rome for political exile -- 'because of God's Word and the testimony of Jesus.' His very location is proof of the persecution the book addresses.",
           "annotations": [
             {
               "type": "person",
@@ -529,7 +529,7 @@
             {
               "reference": "Isaiah 44:6",
               "text": "This is what Yahweh, the King of Israel, and his Redeemer, Yahweh of Armies, says: “I am the first, and I am the last; and besides me there is no God.",
-              "connection": "God says, 'I am the first, and I am the last; besides me there is no God' -- the title Jesus claims for himself."
+              "connection": "God says, 'I am the first, and I am the last; and besides me there is no God' -- the title Jesus claims for himself."
             },
             {
               "reference": "Daniel 10:9-10",
@@ -637,7 +637,7 @@
         {
           "number": 4,
           "text": "But I have this against you, that you left your first love.",
-          "explainer": "But. One devastating word changes everything. 'You have left your first love.' Despite all their correct doctrine and hard work, something essential has drained away. They have become like a marriage where both partners fulfill their duties but the affection is gone.",
+          "explainer": "But. One devastating word changes everything. 'You left your first love.' Despite all their correct doctrine and hard work, something essential has drained away. They have become like a marriage where both partners fulfill their duties but the affection is gone.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -729,7 +729,7 @@
             {
               "reference": "Revelation 20:14",
               "text": "Death and Hades were thrown into the lake of fire. This is the second death, the lake of fire.",
-              "connection": "John later explains that 'the lake of fire is the second death' -- the very fate Jesus promises the overcomer will never suffer."
+              "connection": "John later explains that 'the lake of fire. This is the second death' -- the very fate Jesus promises the overcomer will never suffer."
             }
           ],
           "thenVsNow": null
@@ -807,7 +807,7 @@
         {
           "number": 18,
           "text": "“To the angel of the assembly in Thyatira write:\n“The Son of God, who has his eyes like a flame of fire, and his feet are like burnished brass, says these things:",
-          "explainer": "The letter to Thyatira identifies Christ with 'eyes like a flame of fire and feet like burnished brass.' This is the longest of the seven letters, addressed to the smallest and least important of the seven cities -- a pattern in Scripture where God pays special attention to the overlooked.",
+          "explainer": "The letter to Thyatira identifies Christ with 'eyes like a flame of fire, and his feet are like burnished brass.' This is the longest of the seven letters, addressed to the smallest and least important of the seven cities -- a pattern in Scripture where God pays special attention to the overlooked.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -825,7 +825,7 @@
         {
           "number": 20,
           "text": "But I have this against you, that you tolerate your\nwoman, Jezebel, who calls herself a prophetess. She teaches and seduces my servants to commit sexual immorality, and to eat things sacrificed to idols.",
-          "explainer": "The problem: they tolerate 'Jezebel,' a woman who calls herself a prophetess and teaches Christians to 'commit sexual immorality and eat things sacrificed to idols.' The name 'Jezebel' is almost certainly symbolic, evoking Queen Jezebel who promoted Baal worship in Israel (1 Kings 16-21). The real issue was likely participation in trade guild feasts at pagan temples -- an economic necessity in a guild-dominated city.",
+          "explainer": "The problem: they tolerate 'Jezebel,' a woman who calls herself a prophetess and teaches Christians to 'commit sexual immorality, and to eat things sacrificed to idols.' The name 'Jezebel' is almost certainly symbolic, evoking Queen Jezebel who promoted Baal worship in Israel (1 Kings 16-21). The real issue was likely participation in trade guild feasts at pagan temples -- an economic necessity in a guild-dominated city.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -863,14 +863,14 @@
         {
           "number": 23,
           "text": "I will kill her children with Death, and all the assemblies will know that I am he who searches the minds and hearts. I will give to each one of you according to your deeds.",
-          "explainer": "Christ 'searches minds and hearts' -- language drawn from Jeremiah 17:10, where God says 'I search the heart and test the mind.' Jesus claims a divine prerogative: he sees past outward behavior to inner motivation and will judge accordingly.",
+          "explainer": "Christ 'searches the minds and hearts' -- language drawn from Jeremiah 17:10, where God says 'I, Yahweh, search the mind. I try the heart.' Jesus claims a divine prerogative: he sees past outward behavior to inner motivation and will judge accordingly.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Jeremiah 17:10",
               "text": "“I, Yahweh, search the mind. I try the heart, even to give every man according to his ways, according to the fruit of his doings.”",
-              "connection": "God says, 'I, the LORD, search the mind, I try the heart, to give every man according to his ways' -- the same claim and the same promise of judgment Jesus makes here."
+              "connection": "God says, 'I, Yahweh, search the mind. I try the heart, even to give every man according to his ways' -- the same claim and the same promise of judgment Jesus makes here."
             }
           ],
           "thenVsNow": null
@@ -911,7 +911,7 @@
         {
           "number": 27,
           "text": "He will rule them with a rod of iron, shattering them like clay pots;\nas I also have received of my Father:",
-          "explainer": "The overcomer will 'rule with a rod of iron, shattering them like clay pots.' This quotes Psalm 2:9, a coronation psalm where God's anointed king is given authority over the nations. In Revelation, this authority is shared with all faithful believers, not reserved for a single earthly king.",
+          "explainer": "The overcomer will 'rule them with a rod of iron, shattering them like clay pots.' This quotes Psalm 2:9, a coronation psalm where God's anointed king is given authority over the nations. In Revelation, this authority is shared with all faithful believers, not reserved for a single earthly king.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -926,7 +926,7 @@
         {
           "number": 28,
           "text": "and I will give him the morning star.",
-          "explainer": "Christ promises 'the morning star' to the overcomer. In Revelation 22:16, Jesus identifies himself as 'the bright morning star.' To receive the morning star is to receive Christ himself -- the ultimate gift.",
+          "explainer": "Christ promises 'the morning star' to the overcomer. In Revelation 22:16, Jesus identifies himself as 'the Bright and Morning Star.' To receive the morning star is to receive Christ himself -- the ultimate gift.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1006,7 +1006,7 @@
         {
           "number": 3,
           "text": "Remember therefore how you have received and heard. Keep it, and repent. If therefore you won’t watch, I will come as a thief, and you won’t know what hour I will come upon you.",
-          "explainer": "'Remember how you have received and heard. Keep it, and repent.' Like Ephesus, Sardis needs to recover what it has lost. The threat 'I will come as a thief' means Christ's judgment will catch them unprepared -- exactly as enemy armies caught the historical city of Sardis unprepared.",
+          "explainer": "'Remember therefore how you have received and heard. Keep it, and repent.' Like Ephesus, Sardis needs to recover what it has lost. The threat 'I will come as a thief' means Christ's judgment will catch them unprepared -- exactly as enemy armies caught the historical city of Sardis unprepared.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -1021,7 +1021,7 @@
         {
           "number": 4,
           "text": "Nevertheless you have a few names in Sardis that did not defile their garments. They will walk with me in white, for they are worthy.",
-          "explainer": "A small remnant in Sardis has 'not defiled their garments.' In a city famous for its wool-dyeing industry, the clothing metaphor would have resonated strongly. These few faithful believers will walk with Christ 'in white, for they are worthy.'",
+          "explainer": "A small remnant in Sardis has 'not defile their garments.' In a city famous for its wool-dyeing industry, the clothing metaphor would have resonated strongly. These few faithful believers will walk with Christ 'in white, for they are worthy.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1037,7 +1037,7 @@
             {
               "reference": "Matthew 10:32",
               "text": "Everyone therefore who confesses me before men, him I will also confess before my Father who is in heaven.",
-              "connection": "Jesus promises, 'Everyone who confesses me before men, I will also confess him before my Father' -- the promise repeated here to the overcomer in Sardis."
+              "connection": "Jesus promises, 'Everyone therefore who confesses me before men, him I will also confess before my Father' -- the promise repeated here to the overcomer in Sardis."
             }
           ],
           "thenVsNow": null
@@ -1191,14 +1191,14 @@
         {
           "number": 19,
           "text": "As many as I love, I reprove and chasten. Be zealous therefore, and repent.",
-          "explainer": "'As many as I love, I reprove and chasten.' The harsh words are not rejection but correction from a loving Christ. The call to 'be zealous and repent' offers hope -- even Laodicea can change.",
+          "explainer": "'As many as I love, I reprove and chasten.' The harsh words are not rejection but correction from a loving Christ. The call to 'be zealous therefore, and repent' offers hope -- even Laodicea can change.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Proverbs 3:12",
               "text": "for whom Yahweh loves, he reproves; even as a father reproves the son in whom he delights.",
-              "connection": "'Whom the LORD loves, he corrects, even as a father reproves the son in whom he delights' -- the same loving discipline Jesus applies to Laodicea."
+              "connection": "'Whom Yahweh loves, he reproves; even as a father reproves the son in whom he delights' -- the same loving discipline Jesus applies to Laodicea."
             }
           ],
           "thenVsNow": null
@@ -1284,7 +1284,7 @@
         {
           "number": 2,
           "text": "Immediately I was in the Spirit. Behold, there was a throne set in heaven, and one sitting on the throne",
-          "explainer": "John is 'immediately in the Spirit' -- the same phrase from 1:10, indicating a visionary state. The first thing he sees is a throne with someone seated on it. God is never directly described in human terms; he is perceived through the refraction of precious stones and light. The throne is occupied -- this is the fundamental assertion of the book.",
+          "explainer": "John is 'immediately I was in the Spirit' -- the same phrase from 1:10, indicating a visionary state. The first thing he sees is a throne with someone seated on it. God is never directly described in human terms; he is perceived through the refraction of precious stones and light. The throne is occupied -- this is the fundamental assertion of the book.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1376,7 +1376,7 @@
             {
               "reference": "Isaiah 6:2-3",
               "text": "Above him stood the seraphim. Each one had six wings. With two he covered his face. With two he covered his feet. With two he flew. One called to another, and said, “Holy, holy, holy, is Yahweh of Armies! The whole earth is full of his glory!”",
-              "connection": "Isaiah sees six-winged seraphim calling, 'Holy, holy, holy is the LORD of Armies' -- the same song the living creatures sing without rest."
+              "connection": "Isaiah sees six-winged seraphim calling, 'Holy, holy, holy, is Yahweh of Armies' -- the same song the living creatures sing without rest."
             }
           ],
           "thenVsNow": null
@@ -1494,14 +1494,14 @@
         {
           "number": 5,
           "text": "One of the elders said to me, “Don’t weep. Behold, the Lion who is of the tribe of Judah, the Root of David, has overcome; he who opens the book and its seven seals.”",
-          "explainer": "An elder tells John to stop weeping: 'The Lion of the tribe of Judah, the Root of David, has overcome.' These are royal, messianic titles from Genesis 49:9 (Judah as a lion) and Isaiah 11:1 (a shoot from David's root). John expects to see a powerful, conquering king. He is about to be shocked.",
+          "explainer": "An elder tells John to stop weeping: 'The Lion who is of the tribe of Judah, the Root of David, has overcome.' These are royal, messianic titles from Genesis 49:9 (Judah as a lion) and Isaiah 11:1 (a shoot from David's root). John expects to see a powerful, conquering king. He is about to be shocked.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Genesis 49:9-10",
               "text": "Judah is a lion’s cub. From the prey, my son, you have gone up. He stooped down, he crouched as a lion, as a lioness. Who will rouse him up? The scepter will not depart from Judah, nor the ruler’s staff from between his feet, until he comes to whom it belongs. To him will the obedience of the peoples be.",
-              "connection": "Jacob calls Judah a lion's cub and promises that the scepter will not depart from him -- the background for 'the Lion of the tribe of Judah.'"
+              "connection": "Jacob calls Judah a lion's cub and promises that the scepter will not depart from him -- the background for 'the Lion who is of the tribe of Judah.'"
             },
             {
               "reference": "Isaiah 11:1, 10",
@@ -1559,7 +1559,7 @@
             {
               "reference": "Psalm 96:1",
               "text": "Sing to Yahweh a new song! Sing to Yahweh, all the earth.",
-              "connection": "'Sing to the LORD a new song! Sing to the LORD, all the earth' -- the new song now sung to the Lamb by people from every nation."
+              "connection": "'Sing to Yahweh a new song! Sing to Yahweh, all the earth' -- the new song now sung to the Lamb by people from every nation."
             }
           ],
           "thenVsNow": null
@@ -1594,7 +1594,7 @@
         {
           "number": 13,
           "text": "I heard every created thing which is in heaven, on the earth, under the earth, on the sea, and everything in them, saying, “To him who sits on the throne, and to the Lamb be the blessing, the honor, the glory, and the dominion, forever and ever! Amen!”",
-          "explainer": "The worship extends to its maximum scope: 'every created thing in heaven, on the earth, under the earth, on the sea, and everything in them.' All creation -- the entire cosmos -- joins in worship of God and the Lamb. The Lamb receives the same worship as the one on the throne. This is the clearest affirmation of Christ's divinity in Revelation.",
+          "explainer": "The worship extends to its maximum scope: 'every created thing which is in heaven, on the earth, under the earth, on the sea, and everything in them.' All creation -- the entire cosmos -- joins in worship of God and the Lamb. The Lamb receives the same worship as the one on the throne. This is the clearest affirmation of Christ's divinity in Revelation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1770,7 +1770,7 @@
             {
               "reference": "Psalm 79:5, 10",
               "text": "How long, Yahweh? Will you be angry forever? Will your jealousy burn like fire?",
-              "connection": "Asaph cries, 'How long, LORD?' and asks God to avenge the blood of his servants -- the same plea the martyrs raise before the throne."
+              "connection": "Asaph cries, 'How long, Yahweh?' and asks God to avenge the blood of his servants -- the same plea the martyrs raise before the throne."
             }
           ],
           "thenVsNow": null
@@ -1814,7 +1814,7 @@
             {
               "reference": "Isaiah 34:4",
               "text": "All of the army of the sky will be dissolved. The sky will be rolled up like a scroll, and all its armies will fade away, as a leaf fades from off a vine or a fig tree.",
-              "connection": "Isaiah pictures the sky rolled up like a scroll and the stars falling 'as a fig falls from the fig tree' -- the very images of verses 13-14."
+              "connection": "Isaiah pictures the sky rolled up like a scroll and the stars falling 'as a leaf fades from off a vine or a fig tree' -- the very images of verses 13-14."
             }
           ],
           "thenVsNow": null
@@ -1871,7 +1871,7 @@
     {
       "number": 7,
       "explainer": {
-        "summary": "Between the sixth and seventh seals, an interlude answers the anguished question of 6:17: 'Who is able to stand?' Two visions provide the answer. First, 144,000 from every tribe of Israel are sealed on their foreheads -- marked and protected by God before the judgments resume. Then John sees a vision of the result: an innumerable multitude from every nation, tribe, people, and language, standing before the throne in white robes, waving palm branches, and singing. They have 'come out of the great tribulation' and have 'washed their robes in the blood of the Lamb.' This interlude assures persecuted believers that God knows exactly who belongs to him, and that suffering is not the final chapter.",
+        "summary": "Between the sixth and seventh seals, an interlude answers the anguished question of 6:17: 'Who is able to stand?' Two visions provide the answer. First, 144,000 from every tribe of Israel are sealed on their foreheads -- marked and protected by God before the judgments resume. Then John sees a vision of the result: an innumerable multitude from every nation, tribe, people, and language, standing before the throne in white robes, waving palm branches, and singing. They have 'came out of the great tribulation' and have 'washed their robes, and made them white in the Lamb’s blood.' This interlude assures persecuted believers that God knows exactly who belongs to him, and that suffering is not the final chapter.",
         "themes": [
           "God's protection of his people through tribulation",
           "The sealing of the 144,000",
@@ -2028,7 +2028,7 @@
         {
           "number": 10,
           "text": "They cried with a loud voice, saying, “Salvation be to our God, who sits on the throne, and to the Lamb!”",
-          "explainer": "Their song: 'Salvation belongs to our God, who sits on the throne, and to the Lamb!' Salvation is attributed jointly to God and the Lamb, just as worship was in chapter 5. This is a crowd that has experienced salvation personally -- they are not theorizing about it but testifying to it.",
+          "explainer": "Their song: 'Salvation be to our God, who sits on the throne, and to the Lamb!' Salvation is attributed jointly to God and the Lamb, just as worship was in chapter 5. This is a crowd that has experienced salvation personally -- they are not theorizing about it but testifying to it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2055,7 +2055,7 @@
         {
           "number": 13,
           "text": "One of the elders answered, saying to me, “These who are arrayed in the white robes, who are they, and from where did they come?”",
-          "explainer": "One of the elders asks John: 'Who are these dressed in white robes, and where did they come from?' This is a literary device -- the elder asks the question the reader needs answered.",
+          "explainer": "One of the elders asks John: 'Who are arrayed in the white robes, who are they, and from where did they come?' This is a literary device -- the elder asks the question the reader needs answered.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2064,13 +2064,13 @@
         {
           "number": 14,
           "text": "I told him, “My lord, you know.”\nHe said to me, “These are those who came out of the great tribulation. They washed their robes, and made them white in the Lamb’s blood.",
-          "explainer": "John defers: 'My lord, you know.' The elder explains: 'These are those who came out of the great tribulation. They washed their robes and made them white in the blood of the Lamb.' The paradox of robes made white by blood captures the gospel: purity comes through sacrifice, not avoidance. They did not escape tribulation; they came through it.",
+          "explainer": "John defers: 'My lord, you know.' The elder explains: 'These are those who came out of the great tribulation. They washed their robes, and made them white in the Lamb’s blood.' The paradox of robes made white by blood captures the gospel: purity comes through sacrifice, not avoidance. They did not escape tribulation; they came through it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
             "then": "For Christians facing Domitian's persecution, this was the promise that mattered: your suffering is not meaningless. Those who endure tribulation will stand before God's throne in victory. The blood of the Lamb, not escape from suffering, is what makes you clean.",
-            "now": "The image of robes 'washed white in the blood of the Lamb' remains a central metaphor in Christian theology and hymnody. It affirms that redemption comes through Christ's sacrifice, not human merit, and that suffering endured faithfully leads to glory."
+            "now": "The image of robes 'made white in the Lamb’s blood' remains a central metaphor in Christian theology and hymnody. It affirms that redemption comes through Christ's sacrifice, not human merit, and that suffering endured faithfully leads to glory."
           }
         },
         {
@@ -2085,14 +2085,14 @@
         {
           "number": 16,
           "text": "They will never be hungry, neither thirsty any more; neither will the sun beat on them, nor any heat;",
-          "explainer": "'They will never be hungry, and they will never be thirsty.' For people who had experienced famine, economic exclusion, and deprivation because of their faith, this promise addresses their most basic needs. The sun will not beat on them -- relief for those who labored under a burning Mediterranean sky.",
+          "explainer": "'They will never be hungry, neither thirsty.' For people who had experienced famine, economic exclusion, and deprivation because of their faith, this promise addresses their most basic needs. The sun will not beat on them -- relief for those who labored under a burning Mediterranean sky.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Isaiah 49:10",
               "text": "They shall not hunger nor thirst; neither shall the heat nor sun strike them: for he who has mercy on them will lead them. He will guide them by springs of water.",
-              "connection": "Isaiah promises God's returning people 'they will not hunger nor thirst; neither will the heat nor sun strike them' -- the same promise given to the multitude."
+              "connection": "Isaiah promises God's returning people 'they shall not hunger nor thirst; neither shall the heat nor sun strike them' -- the same promise given to the multitude."
             }
           ],
           "thenVsNow": null
@@ -2100,14 +2100,14 @@
         {
           "number": 17,
           "text": "for the Lamb who is in the middle of the throne shepherds them, and leads them to springs of life-giving waters. And God will wipe away every tear from their eyes.”",
-          "explainer": "The Lamb at the center of the throne becomes their shepherd -- another beautiful paradox (the Lamb as shepherd). He will guide them to 'springs of waters of life,' and 'God will wipe away every tear from their eyes.' This tender image anticipates the final vision in 21:4. The God of the cosmos is gentle enough to wipe tears from individual faces.",
+          "explainer": "The Lamb at the center of the throne becomes their shepherd -- another beautiful paradox (the Lamb as shepherd). He will guide them to 'springs of life-giving waters,' and 'God will wipe away every tear from their eyes.' This tender image anticipates the final vision in 21:4. The God of the cosmos is gentle enough to wipe tears from individual faces.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 23:1-2",
               "text": "Yahweh is my shepherd: I shall lack nothing. He makes me lie down in green pastures. He leads me beside still waters.",
-              "connection": "'The LORD is my shepherd... He leads me beside still waters' -- now the Lamb himself is the shepherd who leads his people to springs of living water."
+              "connection": "'Yahweh is my shepherd … He leads me beside still waters' -- now the Lamb himself is the shepherd who leads his people to springs of living water."
             },
             {
               "reference": "Isaiah 25:8",
@@ -2324,7 +2324,7 @@
     {
       "number": 9,
       "explainer": {
-        "summary": "The fifth and sixth trumpets unleash horrors that go beyond natural disaster into the demonic realm. The fifth trumpet opens the abyss, releasing locust-like creatures with scorpion tails that torment people for five months -- they want to die but cannot. The sixth trumpet releases four angels bound at the Euphrates River, along with a cavalry of 200 million whose horses have lion heads breathing fire, smoke, and sulfur, killing a third of humanity. Yet the most horrifying verse in the chapter is the last: despite all of this, 'the rest of mankind did not repent.' The purpose of judgment is repentance, and humanity refuses.",
+        "summary": "The fifth and sixth trumpets unleash horrors that go beyond natural disaster into the demonic realm. The fifth trumpet opens the abyss, releasing locust-like creatures with scorpion tails that torment people for five months -- they want to die but cannot. The sixth trumpet releases four angels bound at the Euphrates River, along with a cavalry of 200 million whose horses have lion heads breathing fire, smoke, and sulfur, killing a third of humanity. Yet the most horrifying verse in the chapter is the last: despite all of this, 'The rest of mankind … didn’t repent.' The purpose of judgment is repentance, and humanity refuses.",
         "themes": [
           "Demonic forces unleashed as judgment",
           "The abyss as the source of evil",
@@ -2355,7 +2355,7 @@
         {
           "number": 1,
           "text": "The fifth angel sounded, and I saw a star from the sky which had fallen to the earth. The key to the pit of the abyss was given to him.",
-          "explainer": "A star 'fallen from heaven to earth' receives the key to the abyss. This fallen star is likely an angelic being -- angels are often called stars in Revelation (1:20). Whether this is a fallen angel or an angel on assignment, the key comes from God. Even the opening of the abyss happens under divine permission, not outside God's control.",
+          "explainer": "A star 'from the sky which had fallen to the earth' receives the key to the abyss. This fallen star is likely an angelic being -- angels are often called stars in Revelation (1:20). Whether this is a fallen angel or an angel on assignment, the key comes from God. Even the opening of the abyss happens under divine permission, not outside God's control.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2375,7 +2375,7 @@
         {
           "number": 2,
           "text": "He opened the pit of the abyss, and smoke went up out of the pit, like the smoke from a burning furnace. The sun and the air were darkened because of the smoke from the pit.",
-          "explainer": "The abyss is opened and smoke rises 'like the smoke of a great furnace.' The sun and air are darkened by the smoke. The abyss is a place of fire and darkness -- combining the worst of both. The imagery draws on the destruction of Sodom (Genesis 19:28) and volcanic eruptions that Mediterranean peoples knew well.",
+          "explainer": "The abyss is opened and smoke rises 'like the smoke from a burning furnace.' The sun and air are darkened by the smoke. The abyss is a place of fire and darkness -- combining the worst of both. The imagery draws on the destruction of Sodom (Genesis 19:28) and volcanic eruptions that Mediterranean peoples knew well.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2390,7 +2390,7 @@
         {
           "number": 3,
           "text": "Then out of the smoke came locusts on the earth, and power was given to them, as the scorpions of the earth have power.",
-          "explainer": "Locusts come from the smoke with 'the power of scorpions.' These are not ordinary insects but demonic creatures given a specific, limited mission. The locust plague echoes the eighth plague on Egypt (Exodus 10:12-15) but these locusts are far more terrifying than anything natural.",
+          "explainer": "Locusts come from the smoke with 'as the scorpions of the earth have power.' These are not ordinary insects but demonic creatures given a specific, limited mission. The locust plague echoes the eighth plague on Egypt (Exodus 10:12-15) but these locusts are far more terrifying than anything natural.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2556,7 +2556,7 @@
         {
           "number": 19,
           "text": "For the power of the horses is in their mouths, and in their tails. For their tails are like serpents, and have heads, and with them they harm.",
-          "explainer": "The horses' power is in their mouths and tails. Their tails are 'like serpents, having heads.' Serpent imagery connects back to the ancient serpent -- Satan (12:9). The destruction comes from both ends, both the lies they speak and the poison they leave behind.",
+          "explainer": "The horses' power is in their mouths and tails. Their tails are 'like serpents, and have heads.' Serpent imagery connects back to the ancient serpent -- Satan (12:9). The destruction comes from both ends, both the lies they speak and the poison they leave behind.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2565,7 +2565,7 @@
         {
           "number": 20,
           "text": "The rest of mankind, who were not killed with these plagues, didn’t repent of the works of their hands, that they wouldn’t worship demons, and the idols of gold, and of silver, and of brass, and of stone, and of wood; which can’t see, hear, or walk.",
-          "explainer": "Despite the deaths of a third of humanity, 'the rest of mankind did not repent of the works of their hands.' They continued worshipping demons and idols of gold, silver, bronze, stone, and wood. This catalogue of idol materials echoes Daniel 5:23 and Psalm 115:4-7. The idols 'can't see, hear, or walk' -- they are helpless, yet people prefer them to the living God.",
+          "explainer": "Despite the deaths of a third of humanity, 'The rest of mankind … didn’t repent of the works of their hands.' They continued worshipping demons and idols of gold, silver, bronze, stone, and wood. This catalogue of idol materials echoes Daniel 5:23 and Psalm 115:4-7. The idols 'can't see, hear, or walk' -- they are helpless, yet people prefer them to the living God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2599,14 +2599,14 @@
     {
       "number": 10,
       "explainer": {
-        "summary": "Between the sixth and seventh trumpets (mirroring the interlude between the sixth and seventh seals), a mighty angel descends from heaven wrapped in a cloud, with a rainbow on his head, a face like the sun, and legs like pillars of fire. He stands with one foot on the sea and one on the land -- claiming authority over the entire earth. He holds a little scroll, open in his hand. After seven thunders speak (whose words John is forbidden to write), the angel swears that 'there will be no more delay.' John is told to take the scroll and eat it. It tastes sweet in his mouth but turns bitter in his stomach -- the word of God is both delightful and terrible.",
+        "summary": "Between the sixth and seventh trumpets (mirroring the interlude between the sixth and seventh seals), a mighty angel descends from heaven wrapped in a cloud, with a rainbow on his head, a face like the sun, and legs like pillars of fire. He stands with one foot on the sea and one on the land -- claiming authority over the entire earth. He holds a little scroll, open in his hand. After seven thunders speak (whose words John is forbidden to write), the angel swears that 'there will no longer be delay.' John is told to take the scroll and eat it. It tastes sweet in his mouth but turns bitter in his stomach -- the word of God is both delightful and terrible.",
         "themes": [
           "The open scroll vs. the sealed scroll",
           "Eating God's word (sweet and bitter)",
           "No more delay",
           "Prophetic commission renewed"
         ],
-        "contextInBook": "This interlude slows the action to recommission John as a prophet. The message he bears is both sweet (God's salvation) and bitter (the suffering that comes with faithful witness). He must prophesy again 'about many peoples, nations, languages, and kings' -- the visions are far from over."
+        "contextInBook": "This interlude slows the action to recommission John as a prophet. The message he bears is both sweet (God's salvation) and bitter (the suffering that comes with faithful witness). He must prophesy again 'over many peoples, nations, languages, and kings' -- the visions are far from over."
       },
       "wordStudies": [
         {
@@ -2642,7 +2642,7 @@
         {
           "number": 2,
           "text": "He had in his hand a little open book. He set his right foot on the sea, and his left on the land.",
-          "explainer": "The angel holds a 'little scroll open in his hand' and plants his right foot on the sea and his left on the land. The open scroll contrasts with the sealed scroll of chapter 5 -- this message is accessible, ready to be proclaimed. Straddling sea and land claims authority over the entire created world.",
+          "explainer": "The angel holds a 'little open book' and plants his right foot on the sea and his left on the land. The open scroll contrasts with the sealed scroll of chapter 5 -- this message is accessible, ready to be proclaimed. Straddling sea and land claims authority over the entire created world.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2651,7 +2651,7 @@
         {
           "number": 3,
           "text": "He cried with a loud voice, as a lion roars. When he cried, the seven thunders uttered their voices.",
-          "explainer": "The angel cries out 'like a lion roaring' and seven thunders respond. The lion's roar connects to Amos 3:8 ('The lion has roared; who will not fear? The Lord God has spoken; who will not prophesy?'). The seven thunders likely echo Psalm 29, where God's voice thunders seven times.",
+          "explainer": "The angel cries out 'as a lion roars' and seven thunders respond. The lion's roar connects to Amos 3:8 ('The lion has roared. Who will not fear? The Lord Yahweh has spoken. Who can but prophesy?'). The seven thunders likely echo Psalm 29, where God's voice thunders seven times.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2684,7 +2684,7 @@
         {
           "number": 6,
           "text": "and swore by him who lives forever and ever, who created heaven and the things that are in it, the earth and the things that are in it, and the sea and the things that are in it, that there will no longer be delay,",
-          "explainer": "The angel swears by God 'who lives forever and ever, who created heaven and the things in it, the earth and the things in it, and the sea and the things in it.' This comprehensive description of God as Creator echoes Exodus 20:11 (the Sabbath commandment). Then the oath: 'There will be no more delay.' The martyrs' cry of 'How long?' (6:10) receives its answer. The time of waiting is ending.",
+          "explainer": "The angel swears by God 'who lives forever and ever, who created heaven and the things that are in it, the earth and the things that are in it, and the sea and the things that are in it.' This comprehensive description of God as Creator echoes Exodus 20:11 (the Sabbath commandment). Then the oath: 'There will no longer be delay.' The martyrs' cry of 'How long?' (6:10) receives its answer. The time of waiting is ending.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2717,7 +2717,7 @@
         {
           "number": 9,
           "text": "I went to the angel, telling him to give me the little book.\nHe said to me, “Take it, and eat it up. It will make your stomach bitter, but in your mouth it will be as sweet as honey.”",
-          "explainer": "John asks the angel for the scroll and is told: 'Take it, and eat it. It will make your stomach bitter, but in your mouth it will be as sweet as honey.' This directly echoes Ezekiel 3:1-3, where Ezekiel was told to eat a scroll before prophesying to Israel. God's word must be internalized -- digested, absorbed into the prophet's very being -- before it can be spoken to others.",
+          "explainer": "John asks the angel for the scroll and is told: 'Take it, and eat it up. It will make your stomach bitter, but in your mouth it will be as sweet as honey.' This directly echoes Ezekiel 3:1-3, where Ezekiel was told to eat a scroll before prophesying to Israel. God's word must be internalized -- digested, absorbed into the prophet's very being -- before it can be spoken to others.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2775,7 +2775,7 @@
           "greek": "Greek: μῆνας τεσσεράκοντα δύο (mēnas tesserakonta duo)",
           "transliteration": "mēnas tesserakonta duo",
           "translatedAs": "forty-two months",
-          "meaning": "Forty-two months equals 1,260 days, or 'a time, times, and half a time' -- three and a half years. The period comes from Daniel 7:25 and 12:7, where it is the time God's people are oppressed before he steps in. Revelation uses it for both the witnesses' ministry and the trampling of the holy city. Either way, the text presents it as a fixed span set by God, with a firm end.",
+          "meaning": "Forty-two months equals 1,260 days, or 'a time, times, and a half' -- three and a half years. The period comes from Daniel 7:25 and 12:7, where it is the time God's people are oppressed before he steps in. Revelation uses it for both the witnesses' ministry and the trampling of the holy city. Either way, the text presents it as a fixed span set by God, with a firm end.",
           "significance": "11:2"
         }
       ],
@@ -2830,7 +2830,7 @@
         {
           "number": 4,
           "text": "These are the two olive trees and the two lamp stands, standing before the Lord of the earth.",
-          "explainer": "The witnesses are called 'two olive trees and two lamp stands.' This imagery comes directly from Zechariah 4:3-14, where two olive trees (representing the royal and priestly leaders Joshua and Zerubbabel) supplied oil to a lampstand. The witnesses are both royal and priestly, supplying the oil of God's Spirit to give light in a dark world.",
+          "explainer": "The witnesses are called 'two olive trees and the two lamp stands.' This imagery comes directly from Zechariah 4:3-14, where two olive trees (representing the royal and priestly leaders Joshua and Zerubbabel) supplied oil to a lampstand. The witnesses are both royal and priestly, supplying the oil of God's Spirit to give light in a dark world.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -2845,7 +2845,7 @@
         {
           "number": 5,
           "text": "If anyone desires to harm them, fire proceeds out of their mouth and devours their enemies. If anyone desires to harm them, he must be killed in this way.",
-          "explainer": "Fire comes from their mouths and devours their enemies. This echoes both Elijah calling fire from heaven (2 Kings 1:10) and Jeremiah 5:14, where God says his word will be 'fire in your mouth.' The witnesses' weapon is not swords but the word of God.",
+          "explainer": "Fire comes from their mouths and devours their enemies. This echoes both Elijah calling fire from heaven (2 Kings 1:10) and Jeremiah 5:14, where God says his word will be 'my words in your mouth fire.' The witnesses' weapon is not swords but the word of God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2892,7 +2892,7 @@
         {
           "number": 9,
           "text": "From among the peoples, tribes, languages, and nations people will look at their dead bodies for three and a half days, and will not allow their dead bodies to be laid in a tomb.",
-          "explainer": "People from 'every people, tribe, language, and nation' gaze at their bodies for three and a half days and refuse them burial. Denying burial was the ultimate dishonor in the ancient world. The global audience suggests this is a public spectacle -- the world system celebrating its apparent victory over God's messengers.",
+          "explainer": "People from 'every tribe, people, language, and nation' gaze at their bodies for three and a half days and refuse them burial. Denying burial was the ultimate dishonor in the ancient world. The global audience suggests this is a public spectacle -- the world system celebrating its apparent victory over God's messengers.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -3016,7 +3016,7 @@
     {
       "number": 12,
       "explainer": {
-        "summary": "A cosmic drama in three acts. Act 1: A woman clothed with the sun, crowned with twelve stars, gives birth to a male child destined to rule all nations. A great red dragon with seven heads waits to devour the child at birth, but the child is caught up to God's throne. Act 2: War breaks out in heaven. Michael and his angels fight the dragon and cast him down to earth. Heaven celebrates; earth mourns because the devil has been thrown down 'with great wrath, knowing he has only a short time.' Act 3: The dragon pursues the woman, but she is given eagle's wings to fly to safety. The dragon turns his fury against 'the rest of her offspring' -- those who keep God's commandments and hold the testimony of Jesus.",
+        "summary": "A cosmic drama in three acts. Act 1: A woman clothed with the sun, crowned with twelve stars, gives birth to a male child destined to rule all nations. A great red dragon with seven heads waits to devour the child at birth, but the child is caught up to God's throne. Act 2: War breaks out in heaven. Michael and his angels fight the dragon and cast him down to earth. Heaven celebrates; earth mourns because the devil has been thrown down 'having great wrath, knowing that he has but a short time.' Act 3: The dragon pursues the woman, but she is given eagle's wings to fly to safety. The dragon turns his fury against 'the rest of her offspring' -- those who keep God's commandments and hold the testimony of Jesus.",
         "themes": [
           "The cosmic conflict behind earthly persecution",
           "The dragon's limited time",
@@ -3039,7 +3039,7 @@
           "greek": "Greek: κατήγωρ (katēgōr)",
           "transliteration": "katēgōr",
           "translatedAs": "accuser",
-          "meaning": "The Hebrew word 'satan' literally means 'accuser' or 'adversary.' In Job 1-2, the satan is a prosecuting attorney in God's court. In Revelation, the dragon is 'the accuser of our brothers, who accuses them before our God day and night.' His primary weapon is accusation -- condemning God's people.",
+          "meaning": "The Hebrew word 'satan' literally means 'accuser' or 'adversary.' In Job 1-2, the satan is a prosecuting attorney in God's court. In Revelation, the dragon is 'the accuser of our brothers has been thrown down, who accuses them before our God day and night.' His primary weapon is accusation -- condemning God's people.",
           "significance": "12:10"
         }
       ],
@@ -3138,7 +3138,7 @@
         {
           "number": 6,
           "text": "The woman fled into the wilderness, where she has a place prepared by God, that there they may nourish her one thousand two hundred sixty days.",
-          "explainer": "The woman flees to the wilderness, to a place God has prepared, where she is cared for 1,260 days. The wilderness is where God fed Israel with manna after the Exodus. The 1,260 days match the forty-two months and 'time, times, and half a time' of Daniel and Revelation -- a set span during which God keeps her safe from the dragon.",
+          "explainer": "The woman flees to the wilderness, to a place God has prepared, where she is cared for 1,260 days. The wilderness is where God fed Israel with manna after the Exodus. The 1,260 days match the forty-two months and 'time, times, and a half' of Daniel and Revelation -- a set span during which God keeps her safe from the dragon.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3165,7 +3165,7 @@
         {
           "number": 9,
           "text": "The great dragon was thrown down, the old serpent, he who is called the devil and Satan, the deceiver of the whole world. He was thrown down to the earth, and his angels were thrown down with him.",
-          "explainer": "The dragon is identified with a cascade of names: 'the old serpent, he who is called the devil and Satan, who deceives the whole world.' Four identifications connecting the Genesis serpent (Genesis 3), the Hebrew adversary (Job 1-2), the Greek slanderer (diabolos), and the cosmic deceiver. He is thrown down to earth, and his angels with him.",
+          "explainer": "The dragon is identified with a cascade of names: 'the old serpent, he who is called the devil and Satan, the deceiver of the whole world.' Four identifications connecting the Genesis serpent (Genesis 3), the Hebrew adversary (Job 1-2), the Greek slanderer (diabolos), and the cosmic deceiver. He is thrown down to earth, and his angels with him.",
           "annotations": [
             {
               "type": "person",
@@ -3188,7 +3188,7 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "In the Roman judicial system, accusers (delatores) could bring charges against anyone, often for personal gain. The image of Satan as cosmic accuser resonated with a world where legal denunciation was a constant danger.",
-            "now": "The declaration that 'the accuser has been thrown down' addresses the experience of guilt, shame, and self-condemnation that plagues many people. If the cosmic accuser has lost his case, then no accusation against God's people can stand (Romans 8:33-34)."
+            "now": "The declaration that 'the accuser of our brothers has been thrown down' addresses the experience of guilt, shame, and self-condemnation that plagues many people. If the cosmic accuser has lost his case, then no accusation against God's people can stand (Romans 8:33-34)."
           }
         },
         {
@@ -3227,7 +3227,7 @@
         {
           "number": 14,
           "text": "Two wings of the great eagle were given to the woman, that she might fly into the wilderness to her place, so that she might be nourished for a time, and times, and half a time, from the face of the serpent.",
-          "explainer": "The woman receives 'two wings of the great eagle' to fly to the wilderness. This echoes Exodus 19:4: 'I bore you on eagles' wings and brought you to myself.' God's people are carried by God's power to a place of nourishment 'for a time, times, and half a time' (3.5 years) -- the period of tribulation. The serpent's reach has limits.",
+          "explainer": "The woman receives 'two wings of the great eagle' to fly to the wilderness. This echoes Exodus 19:4: 'I bore you on eagles' wings and brought you to myself.' God's people are carried by God's power to a place of nourishment 'for a time, and times, and half a time' (3.5 years) -- the period of tribulation. The serpent's reach has limits.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -3348,7 +3348,7 @@
         {
           "number": 4,
           "text": "They worshiped the dragon, because he gave his authority to the beast, and they worshiped the beast, saying, “Who is like the beast? Who is able to make war with him?”",
-          "explainer": "The world worships the dragon (because he gave authority to the beast) and the beast itself, saying 'Who is like the beast? Who is able to make war with him?' This echoes the language of Exodus 15:11 ('Who is like you, Lord?'), transferring worship from God to the beast. The question 'who can make war with him?' assumes that military power is the ultimate authority -- the very assumption Revelation challenges.",
+          "explainer": "The world worships the dragon (because he gave authority to the beast) and the beast itself, saying 'Who is like the beast? Who is able to make war with him?' This echoes the language of Exodus 15:11 ('Who is like you, Yahweh?'), transferring worship from God to the beast. The question 'who is able to make war with him?' assumes that military power is the ultimate authority -- the very assumption Revelation challenges.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3357,7 +3357,7 @@
         {
           "number": 5,
           "text": "A mouth speaking great things and blasphemy was given to him. Authority to make war for forty-two months was given to him.",
-          "explainer": "The beast is given 'a mouth speaking arrogant things and blasphemies' and authority to act for forty-two months. Again, 3.5 years -- the limited period of tribulation. Even the beast's reign is time-limited. Its most potent weapon is not military force but blasphemous propaganda -- its mouth.",
+          "explainer": "The beast is given 'a mouth speaking great things and blasphemy' and authority to act for forty-two months. Again, 3.5 years -- the limited period of tribulation. Even the beast's reign is time-limited. Its most potent weapon is not military force but blasphemous propaganda -- its mouth.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -3381,7 +3381,7 @@
         {
           "number": 7,
           "text": "It was given to him to make war with the saints, and to overcome them. Authority over every tribe, people, language, and nation was given to him.",
-          "explainer": "The beast 'wages war against the saints and overcomes them.' The faithful are defeated -- outwardly. They lose the military, political, and economic battles. But Revelation has already defined 'overcoming' differently in 12:11: the saints overcome through faithful witness even unto death. The beast wins the battle; the saints win the war.",
+          "explainer": "The beast 'make war with the saints, and to overcome them.' The faithful are defeated -- outwardly. They lose the military, political, and economic battles. But Revelation has already defined 'overcoming' differently in 12:11: the saints overcome through faithful witness even unto death. The beast wins the battle; the saints win the war.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3493,7 +3493,7 @@
         {
           "number": 16,
           "text": "He causes all, the small and the great, the rich and the poor, and the free and the slave, to be given marks on their right hands, or on their foreheads;",
-          "explainer": "The mark of the beast is placed on 'the right hand or on the forehead' of everyone -- small and great, rich and poor, free and slave. It parodies both God's seal on believers' foreheads (7:3) and the Jewish practice of binding phylacteries on the hand and forehead (Deuteronomy 6:8). The beast demands the same total devotion that God commands.",
+          "explainer": "The mark of the beast is placed on 'right hands, or on their foreheads' of everyone -- small and great, rich and poor, free and slave. It parodies both God's seal on believers' foreheads (7:3) and the Jewish practice of binding phylacteries on the hand and forehead (Deuteronomy 6:8). The beast demands the same total devotion that God commands.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3615,7 +3615,7 @@
         {
           "number": 4,
           "text": "These are those who were not defiled with women, for they are virgins. These are those who follow the Lamb wherever he goes. These were redeemed by Jesus from among men, the first fruits to God and to the Lamb.",
-          "explainer": "They are described as those 'who were not defiled with women, for they are virgins.' This is best understood metaphorically -- they did not commit spiritual adultery by participating in the beast's idolatrous system. Throughout the Old Testament, idolatry is consistently described as sexual unfaithfulness to God (Hosea, Ezekiel 16, 23). They 'follow the Lamb wherever he goes' and are 'firstfruits to God and to the Lamb.'",
+          "explainer": "They are described as those 'who were not defiled with women, for they are virgins.' This is best understood metaphorically -- they did not commit spiritual adultery by participating in the beast's idolatrous system. Throughout the Old Testament, idolatry is consistently described as sexual unfaithfulness to God (Hosea, Ezekiel 16, 23). They 'follow the Lamb wherever he goes' and are 'the first fruits to God and to the Lamb.'",
           "annotations": [],
           "culturalNotes": [
             {
@@ -3656,7 +3656,7 @@
         {
           "number": 7,
           "text": "He said with a loud voice, “Fear the Lord, and give him glory; for the hour of his judgment has come. Worship him who made the heaven, the earth, the sea, and the springs of waters!”",
-          "explainer": "'Fear God and give him glory, for the hour of his judgment has come. Worship him who made the heaven, the earth, the sea, and the springs of waters.' The angel's message is strikingly simple: recognize the Creator as God. In a world that worships the beast and its image, simply worshipping the true God is a revolutionary act.",
+          "explainer": "'Fear the Lord, and give him glory; for the hour of his judgment has come. Worship him who made the heaven, the earth, the sea, and the springs of waters.' The angel's message is strikingly simple: recognize the Creator as God. In a world that worships the beast and its image, simply worshipping the true God is a revolutionary act.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3727,7 +3727,7 @@
         {
           "number": 13,
           "text": "I heard a voice from heaven saying, “Write, ‘Blessed are the dead who die in the Lord from now on.’”\n“Yes,” says the Spirit, “that they may rest from their labors; for their works follow with them.”",
-          "explainer": "The second beatitude of Revelation: 'Blessed are the dead who die in the Lord from now on.' The Spirit confirms: 'they will rest from their labors; for their works follow with them.' In a world where dying for your faith is a real possibility, this blessing reframes death as entrance into rest. Your deeds are not lost -- they follow you into eternity.",
+          "explainer": "The second beatitude of Revelation: 'Blessed are the dead who die in the Lord from now on.' The Spirit confirms: 'they may rest from their labors; for their works follow with them.' In a world where dying for your faith is a real possibility, this blessing reframes death as entrance into rest. Your deeds are not lost -- they follow you into eternity.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3756,7 +3756,7 @@
         {
           "number": 15,
           "text": "Another angel came out of the temple, crying with a loud voice to him who sat on the cloud, “Send your sickle, and reap; for the hour to reap has come; for the harvest of the earth is ripe!”",
-          "explainer": "An angel from the Temple cries to the one on the cloud: 'Send your sickle and reap, for the time to reap has come, because the harvest of the earth is ripe.' The first harvest (grain) likely represents the gathering of the righteous. Jesus used harvest imagery for both salvation (Matthew 9:37-38) and judgment (Matthew 13:30, 39).",
+          "explainer": "An angel from the Temple cries to the one on the cloud: 'Send your sickle, and reap; for the hour to reap has come; for the harvest of the earth is ripe.' The first harvest (grain) likely represents the gathering of the righteous. Jesus used harvest imagery for both salvation (Matthew 9:37-38) and judgment (Matthew 13:30, 39).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3783,7 +3783,7 @@
         {
           "number": 18,
           "text": "Another angel came out from the altar, he who has power over fire, and he called with a great voice to him who had the sharp sickle, saying, “Send your sharp sickle, and gather the clusters of the vine of the earth, for the earth’s grapes are fully ripe!”",
-          "explainer": "An angel from the altar (where the martyrs' prayers were offered) tells the sickle-bearing angel: 'Gather the clusters of the vine of the earth, for the grapes are fully ripe.' The judgment comes from the altar -- it is connected to the martyrs' cry for justice (6:10). Their prayers are being answered.",
+          "explainer": "An angel from the altar (where the martyrs' prayers were offered) tells the sickle-bearing angel: 'Gather the clusters of the vine of the earth, for the earth’s grapes are fully ripe.' The judgment comes from the altar -- it is connected to the martyrs' cry for justice (6:10). Their prayers are being answered.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3792,7 +3792,7 @@
         {
           "number": 19,
           "text": "The angel thrust his sickle into the earth, and gathered the vintage of the earth, and threw it into the great wine press of the wrath of God.",
-          "explainer": "The angel gathers the grapes and throws them into 'the great winepress of the wrath of God.' The image comes from Isaiah 63:1-6, where God himself treads the winepress of the nations. In Revelation, the grapes are not squeezed for wine but for blood.",
+          "explainer": "The angel gathers the grapes and throws them into 'the great wine press of the wrath of God.' The image comes from Isaiah 63:1-6, where God himself treads the winepress of the nations. In Revelation, the grapes are not squeezed for wine but for blood.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -3823,7 +3823,7 @@
     {
       "number": 15,
       "explainer": {
-        "summary": "Before the seven bowl judgments are poured out, heaven stages a scene of worship that mirrors the Exodus. Those who conquered the beast stand on a sea of glass mixed with fire, holding harps and singing 'the song of Moses and of the Lamb.' Seven angels emerge from the heavenly Temple, clothed in pure linen with golden sashes, and receive seven golden bowls full of God's wrath. The Temple fills with smoke from God's glory, and no one can enter until the seven plagues are completed. This brief chapter is a liturgical overture to the final and most devastating cycle of judgment.",
+        "summary": "Before the seven bowl judgments are poured out, heaven stages a scene of worship that mirrors the Exodus. Those who conquered the beast stand on a sea of glass mixed with fire, holding harps and singing 'the song of Moses, the servant of God, and the song of the Lamb.' Seven angels emerge from the heavenly Temple, clothed in pure linen with golden sashes, and receive seven golden bowls full of God's wrath. The Temple fills with smoke from God's glory, and no one can enter until the seven plagues are completed. This brief chapter is a liturgical overture to the final and most devastating cycle of judgment.",
         "themes": [
           "The song of Moses and the Lamb (Exodus and Gospel united)",
           "Worship before judgment",
@@ -3891,7 +3891,7 @@
         {
           "number": 4,
           "text": "Who wouldn’t fear you, Lord,\nand glorify your name?\nFor you only are holy.\nFor all the nations will come and worship before you.\nFor your righteous acts have been revealed.”",
-          "explainer": "'Who should not fear, Lord, and glorify your name? For you only are holy. For all the nations will come and worship before you. For your righteous acts have been revealed.' The expected answer is that everyone should worship God. Even the nations will come -- this is not destruction without hope but judgment that leads to universal acknowledgment of God's justice.",
+          "explainer": "'Who wouldn’t fear you, Lord, and glorify your name? For you only are holy. For all the nations will come and worship before you. For your righteous acts have been revealed.' The expected answer is that everyone should worship God. Even the nations will come -- this is not destruction without hope but judgment that leads to universal acknowledgment of God's justice.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3989,7 +3989,7 @@
         {
           "number": 2,
           "text": "The first went, and poured out his bowl into the earth, and it became a harmful and evil sore on the people who had the mark of the beast, and who worshiped his image.",
-          "explainer": "The first bowl: 'harmful and evil sores' on those with the mark of the beast. This directly parallels the sixth Egyptian plague (boils, Exodus 9:10-11). The mark of the beast that promised economic security now produces physical torment. The system that was supposed to protect its adherents turns against them.",
+          "explainer": "The first bowl: 'harmful and evil sore' on those with the mark of the beast. This directly parallels the sixth Egyptian plague (boils, Exodus 9:10-11). The mark of the beast that promised economic security now produces physical torment. The system that was supposed to protect its adherents turns against them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -4028,7 +4028,7 @@
         {
           "number": 5,
           "text": "I heard the angel of the waters saying, “You are righteous, who are and who were, O Holy One, because you have judged these things.",
-          "explainer": "The angel of the waters declares God's judgment to be just: 'You are righteous, who is and who was, you Holy One, because you have judged these things.' Even in the midst of horrific judgment, the text insists on God's justice. This is not arbitrary destruction but righteous response to evil.",
+          "explainer": "The angel of the waters declares God's judgment to be just: 'You are righteous, who are and who were, O Holy One, because you have judged these things.' Even in the midst of horrific judgment, the text insists on God's justice. This is not arbitrary destruction but righteous response to evil.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4067,7 +4067,7 @@
         {
           "number": 9,
           "text": "People were scorched with great heat, and people blasphemed the name of God who has the power over these plagues. They didn’t repent and give him glory.",
-          "explainer": "People are 'scorched with great heat' but 'they blasphemed the name of God who has the power over these plagues.' They refuse to repent and give God glory. This refusal to repent despite overwhelming evidence of God's power echoes Pharaoh's hardened heart throughout the Exodus narrative.",
+          "explainer": "People are 'scorched with great heat' but 'people blasphemed the name of God who has the power over these plagues.' They refuse to repent and give God glory. This refusal to repent despite overwhelming evidence of God's power echoes Pharaoh's hardened heart throughout the Exodus narrative.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -4106,7 +4106,7 @@
         {
           "number": 12,
           "text": "The sixth poured out his bowl on the great river, the Euphrates. Its water was dried up, that the way might be prepared for the kings that come from the sunrise.",
-          "explainer": "The sixth bowl dries up the great river Euphrates, opening the way for 'the kings from the sunrise' -- the east. God once dried up the Red Sea and the Jordan to make a way for his people, and Isaiah 44:27-28 links drying the waters with raising up Cyrus from the east. Here the open road leads the world's rulers toward the final battle.",
+          "explainer": "The sixth bowl dries up the great river Euphrates, opening the way for 'the kings that come from the sunrise' -- the east. God once dried up the Red Sea and the Jordan to make a way for his people, and Isaiah 44:27-28 links drying the waters with raising up Cyrus from the east. Here the open road leads the world's rulers toward the final battle.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -4130,7 +4130,7 @@
         {
           "number": 14,
           "text": "for they are spirits of demons, performing signs; which go out to the kings of the whole inhabited earth, to gather them together for the war of that great day of God, the Almighty.",
-          "explainer": "The frog-spirits are 'spirits of demons' performing signs to gather 'the kings of the whole inhabited earth' for battle on 'the great day of God, the Almighty.' The false prophet's deceptive signs (13:13-14) continue to the end. The world's rulers are not forced into war -- they are deceived into it by demonic propaganda.",
+          "explainer": "The frog-spirits are 'spirits of demons' performing signs to gather 'the kings of the whole inhabited earth' for battle on 'that great day of God, the Almighty.' The false prophet's deceptive signs (13:13-14) continue to the end. The world's rulers are not forced into war -- they are deceived into it by demonic propaganda.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4188,7 +4188,7 @@
         {
           "number": 18,
           "text": "There were lightnings, sounds, and thunders; and there was a great earthquake, such as was not since there were men on the earth, so great an earthquake, so mighty.",
-          "explainer": "The earthquake is unprecedented -- 'so great, so mighty' that nothing in human experience compares. Earthquakes in Revelation mark moments of supreme divine intervention (6:12, 8:5, 11:13, 11:19, and now 16:18). This is the final and greatest.",
+          "explainer": "The earthquake is unprecedented -- 'so great an earthquake, so mighty' that nothing in human experience compares. Earthquakes in Revelation mark moments of supreme divine intervention (6:12, 8:5, 11:13, 11:19, and now 16:18). This is the final and greatest.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4215,7 +4215,7 @@
         {
           "number": 21,
           "text": "Great hailstones, about the weight of a talent, came down out of the sky on people. People blasphemed God because of the plague of the hail, for this plague is exceedingly severe.",
-          "explainer": "Huge hailstones, about a talent in weight (roughly 75-100 pounds each), fall on people. This is the seventh Egyptian plague amplified to an extreme degree (Exodus 9:22-25). People 'blasphemed God because of the plague of the hail, for the plague of it is exceedingly severe.' Even at the very end, the response is blasphemy, not repentance. The bowls have accomplished their purpose: they have demonstrated that judgment alone cannot produce repentance. Something else is needed.",
+          "explainer": "Huge hailstones, about a talent in weight (roughly 75-100 pounds each), fall on people. This is the seventh Egyptian plague amplified to an extreme degree (Exodus 9:22-25). People 'blasphemed God because of the plague of the hail, for this plague is exceedingly severe.' Even at the very end, the response is blasphemy, not repentance. The bowls have accomplished their purpose: they have demonstrated that judgment alone cannot produce repentance. Something else is needed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -4232,7 +4232,7 @@
     {
       "number": 17,
       "explainer": {
-        "summary": "An angel invites John to see 'the judgment of the great prostitute who sits on many waters.' John sees a woman dressed in purple and scarlet, covered in gold and jewels, holding a golden cup full of abominations. She sits on the scarlet beast with seven heads and ten horns, and she is 'drunk with the blood of the saints.' Her name is 'Babylon the Great, the Mother of Prostitutes.' The angel explains the symbolism: the seven heads are seven mountains (Rome's seven hills) and seven kings, the ten horns are ten kings who will turn on Babylon and destroy her, and the beast 'was, and is not, and is about to come up out of the abyss.'",
+        "summary": "An angel invites John to see 'the judgment of the great prostitute who sits on many waters.' John sees a woman dressed in purple and scarlet, covered in gold and jewels, holding a golden cup full of abominations. She sits on the scarlet beast with seven heads and ten horns, and she is 'drunken with the blood of the saints.' Her name is 'BABYLON THE GREAT, THE MOTHER OF THE PROSTITUTES.' The angel explains the symbolism: the seven heads are seven mountains (Rome's seven hills) and seven kings, the ten horns are ten kings who will turn on Babylon and destroy her, and the beast 'was, and is not, and is about to come up out of the abyss.'",
         "themes": [
           "The seduction of imperial power and wealth",
           "The prostitute vs. the bride (counterfeit intimacy vs. genuine covenant)",
@@ -4270,7 +4270,7 @@
             {
               "reference": "Jeremiah 51:13",
               "text": "You who dwell on many waters, abundant in treasures, your end has come, the measure of your covetousness.",
-              "connection": "Jeremiah spoke to ancient Babylon as the city that 'dwells on many waters' -- the description John's vision picks up for the great prostitute."
+              "connection": "Jeremiah spoke to ancient Babylon as the city that 'sits on many waters' -- the description John's vision picks up for the great prostitute."
             }
           ],
           "thenVsNow": null
@@ -4278,7 +4278,7 @@
         {
           "number": 2,
           "text": "with whom the kings of the earth committed sexual immorality; and those who dwell in the earth were made drunken with the wine of her sexual immorality.”",
-          "explainer": "The kings of the earth have committed 'sexual immorality' with her, and the earth's inhabitants are 'drunk with the wine of her sexual immorality.' The language of seduction describes how imperial power corrupts its allies and intoxicates its subjects with luxury and cultural domination.",
+          "explainer": "The kings of the earth have committed 'sexual immorality' with her, and the earth's inhabitants are 'drunken with the wine of her sexual immorality.' The language of seduction describes how imperial power corrupts its allies and intoxicates its subjects with luxury and cultural domination.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4287,7 +4287,7 @@
         {
           "number": 3,
           "text": "He carried me away in the Spirit into a wilderness. I saw a woman sitting on a scarlet-colored beast, full of blasphemous names, having seven heads and ten horns.",
-          "explainer": "John is carried 'in the Spirit into the wilderness.' There he sees a woman sitting on a scarlet beast with seven heads and ten horns, 'full of names of blasphemy.' The wilderness setting contrasts with the woman of chapter 12, who fled to the wilderness for protection. This woman in the wilderness represents the opposite -- the corrupt system that the faithful are fleeing from.",
+          "explainer": "John is carried 'in the Spirit into a wilderness.' There he sees a woman sitting on a scarlet beast with seven heads and ten horns, 'full of blasphemous names, having seven.' The wilderness setting contrasts with the woman of chapter 12, who fled to the wilderness for protection. This woman in the wilderness represents the opposite -- the corrupt system that the faithful are fleeing from.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4314,7 +4314,7 @@
         {
           "number": 6,
           "text": "I saw the woman drunken with the blood of the saints, and with the blood of the martyrs of Jesus. When I saw her, I wondered with great amazement.",
-          "explainer": "The woman is 'drunk with the blood of the saints, and with the blood of the martyrs of Jesus.' She does not merely tolerate persecution -- she is intoxicated by it. The blood of believers is her wine. John 'wondered with great amazement' -- perhaps because the seductive exterior hid such murderous reality.",
+          "explainer": "The woman is 'drunken with the blood of the saints, and with the blood of the martyrs of Jesus.' She does not merely tolerate persecution -- she is intoxicated by it. The blood of believers is her wine. John 'wondered with great amazement' -- perhaps because the seductive exterior hid such murderous reality.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4335,7 +4335,7 @@
         {
           "number": 8,
           "text": "The beast that you saw was, and is not; and is about to come up out of the abyss and to go into destruction. Those who dwell on the earth and whose names have not been written in the book of life from the foundation of the world will marvel when they see that the beast was, and is not, and shall be present.",
-          "explainer": "The beast 'was, and is not, and is about to come up out of the abyss and go to destruction.' This parodies God's title: 'who is, and who was, and who is to come' (1:4, 8). The beast has a past (was), a present interruption (is not), and a future reappearance (about to come) -- but unlike God, its destination is destruction, not eternal reign.",
+          "explainer": "The beast 'was, and is not; and is about to come up out of the abyss and to go into destruction.' This parodies God's title: 'who is, and who was, and who is to come' (1:4, 8). The beast has a past (was), a present interruption (is not), and a future reappearance (about to come) -- but unlike God, its destination is destruction, not eternal reign.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4367,7 +4367,7 @@
         {
           "number": 11,
           "text": "The beast that was, and is not, is himself also an eighth, and is of the seven; and he goes to destruction.",
-          "explainer": "The beast itself 'is the eighth, and is of the seven, and he goes to destruction.' The beast is both one of the kings and something beyond them -- the satanic power behind all imperial authority. It is 'of the seven' (partaking in their nature) yet distinct from them.",
+          "explainer": "The beast itself 'is himself also an eighth, and is of the seven; and he goes to destruction.' The beast is both one of the kings and something beyond them -- the satanic power behind all imperial authority. It is 'of the seven' (partaking in their nature) yet distinct from them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4376,7 +4376,7 @@
         {
           "number": 12,
           "text": "The ten horns that you saw are ten kings who have received no kingdom as yet, but they receive authority as kings, with the beast, for one hour.",
-          "explainer": "The ten horns are ten kings who 'have received no kingdom yet' but will receive authority 'for one hour' with the beast. Their reign is absurdly brief -- 'one hour' emphasizes how transient all earthly power is from heaven's perspective.",
+          "explainer": "The ten horns are ten kings who 'have received no kingdom as yet' but will receive authority 'for one hour' with the beast. Their reign is absurdly brief -- 'one hour' emphasizes how transient all earthly power is from heaven's perspective.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4394,7 +4394,7 @@
         {
           "number": 14,
           "text": "These will war against the Lamb, and the Lamb will overcome them, for he is Lord of lords, and King of kings, and those who are with him are called chosen and faithful.”",
-          "explainer": "They will 'make war with the Lamb, and the Lamb will overcome them, for he is Lord of lords and King of kings.' The outcome is stated before the battle. The Lamb wins -- not through superior military force but because of who he is. Those with him are 'called, chosen, and faithful.' Their identity, not their weapons, determines the outcome.",
+          "explainer": "They will 'will war against the Lamb, and the Lamb will overcome them, for he is Lord of lords, and King of kings.' The outcome is stated before the battle. The Lamb wins -- not through superior military force but because of who he is. Those with him are 'called, chosen, and faithful.' Their identity, not their weapons, determines the outcome.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4412,7 +4412,7 @@
         {
           "number": 16,
           "text": "The ten horns which you saw, and the beast, these will hate the prostitute, will make her desolate, will strip her naked, will eat her flesh, and will burn her utterly with fire.",
-          "explainer": "The ten horns 'will hate the prostitute, and will make her desolate, and will make her naked, and will eat her flesh, and will burn her with fire.' The beast's own allies turn on Babylon. Evil is ultimately self-destructive -- the system of exploitation contains the seeds of its own destruction. The imagery echoes Ezekiel 16:37-41, where God judges Jerusalem through the very nations she courted.",
+          "explainer": "The ten horns 'will hate the prostitute, will make her desolate, will strip her naked, will eat her flesh, and will burn her utterly with fire.' The beast's own allies turn on Babylon. Evil is ultimately self-destructive -- the system of exploitation contains the seeds of its own destruction. The imagery echoes Ezekiel 16:37-41, where God judges Jerusalem through the very nations she courted.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -4427,7 +4427,7 @@
         {
           "number": 17,
           "text": "For God has put in their hearts to do what he has in mind, to be of one mind, and to give their kingdom to the beast, until the words of God should be accomplished.",
-          "explainer": "'God put in their hearts to do what he had in mind' -- even the beast's allies unwittingly serve God's purposes. Their destruction of Babylon fulfills God's words. Divine sovereignty operates even through the chaotic acts of rebellious powers.",
+          "explainer": "'God has put in their hearts to do what he has in mind' -- even the beast's allies unwittingly serve God's purposes. Their destruction of Babylon fulfills God's words. Divine sovereignty operates even through the chaotic acts of rebellious powers.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4447,7 +4447,7 @@
     {
       "number": 18,
       "explainer": {
-        "summary": "Chapter 18 is the most sustained lament in the New Testament -- a funeral dirge for the world's greatest city. An angel announces Babylon's fall; a voice calls God's people to 'come out of her.' Then three groups mourn: kings who committed adultery with her, merchants who grew rich from her luxury trade, and sailors who transported her goods. The cargo list is devastatingly specific: gold, silver, spices, silk, horses, chariots, and finally 'bodies and souls of men' -- human trafficking as the climax of imperial commerce. Heaven is told to rejoice because God has judged the great city. A mighty angel throws a great millstone into the sea: 'So will Babylon be thrown down with violence and will be found no more.'",
+        "summary": "Chapter 18 is the most sustained lament in the New Testament -- a funeral dirge for the world's greatest city. An angel announces Babylon's fall; a voice calls God's people to 'come out of her.' Then three groups mourn: kings who committed adultery with her, merchants who grew rich from her luxury trade, and sailors who transported her goods. The cargo list is devastatingly specific: gold, silver, spices, silk, horses, chariots, and finally 'people’s bodies and souls' -- human trafficking as the climax of imperial commerce. Heaven is told to rejoice because God has judged the great city. A mighty angel throws a great millstone into the sea: 'Thus with violence will Babylon, the great city, be thrown down, and will be found no more at all.'",
         "themes": [
           "The fall of corrupt civilization",
           "Economic injustice as spiritual sin",
@@ -4521,13 +4521,13 @@
           ],
           "thenVsNow": {
             "then": "For Christians in the seven churches, 'coming out of Babylon' meant refusing to participate in the imperial cult, avoiding trade guild idol feasts, and accepting the economic consequences of non-compliance.",
-            "now": "The call to 'come out of Babylon' challenges Christians to examine their complicity in systems of exploitation, consumer excess, and economic injustice. It asks: are you benefiting from structures that oppress others?"
+            "now": "The call to 'Come out of her' challenges Christians to examine their complicity in systems of exploitation, consumer excess, and economic injustice. It asks: are you benefiting from structures that oppress others?"
           }
         },
         {
           "number": 5,
           "text": "for her sins have reached to the sky, and God has remembered her iniquities.",
-          "explainer": "Babylon's sins 'have reached to heaven, and God has remembered her iniquities.' The image of sins piling up to heaven echoes the Tower of Babel (Genesis 11:4) -- humanity building upward in defiance of God. God 'remembers' not in the sense that he forgot, but that the time for judgment has arrived.",
+          "explainer": "Babylon's sins 'have reached to the sky, and God has remembered her iniquities.' The image of sins piling up to heaven echoes the Tower of Babel (Genesis 11:4) -- humanity building upward in defiance of God. God 'remembers' not in the sense that he forgot, but that the time for judgment has arrived.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4536,7 +4536,7 @@
         {
           "number": 6,
           "text": "Return to her just as she returned, and repay her double as she did, and according to her works. In the cup which she mixed, mix to her double.",
-          "explainer": "'Return to her as she returned, and repay her double as she did.' The principle of proportional justice: Babylon gave suffering and will receive it back doubled. The 'double cup' echoes Jeremiah 16:18 and Isaiah 40:2.",
+          "explainer": "'Return to her just as she returned, and repay her double as she did.' The principle of proportional justice: Babylon gave suffering and will receive it back doubled. The 'double cup' echoes Jeremiah 16:18 and Isaiah 40:2.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4552,7 +4552,7 @@
             {
               "reference": "Isaiah 47:7-8",
               "text": "You said, ‘I will be a princess forever;’ so that you did not lay these things to your heart, nor did you remember the results. “Now therefore hear this, you who are given to pleasures, who sit securely, who say in your heart, ‘I am, and there is no one else besides me. I shall not sit as a widow, neither shall I…",
-              "connection": "Ancient Babylon boasted, 'I shall be a lady forever... I shall not sit as a widow,' and God answered that loss and widowhood would come on her in one day -- the boast and the verdict Revelation repeats."
+              "connection": "Ancient Babylon boasted, 'I shall not sit as a widow,' and God answered that loss and widowhood would come on her in one day -- the boast and the verdict Revelation repeats."
             }
           ],
           "thenVsNow": null
@@ -4560,7 +4560,7 @@
         {
           "number": 8,
           "text": "Therefore in one day her plagues will come: death, mourning, and famine; and she will be utterly burned with fire; for the Lord God who has judged her is strong.",
-          "explainer": "'In one day her plagues will come: death, mourning, and famine. She will be utterly burned with fire; for the Lord God who has judged her is strong.' The collapse is sudden -- one day. The fire recalls the destruction of Sodom and the burning of Rome under Nero (64 AD), events that Revelation's audience would have known well.",
+          "explainer": "'In one day her plagues will come: death, mourning, and famine; and she will be utterly burned with fire; for the Lord God who has judged her is strong.' The collapse is sudden -- one day. The fire recalls the destruction of Sodom and the burning of Rome under Nero (64 AD), events that Revelation's audience would have known well.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4578,7 +4578,7 @@
         {
           "number": 10,
           "text": "standing far away for the fear of her torment, saying, ‘Woe, woe, the great city, Babylon, the strong city! For your judgment has come in one hour.’",
-          "explainer": "'Woe, woe, the great city, Babylon, the strong city! For your judgment has come in one hour.' The kings stand 'at a distance for the fear of her torment.' They want Babylon's benefits but flee from her consequences. The phrase 'in one hour' emphasizes the sudden collapse of what seemed permanent.",
+          "explainer": "'Woe, woe, the great city, Babylon, the strong city! For your judgment has come in one hour.' The kings stand 'standing far away for the fear of her torment.' They want Babylon's benefits but flee from her consequences. The phrase 'in one hour' emphasizes the sudden collapse of what seemed permanent.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4610,7 +4610,7 @@
         {
           "number": 13,
           "text": "and cinnamon, incense, perfume, frankincense, wine, olive oil, fine flour, wheat, sheep, horses, chariots, and people’s bodies and souls.",
-          "explainer": "The list continues: cinnamon, incense, perfume, frankincense, wine, olive oil, fine flour, wheat, cattle, sheep, horses, chariots -- and then, devastatingly, 'bodies and souls of men.' The final item is human beings. Slaves. The list moves from luxury goods to necessities to livestock to people, treating human beings as just another commodity. This is Revelation's most searing indictment of empire.",
+          "explainer": "The list continues: cinnamon, incense, perfume, frankincense, wine, olive oil, fine flour, wheat, cattle, sheep, horses, chariots -- and then, devastatingly, 'people’s bodies and souls.' The final item is human beings. Slaves. The list moves from luxury goods to necessities to livestock to people, treating human beings as just another commodity. This is Revelation's most searing indictment of empire.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4622,7 +4622,7 @@
         {
           "number": 14,
           "text": "The fruits which your soul lusted after have been lost to you, and all things that were dainty and sumptuous have perished from you, and you will find them no more at all.",
-          "explainer": "The soul-fruits Babylon craved are gone. Her luxury and splendor have 'perished from you and will never be found again.' The permanence of the loss is emphasized: never again.",
+          "explainer": "The soul-fruits Babylon craved are gone. Her luxury and splendor have 'perished from you, and you will find them no more at all.' The permanence of the loss is emphasized: never again.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4631,7 +4631,7 @@
         {
           "number": 15,
           "text": "The merchants of these things, who were made rich by her, will stand far away for the fear of her torment, weeping and mourning;",
-          "explainer": "The merchants stand 'at a distance for the fear of her torment.' Like the kings, they mourn from a safe distance. They profited from the system but refuse to share its fate.",
+          "explainer": "The merchants stand 'stand far away for the fear of her torment.' Like the kings, they mourn from a safe distance. They profited from the system but refuse to share its fate.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4649,7 +4649,7 @@
         {
           "number": 17,
           "text": "For in an hour such great riches are made desolate.’ Every ship master, and everyone who sails anywhere, and mariners, and as many as gain their living by sea, stood far away,",
-          "explainer": "'In one hour such great riches are made desolate.' The sailors join the chorus of mourners. Every ship master, passenger, sailor, and maritime worker grieves because the trade that sustained them is gone.",
+          "explainer": "'In an hour such great riches are made desolate.' The sailors join the chorus of mourners. Every ship master, passenger, sailor, and maritime worker grieves because the trade that sustained them is gone.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4667,7 +4667,7 @@
         {
           "number": 19,
           "text": "They cast dust on their heads, and cried, weeping and mourning, saying, ‘Woe, woe, the great city, in which all who had their ships in the sea were made rich by reason of her great wealth!’ For she is made desolate in one hour.",
-          "explainer": "They throw dust on their heads (the traditional sign of mourning) and cry 'Woe, woe, the great city, in which all who had their ships in the sea were made rich by reason of her great wealth! For in one hour she is made desolate.' Three sets of mourners (kings, merchants, sailors) each use the same phrase: 'in one hour.' The speed of the collapse is the central shock.",
+          "explainer": "They throw dust on their heads (the traditional sign of mourning) and cry 'Woe, woe, the great city, in which all who had their ships in the sea were made rich by reason of her great wealth! For she is made desolate in one hour.' Three sets of mourners (kings, merchants, sailors) each use the same phrase: 'in one hour.' The speed of the collapse is the central shock.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4676,7 +4676,7 @@
         {
           "number": 20,
           "text": "“Rejoice over her, O heaven, you saints, apostles, and prophets; for God has judged your judgment on her.”",
-          "explainer": "'Rejoice over her, O heaven, you saints, apostles, and prophets; for God has judged your judgment on her.' Heaven celebrates what earth mourns. This is the answer to the martyrs' cry in 6:10: 'How long until you judge and avenge our blood?' God has judged. Justice is done.",
+          "explainer": "'Rejoice over her, O heaven, you saints, apostles, and prophets; for God has judged your judgment on her.' Heaven celebrates what earth mourns. This is the answer to the martyrs' cry in 6:10: 'How long, Master, the holy and true, until you judge and avenge our blood?' God has judged. Justice is done.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4709,7 +4709,7 @@
         {
           "number": 23,
           "text": "The light of a lamp will shine no more at all in you. The voice of the bridegroom and of the bride will be heard no more at all in you; for your merchants were the princes of the earth; for with your sorcery all the nations were deceived.",
-          "explainer": "No more lamplight, no more voice of bridegroom and bride. The loss of wedding celebrations is the most poignant -- the future itself is gone. The reasons for the fall: her merchants 'were the princes of the earth' and 'all the nations were deceived by your sorcery.' Economic power became the world's aristocracy, and deception was Babylon's primary tool.",
+          "explainer": "No more lamplight, no more voice of bridegroom and bride. The loss of wedding celebrations is the most poignant -- the future itself is gone. The reasons for the fall: her merchants 'were the princes of the earth' and 'with your sorcery all the nations were deceived.' Economic power became the world's aristocracy, and deception was Babylon's primary tool.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -4718,7 +4718,7 @@
         {
           "number": 24,
           "text": "In her was found the blood of prophets and of saints, and of all who have been slain on the earth.”",
-          "explainer": "'In her was found the blood of prophets and of saints, and of all who have been slain on the earth.' The final charge: Babylon is responsible for the blood of every prophet, saint, and murdered person. This echoes Jesus' words in Matthew 23:35-36, where Jerusalem was held accountable for 'all the righteous blood shed on earth.' The spirit of Babylon has been killing the faithful from the beginning.",
+          "explainer": "'In her was found the blood of prophets and of saints, and of all who have been slain on the earth.' The final charge: Babylon is responsible for the blood of every prophet, saint, and murdered person. This echoes Jesus' words in Matthew 23:35-36, where Jerusalem was held accountable for 'all the righteous blood shed on the earth.' The spirit of Babylon has been killing the faithful from the beginning.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -4766,7 +4766,7 @@
         {
           "number": 1,
           "text": "After these things I heard something like a loud voice of a great multitude in heaven, saying, “Hallelujah! Salvation, power, and glory belong to our God:",
-          "explainer": "A great multitude in heaven cries 'Hallelujah! Salvation, glory, and power belong to our God!' This is the first of four hallelujahs. The word has not appeared once in the New Testament until now -- it has been saved for this moment. The fall of Babylon releases praise that has been stored up throughout the entire biblical narrative.",
+          "explainer": "A great multitude in heaven cries 'Hallelujah! Salvation, power, and glory belong to our God!' This is the first of four hallelujahs. The word has not appeared once in the New Testament until now -- it has been saved for this moment. The fall of Babylon releases praise that has been stored up throughout the entire biblical narrative.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -4932,7 +4932,7 @@
         {
           "number": 15,
           "text": "Out of his mouth proceeds a sharp, double-edged sword, that with it he should strike the nations. He will rule them with an iron rod. He treads the wine press of the fierceness of the wrath of God, the Almighty.",
-          "explainer": "Out of his mouth comes 'a sharp sword, that with it he should strike the nations.' He 'will rule them with a rod of iron' and 'treads the winepress of the fierceness of the wrath of God.' The sword is his word; the rod of iron is from Psalm 2; the winepress is from Isaiah 63. Christ conquers with his word, not military hardware.",
+          "explainer": "Out of his mouth comes 'a sharp, double-edged sword, that with it he should strike the nations.' He 'will rule them with a rod of iron' and 'treads the wine press of the fierceness of the wrath of God.' The sword is his word; the rod of iron is from Psalm 2; the winepress is from Isaiah 63. Christ conquers with his word, not military hardware.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -4971,7 +4971,7 @@
         {
           "number": 18,
           "text": "that you may eat the flesh of kings, the flesh of captains, the flesh of mighty men, and the flesh of horses and of those who sit on them, and the flesh of all men, both free and slave, small and great.”",
-          "explainer": "The birds will eat 'the flesh of kings, the flesh of captains, the flesh of mighty men, the flesh of horses and of those who sit on them, and the flesh of all men, both free and slave, and small and great.' The same comprehensive list from 6:15 -- every social class is included. No rank or status provides exemption.",
+          "explainer": "The birds will eat 'the flesh of kings, the flesh of captains, the flesh of mighty men, and the flesh of horses and of those who sit on them, and the flesh of all men, both free and slave, small and great.' The same comprehensive list from 6:15 -- every social class is included. No rank or status provides exemption.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5089,7 +5089,7 @@
         {
           "number": 3,
           "text": "and cast him into the abyss, and shut it, and sealed it over him, that he should deceive the nations no more, until the thousand years were finished. After this, he must be freed for a short time.",
-          "explainer": "Satan is thrown into the abyss, locked, and sealed. He cannot deceive the nations 'until the thousand years are finished.' After that, 'he must be freed for a short time.' The temporary release is a mystery -- why free Satan again? Possibly to demonstrate that even after a thousand years of Christ's reign, evil can still deceive if people choose it.",
+          "explainer": "Satan is thrown into the abyss, locked, and sealed. He cannot deceive the nations 'until the thousand years were finished.' After that, 'he must be freed for a short time.' The temporary release is a mystery -- why free Satan again? Possibly to demonstrate that even after a thousand years of Christ's reign, evil can still deceive if people choose it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5098,7 +5098,7 @@
         {
           "number": 4,
           "text": "I saw thrones, and they sat on them, and judgment was given to them. I saw the souls of those who had been beheaded for the testimony of Jesus, and for the word of God, and such as didn’t worship the beast nor his image, and didn’t receive the mark on their forehead and on their hand. They lived and reigned with Christ for a thousand years.",
-          "explainer": "Thrones appear and those seated on them receive judgment (authority to judge). Specifically, 'the souls of those who had been beheaded for the testimony of Jesus and for the word of God' -- the martyrs. They 'came to life and reigned with Christ for a thousand years.' This is the vindication the martyrs have awaited since 6:10. Those Rome killed are now enthroned.",
+          "explainer": "Thrones appear and those seated on them receive judgment (authority to judge). Specifically, 'the souls of those who had been beheaded for the testimony of Jesus and for the word of God' -- the martyrs. They 'They lived and reigned with Christ for a thousand years.' This is the vindication the martyrs have awaited since 6:10. Those Rome killed are now enthroned.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5243,7 +5243,7 @@
     {
       "number": 21,
       "explainer": {
-        "summary": "After the destruction of evil, death, and the old creation, John sees 'a new heaven and a new earth.' The sea is gone -- the source of chaos and the beast has been eliminated. Then the New Jerusalem descends from heaven like a bride adorned for her husband. God announces: 'Behold, I am making all things new.' He will dwell with his people; there will be no more death, mourning, crying, or pain. The city itself is described in staggering dimensions: a perfect cube of gold 12,000 stadia on each side, with twelve gates of pearl, twelve foundations of precious stones, streets of transparent gold, and no Temple -- because 'the Lord God Almighty and the Lamb are its temple.' There is no sun or moon because God's glory provides the light and the Lamb is its lamp.",
+        "summary": "After the destruction of evil, death, and the old creation, John sees 'a new heaven and a new earth.' The sea is gone -- the source of chaos and the beast has been eliminated. Then the New Jerusalem descends from heaven like a bride adorned for her husband. God announces: 'Behold, I am making all things new.' He will dwell with his people; there will be no more death, mourning, crying, or pain. The city itself is described in staggering dimensions: a perfect cube of gold 12,000 stadia on each side, with twelve gates of pearl, twelve foundations of precious stones, streets of transparent gold, and no Temple -- because 'the Lord God, the Almighty, and the Lamb, are its temple.' There is no sun or moon because God's glory provides the light and the Lamb is its lamp.",
         "themes": [
           "New creation -- heaven and earth united",
           "God dwelling with humanity",
@@ -5267,7 +5267,7 @@
           "greek": "Greek: σκηνή (skēnē)",
           "transliteration": "skēnē",
           "translatedAs": "dwelling",
-          "meaning": "Tent, dwelling place. 'The tabernacle of God is with men, and he will dwell with them.' The Greek verb skenoo (to tabernacle, to pitch one's tent) echoes John 1:14: 'The Word became flesh and tabernacled among us.' The incarnation, which began in a Bethlehem stable, reaches its full expression in the New Jerusalem.",
+          "meaning": "Tent, dwelling place. 'Behold, God’s dwelling is with people, and he will dwell with them.' The Greek verb skenoo (to tabernacle, to pitch one's tent) echoes John 1:14: 'The Word became flesh, and lived among us.' The incarnation, which began in a Bethlehem stable, reaches its full expression in the New Jerusalem.",
           "significance": "21:3"
         }
       ],
@@ -5295,7 +5295,7 @@
         {
           "number": 2,
           "text": "I saw the holy city, New Jerusalem, coming down out of heaven from God, prepared like a bride adorned for her husband.",
-          "explainer": "The New Jerusalem descends from heaven 'prepared as a bride adorned for her husband.' The city is a person -- the bride of the Lamb (19:7-8). The city is simultaneously architecture and community, structure and relationship. It comes down from God to earth -- heaven does not take us away from earth but comes to join earth.",
+          "explainer": "The New Jerusalem descends from heaven 'prepared like a bride adorned for her husband.' The city is a person -- the bride of the Lamb (19:7-8). The city is simultaneously architecture and community, structure and relationship. It comes down from God to earth -- heaven does not take us away from earth but comes to join earth.",
           "annotations": [
             {
               "type": "word",
@@ -5319,7 +5319,7 @@
             {
               "reference": "Ezekiel 37:27",
               "text": "My tent also will be with them. I will be their God, and they will be my people.",
-              "connection": "God promised through Ezekiel, 'My tent will be with them; and I will be their God, and they will be my people' -- the covenant promise announced here."
+              "connection": "God promised through Ezekiel, 'My tent also will be with them. I will be their God, and they will be my people' -- the covenant promise announced here."
             }
           ],
           "thenVsNow": {
@@ -5424,7 +5424,7 @@
         {
           "number": 11,
           "text": "having the glory of God. Her light was like a most precious stone, as if it were a jasper stone, clear as crystal;",
-          "explainer": "The city has 'the glory of God' and 'her light was like a most precious stone, like a jasper stone, clear as crystal.' Jasper described God's appearance in 4:3. The city radiates God's own light. It is not merely illuminated; it is translucent with divine glory.",
+          "explainer": "The city has 'the glory of God' and 'her light was like a most precious stone, as if it were a jasper stone, clear as crystal.' Jasper described God's appearance in 4:3. The city radiates God's own light. It is not merely illuminated; it is translucent with divine glory.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -5556,7 +5556,7 @@
         {
           "number": 23,
           "text": "The city has no need for the sun, neither of the moon, to shine, for the very glory of God illuminated it, and its lamp is the Lamb.",
-          "explainer": "The city needs 'no sun, neither the moon, to shine, for the very glory of God illuminated it, and its lamp is the Lamb.' God's glory replaces all natural light sources. The Lamb is the lamp -- the one who revealed God in the darkness of the cross now illuminates the eternal city.",
+          "explainer": "The city needs 'the sun, neither of the moon, to shine, for the very glory of God illuminated it, and its lamp is the Lamb.' God's glory replaces all natural light sources. The Lamb is the lamp -- the one who revealed God in the darkness of the cross now illuminates the eternal city.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -5614,7 +5614,7 @@
     {
       "number": 22,
       "explainer": {
-        "summary": "The final chapter of the Bible returns to where it all began -- a garden with a river and the tree of life. A crystal river of the water of life flows from God's throne, and the tree of life grows on both sides, bearing twelve fruits and leaves 'for the healing of the nations.' God's servants see his face and bear his name. Then the visions end and the book closes with a series of urgent declarations: 'I am coming quickly,' 'Do not seal up the words of this prophecy,' and the final prayer of the Bible: 'Come, Lord Jesus!' The book that began with visions of judgment ends with an invitation of grace: 'Let him who is thirsty come. Let him who desires take the water of life freely.'",
+        "summary": "The final chapter of the Bible returns to where it all began -- a garden with a river and the tree of life. A crystal river of the water of life flows from God's throne, and the tree of life grows on both sides, bearing twelve fruits and leaves 'for the healing of the nations.' God's servants see his face and bear his name. Then the visions end and the book closes with a series of urgent declarations: 'I am coming quickly,' 'Don’t seal up the words of the prophecy,' and the final prayer of the Bible: 'Come, Lord Jesus!' The book that began with visions of judgment ends with an invitation of grace: 'He who is thirsty, let him come. He who desires, let him take the water of life freely.'",
         "themes": [
           "Eden restored and exceeded",
           "The river and tree of life",
@@ -5666,7 +5666,7 @@
         {
           "number": 2,
           "text": "in the middle of its street. On this side of the river and on that was the tree of life, bearing twelve kinds of fruits, yielding its fruit every month. The leaves of the tree were for the healing of the nations.",
-          "explainer": "The tree of life grows 'on this side of the river and on that side' -- straddling the river, accessible from both banks. It bears twelve fruits, yielding its fruit every month. Its leaves are 'for the healing of the nations.' The tree of life from Genesis 2-3, guarded by cherubim after the fall, is now freely accessible. The nations are not merely saved but healed -- their wounds from centuries of oppression, war, and division are tended.",
+          "explainer": "The tree of life grows 'on this side of the river and on that' -- straddling the river, accessible from both banks. It bears twelve fruits, yielding its fruit every month. Its leaves are 'for the healing of the nations.' The tree of life from Genesis 2-3, guarded by cherubim after the fall, is now freely accessible. The nations are not merely saved but healed -- their wounds from centuries of oppression, war, and division are tended.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -5689,7 +5689,7 @@
         {
           "number": 3,
           "text": "There will be no curse any more. The throne of God and of the Lamb will be in it, and his servants will serve him.",
-          "explainer": "'There will be no curse any more.' The curse from Genesis 3:17 ('Cursed is the ground because of you') is lifted. The ground will no longer resist human cultivation; thorns and thistles are gone; labor will be joyful rather than toilsome. The throne of God and of the Lamb will be in the city, and 'his servants will serve him.'",
+          "explainer": "'There will be no curse any more.' The curse from Genesis 3:17 ('the ground is cursed for your sake') is lifted. The ground will no longer resist human cultivation; thorns and thistles are gone; labor will be joyful rather than toilsome. The throne of God and of the Lamb will be in the city, and 'his servants will serve him.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -5704,7 +5704,7 @@
         {
           "number": 4,
           "text": "They will see his face, and his name will be on their foreheads.",
-          "explainer": "'They will see his face, and his name will be on their foreheads.' To see God's face was the deepest longing of the faithful throughout the Bible. Moses asked to see God's face and was told 'You cannot see my face, for no one can see me and live' (Exodus 33:20). In the new creation, this barrier is removed. God's people see him face to face. His name on their foreheads means they bear his identity permanently -- they belong to him visibly and completely.",
+          "explainer": "'They will see his face, and his name will be on their foreheads.' To see God's face was the deepest longing of the faithful throughout the Bible. Moses asked to see God's face and was told 'You cannot see my face, for man may not see me and live' (Exodus 33:20). In the new creation, this barrier is removed. God's people see him face to face. His name on their foreheads means they bear his identity permanently -- they belong to him visibly and completely.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -5742,7 +5742,7 @@
         {
           "number": 7,
           "text": "“Behold, I come quickly. Blessed is he who keeps the words of the prophecy of this book.”",
-          "explainer": "'Behold, I am coming quickly.' Christ's voice breaks in directly. The sixth beatitude: 'Blessed is he who keeps the words of the prophecy of this book.' This echoes the first beatitude (1:3) -- the book ends as it began, with a blessing on those who hear and obey.",
+          "explainer": "'Behold, I come quickly.' Christ's voice breaks in directly. The sixth beatitude: 'Blessed is he who keeps the words of the prophecy of this book.' This echoes the first beatitude (1:3) -- the book ends as it began, with a blessing on those who hear and obey.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
@@ -5806,7 +5806,7 @@
             {
               "reference": "Isaiah 40:10",
               "text": "Behold, the Lord Yahweh will come as a mighty one, and his arm will rule for him. Behold, his reward is with him, and his recompense before him.",
-              "connection": "Isaiah announced, 'Behold, the Lord will come... his reward is with him' -- the words Jesus now applies to his own coming."
+              "connection": "Isaiah announced, 'Behold, the Lord Yahweh will come … his reward is with him' -- the words Jesus now applies to his own coming."
             }
           ],
           "thenVsNow": null
@@ -5862,7 +5862,7 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "In a world where access to water often depended on wealth and power, the offer of free water was radical. The empire charged for everything; God gives freely.",
-            "now": "The final invitation of the Bible -- 'let him who is thirsty come' -- remains the most universal offer in Christian theology. It requires no credentials, no wealth, no social standing. Just thirst."
+            "now": "The final invitation of the Bible -- 'He who is thirsty, let him come' -- remains the most universal offer in Christian theology. It requires no credentials, no wealth, no social standing. Just thirst."
           }
         },
         {
@@ -5892,7 +5892,7 @@
         {
           "number": 20,
           "text": "He who testifies these things says,\n“Yes, I come quickly.”\n\nAmen! Yes, come, Lord Jesus.",
-          "explainer": "'He who testifies these things says, \"Yes, I am coming quickly.\" Amen! Yes, come, Lord Jesus.' The final exchange in the Bible is a promise and a prayer. Christ promises: I am coming. The church responds: Come! The Aramaic prayer maranatha (1 Corinthians 16:22) is translated into Greek. The last prayer in the Bible is the same as one of the very first prayers of the church.",
+          "explainer": "'He who testifies these things says, \"Yes, I come quickly.\" Amen! Yes, come, Lord Jesus.' The final exchange in the Bible is a promise and a prayer. Christ promises: I am coming. The church responds: Come! The Aramaic prayer maranatha (1 Corinthians 16:22) is translated into Greek. The last prayer in the Bible is the same as one of the very first prayers of the church.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
