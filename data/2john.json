@@ -3,7 +3,7 @@
     "id": "2john",
     "name": "2 John",
     "testament": "New Testament",
-    "author": "The Elder (traditionally John the Apostle)",
+    "author": "John the Apostle, who calls himself 'the elder'",
     "dateWritten": "c. 85-95 AD",
     "writtenFrom": "Traditionally Ephesus",
     "writtenTo": "The 'chosen lady and her children' -- likely a house church",
@@ -11,7 +11,7 @@
     "verseCount": 13,
     "explainer": {
       "overview": "2 John is the shortest book in the New Testament -- just 13 verses that could fit on a single sheet of papyrus. The author, who calls himself 'the elder,' writes to a 'chosen lady and her children,' which is almost certainly a metaphor for a house church and its members. The letter has two concerns: encouraging the community to continue walking in truth and love, and warning them not to welcome traveling teachers who deny that Jesus Christ has come in the flesh. It is a pastoral letter about the boundaries of hospitality.",
-      "historicalContext": "By the late first century, Christological controversies were tearing apart Johannine communities. A group that would later be called 'Docetists' (from the Greek dokeo, 'to seem') taught that Christ only appeared to have a physical body. This denied the reality of the incarnation, the crucifixion, and the resurrection. These teachers traveled between house churches, and the question of whether to welcome them was urgent and practical.",
+      "historicalContext": "By the late first century, false teaching about who Jesus is was troubling the churches John cared for in Asia Minor. A group that would later be called 'Docetists' (from the Greek dokeo, 'to seem') taught that Christ only appeared to have a physical body. This denied the reality of the incarnation, the crucifixion, and the resurrection. These teachers traveled between house churches, and the question of whether to welcome them was urgent and practical.",
       "whyItMatters": "2 John addresses a tension that every community faces: how to be both loving and discerning. The letter insists that truth and love are not opposing values but complementary ones. It also provides the earliest explicit instruction about when not to offer hospitality to traveling teachers -- a remarkable restriction in a culture where hospitality was considered a sacred duty.",
       "keyThemes": [
         "Walking in truth and love",
@@ -25,7 +25,7 @@
         "id": "the_elder_2john",
         "name": "The Elder",
         "role": "Author of the letter",
-        "bio": "The author identifies himself only as 'the elder' (Greek: ho presbyteros), not by name. Church tradition identifies him as the apostle John, the same author as the Gospel of John and 1 John. The title 'elder' may reflect his age, his authority in the community, or both. Papias (c. 125 AD) mentions a 'John the Elder' in Ephesus, leading some scholars to distinguish this person from the apostle.",
+        "bio": "The author identifies himself only as 'the elder' (Greek: ho presbyteros), not by name. This is the apostle John, who also wrote the Gospel of John, 1 John, 3 John, and Revelation. By the time of this letter he was an old man and the last living apostle, so the simple title 'the elder' was enough for his readers to know exactly who was writing.",
         "culturalContext": "In the ancient world, 'elder' (presbyteros) denoted both age and authority. In Jewish communities, elders were the governing body. The fact that the author needs no further identification suggests he held such recognized authority that his title alone was sufficient."
       },
       {
@@ -41,7 +41,7 @@
         "id": "ephesus_2john",
         "name": "Ephesus",
         "description": "The traditional location from which John the Elder wrote. Ephesus was a major city in the Roman province of Asia (modern Turkey) and a center of early Christianity.",
-        "culturalSignificance": "Ephesus was one of the largest cities in the Roman Empire, home to the Temple of Artemis (one of the Seven Wonders), and a major commercial hub. The Johannine community there apparently faced internal divisions over Christology that produced the letters of 1, 2, and 3 John.",
+        "culturalSignificance": "Ephesus was one of the largest cities in the Roman Empire, home to the Temple of Artemis (one of the Seven Wonders), and a major commercial hub. Early Christian writers report that John spent his later years there, caring for the churches of the region -- churches that were facing the false teaching about Christ that 1, 2, and 3 John address.",
         "modernLocation": "Ruins near Selcuk, Izmir Province, Turkey.",
         "latitude": 37.9394,
         "longitude": 27.3417
@@ -96,22 +96,22 @@
           "The test of true teaching: Christ come in the flesh",
           "Limits of hospitality toward false teachers"
         ],
-        "contextInBook": "As a single-chapter letter, this is the complete document. It shares vocabulary and theology with 1 John and the Gospel of John, suggesting a common author or community. The specific warning about denying Christ's incarnation connects directly to 1 John 4:2-3."
+        "contextInBook": "As a single-chapter letter, this is the complete document. It shares the vocabulary of 1 John and the Gospel of John -- truth, love, commandment, abiding -- because all three come from the same apostle. The specific warning about denying Christ's coming in the flesh connects directly to 1 John 4:2-3."
       },
       "wordStudies": [
         {
           "id": "truth",
-          "greek": "Greek: aletheia",
-          "transliteration": "Truth",
-          "translatedAs": "Reality as opposed to illusion; in Johannine theol",
+          "greek": "Greek: ἀλήθεια (alētheia)",
+          "transliteration": "alētheia",
+          "translatedAs": "truth",
           "meaning": "Reality as opposed to illusion; in Johannine theology, truth is not merely correct information but the very nature of God revealed in Jesus Christ. The word appears five times in the first four verses alone, establishing it as the letter's controlling theme.",
           "significance": "1:1"
         },
         {
           "id": "deceiver",
-          "greek": "Greek: planos",
-          "transliteration": "Deceiver",
-          "translatedAs": "One who leads astray, a wanderer who causes others",
+          "greek": "Greek: πλάνος (planos)",
+          "transliteration": "planos",
+          "translatedAs": "deceiver",
           "meaning": "One who leads astray, a wanderer who causes others to wander. Related to the English word 'planet' (wandering star). In this context, traveling teachers who spread false doctrine about Christ's nature.",
           "significance": "1:7"
         }
@@ -137,14 +137,14 @@
         {
           "number": 2,
           "text": "for the truth’s sake, which remains in us, and it will be with us forever:",
-          "explainer": "The truth 'lives in us and will be with us forever.' Truth is not something external that you consult; it is an indwelling reality. This echoes the Johannine language about the Holy Spirit as the 'Spirit of truth' who abides in believers.",
+          "explainer": "The truth 'remains in us, and it will be with us forever.' Truth is not something external that you consult; it is an indwelling reality. This echoes the Johannine language about the Holy Spirit as the 'Spirit of truth' who abides in believers.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "John 14:17",
-              "text": "",
-              "connection": ""
+              "text": "the Spirit of truth, whom the world can’t receive; for it doesn’t see him, neither knows him. You know him, for he lives with you, and will be in you.",
+              "connection": "Jesus promised the 'Spirit of truth' who remains with believers and lives in them -- the same truth John says remains in us forever."
             }
           ],
           "thenVsNow": null
@@ -168,8 +168,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Walking in truth', 'explanation': \"In Jewish and early Christian usage, 'walking' meant living out your beliefs in daily life. It was not enough to know the truth intellectually; you had to 'walk' in it -- let it shape your behavior, relationships, and decisions.\"}"
+              "title": "Walking in Truth",
+              "note": "In Jewish and early Christian usage, 'walking' meant living out your beliefs in daily life. It was not enough to know the truth intellectually; you had to 'walk' in it -- let it shape your behavior, relationships, and decisions."
             }
           ],
           "crossReferences": [],
@@ -184,13 +184,13 @@
           "crossReferences": [
             {
               "reference": "John 13:34",
-              "text": "",
-              "connection": ""
+              "text": "A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another.",
+              "connection": "Jesus gave the command to love one another at the Last Supper -- the 'beginning' John points back to."
             },
             {
               "reference": "1 John 2:7-8",
-              "text": "",
-              "connection": ""
+              "text": "Brothers, I write no new commandment to you, but an old commandment which you had from the beginning. The old commandment is the word which you heard from the beginning. Again, I write a new commandment to you, which is true in him and in you; because the darkness is passing away, and the true light already shines.",
+              "connection": "John makes the same point in his first letter: the command to love is not new but the old command they have had from the beginning."
             }
           ],
           "thenVsNow": null
@@ -216,8 +216,8 @@
           "crossReferences": [
             {
               "reference": "1 John 4:2-3",
-              "text": "",
-              "connection": ""
+              "text": "By this you know the Spirit of God: every spirit who confesses that Jesus Christ has come in the flesh is of God, and every spirit who doesn’t confess that Jesus Christ has come in the flesh is not of God, and this is the spirit of the Antichrist, of whom you have heard that it comes. Now it is in the world already.",
+              "connection": "The same test appears in 1 John: every spirit that confesses Jesus Christ has come in the flesh is from God, and every one that does not is the spirit of the antichrist."
             }
           ],
           "thenVsNow": null
@@ -237,7 +237,7 @@
         {
           "number": 9,
           "text": "Whoever transgresses and doesn’t remain in the teaching of Christ, doesn’t have God. He who remains in the teaching, the same has both the Father and the Son.",
-          "explainer": "Anyone who 'goes ahead' and does not remain in the teaching of Christ does not have God. The word 'goes ahead' (proago) may be sarcastic -- the false teachers likely prided themselves on being 'progressive' or 'advanced' in their thinking. The elder says that going beyond Christ's teaching is actually going away from God.",
+          "explainer": "To 'transgress' here means to step past the boundary, and many Greek copies read 'goes ahead.' The false teachers apparently saw themselves as advanced thinkers who had moved beyond the plain message about Jesus. John answers that moving past Christ's teaching means leaving God behind, while staying in it means having both the Father and the Son.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -250,8 +250,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'House church hospitality', 'explanation': \"Early Christians met in homes, and traveling teachers depended on hospitality for housing, meals, and an audience. To 'receive someone into your house' meant not just giving them a bed but giving them access to your congregation. Refusing hospitality was the most powerful way to reject a teacher's message and protect the community.\"}"
+              "title": "House Church Hospitality",
+              "note": "Early Christians met in homes, and traveling teachers depended on hospitality for housing, meals, and an audience. To 'receive him into your house' meant not just giving them a bed but giving them access to your congregation. Refusing hospitality was the most powerful way to reject a teacher's message and protect the community."
             }
           ],
           "crossReferences": [],
@@ -260,7 +260,7 @@
         {
           "number": 11,
           "text": "for he who welcomes him participates in his evil deeds.",
-          "explainer": "The one who gives a false teacher a greeting 'participates in his evil works.' Even a simple greeting (Greek chairein, 'rejoice!') could be seen as endorsing the teacher's ministry. The elder draws a sharp line: there are limits to Christian hospitality when the gospel itself is at stake.",
+          "explainer": "The one who gives a false teacher a greeting 'participates in his evil deeds.' Even a simple greeting (Greek chairein, 'rejoice!') could be seen as endorsing the teacher's ministry. The elder draws a sharp line: there are limits to Christian hospitality when the gospel itself is at stake.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -278,8 +278,8 @@
           "crossReferences": [
             {
               "reference": "3 John 13-14",
-              "text": "",
-              "connection": ""
+              "text": "I had many things to write to you, but I am unwilling to write to you with ink and pen; but I hope to see you soon, and we will speak face to face. Peace be to you. The friends greet you. Greet the friends by name.",
+              "connection": "3 John closes almost word for word the same way: John has much to write but would rather not use pen and ink, hoping to speak face to face."
             }
           ],
           "thenVsNow": null

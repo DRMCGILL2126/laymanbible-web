@@ -3,8 +3,8 @@
     "id": "ecclesiastes",
     "name": "Ecclesiastes",
     "testament": "Old Testament",
-    "author": "Traditionally attributed to Solomon ('the Preacher, son of David, king in Jerusalem'), though many scholars see it as a later work written in Solomon's voice",
-    "dateWritten": "c. 950 BC (traditional) or c. 450-200 BC (critical scholarship)",
+    "author": "Solomon ('the Preacher, son of David, king in Jerusalem')",
+    "dateWritten": "c. 935 BC, late in Solomon's reign",
     "writtenFrom": "Jerusalem",
     "writtenTo": "Anyone wrestling with the meaning of life -- the book addresses universal human experience",
     "chapterCount": 12,
@@ -36,7 +36,7 @@
         "name": "Solomon (implied)",
         "description": "The historical king whose legendary wisdom, wealth, and eventual disillusionment provide the framework for Qoheleth's reflections. Solomon's 700 wives and turn to idolatry (1 Kings 11) may be the biographical backdrop for the book's pessimism about human endeavor.",
         "role": "The historical king whose legendary wisdom, wealth, and eventual disillusionment provide the framework for Qoheleth's reflections. Solomon's 700 wives and turn to idolatry (1 Kings 11) may be the biographical backdrop for the book's pessimism about human endeavor.",
-        "bio": "The historical king whose legendary wisdom, wealth, and eventual disillusionment provide the framework for Qoheleth's reflections. Solomon's 700 wives and turn to idolatry (1 Kings 11) may be the biographical backdrop for the book's pessimism about human endeavor.",
+        "bio": "Israel's king, son of David, whose famed wisdom, wealth, and eventual disillusionment provide the framework for the Preacher's reflections. His 700 wives and turn to idolatry (1 Kings 11) may be the backdrop for the book's sober view of human striving.",
         "culturalContext": ""
       }
     ],
@@ -52,17 +52,17 @@
     "timeline": [
       {
         "date": "c. 970-930 BC",
-        "event": "Solomon's reign (traditional dating)",
+        "event": "Solomon's reign",
         "isThisBook": true
       },
       {
-        "date": "c. 450-200 BC",
-        "event": "Post-exilic period (critical dating)",
+        "date": "c. 935 BC",
+        "event": "Solomon writes Ecclesiastes late in life",
         "isThisBook": true
       },
       {
         "date": "c. 1st century AD",
-        "event": "Inclusion in canon",
+        "event": "Rabbinic debates over the book's place in Scripture; it was ultimately accepted",
         "isThisBook": true
       }
     ]
@@ -83,25 +83,25 @@
       "wordStudies": [
         {
           "id": "vanity",
-          "greek": "hevel (Hebrew)",
-          "transliteration": "Vanity",
-          "translatedAs": "Literally 'breath' or 'vapor' -- something that ex",
+          "greek": "Hebrew: הֶבֶל (hevel)",
+          "transliteration": "hevel",
+          "translatedAs": "vanity; breath, vapor",
           "meaning": "Literally 'breath' or 'vapor' -- something that exists momentarily then disappears. Not 'meaningless' in the nihilistic sense, but fleeting, insubstantial, unable to be grasped. The key word of the book, appearing 38 times.",
           "significance": "1:2"
         },
         {
           "id": "under_the_sun",
-          "greek": "tachat ha-shemesh (Hebrew)",
-          "transliteration": "Under the sun",
-          "translatedAs": "A phrase unique to Ecclesiastes (appearing 29 time",
+          "greek": "Hebrew: תַּחַת הַשָּׁמֶשׁ (tachat hashemesh)",
+          "transliteration": "tachat hashemesh",
+          "translatedAs": "under the sun",
           "meaning": "A phrase unique to Ecclesiastes (appearing 29 times), meaning 'in this earthly life.' It defines the scope of Qoheleth's investigation: life as experienced without divine revelation or eternal perspective.",
           "significance": "1:3"
         },
         {
           "id": "preacher",
-          "greek": "Qoheleth (Hebrew)",
-          "transliteration": "Preacher",
-          "translatedAs": "From 'qahal' (assembly)",
+          "greek": "Hebrew: קֹהֶלֶת (Qohelet)",
+          "transliteration": "Qohelet",
+          "translatedAs": "the Preacher, the Teacher",
           "meaning": "From 'qahal' (assembly). One who gathers and addresses a congregation. The Greek 'Ecclesiastes' translates this. Qoheleth is a title, not a personal name -- 'the one who convenes.'",
           "significance": "1:1"
         }
@@ -122,7 +122,22 @@
           ],
           "culturalNotes": [],
           "crossReferences": [],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "Did Solomon write Ecclesiastes?",
+              "views": [
+                {
+                  "label": "Traditional view",
+                  "text": "Solomon wrote it, probably late in life. The author is \"the son of David, king in Jerusalem\" (1:1, 1:12), with wisdom beyond all before him (1:16), great building projects, gardens and wealth (2:4-9), all matching Solomon in 1 Kings 3-10. Jewish and Christian tradition long held this view, and many Christians still do."
+                },
+                {
+                  "label": "Literary persona view",
+                  "text": "The author, called Qoheleth (\"the Teacher\" or \"Preacher\"), speaks in Solomon's voice as a literary device and never uses his name. The Hebrew has late features and a Persian loanword, pardes (\"park,\" 2:5), suggesting a date around 450-250 BC, and the ending (12:9-10) describes the Teacher in the third person. This view is common among critical scholars and held by many evangelicals."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 2,
@@ -140,8 +155,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The Hebrew 'hevel' is better translated 'vapor' or 'breath' than 'meaningless.' Life is not pointless but fleeting -- it cannot be grasped or controlled. This resonates with modern awareness of life's brevity.",
-            "now": "The Hebrew 'hevel' is better translated 'vapor' or 'breath' than 'meaningless.' Life is not pointless but fleeting -- it cannot be grasped or controlled. This resonates with modern awareness of life's brevity."
+            "then": "Qoheleth used 'hevel' -- breath or vapor -- for a life that slips away and cannot be controlled. It challenged the assumption that hard work and wisdom would bring lasting security.",
+            "now": "'Hevel' is closer to 'fleeting' than 'pointless.' It invites us to hold plans, possessions, and achievements loosely, since none of them can be grasped forever."
           }
         },
         {
@@ -169,8 +184,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The observation that the earth outlasts every generation has gained new poignancy in the modern era, where we now understand Earth has existed for billions of years and will continue long after current civilizations.",
-            "now": "The observation that the earth outlasts every generation has gained new poignancy in the modern era, where we now understand Earth has existed for billions of years and will continue long after current civilizations."
+            "then": "Ancient hearers watched the land outlast their ancestors, kings, and cities; a human life was brief by comparison.",
+            "now": "Knowing how ancient the earth is makes the contrast even sharper today. Our short lives call for humility about what we can build that lasts."
           }
         },
         {
@@ -180,7 +195,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "The Panting Sun",
               "note": "Ancient Israelites observed the sun's apparent daily journey across the sky. The imagery of the sun 'panting' back to its starting point captures the exhausting futility of repetitive existence."
             }
           ],
@@ -208,35 +223,35 @@
         {
           "number": 8,
           "text": "All things are full of weariness beyond uttering. The eye is not satisfied with seeing, nor the ear filled with hearing.",
-          "explainer": "All things are wearisome -- more than words can express. The eye is never satisfied with seeing, nor the ear with hearing. Human senses are insatiable; satisfaction always eludes us.",
+          "explainer": "Qoheleth turns from nature to human experience. Our senses keep taking in more yet never reach 'enough' -- the same restless cycle as sun, wind, and rivers, now inside us. The weariness runs so deep that words cannot capture it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse anticipated modern consumer culture by three millennia. The 'hedonic treadmill' -- where each new pleasure quickly becomes the new normal -- is exactly what Qoheleth observed.",
-            "now": "This verse anticipated modern consumer culture by three millennia. The 'hedonic treadmill' -- where each new pleasure quickly becomes the new normal -- is exactly what Qoheleth observed."
+            "then": "Even without mass media, Qoheleth saw that eyes and ears are never satisfied -- there is always more to see and hear.",
+            "now": "Endless feeds and constant upgrades sharpen this today. Each new pleasure quickly becomes normal and we reach for the next -- what psychologists call the 'hedonic treadmill.'"
           }
         },
         {
           "number": 9,
           "text": "That which has been is that which shall be; and that which has been done is that which shall be done: and there is no new thing under the sun.",
-          "explainer": "What has been will be again; what has been done will be done again. There is nothing new under the sun. History is cyclical, not progressive.",
+          "explainer": "This is the book's famous claim that there is 'no new thing under the sun.' Qoheleth isn't denying new inventions; he means the basic patterns of human life -- striving, gaining, losing, dying -- keep repeating. Each generation replays the same story with different props.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Every generation thinks its innovations are unprecedented. Qoheleth would argue that while technologies change, the human condition -- ambition, disappointment, mortality -- remains identical.",
-            "now": "Every generation thinks its innovations are unprecedented. Qoheleth would argue that while technologies change, the human condition -- ambition, disappointment, mortality -- remains identical."
+            "then": "Qoheleth saw the same human patterns repeating in each generation -- ambition, success, loss, death.",
+            "now": "Technology changes fast, but human nature does not. Remembering this keeps us from assuming our generation has escaped the old struggles."
           }
         },
         {
           "number": 10,
           "text": "Is there a thing of which it may be said, “Behold, this is new?” It has been long ago, in the ages which were before us.",
-          "explainer": "Someone might point to something and say 'Look, this is new!' But it already existed long before -- we just don't remember previous ages.",
+          "explainer": "Someone might point to something and say 'Behold, this is new?' But it already existed long before -- we just don't remember previous ages.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Short Historical Memory",
               "note": "Without written records beyond a few centuries, ancient people had limited knowledge of deep history. Qoheleth recognized that forgetfulness creates the illusion of novelty."
             }
           ],
@@ -300,13 +315,13 @@
         {
           "number": 17,
           "text": "I applied my heart to know wisdom, and to know madness and folly. I perceived that this also was a chasing after wind.",
-          "explainer": "He applied himself to know wisdom and also madness and folly -- testing the full spectrum of human experience. His conclusion: even this pursuit is chasing the wind.",
+          "explainer": "Having studied wisdom, Qoheleth also deliberately studied its opposites -- 'madness and folly' -- to understand life from every angle. Even this complete survey left him empty-handed, like trying to herd the wind.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Qoheleth's experimental method -- trying everything to see what works -- parallels modern empiricism. He was the ancient world's most thorough existential researcher.",
-            "now": "Qoheleth's experimental method -- trying everything to see what works -- parallels modern empiricism. He was the ancient world's most thorough existential researcher."
+            "then": "A king with time and resources could investigate life from every angle, including folly -- and Qoheleth did.",
+            "now": "Many people try one pursuit after another -- careers, hobbies, philosophies -- looking for meaning. Qoheleth suggests that exploration alone will not satisfy."
           }
         },
         {
@@ -317,8 +332,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This anticipates modern research showing that higher intelligence correlates with higher rates of anxiety and depression. Seeing the world clearly can be a burden rather than a blessing.",
-            "now": "This anticipates modern research showing that higher intelligence correlates with higher rates of anxiety and depression. Seeing the world clearly can be a burden rather than a blessing."
+            "then": "Qoheleth found that the more he understood life's brokenness, the more it grieved him.",
+            "now": "Knowing more about the world's suffering -- through news, study, or experience -- can be heavy to carry. Wisdom brings clarity, but clarity does not always bring comfort."
           }
         }
       ]
@@ -338,24 +353,24 @@
       "wordStudies": [
         {
           "id": "pleasure",
-          "greek": "simchah (Hebrew)",
-          "transliteration": "Pleasure",
+          "greek": "Hebrew: שִׂמְחָה (simchah)",
+          "transliteration": "simchah",
           "translatedAs": "Joy, gladness, mirth",
           "meaning": "Joy, gladness, mirth. Qoheleth doesn't merely test shallow entertainment but genuine human happiness -- festivals, accomplishments, aesthetic pleasures. Even real joy proves fleeting.",
           "significance": "2:1"
         },
         {
           "id": "profit",
-          "greek": "yitron (Hebrew)",
-          "transliteration": "Profit",
+          "greek": "Hebrew: יִתְרוֹן (yitron)",
+          "transliteration": "yitron",
           "translatedAs": "Surplus, lasting gain, advantage",
           "meaning": "Surplus, lasting gain, advantage. A commercial term: what remains after all costs are paid. Qoheleth asks whether life produces any net gain -- and concludes it does not.",
           "significance": "2:11"
         },
         {
           "id": "portion",
-          "greek": "cheleq (Hebrew)",
-          "transliteration": "Portion",
+          "greek": "Hebrew: חֵלֶק (cheleq)",
+          "transliteration": "cheleq",
           "translatedAs": "One's allotted share or lot in life",
           "meaning": "One's allotted share or lot in life. While 'yitron' (lasting profit) is denied, 'cheleq' (present enjoyment) is affirmed. God gives moments of joy as our 'portion' even in a vaporous world.",
           "significance": "2:10"
@@ -365,13 +380,13 @@
         {
           "number": 1,
           "text": "I said in my heart, “Come now, I will test you with mirth: therefore enjoy pleasure”; and behold, this also was vanity.",
-          "explainer": "Qoheleth begins his pleasure experiment: 'Come now, I will test you with mirth; enjoy pleasure.' But this too proves to be vanity -- vapor that cannot be held.",
+          "explainer": "Qoheleth begins his pleasure experiment: 'Come now, I will test you with mirth: therefore enjoy pleasure.' But this too proves to be vanity -- vapor that cannot be held.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The pursuit of happiness through pleasure is perhaps the defining project of modern consumer culture. Qoheleth's 3,000-year-old experiment anticipated and answered it: pleasure alone is insufficient.",
-            "now": "The pursuit of happiness through pleasure is perhaps the defining project of modern consumer culture. Qoheleth's 3,000-year-old experiment anticipated and answered it: pleasure alone is insufficient."
+            "then": "With a king's resources, Qoheleth deliberately tried pleasure as a path to meaning and found it empty.",
+            "now": "Modern culture often promises happiness through entertainment and indulgence. Qoheleth's experiment reminds us that pleasure is good but cannot carry the weight of a whole life."
           }
         },
         {
@@ -390,7 +405,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Wine in Ancient Life",
               "note": "Wine drinking was central to ancient social life. Qoheleth's experiment is not about alcoholism but about whether refined pleasure (enjoyed wisely) can satisfy the soul."
             }
           ],
@@ -409,7 +424,7 @@
         {
           "number": 5,
           "text": "I made myself gardens and parks, and I planted trees in them of all kinds of fruit.",
-          "explainer": "He creates gardens and parks, planting every kind of fruit tree. The Hebrew word for 'parks' is 'pardesim' -- from which we get 'paradise.'",
+          "explainer": "He creates gardens and parks, planting every kind of fruit tree. The Hebrew word for 'parks,' pardesim, is a Persian loanword related to the Greek word that gives English 'paradise.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -422,8 +437,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "Solomon's pools near Bethlehem (still partially visible today) were massive reservoirs that supplied water to Jerusalem. Such engineering projects represented the height of human capability."
+              "title": "Royal Water Projects",
+              "note": "Three large reservoirs south of Bethlehem are traditionally called 'Solomon's Pools,' though archaeologists generally date them much later, to the Hasmonean or Roman era. Royal water projects like these, which fed aqueducts to Jerusalem, displayed a ruler's wealth and power."
             }
           ],
           "crossReferences": [],
@@ -436,7 +451,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Servants as Wealth",
               "note": "Slavery was universal in the ancient world. Wealth was measured partly by the number of servants and livestock one owned. Qoheleth is describing maximum possible material success."
             }
           ],
@@ -446,7 +461,7 @@
         {
           "number": 8,
           "text": "I also gathered silver and gold for myself, and the treasure of kings and of the provinces. I got myself male and female singers, and the delights of the sons of men—musical instruments, and that of all sorts.",
-          "explainer": "He amasses silver, gold, and the treasures of kings and provinces. He acquires singers (both male and female) and 'many concubines' -- the delights of men.",
+          "explainer": "He amasses silver, gold, and the treasures of kings and provinces, plus male and female singers. The final phrase is a rare Hebrew expression whose meaning is uncertain -- the WEB reads 'musical instruments,' while other translations read 'concubines' or 'a harem.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -486,14 +501,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The disillusionment of the successful is a well-documented modern phenomenon. Achieving every goal does not guarantee fulfillment -- a truth billionaires, celebrities, and high achievers frequently confirm.",
-            "now": "The disillusionment of the successful is a well-documented modern phenomenon. Achieving every goal does not guarantee fulfillment -- a truth billionaires, celebrities, and high achievers frequently confirm."
+            "then": "After finishing every great project a king could undertake, Qoheleth found no lasting 'profit' left over.",
+            "now": "People who reach big career or financial goals often feel a letdown afterward. Achievement can be good, but it rarely delivers the deep fulfillment we expect."
           }
         },
         {
           "number": 12,
           "text": "I turned myself to consider wisdom, madness, and folly: for what can the king’s successor do? Just that which has been done long ago.",
-          "explainer": "He turns to compare wisdom with madness and folly. What can the next king do that hasn't already been done? Even successors repeat the same experiments.",
+          "explainer": "Qoheleth steps back to weigh wisdom against folly. His aside about 'the king's successor' (the Hebrew is difficult) seems to mean: if a king with every resource found no lasting answer, whoever comes after him can only repeat the same experiment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -525,14 +540,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The question 'Why bother being wise if we all die anyway?' is the fundamental challenge to every philosophy of education and self-improvement.",
-            "now": "The question 'Why bother being wise if we all die anyway?' is the fundamental challenge to every philosophy of education and self-improvement."
+            "then": "Famous for wisdom, Qoheleth realized he would die just like a fool and asked what his wisdom had gained him.",
+            "now": "Anyone who invests in learning can ask the same: why grow wise if death comes anyway? Ecclesiastes lets the question stand rather than rushing to an answer."
           }
         },
         {
           "number": 16,
           "text": "For of the wise man, even as of the fool, there is no memory for ever, since in the days to come all will have been long forgotten. Indeed, the wise man must die just like the fool!",
-          "explainer": "Neither the wise nor the fool will be remembered forever. In the coming days, everything will be forgotten. How devastating -- the wise die just like the fool.",
+          "explainer": "Wisdom's edge disappears at the grave. What galls Qoheleth is that history will forget the wise person just as completely as the fool, so even a reputation for wisdom cannot outlast death.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -541,13 +556,13 @@
         {
           "number": 17,
           "text": "So I hated life, because the work that is worked under the sun was grievous to me; for all is vanity and a chasing after wind.",
-          "explainer": "So he hated life, because everything done under the sun was grievous to him -- all is vanity and chasing the wind. This is Qoheleth at his darkest.",
+          "explainer": "Here Qoheleth hits his lowest point. Seeing that all his effort ends in death and forgetfulness, he says he 'hated life' -- a startlingly honest admission that Scripture records without softening it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The honest admission 'I hated life' would shock many religious readers, but the Bible includes it without censorship. Scripture validates the experience of despair as part of the human journey.",
-            "now": "The honest admission 'I hated life' would shock many religious readers, but the Bible includes it without censorship. Scripture validates the experience of despair as part of the human journey."
+            "then": "A king who had everything confessed that he hated life -- an honest cry of despair preserved in Israel's sacred writings.",
+            "now": "People of faith still go through seasons of despair. This verse shows such feelings can be voiced honestly before God rather than hidden."
           }
         },
         {
@@ -567,8 +582,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Every business owner, artist, or parent faces this anxiety: what will the next generation do with what I've built? Succession is always uncertain.",
-            "now": "Every business owner, artist, or parent faces this anxiety: what will the next generation do with what I've built? Succession is always uncertain."
+            "then": "A king could not choose what kind of person his heir would be; Solomon's own son Rehoboam lost most of the kingdom (1 Kings 12).",
+            "now": "Business owners, artists, and parents face the same uncertainty: what will the next generation do with what we built?"
           }
         },
         {
@@ -583,13 +598,13 @@
         {
           "number": 21,
           "text": "For there is a man whose labor is with wisdom, with knowledge, and with skillfulness; yet he shall leave it for his portion to a man who has not labored for it. This also is vanity and a great evil.",
-          "explainer": "A person works with wisdom, knowledge, and skill -- then must hand it all to someone who didn't work for it. This is a great evil and profound vanity.",
+          "explainer": "The sting here is unfairness: someone works with real skill and insight, then dies, and everything passes to an heir who did nothing to earn it. Qoheleth calls this not just fleeting but 'a great evil.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Inheritance anxiety is ancient: the fear that everything you built will be squandered by someone who never learned its value through the work of building it.",
-            "now": "Inheritance anxiety is ancient: the fear that everything you built will be squandered by someone who never learned its value through the work of building it."
+            "then": "In Israel, property passed to heirs whether or not they had worked for it or would manage it well.",
+            "now": "Inheritances and family businesses still raise the fear that a lifetime's work could be wasted. Qoheleth names that feeling honestly."
           }
         },
         {
@@ -609,8 +624,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The ancient description of work anxiety -- days of pain, nights without rest -- perfectly describes modern burnout culture. The pressure to achieve exacts the same toll in every era.",
-            "now": "The ancient description of work anxiety -- days of pain, nights without rest -- perfectly describes modern burnout culture. The pressure to achieve exacts the same toll in every era."
+            "then": "Qoheleth described ambitious toil as painful by day and sleepless by night.",
+            "now": "The same pattern shows up today as burnout -- long hours, constant worry, and a mind that won't switch off."
           }
         },
         {
@@ -621,14 +636,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "After devastating pessimism, Qoheleth arrives at a profound simplicity: enjoy your food, your drink, and your work today. This is not hedonism but gratitude for God's daily gifts.",
-            "now": "After devastating pessimism, Qoheleth arrives at a profound simplicity: enjoy your food, your drink, and your work today. This is not hedonism but gratitude for God's daily gifts."
+            "then": "After his bleak survey, Qoheleth landed on everyday gifts -- food, drink, and satisfying work -- received from God's hand.",
+            "now": "Instead of waiting for some big achievement to make life meaningful, we can receive ordinary meals and honest work today with gratitude, as gifts from God."
           }
         },
         {
           "number": 25,
           "text": "For who can eat, or who can have enjoyment, more than I?",
-          "explainer": "Apart from God, who can eat or find enjoyment? Even the ability to enjoy life requires God's enabling -- pleasure is not self-generated.",
+          "explainer": "Qoheleth asks who could eat or enjoy life more than he did -- he had tried everything. Some ancient manuscripts and translations read 'apart from him' (God), tying enjoyment to God's hand in verse 24. Either way, even a king's enjoyment depends on what God gives.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -660,24 +675,24 @@
       "wordStudies": [
         {
           "id": "time",
-          "greek": "et (Hebrew)",
-          "transliteration": "Time",
+          "greek": "Hebrew: עֵת (et)",
+          "transliteration": "et",
           "translatedAs": "An appointed time or season, not clock time",
           "meaning": "An appointed time or season, not clock time. Every human experience has its God-appointed moment. The word implies divine sovereignty over life's events.",
           "significance": "3:1"
         },
         {
           "id": "eternity",
-          "greek": "olam (Hebrew)",
-          "transliteration": "Eternity",
-          "translatedAs": "Everlastingness, the distant future or past, the w",
+          "greek": "Hebrew: עוֹלָם (olam)",
+          "transliteration": "olam",
+          "translatedAs": "eternity",
           "meaning": "Everlastingness, the distant future or past, the world. God has placed awareness of the eternal in human hearts -- we sense there must be more than 'under the sun' -- yet we cannot fully comprehend it.",
           "significance": "3:11"
         },
         {
           "id": "beautiful",
-          "greek": "yapheh (Hebrew)",
-          "transliteration": "Beautiful",
+          "greek": "Hebrew: יָפֶה (yafeh)",
+          "transliteration": "yafeh",
           "translatedAs": "Beautiful, appropriate, fitting",
           "meaning": "Beautiful, appropriate, fitting. God has made everything beautiful 'in its time' -- each thing is fitting when it occurs at the right moment, even if it seems wrong to us.",
           "significance": "3:11"
@@ -687,19 +702,19 @@
         {
           "number": 1,
           "text": "For everything there is a season, and a time for every purpose under heaven:",
-          "explainer": "The famous opening: to everything there is a season, a time for every purpose under heaven. Human life is not random but structured by divinely appointed times.",
+          "explainer": "This famous passage opens by saying every activity in life has its proper time. Life is not random; God has appointed the times and seasons for everything that happens under heaven, as verse 11 makes clear.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse is one of the most quoted in all literature. It was popularized in modern culture through Pete Seeger's song 'Turn! Turn! Turn!' but its original context is a meditation on human powerlessness over life's timing.",
-            "now": "This verse is one of the most quoted in all literature. It was popularized in modern culture through Pete Seeger's song 'Turn! Turn! Turn!' but its original context is a meditation on human powerlessness over life's timing."
+            "then": "For ancient Israelites, farming, family life, and worship all followed seasons set by God and beyond human control.",
+            "now": "Popularized by the 1960s song 'Turn! Turn! Turn!', this verse still helps people accept that life moves through seasons -- some we would never choose -- under God's care."
           }
         },
         {
           "number": 2,
           "text": "a time to be born,\nand a time to die;\na time to plant,\nand a time to pluck up that which is planted;",
-          "explainer": "A time to be born and a time to die; a time to plant and a time to uproot. The most fundamental human experiences -- life, death, agriculture -- have their appointed seasons.",
+          "explainer": "The list begins with life's most basic bookends, birth and death, then turns to farming: planting and pulling up crops. Both our lives and the work that feeds us move through seasons God has set.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -708,11 +723,11 @@
         {
           "number": 3,
           "text": "a time to kill,\nand a time to heal;\na time to break down,\nand a time to build up;",
-          "explainer": "A time to kill and a time to heal; a time to tear down and a time to build. Even destruction has its proper moment -- not everything is meant to be preserved.",
+          "explainer": "Even destruction has its proper moment. There are times for taking life, as in war or justice, and times for healing; times for tearing down what is broken and times for building anew. Not everything is meant to be preserved forever.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Pairs of Opposites",
               "note": "The pairing of opposites (kill/heal, tear down/build) reflects Hebrew merism -- using contrasting extremes to encompass everything between them. Together they describe the totality of human experience."
             }
           ],
@@ -731,7 +746,7 @@
         {
           "number": 5,
           "text": "a time to cast away stones,\nand a time to gather stones together;\na time to embrace,\nand a time to refrain from embracing;",
-          "explainer": "A time to scatter stones and a time to gather them; a time to embrace and a time to refrain. Some interpreters see the stones as sexual metaphors; others as agricultural clearing.",
+          "explainer": "Two more pairs. Scattering and gathering stones may picture clearing a field versus collecting stones to build -- or, as some ancient rabbis read it, a figure for marital intimacy. Embracing and holding back show that even affection has its right moments.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -740,19 +755,19 @@
         {
           "number": 6,
           "text": "a time to seek,\nand a time to lose;\na time to keep,\nand a time to cast away;",
-          "explainer": "A time to seek and a time to give up; a time to keep and a time to throw away. Not every search should continue forever; not everything should be kept.",
+          "explainer": "There is a time to search for something and a time to accept it is lost; a time to hold on and a time to let go. Not every search should continue forever, and not everything should be kept. Wisdom knows the difference.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The wisdom of knowing when to stop searching and when to let go applies to jobs, relationships, possessions, and arguments. Ecclesiastes validates the decision to move on.",
-            "now": "The wisdom of knowing when to stop searching and when to let go applies to jobs, relationships, possessions, and arguments. Ecclesiastes validates the decision to move on."
+            "then": "In a farming society, people knew when to keep searching for a lost animal and when to give up, when to store and when to throw out.",
+            "now": "Knowing when to stop searching and when to let go applies to jobs, relationships, possessions, and arguments. Letting go can be the wise choice."
           }
         },
         {
           "number": 7,
           "text": "a time to tear,\nand a time to sew;\na time to keep silence,\nand a time to speak;",
-          "explainer": "A time to tear and a time to sew; a time to be silent and a time to speak. Tearing garments was the ancient expression of grief; sewing was restoration.",
+          "explainer": "In Bible times people tore their clothes to show grief, and sewing them back up marked restoration. Likewise, there are moments when silence is wise and moments when we must speak up.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -766,8 +781,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The acknowledgment that there is 'a time to hate' and 'a time for war' has troubled pacifist interpreters. Qoheleth is not advocating hate or war but acknowledging that human experience includes these realities.",
-            "now": "The acknowledgment that there is 'a time to hate' and 'a time for war' has troubled pacifist interpreters. Qoheleth is not advocating hate or war but acknowledging that human experience includes these realities."
+            "then": "Israel lived through both war and peace, and its people knew love and hatred as part of life in a broken world.",
+            "now": "Qoheleth describes reality; he does not endorse hate or war. Readers can admit these hard seasons exist while still seeking love and peace wherever possible."
           }
         },
         {
@@ -791,7 +806,7 @@
         {
           "number": 11,
           "text": "He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end.",
-          "explainer": "God has made everything beautiful in its time. He has also set eternity in the human heart -- yet no one can fathom what God has done from beginning to end. This is one of the Bible's most profound verses.",
+          "explainer": "One of Ecclesiastes' best-known lines. God makes each thing fitting in its own moment and has planted a sense of 'eternity' in human hearts -- a longing for the whole picture. Yet we can never see God's work from start to finish, so we live with both the longing and the limit.",
           "annotations": [
             {
               "type": "word",
@@ -804,14 +819,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The tension of having eternal longings in a temporary life perfectly describes the human condition in every era. We want permanence but live in impermanence -- and this gap is both our glory and our frustration.",
-            "now": "The tension of having eternal longings in a temporary life perfectly describes the human condition in every era. We want permanence but live in impermanence -- and this gap is both our glory and our frustration."
+            "then": "Qoheleth said God had placed 'eternity' in the human heart -- a sense that life must mean more than what we see -- while keeping his full plan hidden.",
+            "now": "Many people still feel a longing for permanence that nothing in this world fully satisfies. This verse names that longing as something God put there."
           }
         },
         {
           "number": 12,
           "text": "I know that there is nothing better for them than to rejoice, and to do good as long as they live.",
-          "explainer": "Qoheleth's second positive conclusion: there is nothing better for people than to be happy and do good while they live.",
+          "explainer": "From that limit comes a practical conclusion. Since we cannot grasp the whole, the best path is to be glad and to do good for as long as we live -- joy and goodness together, not one without the other.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -829,7 +844,7 @@
         {
           "number": 14,
           "text": "I know that whatever God does, it shall be forever. Nothing can be added to it, nor anything taken from it; and God has done it, that men should fear before him.",
-          "explainer": "Whatever God does endures forever -- nothing can be added to or taken from it. God does this so people will fear (reverence) Him. Divine works are permanent; human works are vapor.",
+          "explainer": "Unlike human projects, which fade, what God does is permanent and complete -- no one can improve or undo it. God's purpose in this, Qoheleth says, is that people would live in reverent awe of him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -852,14 +867,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Corruption in courts and governments is as old as civilization. The observation that the very institutions designed for justice perpetuate injustice remains disturbingly current.",
-            "now": "Corruption in courts and governments is as old as civilization. The observation that the very institutions designed for justice perpetuate injustice remains disturbingly current."
+            "then": "Courts were meant to be places of justice, yet Qoheleth saw corruption sitting right where justice should be.",
+            "now": "Corruption in courts and governments still erodes trust. Qoheleth's honesty helps readers name injustice without losing faith that God will judge (verse 17)."
           }
         },
         {
           "number": 17,
           "text": "I said in my heart, “God will judge the righteous and the wicked; for there is a time there for every purpose and for every work.”",
-          "explainer": "He affirms that God will judge the righteous and the wicked -- there is a time for every matter and every work. Divine judgment will eventually sort what human justice cannot.",
+          "explainer": "After seeing corruption in the courts (verse 16), Qoheleth holds on to a conviction: God will judge both righteous and wicked. Just as there is a time for everything, there will be a time for justice, even if it is not yet visible.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -900,8 +915,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse is not atheism but honest agnosticism about what happens after death based on observation alone. It anticipates the modern demand for empirical evidence about spiritual realities.",
-            "now": "This verse is not atheism but honest agnosticism about what happens after death based on observation alone. It anticipates the modern demand for empirical evidence about spiritual realities."
+            "then": "Israel's understanding of the afterlife was still limited, and Qoheleth admitted that observation alone could not prove a human spirit's destiny differs from an animal's.",
+            "now": "This is honest uncertainty, not unbelief. It reminds readers that hope beyond death rests on God's revelation rather than on what we can observe."
           }
         },
         {
@@ -930,24 +945,24 @@
       "wordStudies": [
         {
           "id": "comforter",
-          "greek": "menachem (Hebrew)",
-          "transliteration": "Comforter",
+          "greek": "Hebrew: מְנַחֵם (menachem)",
+          "transliteration": "menachem",
           "translatedAs": "One who brings comfort or consolation",
           "meaning": "One who brings comfort or consolation. The oppressed lack not just freedom but anyone to comfort them -- they suffer in isolation.",
           "significance": "4:1"
         },
         {
           "id": "companion",
-          "greek": "sheni (Hebrew)",
-          "transliteration": "Companion",
+          "greek": "Hebrew: שֵׁנִי (sheni)",
+          "transliteration": "sheni",
           "translatedAs": "A second person, a partner",
           "meaning": "A second person, a partner. The word emphasizes that having even one other person fundamentally changes one's experience of life.",
           "significance": "4:8"
         },
         {
           "id": "cord",
-          "greek": "chut (Hebrew)",
-          "transliteration": "Cord",
+          "greek": "Hebrew: חוּט (chut)",
+          "transliteration": "chut",
           "translatedAs": "A thread or rope",
           "meaning": "A thread or rope. A single thread breaks easily; a three-strand cord is very difficult to break. The metaphor applies to relationships strengthened by a third element (often interpreted as God).",
           "significance": "4:12"
@@ -961,14 +976,14 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "The Powerless in Antiquity",
               "note": "Ancient Near Eastern societies had stark power hierarchies. Slaves, debt-servants, and conquered peoples had few legal protections. Qoheleth's empathy for the powerless was not universal among ancient writers."
             }
           ],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The observation that the oppressed have no comforter while their oppressors hold power describes structural injustice that persists across millennia.",
-            "now": "The observation that the oppressed have no comforter while their oppressors hold power describes structural injustice that persists across millennia."
+            "then": "In the ancient Near East, the powerless -- slaves, the poor, conquered peoples -- often had no one to speak up for them.",
+            "now": "Systemic injustice still leaves many without an advocate. Qoheleth's grief over the oppressed invites readers to become the comforters he could not find."
           }
         },
         {
@@ -992,13 +1007,13 @@
         {
           "number": 4,
           "text": "Then I saw all the labor and achievement that is the envy of a man’s neighbor. This also is vanity and a striving after wind.",
-          "explainer": "He observes that skill and achievement are motivated by envy of one's neighbor. Competition drives productivity, but the motive (rivalry) is vanity and chasing the wind.",
+          "explainer": "Qoheleth looks beneath human ambition and finds rivalry. Much hard work and skilled achievement, he says, springs from wanting to outdo the neighbor. Effort driven by envy never reaches a finish line, so it too is chasing the wind.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The insight that much human productivity is driven by comparison and envy rather than genuine passion anticipated modern observations about 'keeping up with the Joneses' and social media comparison culture.",
-            "now": "The insight that much human productivity is driven by comparison and envy rather than genuine passion anticipated modern observations about 'keeping up with the Joneses' and social media comparison culture."
+            "then": "Qoheleth noticed that much hard work in his society was driven by rivalry with the neighbors.",
+            "now": "Social media comparison and 'keeping up with the Joneses' push many people to overwork today. The verse invites us to examine why we are working so hard."
           }
         },
         {
@@ -1013,31 +1028,31 @@
         {
           "number": 6,
           "text": "Better is a handful, with quietness, than two handfuls with labor and chasing after wind.",
-          "explainer": "Better one handful with tranquility than two handfuls with toil and chasing the wind. The balanced middle: enough to live on, with peace of mind.",
+          "explainer": "This proverb offers a middle way between the idle fool of verse 5 and the envious overachiever of verse 4. One handful enjoyed in peace beats two handfuls grabbed with stress -- 'enough' with rest is better than more with strain.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse is a direct challenge to hustle culture: contentment with enough is better than exhausting yourself for abundance. 'One handful with rest' is Qoheleth's prescription for work-life balance.",
-            "now": "This verse is a direct challenge to hustle culture: contentment with enough is better than exhausting yourself for abundance. 'One handful with rest' is Qoheleth's prescription for work-life balance."
+            "then": "In a farming and trading economy, Qoheleth contrasted one handful held in peace with two handfuls gained by exhausting toil.",
+            "now": "This challenges 'hustle culture': having enough with rest can be better than having more with constant stress."
           }
         },
         {
           "number": 7,
           "text": "Then I returned and saw vanity under the sun.",
-          "explainer": "He turns to observe another vanity: a person completely alone, with no companion, child, or sibling, yet endlessly working without asking 'For whom am I working?'",
+          "explainer": "Qoheleth turns to look at yet another kind of emptiness under the sun. This short verse sets up the scene that follows: the lonely, driven worker of verse 8.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The lonely workaholic -- someone so consumed by work they never ask who benefits from it -- is a recognizable modern archetype. Qoheleth identifies this pattern 3,000 years ago.",
-            "now": "The lonely workaholic -- someone so consumed by work they never ask who benefits from it -- is a recognizable modern archetype. Qoheleth identifies this pattern 3,000 years ago."
+            "then": "In a culture built around family and heirs, a man who worked endlessly with no one to inherit was a striking picture of futility.",
+            "now": "The lonely workaholic is a familiar figure today. The passage invites us to ask who our work is really for."
           }
         },
         {
           "number": 8,
           "text": "There is one who is alone, and he has neither son nor brother. There is no end to all of his labor, neither are his eyes satisfied with wealth. “For whom then, do I labor, and deprive my soul of enjoyment?” This also is vanity. Yes, it is a miserable business.",
-          "explainer": "This solitary worker never asks 'For whom am I depriving myself of pleasure?' This too is vanity -- a miserable business. Unexamined workaholism robs life of its gifts.",
+          "explainer": "Here is a man with no son or brother -- no one to share his life or inherit his wealth -- yet he never stops working and never feels he has enough. Only belatedly does he ask, 'For whom then, do I labor, and deprive my soul of enjoyment?' Wealth with no one to share it is a miserable business.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1046,13 +1061,13 @@
         {
           "number": 9,
           "text": "Two are better than one, because they have a good reward for their labor.",
-          "explainer": "The famous declaration: two are better than one, because they have a good return for their labor. Partnership multiplies results.",
+          "explainer": "After describing a lonely man who works endlessly with no one to share it (4:8), the Teacher declares that two are better than one. Partnership multiplies the reward of hard work, and the next verses show how companions help, warm, and protect each other.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse is often quoted at weddings, but its original context is broader: any partnership -- marriage, friendship, business -- produces better results than solitary effort.",
-            "now": "This verse is often quoted at weddings, but its original context is broader: any partnership -- marriage, friendship, business -- produces better results than solitary effort."
+            "then": "Survival in the ancient world often depended on partners -- in farming, travel, trade, and defense.",
+            "now": "Often read at weddings, this verse applies to any partnership -- marriage, friendship, or teamwork. Life usually goes better with others than alone."
           }
         },
         {
@@ -1071,7 +1086,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Sharing Warmth at Night",
               "note": "Without central heating, sharing body warmth was essential during cold nights. Travelers, soldiers, and shepherds routinely slept together for warmth. The verse has practical, not just romantic, application."
             }
           ],
@@ -1094,14 +1109,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The 'threefold cord' is one of the Bible's most frequently quoted images at weddings. Its application extends to any close relationship strengthened by a third binding element -- shared faith, purpose, or commitment.",
-            "now": "The 'threefold cord' is one of the Bible's most frequently quoted images at weddings. Its application extends to any close relationship strengthened by a third binding element -- shared faith, purpose, or commitment."
+            "then": "A rope of three twisted strands was far stronger than a single thread -- a familiar sight in daily life.",
+            "now": "Couples and friends often see the third strand as God or a shared commitment. In context it celebrates the strength of people standing together."
           }
         },
         {
           "number": 13,
           "text": "Better is a poor and wise youth than an old and foolish king who doesn’t know how to receive admonition any more.",
-          "explainer": "Better a poor but wise youth than an old and foolish king who no longer accepts advice. Wisdom matters more than position, and age does not guarantee wisdom.",
+          "explainer": "A short story about power begins. A poor young man with wisdom is better off than an aging king who has stopped listening to advice. Position and age mean little once someone becomes unteachable.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1114,8 +1129,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "The ancient world had several examples of prisoners who became rulers (Joseph in Egypt, Daniel in Babylon). Social mobility was rare but not impossible, making such rises dramatic."
+              "title": "From Prison to Power",
+              "note": "Ancient stories told of dramatic rises from prison or poverty -- Joseph, for example, went from an Egyptian prison to second-in-command of Egypt (Genesis 41). Such rises were rare, which made them memorable."
             }
           ],
           "crossReferences": [],
@@ -1129,14 +1144,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The fickleness of public opinion is timeless. One generation's hero becomes the next generation's forgotten figure. Political popularity is among the most fleeting forms of success.",
-            "now": "The fickleness of public opinion is timeless. One generation's hero becomes the next generation's forgotten figure. Political popularity is among the most fleeting forms of success."
+            "then": "Qoheleth watched crowds rush to follow a new young ruler and abandon the old king.",
+            "now": "Public opinion still shifts quickly. Today's hero can be forgotten tomorrow, making popularity one of the most fleeting kinds of success."
           }
         },
         {
           "number": 16,
           "text": "There was no end of all the people, even of all them over whom he was—yet those who come after shall not rejoice in him. Surely this also is vanity and a chasing after wind.",
-          "explainer": "There is no end to the people the new leader leads, yet those who come later will not be satisfied with him either. This too is vanity and chasing the wind.",
+          "explainer": "The story ends sourly. The new young king draws endless crowds, but later generations will not cheer for him either. Popularity always moves on to the next person, making even political success a chase after wind.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1154,30 +1169,30 @@
           "Wealth's inability to satisfy",
           "Simple enjoyment as God's gift"
         ],
-        "contextInBook": "Chapter 5 moves from observation to instruction. For the first time, Qoheleth directly addresses God-fearers about worship and vows. The wealth critique deepens chapters 2's experiment -- even permanent wealth ownership fails to satisfy."
+        "contextInBook": "Chapter 5 moves from observation to instruction. For the first time, Qoheleth directly addresses God-fearers about worship and vows. The wealth critique deepens chapter 2's experiment -- even secure, lasting wealth fails to satisfy."
       },
       "wordStudies": [
         {
           "id": "vow",
-          "greek": "neder (Hebrew)",
-          "transliteration": "Vow",
-          "translatedAs": "A voluntary promise made to God, often conditional",
+          "greek": "Hebrew: נֶדֶר (neder)",
+          "transliteration": "neder",
+          "translatedAs": "vow",
           "meaning": "A voluntary promise made to God, often conditional ('If you do X, I will do Y'). Once made, vows were considered absolutely binding. Better not to vow than to vow and not fulfill.",
           "significance": "5:4"
         },
         {
           "id": "dream",
-          "greek": "chalom (Hebrew)",
-          "transliteration": "Dream",
+          "greek": "Hebrew: חֲלוֹם (chalom)",
+          "transliteration": "chalom",
           "translatedAs": "Both literal dreams and metaphorical fantasies",
           "meaning": "Both literal dreams and metaphorical fantasies. As too much work produces dreams (anxiety dreams), too many words produce foolish speech.",
           "significance": "5:3"
         },
         {
           "id": "portion",
-          "greek": "cheleq (Hebrew)",
-          "transliteration": "Portion",
-          "translatedAs": "Allotted share -- appears again as the positive co",
+          "greek": "Hebrew: חֵלֶק (cheleq)",
+          "transliteration": "cheleq",
+          "translatedAs": "portion, allotted share",
           "meaning": "Allotted share -- appears again as the positive counterpart to 'hevel.' Our 'portion' (daily enjoyment) is God's gift, even when lasting 'profit' is denied.",
           "significance": "5:18"
         }
@@ -1186,19 +1201,19 @@
         {
           "number": 1,
           "text": "Guard your steps when you go to God’s house; for to draw near to listen is better than to give the sacrifice of fools, for they don’t know that they do evil.",
-          "explainer": "Guard your steps when you go to the house of God. Draw near to listen rather than offer the sacrifice of fools, who do not even know they are doing evil.",
+          "explainer": "In Hebrew Bibles this is 4:17. Qoheleth now gives advice about worship: approach God's house carefully, ready to listen and obey. Offering sacrifices thoughtlessly while ignoring what God says is what fools do -- and they don't even realize it is wrong.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The warning against mindless religious ritual applies to any era's worship. Going through religious motions without genuine attention is the 'sacrifice of fools.'",
-            "now": "The warning against mindless religious ritual applies to any era's worship. Going through religious motions without genuine attention is the 'sacrifice of fools.'"
+            "then": "Israelites brought sacrifices to the temple, and some did so carelessly, without listening to God.",
+            "now": "Going through religious routines without real attention to God is still a danger. Worship begins with listening."
           }
         },
         {
           "number": 2,
           "text": "Don’t be rash with your mouth, and don’t let your heart be hasty to utter anything before God; for God is in heaven, and you on earth. Therefore let your words be few.",
-          "explainer": "Do not be hasty with your mouth or let your heart rush to utter anything before God. God is in heaven and you are on earth, so let your words be few.",
+          "explainer": "Prayer is not a place for rushed, careless words. Because God is in heaven and we are on earth, the fitting posture is humility -- fewer words, chosen with care. Jesus gave similar advice against babbling prayers (Matthew 6:7).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1212,14 +1227,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The link between busyness and anxiety dreams resonates with modern sleep research: stress and overstimulation produce disturbed sleep. Likewise, talking too much leads to saying things we regret.",
-            "now": "The link between busyness and anxiety dreams resonates with modern sleep research: stress and overstimulation produce disturbed sleep. Likewise, talking too much leads to saying things we regret."
+            "then": "Qoheleth compared dreams brought on by many worries to the foolish talk that comes from too many words.",
+            "now": "Stress still disturbs our sleep, and talking too much still leads to words we regret -- especially in promises to God."
           }
         },
         {
           "number": 4,
           "text": "When you vow a vow to God, don’t defer to pay it; for he has no pleasure in fools. Pay that which you vow.",
-          "explainer": "When you make a vow to God, do not delay in fulfilling it. He takes no pleasure in fools. Fulfill your vow. A promise to God is supremely serious.",
+          "explainer": "Qoheleth applies the point to vows -- voluntary promises to God, often made in times of need. Once made, a vow should be kept promptly; putting it off treats God like someone who can be stalled, which is what fools do. Compare Deuteronomy 23:21.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1237,7 +1252,7 @@
         {
           "number": 6,
           "text": "Don’t allow your mouth to lead you into sin. Don’t protest before the messenger that this was a mistake. Why should God be angry at your voice, and destroy the work of your hands?",
-          "explainer": "Do not let your mouth lead your body into sin, and do not tell the temple messenger it was a mistake. Why should God be angry at your words and destroy the work of your hands?",
+          "explainer": "Words can drag the whole person into sin. If you break a vow, don't excuse it to 'the messenger' -- probably the priest or temple official -- as an innocent mistake. Careless promises can bring God's displeasure on the work of your hands.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1259,14 +1274,14 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Layers of Officials",
               "note": "Ancient administrative systems were hierarchical -- each official answered to a superior. Corruption at any level affected everyone below. The system protected itself rather than the vulnerable."
             }
           ],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Systemic corruption -- where each level of bureaucracy shields the one above -- is instantly recognizable in modern institutions. Qoheleth describes the same dynamic that produces cover-ups in governments and corporations today.",
-            "now": "Systemic corruption -- where each level of bureaucracy shields the one above -- is instantly recognizable in modern institutions. Qoheleth describes the same dynamic that produces cover-ups in governments and corporations today."
+            "then": "Ancient kingdoms had layers of officials, each answering to and protecting the one above.",
+            "now": "Institutions today can still protect their own at the expense of the vulnerable. Qoheleth tells readers not to be shocked when they see it."
           }
         },
         {
@@ -1286,32 +1301,32 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Research consistently shows that beyond a certain threshold, additional income does not increase happiness. Qoheleth observed this 3,000 years before behavioral economics confirmed it.",
-            "now": "Research consistently shows that beyond a certain threshold, additional income does not increase happiness. Qoheleth observed this 3,000 years before behavioral economics confirmed it."
+            "then": "Qoheleth observed that people who love money never feel they have enough.",
+            "now": "Many people still find that each raise only resets what feels like 'enough.' Contentment has to come from somewhere other than income."
           }
         },
         {
           "number": 11,
           "text": "When goods increase, those who eat them are increased; and what advantage is there to its owner, except to feast on them with his eyes?",
-          "explainer": "As goods increase, so do those who consume them. What benefit is there to the owner except to watch? More wealth attracts more dependents, leaving the owner no better off.",
+          "explainer": "More wealth simply means more people consuming it -- servants, relatives, hangers-on. The owner's only real gain is the pleasure of looking at it. Rising income tends to bring rising expenses, leaving little true advantage.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The observation that wealth attracts 'consumers' (hangers-on, dependents, expenses) describes the modern phenomenon of lifestyle inflation -- expenses rise to match income.",
-            "now": "The observation that wealth attracts 'consumers' (hangers-on, dependents, expenses) describes the modern phenomenon of lifestyle inflation -- expenses rise to match income."
+            "then": "A wealthy household meant more servants, guests, and dependents to feed.",
+            "now": "Today we call it 'lifestyle inflation': as income rises, spending rises to match, and the owner is not much better off."
           }
         },
         {
           "number": 12,
           "text": "The sleep of a laboring man is sweet, whether he eats little or much; but the abundance of the rich will not allow him to sleep.",
-          "explainer": "The sleep of a laborer is sweet whether they eat little or much, but the abundance of the rich will not let them sleep. Wealth brings anxiety; simplicity brings peace.",
+          "explainer": "A tired laborer sleeps well whether supper was large or small. The rich man's 'abundance' -- perhaps an overfull stomach, perhaps a head full of worries about his holdings -- keeps him awake.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The connection between physical labor, simple living, and good sleep -- versus wealth, anxiety, and insomnia -- is confirmed by modern sleep research. Simple living promotes better rest.",
-            "now": "The connection between physical labor, simple living, and good sleep -- versus wealth, anxiety, and insomnia -- is confirmed by modern sleep research. Simple living promotes better rest."
+            "then": "A laborer who worked hard all day slept well, while a rich landowner lay awake over his holdings.",
+            "now": "Worry about money and possessions still steals sleep. A simpler life can bring a peace that wealth cannot buy."
           }
         },
         {
@@ -1331,8 +1346,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The loss of a lifetime's savings through a failed investment is a timeless tragedy. Modern financial crashes demonstrate that no wealth is truly secure.",
-            "now": "The loss of a lifetime's savings through a failed investment is a timeless tragedy. Modern financial crashes demonstrate that no wealth is truly secure."
+            "then": "Merchants and landowners could lose everything in a bad venture, leaving nothing for their children.",
+            "now": "Market crashes and failed businesses still wipe out savings. No earthly wealth is perfectly secure."
           }
         },
         {
@@ -1347,7 +1362,7 @@
         {
           "number": 16,
           "text": "This also is a grievous evil, that in all points as he came, so shall he go. And what profit does he have who labors for the wind?",
-          "explainer": "This is a grievous evil: as they came, so they go. What profit do they gain who toil for the wind? The same question from 1:3 echoes again.",
+          "explainer": "The point of verse 15 sinks in: leaving the world as empty-handed as we entered is 'a grievous evil' for anyone who lived only to accumulate. Working 'for the wind' means pouring a life into something that cannot be held.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1361,8 +1376,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The wealthy person eating in darkness, frustrated and angry, is a powerful image of success without satisfaction. Material comfort does not guarantee emotional or spiritual well-being.",
-            "now": "The wealthy person eating in darkness, frustrated and angry, is a powerful image of success without satisfaction. Material comfort does not guarantee emotional or spiritual well-being."
+            "then": "Qoheleth pictured the hoarder eating 'in darkness,' surrounded by frustration, illness, and anger.",
+            "now": "Material comfort still does not guarantee peace. A person can have plenty and be miserable inside."
           }
         },
         {
@@ -1391,8 +1406,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "When genuinely engaged in joyful activity, people do not fixate on life's brevity. 'Flow states' -- complete absorption in meaningful activity -- match Qoheleth's description of God-given gladness.",
-            "now": "When genuinely engaged in joyful activity, people do not fixate on life's brevity. 'Flow states' -- complete absorption in meaningful activity -- match Qoheleth's description of God-given gladness."
+            "then": "Qoheleth saw that someone given God's gift of joy was too absorbed in it to brood over life's shortness.",
+            "now": "When we are absorbed in meaningful work and love, worry about life's brevity fades -- something many people experience as a gift."
           }
         }
       ]
@@ -1412,26 +1427,26 @@
       "wordStudies": [
         {
           "id": "evil",
-          "greek": "ra'ah (Hebrew)",
-          "transliteration": "Evil",
+          "greek": "Hebrew: רָעָה (ra'ah)",
+          "transliteration": "ra'ah",
           "translatedAs": "Something bad, harmful, or grievous",
           "meaning": "Something bad, harmful, or grievous. Not necessarily moral evil but experiential misery -- a condition that causes suffering.",
           "significance": "6:1"
         },
         {
           "id": "stillborn",
-          "greek": "nephel (Hebrew)",
-          "transliteration": "Stillborn",
+          "greek": "Hebrew: נֵפֶל (nefel)",
+          "transliteration": "nefel",
           "translatedAs": "A miscarriage or stillborn child",
           "meaning": "A miscarriage or stillborn child. The comparison is shocking: a child who never breathed is better off than a wealthy person who cannot enjoy their wealth.",
           "significance": "6:3"
         },
         {
           "id": "appetite",
-          "greek": "nephesh (Hebrew)",
-          "transliteration": "Appetite",
+          "greek": "Hebrew: נֶפֶשׁ (nefesh)",
+          "transliteration": "nefesh",
           "translatedAs": "Soul, appetite, desire",
-          "meaning": "Soul, appetite, desire. 'The appetite is not satisfied' -- literally the soul is never full. Human desire has infinite capacity that finite pleasures cannot fill.",
+          "meaning": "Soul, appetite, desire. 'The appetite is not filled' -- literally the soul is never full. Human desire has infinite capacity that finite pleasures cannot fill.",
           "significance": "6:7"
         }
       ],
@@ -1453,8 +1468,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The condition of having everything yet enjoying nothing -- clinical anhedonia, or simply the inability to be present -- is increasingly recognized in modern psychology. Wealth without well-being is a genuine affliction.",
-            "now": "The condition of having everything yet enjoying nothing -- clinical anhedonia, or simply the inability to be present -- is increasingly recognized in modern psychology. Wealth without well-being is a genuine affliction."
+            "then": "Wealth and honor were seen as God's blessings, yet Qoheleth saw people who had them but could not enjoy them, and strangers consumed it all.",
+            "now": "Having everything yet enjoying nothing is still common. The ability to enjoy what we have is itself a gift money cannot buy."
           }
         },
         {
@@ -1464,7 +1479,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Children, Long Life, Burial",
               "note": "In the ancient world, many children and long life were the ultimate blessings. A proper burial was essential for honor. Qoheleth strips away all three blessings and says even a stillborn -- the ultimate tragedy -- fares better than one who lives without satisfaction."
             }
           ],
@@ -1474,7 +1489,7 @@
         {
           "number": 4,
           "text": "for it comes in vanity, and departs in darkness, and its name is covered with darkness.",
-          "explainer": "The stillborn comes in vanity and departs in darkness; its name is covered in darkness. It existed only as a shadow.",
+          "explainer": "This describes the stillborn child of verse 3. It arrives and leaves without ever really living -- 'in darkness,' unnamed and unremembered. Qoheleth chooses this saddest of images to show how empty a long life without satisfaction can be.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1488,8 +1503,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The shocking claim that nonexistence is preferable to unfulfilled existence raises deep questions about what constitutes a good life. Quality of experience matters more than quantity of possessions.",
-            "now": "The shocking claim that nonexistence is preferable to unfulfilled existence raises deep questions about what constitutes a good life. Quality of experience matters more than quantity of possessions."
+            "then": "Qoheleth used the stillborn child -- a deep sorrow in his culture -- to make a startling point: some lives are so unfulfilled they seem worse than never living.",
+            "now": "The verse pushes readers to ask what makes a life good. Gratitude and relationships matter more than possessions or long years."
           }
         },
         {
@@ -1522,13 +1537,13 @@
         {
           "number": 9,
           "text": "Better is the sight of the eyes than the wandering of the desire. This also is vanity and a chasing after wind.",
-          "explainer": "Better what the eyes can see than the wandering of desire. This too is vanity and chasing the wind. Appreciate what you have rather than longing for what you don't.",
+          "explainer": "Enjoying what is actually in front of you is better than letting desire wander after what you don't have. Endless craving, Qoheleth says, is just another way of chasing the wind.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The contrast between enjoying what's present versus chasing desire maps directly onto modern mindfulness teaching: be present with what is rather than anxious about what might be.",
-            "now": "The contrast between enjoying what's present versus chasing desire maps directly onto modern mindfulness teaching: be present with what is rather than anxious about what might be."
+            "then": "Qoheleth contrasted enjoying what one could see and hold with endless longing for more.",
+            "now": "This fits modern teaching on gratitude and contentment: appreciating what is in front of us beats always chasing what we lack."
           }
         },
         {
@@ -1557,8 +1572,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The twin uncertainties -- not knowing what is truly good for us and not knowing the future -- are the foundations of human anxiety in every era. Ecclesiastes refuses to offer false certainty about either.",
-            "now": "The twin uncertainties -- not knowing what is truly good for us and not knowing the future -- are the foundations of human anxiety in every era. Ecclesiastes refuses to offer false certainty about either."
+            "then": "Qoheleth admitted that no one could know what was truly best for them or what would happen after their death.",
+            "now": "These uncertainties still drive much of our anxiety. Ecclesiastes offers no false certainty but invites us to trust God with what we cannot know."
           }
         }
       ]
@@ -1578,26 +1593,26 @@
       "wordStudies": [
         {
           "id": "reputation",
-          "greek": "shem (Hebrew)",
-          "transliteration": "Reputation",
+          "greek": "Hebrew: שֵׁם (shem)",
+          "transliteration": "shem",
           "translatedAs": "Name, reputation",
           "meaning": "Name, reputation. A good name (shem tov) was considered the most valuable possession in ancient Israel -- more valuable than physical wealth or sensory pleasure.",
           "significance": "7:1"
         },
         {
           "id": "righteous",
-          "greek": "tsaddiq (Hebrew)",
-          "transliteration": "Righteous",
+          "greek": "Hebrew: צַדִּיק (tsaddiq)",
+          "transliteration": "tsaddiq",
           "translatedAs": "Righteous, just",
           "meaning": "Righteous, just. Qoheleth shockingly advises against being 'too righteous' -- self-righteous perfectionism is as dangerous as wickedness.",
           "significance": "7:16"
         },
         {
           "id": "snare",
-          "greek": "metsodim (Hebrew)",
-          "transliteration": "Snare",
+          "greek": "Hebrew: מְצוֹדִים (metsodim)",
+          "transliteration": "metsodim",
           "translatedAs": "Hunting nets or traps",
-          "meaning": "Hunting nets or traps. The woman 'whose heart is snares and nets' represents folly personified -- not a misogynistic statement but a wisdom tradition metaphor (see Proverbs 7).",
+          "meaning": "Hunting nets or traps. The woman 'whose heart is snares and traps' represents folly personified -- not a misogynistic statement but a wisdom tradition metaphor (see Proverbs 7).",
           "significance": "7:26"
         }
       ],
@@ -1605,7 +1620,7 @@
         {
           "number": 1,
           "text": "A good name is better than fine perfume; and the day of death better than the day of one’s birth.",
-          "explainer": "A good name is better than fine perfume, and the day of death better than the day of birth. Reputation outlasts luxury; life's end reveals its meaning more than its beginning.",
+          "explainer": "A good reputation is worth more than expensive perfume, because character lasts while luxury fades. Surprisingly, the day of death is called better than the day of birth: life's end reveals its meaning and character more than its beginning does.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1614,13 +1629,13 @@
         {
           "number": 2,
           "text": "It is better to go to the house of mourning than to go to the house of feasting: for that is the end of all men, and the living should take this to heart.",
-          "explainer": "Better to go to a house of mourning than a house of feasting, for death is the end of all people, and the living should take this to heart.",
+          "explainer": "This sounds backwards, but Qoheleth means that a funeral teaches what a party cannot. Death is everyone's destination, and facing it honestly helps the living sort out what really matters.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Attending funerals teaches us more about life than attending parties. Confronting mortality produces wisdom; avoiding it produces shallowness. Modern culture's death-avoidance makes this advice especially relevant.",
-            "now": "Attending funerals teaches us more about life than attending parties. Confronting mortality produces wisdom; avoiding it produces shallowness. Modern culture's death-avoidance makes this advice especially relevant."
+            "then": "In ancient Israel, mourning lasted days, and visitors sat with the bereaved, facing death together.",
+            "now": "Funerals still teach more about life than parties do. In a culture that avoids talking about death, this advice is especially relevant."
           }
         },
         {
@@ -1635,13 +1650,13 @@
         {
           "number": 4,
           "text": "The heart of the wise is in the house of mourning; but the heart of fools is in the house of mirth.",
-          "explainer": "The heart of the wise is in the house of mourning; the heart of fools is in the house of pleasure. Where your attention goes reveals your character.",
+          "explainer": "The wise let life's hard realities shape them, while fools keep looking for the next good time. The 'house of mourning' is not a call to gloominess but to taking life seriously.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The preference for depth over distraction, contemplation over entertainment, marks the difference between wisdom and folly in every era.",
-            "now": "The preference for depth over distraction, contemplation over entertainment, marks the difference between wisdom and folly in every era."
+            "then": "Qoheleth contrasted the wise, who thought seriously about life and death, with fools who lived for the next feast.",
+            "now": "Constant entertainment makes it easy to avoid reflection. The wise make room for serious thought, even when it is uncomfortable."
           }
         },
         {
@@ -1692,19 +1707,19 @@
         {
           "number": 10,
           "text": "Don’t say, “Why were the former days better than these?” For you do not ask wisely about this.",
-          "explainer": "Do not ask 'Why were the old days better than these?' This question is not prompted by wisdom. Nostalgia distorts the past and blinds us to the present.",
+          "explainer": "Do not ask 'Why were the former days better than these?' This question is not prompted by wisdom. Nostalgia distorts the past and blinds us to the present.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Every generation believes the previous one was better. Qoheleth dismisses this as unwise -- the 'good old days' were not as good as memory suggests, and such thinking prevents engagement with the present.",
-            "now": "Every generation believes the previous one was better. Qoheleth dismisses this as unwise -- the 'good old days' were not as good as memory suggests, and such thinking prevents engagement with the present."
+            "then": "Even in Qoheleth's day people longed for 'the good old days.'",
+            "now": "Every generation tends to idealize the past. Nostalgia can keep us from facing and serving the present well."
           }
         },
         {
           "number": 11,
           "text": "Wisdom is as good as an inheritance. Yes, it is more excellent for those who see the sun.",
-          "explainer": "Wisdom is good with an inheritance -- an advantage for those who see the sun. Wisdom combined with resources provides real benefit to the living.",
+          "explainer": "Wisdom is a good thing to have -- the Hebrew can mean 'as good as' or 'together with' an inheritance. Either way, it benefits 'those who see the sun,' meaning the living, by helping them use what they have well.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1713,7 +1728,7 @@
         {
           "number": 12,
           "text": "For wisdom is a defense, even as money is a defense; but the excellency of knowledge is that wisdom preserves the life of him who has it.",
-          "explainer": "Wisdom is a shelter, as money is a shelter, but the advantage of knowledge is this: wisdom preserves the life of its possessor. Wealth protects temporarily; wisdom protects fundamentally.",
+          "explainer": "Both wisdom and money offer a kind of 'shade' -- protection from life's harsh sun. But wisdom has an extra advantage: it helps keep its owner alive, guiding choices that money alone cannot buy.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1727,8 +1742,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The serenity prayer's wisdom -- accepting what cannot be changed -- finds its ancient roots here. Some situations are beyond human repair, and wisdom includes recognizing this.",
-            "now": "The serenity prayer's wisdom -- accepting what cannot be changed -- finds its ancient roots here. Some situations are beyond human repair, and wisdom includes recognizing this."
+            "then": "Qoheleth taught that some 'crooked' things in life come from God's hand and cannot be straightened by human effort.",
+            "now": "The well-known Serenity Prayer echoes this idea: accepting what cannot be changed is part of wisdom."
           }
         },
         {
@@ -1765,8 +1780,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The warning against being 'overly righteous' speaks to religious legalism in every era -- the tendency to add rules until the burden becomes unbearable and faith becomes joyless.",
-            "now": "The warning against being 'overly righteous' speaks to religious legalism in every era -- the tendency to add rules until the burden becomes unbearable and faith becomes joyless."
+            "then": "Qoheleth warned against showy, extreme righteousness and overconfidence in one's own wisdom, which could lead to ruin.",
+            "now": "This speaks to legalism and self-righteousness in any era -- piling up rules or certainty until faith becomes harsh and joyless."
           }
         },
         {
@@ -1813,8 +1828,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In the age of social media, the advice not to take every comment personally is more relevant than ever. Not every opinion deserves an emotional response.",
-            "now": "In the age of social media, the advice not to take every comment personally is more relevant than ever. Not every opinion deserves an emotional response."
+            "then": "In a household with servants, a master might overhear himself being cursed behind his back.",
+            "now": "Online comments and workplace gossip make this advice timely: not every criticism deserves our attention or a response."
           }
         },
         {
@@ -1834,8 +1849,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The wisest recognition is knowing the limits of your own wisdom. Socrates' 'I know that I know nothing' echoes Qoheleth's discovery centuries later.",
-            "now": "The wisest recognition is knowing the limits of your own wisdom. Socrates' 'I know that I know nothing' echoes Qoheleth's discovery centuries later."
+            "then": "Though famed for wisdom, Qoheleth admitted that true wisdom remained beyond his reach.",
+            "now": "Knowing the limits of our own understanding is still a mark of wisdom -- the same insight later associated with the Greek philosopher Socrates."
           }
         },
         {
@@ -1850,7 +1865,7 @@
         {
           "number": 25,
           "text": "I turned around, and my heart sought to know and to search out, and to seek wisdom and the scheme of things, and to know that wickedness is stupidity, and that foolishness is madness.",
-          "explainer": "He applied his mind to know, search out, and seek wisdom and reason -- and to understand the wickedness of folly and the foolishness of madness.",
+          "explainer": "Qoheleth renews his search with full energy, trying to find the 'scheme of things' -- the reasoning behind life. Part of what he wants to show is that wickedness is not clever but stupid, and that folly is a kind of madness.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1859,7 +1874,7 @@
         {
           "number": 26,
           "text": "I find more bitter than death the woman whose heart is snares and traps, whose hands are chains. Whoever pleases God shall escape from her; but the sinner will be ensnared by her.",
-          "explainer": "He finds something more bitter than death: the woman whose heart is traps and nets, whose hands are chains. The one who pleases God escapes her; the sinner is captured.",
+          "explainer": "Echoing Proverbs' warnings about the seductive woman (Proverbs 5-7), Qoheleth describes a relationship that traps like a hunter's net. Many interpreters also see her as a picture of Folly itself. Those who please God escape; the one who drifts from God gets caught.",
           "annotations": [
             {
               "type": "word",
@@ -1876,7 +1891,7 @@
         {
           "number": 27,
           "text": "“Behold, I have found this,” says the Preacher, “to one another, to find out the scheme;",
-          "explainer": "Qoheleth says: 'Look, this is what I have discovered, adding one thing to another to find a pattern.' He is building his case piece by piece.",
+          "explainer": "Qoheleth says: 'Behold, I have found this … to one another, to find out the scheme.' He is building his case piece by piece.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1885,12 +1900,12 @@
         {
           "number": 28,
           "text": "which my soul still seeks; but I have not found. I have found one man among a thousand; but I have not found a woman among all those.",
-          "explainer": "While still searching and not finding: he found one upright man among a thousand but not one upright woman among them all. Among all people, genuine integrity is extremely rare.",
+          "explainer": "His search for genuine uprightness came up nearly empty -- one man in a thousand, and no woman. Verse 29 widens the point: God made people upright, but all have gone their own way, so true integrity is rare in everyone.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "This verse reflects ancient patriarchal perspectives and the wisdom tradition's warnings about seduction. Many interpreters note that the 'one in a thousand' language is about human nature in general -- true integrity is vanishingly rare regardless of gender."
+              "title": "Reading a Hard Verse",
+              "note": "This verse reflects ancient patriarchal perspectives and the wisdom tradition's warnings about seduction. Many interpreters note that the 'one man among a thousand' language is about human nature in general -- true integrity is vanishingly rare regardless of gender."
             }
           ],
           "crossReferences": [],
@@ -1904,8 +1919,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The gap between how humans were made (upright) and how they live (scheming) is Qoheleth's version of the doctrine of the Fall. Original simplicity has been replaced by self-destructive complexity.",
-            "now": "The gap between how humans were made (upright) and how they live (scheming) is Qoheleth's version of the doctrine of the Fall. Original simplicity has been replaced by self-destructive complexity."
+            "then": "Qoheleth concluded that God made people upright, but humans have invented many crooked schemes.",
+            "now": "Many readers hear an echo of Genesis 3: our deepest problems come not from how God made us but from our own choices."
           }
         }
       ]
@@ -1925,16 +1940,16 @@
       "wordStudies": [
         {
           "id": "authority",
-          "greek": "shilton (Hebrew)",
-          "transliteration": "Authority",
+          "greek": "Hebrew: שִׁלְטוֹן (shilton)",
+          "transliteration": "shilton",
           "translatedAs": "Dominion, mastery, authority",
           "meaning": "Dominion, mastery, authority. No human has authority over the wind (breath/spirit) or the day of death. Ultimate power belongs only to God.",
           "significance": "8:8"
         },
         {
           "id": "sentence",
-          "greek": "pitgam (Hebrew)",
-          "transliteration": "Sentence",
+          "greek": "Hebrew: פִּתְגָם (pitgam)",
+          "transliteration": "pitgam",
           "translatedAs": "A decree or verdict, possibly a Persian loanword",
           "meaning": "A decree or verdict, possibly a Persian loanword. When punishment for evil is not swiftly executed, people are emboldened to do more evil.",
           "significance": "8:11"
@@ -1944,7 +1959,7 @@
         {
           "number": 1,
           "text": "Who is like the wise man? And who knows the interpretation of a thing? A man’s wisdom makes his face shine, and the hardness of his face is changed.",
-          "explainer": "Who is like the wise person? Who knows the interpretation of things? Wisdom brightens the face and softens its harshness. Wisdom transforms a person's entire bearing.",
+          "explainer": "Wisdom shows on a person's face. Someone who understands how things work, especially in tense dealings with authority, carries a softened, brightened expression rather than a hard, defiant one. The next verses apply this to life at the king's court.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1957,7 +1972,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Oaths of Loyalty",
               "note": "In ancient monarchies, oaths of loyalty to the king were sworn before God. Breaking these oaths was both political treason and religious sin."
             }
           ],
@@ -1967,7 +1982,7 @@
         {
           "number": 3,
           "text": "Don’t be hasty to go out of his presence. Don’t persist in an evil thing, for he does whatever pleases him,",
-          "explainer": "Do not be in a hurry to leave the king's presence. Do not persist in a bad cause, for the king can do whatever he pleases. Know when to retreat from power.",
+          "explainer": "At court, don't storm out of the king's presence in anger, and don't dig in on a losing cause. A ruler can do as he pleases, so wisdom means knowing when to step back rather than provoking him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1985,7 +2000,7 @@
         {
           "number": 5,
           "text": "Whoever keeps the commandment shall not come to harm, and his wise heart will know the time and procedure.",
-          "explainer": "Whoever keeps the king's command will experience no harm. The wise heart knows the proper time and procedure for every matter.",
+          "explainer": "Obeying the king's command usually keeps a person out of trouble. Better still, a wise person senses the right 'time and procedure' -- when and how to speak or act -- echoing the 'time for everything' of chapter 3.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2012,7 +2027,7 @@
         {
           "number": 8,
           "text": "There is no man who has power over the spirit to contain the spirit; neither does he have power over the day of death. There is no discharge in war; neither shall wickedness deliver those who practice it.",
-          "explainer": "No one has power over the wind to contain it, and no one has power over the day of death. There is no discharge in war, and wickedness will not rescue those who practice it.",
+          "explainer": "The Hebrew word ruach can mean 'wind,' 'breath,' or 'spirit.' No one can hold back the wind or keep their life-breath from leaving at death. Just as soldiers got no discharge mid-battle, no one is released from death -- and wickedness offers no escape either.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2026,19 +2041,19 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The observation that power is often used to harm rather than help describes every political system in history. The abuse of authority is as old as authority itself.",
-            "now": "The observation that power is often used to harm rather than help describes every political system in history. The abuse of authority is as old as authority itself."
+            "then": "Qoheleth saw rulers use their power over others to do them harm.",
+            "now": "Abuse of power still shows up in politics, workplaces, and homes. Naming it honestly is the first step in resisting it."
           }
         },
         {
           "number": 10,
           "text": "So I saw the wicked buried. Indeed they came also from holiness. They went and were forgotten in the city where they did this. This also is vanity.",
-          "explainer": "He saw the wicked buried -- they used to come and go from the holy place and receive praise in the city where they did evil. This too is vanity.",
+          "explainer": "The Hebrew here is difficult. As the WEB reads it, Qoheleth watched wicked people who had frequented the holy place receive burial -- and then be forgotten. Some manuscripts read 'praised' instead of 'forgotten,' meaning the wicked were celebrated in the very city where they did wrong. Either way, it is vanity.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "Wicked people receiving honorable burials and posthumous praise while their victims went unremembered was a common and bitter observation in the ancient world."
+              "title": "Honored Burials of the Wicked",
+              "note": "Honorable burial was a mark of respect in the ancient world. It was a bitter but common sight to see wrongdoers buried with honor -- and, in one reading of this verse, praised -- while the harm they did was overlooked."
             }
           ],
           "crossReferences": [],
@@ -2047,19 +2062,19 @@
         {
           "number": 11,
           "text": "Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.",
-          "explainer": "Because the sentence against an evil deed is not executed quickly, the hearts of people are fully set on doing evil. Delayed justice emboldens wrongdoing.",
+          "explainer": "When punishment for wrongdoing is slow in coming, people conclude they can get away with it, and their hearts grow bold to do more evil. Delayed justice doesn't just fail victims -- it encourages the next offense.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The relationship between delayed punishment and increased crime is a principle recognized in modern criminology. Swift, certain consequences deter more effectively than severe but delayed ones.",
-            "now": "The relationship between delayed punishment and increased crime is a principle recognized in modern criminology. Swift, certain consequences deter more effectively than severe but delayed ones."
+            "then": "When courts were slow to punish crime, wrongdoers felt free to continue.",
+            "now": "Many still observe that slow or uncertain justice emboldens wrongdoing. Fair, timely consequences matter for a healthy society."
           }
         },
         {
           "number": 12,
           "text": "Though a sinner commits crimes a hundred times, and lives long, yet surely I know that it will be better with those who fear God, who are reverent before him.",
-          "explainer": "Although a sinner does evil a hundred times and prolongs their life, Qoheleth still knows it will go well with those who fear God, who are reverent before Him.",
+          "explainer": "Even though Qoheleth has seen sinners commit crimes 'a hundred times' and still live long, he holds firmly to what he knows: in the end, things will go well for those who live in reverent awe of God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2068,7 +2083,7 @@
         {
           "number": 13,
           "text": "But it shall not be well with the wicked, neither shall he lengthen days like a shadow; because he doesn’t fear God.",
-          "explainer": "It will not go well with the wicked, whose days will not lengthen like a shadow, because they do not fear God. Faith asserts what experience alone cannot prove.",
+          "explainer": "The other side of the same conviction: the wicked will not ultimately prosper. Their days pass like a shadow because they refuse to fear God. Qoheleth states this as faith, even though his observations seem to contradict it (verse 14).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2082,8 +2097,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The tension between believing God is just (8:12-13) and observing that life is unfair (8:14) is the central paradox of faith in every generation. Ecclesiastes refuses to resolve it neatly.",
-            "now": "The tension between believing God is just (8:12-13) and observing that life is unfair (8:14) is the central paradox of faith in every generation. Ecclesiastes refuses to resolve it neatly."
+            "then": "Qoheleth believed God is just (verses 12-13), yet he saw righteous people suffer and wicked people thrive.",
+            "now": "Believers today face the same tension. Ecclesiastes doesn't resolve it neatly but models honest faith amid unanswered questions."
           }
         },
         {
@@ -2112,8 +2127,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The honest admission that God's ways are ultimately incomprehensible is not intellectual laziness but intellectual humility. The wisest stance is acknowledging what we cannot know.",
-            "now": "The honest admission that God's ways are ultimately incomprehensible is not intellectual laziness but intellectual humility. The wisest stance is acknowledging what we cannot know."
+            "then": "Even the wisest sage in Israel could not fully understand what God was doing in the world.",
+            "now": "Admitting that God's ways are beyond us is humility, not laziness. It frees us from needing every answer."
           }
         }
       ]
@@ -2133,17 +2148,17 @@
       "wordStudies": [
         {
           "id": "know_nothing",
-          "greek": "einam yod'im me'umah (Hebrew)",
-          "transliteration": "Know nothing",
+          "greek": "Hebrew: אֵינָם יֹדְעִים מְאוּמָה (einam yod'im me'umah)",
+          "transliteration": "einam yod'im me'umah",
           "translatedAs": "The dead have no knowledge, no awareness",
           "meaning": "The dead have no knowledge, no awareness. 'Under the sun' they are completely finished. This is observation, not theology -- from the earthly perspective, death ends all participation.",
           "significance": "9:5"
         },
         {
           "id": "time_and_chance",
-          "greek": "et va-pega (Hebrew)",
-          "transliteration": "Time and chance",
-          "translatedAs": "Time (appointed moment) and chance (occurrence, ac",
+          "greek": "Hebrew: עֵת וָפֶגַע (et vafega)",
+          "transliteration": "et vafega",
+          "translatedAs": "time and chance",
           "meaning": "Time (appointed moment) and chance (occurrence, accident). Life is shaped by both God's timing and unpredictable events. Neither skill nor virtue guarantees outcomes.",
           "significance": "9:11"
         }
@@ -2166,8 +2181,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The claim that death treats everyone identically challenges every system of moral merit. From 'under the sun,' the saint and the sinner end up in the same grave.",
-            "now": "The claim that death treats everyone identically challenges every system of moral merit. From 'under the sun,' the saint and the sinner end up in the same grave."
+            "then": "Israel's religious life distinguished clean from unclean and worshiper from non-worshiper, yet death came to all alike.",
+            "now": "Death still treats everyone the same. From 'under the sun,' saint and sinner share one grave -- which is why Qoheleth urges living well now."
           }
         },
         {
@@ -2187,14 +2202,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The proverb's power comes from the extreme contrast: the most contemptible living thing surpasses the most glorious dead thing. Life itself, however humble, has value that death negates.",
-            "now": "The proverb's power comes from the extreme contrast: the most contemptible living thing surpasses the most glorious dead thing. Life itself, however humble, has value that death negates."
+            "then": "Dogs were despised scavengers in Israel, while lions symbolized strength and royalty.",
+            "now": "Even the humblest life holds possibilities that death ends. As long as there is life, there is hope."
           }
         },
         {
           "number": 5,
           "text": "For the living know that they will die, but the dead don’t know anything, neither do they have any more a reward; for their memory is forgotten.",
-          "explainer": "The living know they will die, but the dead know nothing. They have no further reward, and even their memory is forgotten. From the earthly perspective, death is total cessation.",
+          "explainer": "The living at least know they will die; the dead have no awareness of earthly life, no further rewards, and soon no one remembers them. Qoheleth speaks from what can be seen 'under the sun,' not offering a full teaching on the afterlife.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2208,30 +2223,30 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The absolute finality of death regarding earthly activities is sobering in any era. Whatever we feel passionately about now -- love, anger, ambition -- ceases completely at death.",
-            "now": "The absolute finality of death regarding earthly activities is sobering in any era. Whatever we feel passionately about now -- love, anger, ambition -- ceases completely at death."
+            "then": "Qoheleth observed that the dead no longer share in anything that happens under the sun -- their passions are gone.",
+            "now": "Whatever consumes us now -- love, anger, ambition -- will end. That invites us to invest in what matters most while we can."
           }
         },
         {
           "number": 7,
           "text": "Go your way—eat your bread with joy, and drink your wine with a merry heart; for God has already accepted your works.",
-          "explainer": "Go, eat your bread with joy, and drink your wine with a merry heart, for God has already approved your works. This is the most emphatic enjoyment passage -- it is a command, not just a suggestion.",
+          "explainer": "The Teacher gives a direct command to enjoy life: eat and drink with a glad heart. This is his most emphatic call to enjoyment -- a command, not a mere suggestion -- rooted in the assurance that God has already accepted your works.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The idea that God has 'already approved' our enjoyment contradicts religious guilt about pleasure. Qoheleth says: enjoy without guilt -- God gave you these gifts and wants you to use them.",
-            "now": "The idea that God has 'already approved' our enjoyment contradicts religious guilt about pleasure. Qoheleth says: enjoy without guilt -- God gave you these gifts and wants you to use them."
+            "then": "Bread and wine were the basic food and drink of daily life in Israel, and Qoheleth told his readers to enjoy them gladly.",
+            "now": "Some people feel guilty about enjoying life. Qoheleth says to receive ordinary pleasures with gratitude, as gifts God approves."
           }
         },
         {
           "number": 8,
           "text": "Let your garments be always white, and don’t let your head lack oil.",
-          "explainer": "Let your garments always be white, and let your head lack no oil. Wear festive clothes and anoint yourself -- live as if every day is a celebration.",
+          "explainer": "White garments and oil on the head were signs of festivity in the ancient world. The Teacher urges living each day with gladness, dressed and groomed as if for a celebration, rather than letting life's troubles steal the joy God gives.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "White Clothes and Oil",
               "note": "White garments indicated festive occasions in the ancient Near East. Anointing with oil was a sign of joy and celebration. Qoheleth says: don't save your best for special occasions -- every day of life deserves celebration."
             }
           ],
@@ -2246,14 +2261,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The instruction to enjoy life 'with the wife you love' elevates married companionship as one of life's central goods -- not a consolation prize but the primary way most people experience joy.",
-            "now": "The instruction to enjoy life 'with the wife you love' elevates married companionship as one of life's central goods -- not a consolation prize but the primary way most people experience joy."
+            "then": "In a culture where marriage was central to life, Qoheleth urged husbands to enjoy their days with the wife they love.",
+            "now": "Married companionship remains one of life's richest gifts. The verse encourages investing in and enjoying the people we love."
           }
         },
         {
           "number": 10,
           "text": "Whatever your hand finds to do, do it with your might; for there is no work, nor plan, nor knowledge, nor wisdom, in Sheol, where you are going.",
-          "explainer": "Whatever your hand finds to do, do it with all your might, for in the grave there is no work, planning, knowledge, or wisdom. Work passionately now because death ends all productive activity.",
+          "explainer": "Since Sheol -- the Hebrew name for the realm of the dead -- has no work, planning, or learning, now is the time to act. Throw yourself fully into whatever good task is in front of you while you still can.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2275,8 +2290,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse challenges every meritocracy: success is not purely the result of talent or effort. Random events and timing play enormous roles -- a truth that both humbles the successful and comforts the unsuccessful.",
-            "now": "This verse challenges every meritocracy: success is not purely the result of talent or effort. Random events and timing play enormous roles -- a truth that both humbles the successful and comforts the unsuccessful."
+            "then": "Qoheleth observed that races, battles, and fortunes did not always go to the most capable.",
+            "now": "Success still depends partly on timing and circumstance, not only talent or effort -- a truth that humbles the successful and comforts those who struggle."
           }
         },
         {
@@ -2304,7 +2319,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Ancient Siege Warfare",
               "note": "Ancient siege warfare was devastating. A powerful king with siege engines against a small, poorly defended city was a hopeless mismatch -- making the rescue that follows all the more remarkable."
             }
           ],
@@ -2319,14 +2334,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The poor wise person who saves the day and is promptly forgotten is a pattern repeated throughout history. Society benefits from wisdom but does not reliably honor or remember the wise.",
-            "now": "The poor wise person who saves the day and is promptly forgotten is a pattern repeated throughout history. Society benefits from wisdom but does not reliably honor or remember the wise."
+            "then": "In Qoheleth's story, a poor man saved his city by wisdom, yet no one remembered him.",
+            "now": "Society still benefits from quiet, wise people it never honors. Faithfulness matters even when no one notices."
           }
         },
         {
           "number": 16,
           "text": "Then I said, “Wisdom is better than strength.” Nevertheless the poor man’s wisdom is despised, and his words are not heard.",
-          "explainer": "Wisdom is better than strength, but the poor man's wisdom is despised and his words are not heeded. Wisdom's value is real but socially unrewarded.",
+          "explainer": "Qoheleth draws the lesson of the story: wisdom really is stronger than force -- it saved the city. Yet because the man was poor, people looked down on him and stopped listening once the danger passed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2340,8 +2355,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In an age of social media amplification, the observation that quiet wisdom is drowned out by loud foolishness is especially relevant. Volume and wisdom are rarely correlated.",
-            "now": "In an age of social media amplification, the observation that quiet wisdom is drowned out by loud foolishness is especially relevant. Volume and wisdom are rarely correlated."
+            "then": "Qoheleth contrasted the calm words of the wise with the shouting of a ruler among fools.",
+            "now": "In an age of loud voices and viral outrage, quiet wisdom is easily drowned out. Hearing it takes intention."
           }
         },
         {
@@ -2370,18 +2385,18 @@
       "wordStudies": [
         {
           "id": "dead_flies",
-          "greek": "zevuvei mavet (Hebrew)",
-          "transliteration": "Dead flies",
-          "translatedAs": "Literally 'flies of death",
+          "greek": "Hebrew: זְבוּבֵי מָוֶת (zevuvei mavet)",
+          "transliteration": "zevuvei mavet",
+          "translatedAs": "Dead flies",
           "meaning": "Literally 'flies of death.' Even tiny dead insects can ruin an entire batch of precious perfumed oil. A metaphor for how small errors corrupt great achievements.",
           "significance": "10:1"
         },
         {
           "id": "serpent",
-          "greek": "nachash (Hebrew)",
-          "transliteration": "Serpent",
-          "translatedAs": "A snake",
-          "meaning": "A snake. The snake charmer who is bitten before charming the snake represents someone whose skill fails due to poor timing.",
+          "greek": "Hebrew: נָחָשׁ (nachash)",
+          "transliteration": "nachash",
+          "translatedAs": "Snake, serpent",
+          "meaning": "The ordinary Hebrew word for a snake -- the same word used for the serpent in Genesis 3. In this chapter it hides in a wall to bite the careless worker (v. 8), and it bites the snake charmer before his skill can work (v. 11), a picture of ability that fails because it comes too late.",
           "significance": "10:11"
         }
       ],
@@ -2389,13 +2404,13 @@
         {
           "number": 1,
           "text": "Dead flies cause the oil of the perfumer to produce an evil odor;\nso does a little folly outweigh wisdom and honor.",
-          "explainer": "Dead flies cause the perfumer's ointment to stink. So a little folly outweighs wisdom and honor. Small amounts of stupidity can ruin great accomplishments.",
+          "explainer": "Perfume was costly and carefully made, yet a few dead flies could spoil a whole jar. Qoheleth says folly works the same way: one foolish act can outweigh years of wisdom and a good name.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "One foolish act can destroy a lifetime reputation. In the social media age, a single careless moment can 'go viral' and undo years of careful work.",
-            "now": "One foolish act can destroy a lifetime reputation. In the social media age, a single careless moment can 'go viral' and undo years of careful work."
+            "then": "In the ancient world a person's honor was built slowly through a lifetime of wise conduct, and a single public blunder could ruin it, like flies spoiling a perfumer's expensive oil.",
+            "now": "One careless post, remark, or decision can undo years of trust today. Guarding the small things protects the big ones."
           }
         },
         {
@@ -2405,8 +2420,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "Right/left symbolism was deeply ingrained in the ancient world. The right hand was the hand of power, blessing, and skill. 'Left' suggested clumsiness or disfavor. This is not a political statement."
+              "title": "Right and Left Hands",
+              "note": "Right/left symbolism was deeply ingrained in the ancient world. The right hand was the hand of power, blessing, and skill, while 'left' suggested clumsiness or misfortune. The proverb is about moral direction, not modern politics."
             }
           ],
           "crossReferences": [],
@@ -2420,14 +2435,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The fool's inability to conceal their foolishness even in mundane settings is observable in every era. How someone behaves in ordinary situations reveals their true character.",
-            "now": "The fool's inability to conceal their foolishness even in mundane settings is observable in every era. How someone behaves in ordinary situations reveals their true character."
+            "then": "In a village culture where everyone watched everyone, a fool's lack of sense showed up in the simplest public moments, like walking down the road.",
+            "now": "Character shows in ordinary moments -- how we drive, shop, or treat a server -- not just in big decisions. Small habits reveal who we really are."
           }
         },
         {
           "number": 4,
           "text": "If the spirit of the ruler rises up against you, don’t leave your place; for gentleness lays great offenses to rest.",
-          "explainer": "If the ruler's anger rises against you, do not leave your post. Calmness can lay great offenses to rest. Keep your composure under pressure from authority.",
+          "explainer": "Advice for anyone serving a powerful boss: when the ruler is angry with you, don't storm off or quit in protest. A calm, steady response can defuse even serious offenses, while a hot-headed exit usually makes things worse.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2436,13 +2451,13 @@
         {
           "number": 5,
           "text": "There is an evil which I have seen under the sun, the sort of error which proceeds from the ruler.",
-          "explainer": "He has seen an evil under the sun -- a mistake made by rulers: folly is set in many high positions while the rich (capable) sit in low places.",
+          "explainer": "Qoheleth introduces another troubling sight: a mistake that comes from those in charge. The Hebrew word suggests an error or blunder rather than deliberate evil -- the kind of bad judgment from the top that the next two verses describe.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The observation that incompetent people often occupy positions of power while capable people are overlooked remains one of the most recognizable patterns in organizational life.",
-            "now": "The observation that incompetent people often occupy positions of power while capable people are overlooked remains one of the most recognizable patterns in organizational life."
+            "then": "In an ancient kingdom, one poor decision by a king or his officials could ripple through the whole land, and ordinary people had little power to correct it.",
+            "now": "Poor choices by leaders in governments, companies, or churches still affect everyone under them. It is a reason to pray for leaders and to lead carefully when we are in charge."
           }
         },
         {
@@ -2461,7 +2476,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Horses and Status",
               "note": "Riding horses was a privilege of royalty and nobility. Seeing servants on horses and princes walking signified a disordered society where status no longer reflected merit."
             }
           ],
@@ -2471,7 +2486,7 @@
         {
           "number": 8,
           "text": "He who digs a pit may fall into it; and whoever breaks through a wall may be bitten by a snake.",
-          "explainer": "He who digs a pit may fall into it; whoever breaks through a wall may be bitten by a serpent. Actions have unpredictable consequences, especially destructive ones.",
+          "explainer": "Work has hidden risks: someone digging a pit might fall in, and someone breaking through an old wall might be bitten by a snake hiding in its cracks. Actions can have unexpected consequences, especially destructive ones, so wisdom calls for care.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2480,31 +2495,31 @@
         {
           "number": 9,
           "text": "Whoever carves out stones may be injured by them. Whoever splits wood may be endangered thereby.",
-          "explainer": "Whoever quarries stones may be injured by them; whoever splits logs may be endangered by them. Even productive work carries inherent risks.",
+          "explainer": "Even honest, useful work carries danger: the quarryman can be crushed by stone and the woodcutter hurt by a flying chip or slipping ax. Along with verse 8, the point is that life involves risk no matter how careful or productive we are.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Workplace hazards are not a modern invention. Ancient stone quarrying and wood splitting were genuinely dangerous occupations. Every form of productive labor involves some risk.",
-            "now": "Workplace hazards are not a modern invention. Ancient stone quarrying and wood splitting were genuinely dangerous occupations. Every form of productive labor involves some risk."
+            "then": "Quarrying stone and splitting logs by hand were dangerous jobs with no safety gear, and injuries were common.",
+            "now": "Every kind of work still carries some risk, whether physical or financial. Wisdom means respecting the dangers of our work rather than pretending they don't exist."
           }
         },
         {
           "number": 10,
           "text": "If the ax is blunt, and one doesn’t sharpen the edge, then he must use more strength; but skill brings success.",
-          "explainer": "If the axe is dull and one does not sharpen the edge, more strength is needed. Wisdom brings success through working smarter, not just harder.",
+          "explainer": "Chopping with a dull ax wastes effort; taking time to sharpen it pays off. The Hebrew for 'skill' is the word for wisdom -- know-how and good preparation accomplish more than brute force.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This is ancient productivity advice: invest time in preparation before diving into work. A sharp axe (good tools, clear thinking, proper planning) saves more effort than raw strength.",
-            "now": "This is ancient productivity advice: invest time in preparation before diving into work. A sharp axe (good tools, clear thinking, proper planning) saves more effort than raw strength."
+            "then": "For a farmer or woodcutter, stopping to sharpen an iron ax head took time but made every later stroke count. Iron tools were valuable and had to be cared for.",
+            "now": "Preparation, training, and the right tools still save more effort than simply working harder. Taking time to plan is not wasted time."
           }
         },
         {
           "number": 11,
           "text": "If the snake bites before it is charmed, then is there no profit for the charmer’s tongue.",
-          "explainer": "If a serpent bites before it is charmed, there is no profit for the charmer. Skill that comes too late is useless. Timing is everything.",
+          "explainer": "Snake charmers were real performers in the ancient Near East. If the snake strikes before the charmer starts his chant, his skill is worthless. Ability that isn't used at the right moment does no good.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2522,13 +2537,13 @@
         {
           "number": 13,
           "text": "The beginning of the words of his mouth is foolishness; and the end of his talk is mischievous madness.",
-          "explainer": "The beginning of his talk is foolishness, and the end of it is wicked madness. Foolish speech starts badly and gets progressively worse.",
+          "explainer": "A fool's talk goes downhill: it starts as mere silliness and ends in something harmful and reckless. The longer a fool speaks, the more damage the words do -- the opposite of the gracious speech of verse 12.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The escalation from foolish talk to 'wicked madness' describes how unwise speech spirals. What begins as a thoughtless comment can escalate into genuinely harmful rhetoric.",
-            "now": "The escalation from foolish talk to 'wicked madness' describes how unwise speech spirals. What begins as a thoughtless comment can escalate into genuinely harmful rhetoric."
+            "then": "In ancient courts and councils, a careless speaker could talk himself from foolishness into dangerous, even treasonous, words.",
+            "now": "Arguments, rants, and online threads often start with a thoughtless comment and spiral into something hurtful. Knowing when to stop talking is a form of wisdom."
           }
         },
         {
@@ -2556,7 +2571,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Feasting in the Morning",
               "note": "Feasting in the morning (instead of attending to governance) indicated leaders more interested in pleasure than duty. 'Child' (na'ar) may mean literally young or metaphorically immature."
             }
           ],
@@ -2566,13 +2581,13 @@
         {
           "number": 17,
           "text": "Happy are you, land, when your king is the son of nobles,\nand your princes eat in due season,\nfor strength, and not for drunkenness!",
-          "explainer": "Blessed is the land whose king is of noble birth and whose princes eat at the proper time -- for strength and not for drunkenness. Mature, disciplined leadership blesses a nation.",
+          "explainer": "Here is the reverse of verse 16. A nation is blessed when its king is mature and well-bred (literally 'son of nobles') and its officials eat at proper times to stay strong, not to get drunk. Disciplined leaders bring stability to everyone.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The contrast between leaders who feast selfishly versus those who eat 'for strength' (nourishment, not indulgence) applies to every era's leadership standards. Self-discipline in leaders benefits everyone.",
-            "now": "The contrast between leaders who feast selfishly versus those who eat 'for strength' (nourishment, not indulgence) applies to every era's leadership standards. Self-discipline in leaders benefits everyone."
+            "then": "Royal courts were known for lavish banquets. Officials who ate at proper times to stay fit for duty, rather than feasting all day, were a blessing to the land.",
+            "now": "We still benefit from leaders who show self-control in how they use their time, money, and appetites. The same discipline matters for anyone with responsibility over others."
           }
         },
         {
@@ -2583,8 +2598,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Deferred maintenance -- whether of buildings, relationships, or institutions -- leads to eventual collapse. The principle applies to infrastructure, health, and organizations equally.",
-            "now": "Deferred maintenance -- whether of buildings, relationships, or institutions -- leads to eventual collapse. The principle applies to infrastructure, health, and organizations equally."
+            "then": "Houses had flat roofs of wooden beams covered with packed clay that had to be rolled and repaired regularly. A lazy owner soon had sagging beams and leaks during the rainy season.",
+            "now": "Neglect still causes slow decay -- in homes, health, relationships, and institutions. Small, regular upkeep prevents big collapses later."
           }
         },
         {
@@ -2599,13 +2614,13 @@
         {
           "number": 20,
           "text": "Don’t curse the king, no, not in your thoughts;\nand don’t curse the rich in your bedroom:\nfor a bird of the sky may carry your voice,\nand that which has wings may tell the matter.",
-          "explainer": "Do not curse the king even in your thoughts, or curse the rich in your bedroom, because a bird may carry the report. Secrets have a way of becoming public.",
+          "explainer": "Don't speak against the king or the powerful even in private, because word has a way of getting out -- as if a bird carried it. This is likely the root of the saying 'a little bird told me.' Careful speech starts in the heart.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The warning that private speech can become public is exponentially more relevant in the digital age. Texts, emails, and recordings make 'private' speech nearly extinct.",
-            "now": "The warning that private speech can become public is exponentially more relevant in the digital age. Texts, emails, and recordings make 'private' speech nearly extinct."
+            "then": "In ancient kingdoms, servants and informants could carry private words to a king, and speaking against him could cost you your life.",
+            "now": "Today texts, emails, and recordings make 'private' words easy to share. It is wise to speak in private as though it could become public."
           }
         }
       ]
@@ -2625,17 +2640,17 @@
       "wordStudies": [
         {
           "id": "cast_your_bread",
-          "greek": "shalach lachmecha (Hebrew)",
-          "transliteration": "Cast your bread",
-          "translatedAs": "Send out your bread (food, resources) on the surfa",
+          "greek": "Hebrew: שַׁלַּח לַחְמְךָ (shallach lachmekha)",
+          "transliteration": "shallach lachmekha",
+          "translatedAs": "Cast (send out) your bread",
           "meaning": "Send out your bread (food, resources) on the surface of the waters. Either a reference to maritime trade (sending goods by ship) or generous giving. The principle: invest broadly and you will eventually see returns.",
           "significance": "11:1"
         },
         {
           "id": "rejoice",
-          "greek": "simach (Hebrew)",
-          "transliteration": "Rejoice",
-          "translatedAs": "Be glad, enjoy",
+          "greek": "Hebrew: שְׂמַח (semach)",
+          "transliteration": "semach",
+          "translatedAs": "Rejoice, be glad",
           "meaning": "Be glad, enjoy. A command to the young: actively choose joy. This is not optional suggestion but imperative instruction.",
           "significance": "11:9"
         }
@@ -2644,31 +2659,31 @@
         {
           "number": 1,
           "text": "Cast your bread on the waters;\nfor you shall find it after many days.",
-          "explainer": "Cast your bread upon the waters, for you will find it after many days. Invest boldly and widely -- returns may come from unexpected places after unexpected delays.",
+          "explainer": "Be generous and bold, even when the return is uncertain. Like sending bread out across the water, giving and investing widely may seem like loss, but the reward can come back from unexpected places after a long wait.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Whether understood as investment advice or generosity counsel, the principle is the same: bold giving or investing, not timid hoarding, produces eventual returns. Risk-aversion is not wisdom.",
-            "now": "Whether understood as investment advice or generosity counsel, the principle is the same: bold giving or investing, not timid hoarding, produces eventual returns. Risk-aversion is not wisdom."
+            "then": "Sending bread 'on the waters' may picture sea trade, where goods shipped abroad brought returns only after a long voyage, or generous giving that would one day come back.",
+            "now": "Whether in giving or in investing time and resources, we often must let go before we see results. Generosity and patient effort tend to bear fruit later than we expect."
           }
         },
         {
           "number": 2,
           "text": "Give a portion to seven, yes, even to eight;\nfor you don’t know what evil will be on the earth.",
-          "explainer": "Give a portion to seven, or even to eight, for you do not know what disaster may come upon the land. Diversify your investments because the future is unpredictable.",
+          "explainer": "Spread your portion among seven, even eight, because no one knows what disaster may strike. Some read this as advice to diversify investments; others as a call to share generously with many people, building goodwill against hard times.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This is the oldest recorded advice for investment diversification. Modern financial advisors echo Qoheleth: don't put all your eggs in one basket.",
-            "now": "This is the oldest recorded advice for investment diversification. Modern financial advisors echo Qoheleth: don't put all your eggs in one basket."
+            "then": "Farmers and traders faced droughts, raids, and shipwrecks. Spreading resources or kindness widely was a hedge against sudden loss.",
+            "now": "Not putting everything into one plan -- and sharing with others -- still protects us when the unexpected comes, since none of us knows what tomorrow brings."
           }
         },
         {
           "number": 3,
           "text": "If the clouds are full of rain, they empty themselves on the earth;\nand if a tree falls toward the south, or toward the north,\nin the place where the tree falls, there shall it be.",
-          "explainer": "If clouds are full of rain, they empty themselves on the earth. If a tree falls to the south or north, in the place where it falls, there it will lie. Some things are simply inevitable and irreversible.",
+          "explainer": "Some things follow their own course regardless of us: full clouds will rain, and a fallen tree stays where it lands. We can't control these events, so we should not wait on them before acting -- the point verse 4 makes next.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2682,8 +2697,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Perfectionism and over-analysis lead to paralysis. The farmer who waits for guaranteed perfect weather never plants. Qoheleth counsels: act despite uncertainty. Done is better than perfect.",
-            "now": "Perfectionism and over-analysis lead to paralysis. The farmer who waits for guaranteed perfect weather never plants. Qoheleth counsels: act despite uncertainty. Done is better than perfect."
+            "then": "Farmers in Israel depended on seasonal rains. One who kept waiting for perfect weather before sowing or harvesting would miss the season entirely.",
+            "now": "Over-analyzing and waiting for ideal conditions still keeps people from starting things that matter. We are called to act faithfully even when the outcome is uncertain."
           }
         },
         {
@@ -2698,19 +2713,19 @@
         {
           "number": 6,
           "text": "In the morning sow your seed,\nand in the evening don’t withhold your hand;\nfor you don’t know which will prosper, whether this or that,\nor whether they both will be equally good.",
-          "explainer": "Sow your seed in the morning and in the evening let your hands not be idle, for you do not know which will succeed -- this or that, or whether both will do equally well. Work consistently because you cannot predict which efforts will bear fruit.",
+          "explainer": "Keep working morning and evening, because you can't predict which efforts will succeed -- maybe this one, maybe that one, maybe both. Uncertainty is no excuse for idleness; it is a reason to keep sowing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The principle of sustained effort without knowing which attempt will succeed describes the reality of entrepreneurship, creative work, and relationship-building in any era.",
-            "now": "The principle of sustained effort without knowing which attempt will succeed describes the reality of entrepreneurship, creative work, and relationship-building in any era."
+            "then": "Farmers sowed throughout the day and the season, knowing some seed would fail and some would flourish.",
+            "now": "In work, ministry, parenting, or friendships, we rarely know which efforts will matter most. Steady, faithful effort is wiser than waiting for a sure thing."
           }
         },
         {
           "number": 7,
           "text": "Truly the light is sweet,\nand a pleasant thing it is for the eyes to see the sun.",
-          "explainer": "Truly the light is sweet, and it is pleasant for the eyes to see the sun. Life itself is good. Being alive and seeing sunlight is inherently delightful.",
+          "explainer": "Life itself is good. Simply being alive and seeing the sunlight is a delight. After all his reflections on life's frustrations, the Teacher urges readers to enjoy the gift of each day while they have it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2719,31 +2734,31 @@
         {
           "number": 8,
           "text": "Yes, if a man lives many years, let him rejoice in them all;\nbut let him remember the days of darkness, for they shall be many.\nAll that comes is vanity.",
-          "explainer": "If a person lives many years, let them rejoice in all of them. But let them remember the days of darkness, for there will be many. Everything that is coming is vanity.",
+          "explainer": "Qoheleth balances joy with realism: enjoy every year you are given, but don't forget that dark days -- hardship, old age, and death -- will come. The future is 'vanity' (hevel, a passing breath), so the good years should be treasured now.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The instruction to rejoice in every year while remembering that dark days are coming is a balanced realism: neither naive optimism nor grim pessimism but grateful awareness.",
-            "now": "The instruction to rejoice in every year while remembering that dark days are coming is a balanced realism: neither naive optimism nor grim pessimism but grateful awareness."
+            "then": "In a world of short lives, disease, and famine, the 'days of darkness' could mean hard times, old age, or the grave.",
+            "now": "Gratitude for good days grows deeper when we remember they won't last forever. Neither naive optimism nor gloomy pessimism, but thankful awareness."
           }
         },
         {
           "number": 9,
           "text": "Rejoice, young man, in your youth,\nand let your heart cheer you in the days of your youth,\nand walk in the ways of your heart,\nand in the sight of your eyes;\nbut know that for all these things God will bring you into judgment.",
-          "explainer": "Rejoice, young person, in your youth! Let your heart cheer you in the days of your youth. Walk in the ways of your heart and the sight of your eyes -- but know that for all these things God will bring you to judgment.",
+          "explainer": "Surprisingly, Qoheleth encourages the young to enjoy life and follow their hearts' desires -- but adds a sobering limit: God will hold them accountable for how they live. Joy and responsibility belong together.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse holds together what modern culture often separates: enjoy life fully AND remember God's judgment. Neither repressive moralism nor reckless hedonism -- but joyful, accountable living.",
-            "now": "This verse holds together what modern culture often separates: enjoy life fully AND remember God's judgment. Neither repressive moralism nor reckless hedonism -- but joyful, accountable living."
+            "then": "Young men in ancient Israel were urged to enjoy the strength and freedom of youth, but always under the awareness that God sees and judges all.",
+            "now": "Today's culture often treats freedom and accountability as opposites. This verse invites full enjoyment of life lived responsibly before God."
           }
         },
         {
           "number": 10,
           "text": "Therefore remove sorrow from your heart,\nand put away evil from your flesh;\nfor youth and the dawn of life are vanity.",
-          "explainer": "Remove anger from your heart and put away pain from your body, for youth and its vigor are fleeting. Youth itself is hevel -- vapor. Enjoy it while it lasts because it will not last.",
+          "explainer": "So let go of vexation and push away whatever harms your body, because youth and 'the dawn of life' pass quickly. The word 'vanity' here is hevel -- vapor. Youth is a gift to enjoy, not waste in worry.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2766,34 +2781,34 @@
       "wordStudies": [
         {
           "id": "remember",
-          "greek": "zekor (Hebrew)",
-          "transliteration": "Remember",
-          "translatedAs": "To remember actively, to keep in mind as a present",
+          "greek": "Hebrew: זְכֹר (zekhor)",
+          "transliteration": "zekhor",
+          "translatedAs": "Remember",
           "meaning": "To remember actively, to keep in mind as a present reality. Not just mental recall but active orientation of life toward the Creator.",
           "significance": "12:1"
         },
         {
           "id": "creator",
-          "greek": "bor'ekha (Hebrew)",
-          "transliteration": "Creator",
-          "translatedAs": "Your Creator (plural form, possibly majestic plura",
+          "greek": "Hebrew: בּוֹרְאֶיךָ (bor'eykha)",
+          "transliteration": "bor'eykha",
+          "translatedAs": "Your Creator",
           "meaning": "Your Creator (plural form, possibly majestic plural). The only time in Ecclesiastes God is called 'Creator' -- connecting the book's ending to Genesis 1.",
           "significance": "12:1"
         },
         {
           "id": "dust",
-          "greek": "afar (Hebrew)",
-          "transliteration": "Dust",
-          "translatedAs": "Earth, soil, dust",
+          "greek": "Hebrew: עָפָר (afar)",
+          "transliteration": "afar",
+          "translatedAs": "Dust",
           "meaning": "Earth, soil, dust. The body returns to the earth from which it was made (Genesis 2:7). Death reverses creation.",
           "significance": "12:7"
         },
         {
           "id": "fear",
-          "greek": "yare (Hebrew)",
-          "transliteration": "Fear",
-          "translatedAs": "Reverent awe, not terror",
-          "meaning": "Reverent awe, not terror. The 'fear of God' is the beginning of wisdom (Proverbs 1:7) and the conclusion of Ecclesiastes. It is the proper human response to divine majesty.",
+          "greek": "Hebrew: יְרָא (yera)",
+          "transliteration": "yera",
+          "translatedAs": "Fear (God)",
+          "meaning": "Reverent awe and respect, not mere terror. The 'fear of Yahweh' is the beginning of knowledge (Proverbs 1:7) and of wisdom (Proverbs 9:10), and here it is the conclusion of Ecclesiastes. It is the fitting human response to God's majesty.",
           "significance": "12:13"
         }
       ],
@@ -2801,7 +2816,7 @@
         {
           "number": 1,
           "text": "Remember also your Creator in the days of your youth,\nbefore the evil days come, and the years draw near,\nwhen you will say, “I have no pleasure in them”;",
-          "explainer": "Remember your Creator in the days of your youth, before the days of trouble come and the years approach when you say 'I find no pleasure in them.' Turn to God while you still have the vitality and capacity to do so.",
+          "explainer": "After urging the young to enjoy life, Qoheleth adds the deeper call: keep your Creator in mind while you are young and strong. Hard years will come when life feels like a burden, and it is far better to know God before then.",
           "annotations": [
             {
               "type": "word",
@@ -2814,8 +2829,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The urgency of connecting with God while young applies in every era. Youth's energy and openness make spiritual formation easier. Waiting until old age often means habits are entrenched and capacity diminished.",
-            "now": "The urgency of connecting with God while young applies in every era. Youth's energy and openness make spiritual formation easier. Waiting until old age often means habits are entrenched and capacity diminished."
+            "then": "For a young Israelite, remembering the Creator meant living by God's ways from youth, before the weakness of age set in.",
+            "now": "Habits and loves formed early shape a whole life. Whatever our age, today is the youngest we will ever be -- a good time to turn toward God."
           }
         },
         {
@@ -2830,12 +2845,12 @@
         {
           "number": 3,
           "text": "in the day when the keepers of the house shall tremble,\nand the strong men shall bow themselves,\nand the grinders cease because they are few,\nand those who look out of the windows are darkened,",
-          "explainer": "The keepers of the house tremble, the strong men stoop, the grinders cease because they are few, and those looking through the windows grow dim.",
+          "explainer": "The picture is of a great house in decline, and most readers see the aging body in it: trembling hands and arms, bent legs, too few teeth to chew, and eyes that grow dim like darkened windows.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "This extended allegory of aging describes a household falling into disrepair, with each element representing a body part: arms (keepers), legs (strong men), teeth (grinders), eyes (windows)."
+              "title": "The Body as a House",
+              "note": "This passage pictures old age as a household in decline: the arms (keepers) tremble, the legs (strong men) bend, the teeth (grinders) grow few, and the eyes (windows) grow dim. Each image shows the body slowly wearing down."
             }
           ],
           "crossReferences": [],
@@ -2844,7 +2859,7 @@
         {
           "number": 4,
           "text": "and the doors shall be shut in the street;\nwhen the sound of the grinding is low,\nand one shall rise up at the voice of a bird,\nand all the daughters of music shall be brought low;",
-          "explainer": "The doors to the street are closed, the sound of grinding fades, one rises at the sound of birds, and all the songs grow faint.",
+          "explainer": "The decline continues: the world becomes quieter as hearing fades, yet the old wake at the first chirp of a bird because sleep is light. 'Daughters of music' likely refers to the voice or hearing weakening -- songs grow faint.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2857,7 +2872,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Professional Mourners",
               "note": "Professional mourners (usually women) were hired to wail and lament at funerals. Their presence 'in the streets' means death has occurred and the community performs its grief rituals."
             }
           ],
@@ -2867,7 +2882,7 @@
         {
           "number": 6,
           "text": "before the silver cord is severed,\nor the golden bowl is broken,\nor the pitcher is broken at the spring,\nor the wheel broken at the cistern,",
-          "explainer": "Remember Him before the silver cord is severed, the golden bowl is broken, the pitcher shattered at the spring, and the wheel broken at the well.",
+          "explainer": "Four images of something precious breaking: a silver cord holding a golden lamp snaps, a pitcher shatters at the spring, a pulley wheel breaks at the well. Each pictures the sudden, irreversible end of life -- the moment of death.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2876,13 +2891,13 @@
         {
           "number": 7,
           "text": "and the dust returns to the earth as it was,\nand the spirit returns to God who gave it.",
-          "explainer": "The dust returns to the ground it came from, and the spirit returns to God who gave it. Death reverses Genesis 2:7 -- the body to earth, the breath to its divine source.",
+          "explainer": "At death the body returns to the dust it was made from, and the spirit returns to the God who gave it. This reverses Genesis 2:7, where God formed man from dust and breathed life into him. Our lives come from God and return to him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse offers hope beyond the grave that the rest of Ecclesiastes mostly avoids. While the body returns to dust, the spirit returns to God. The book's 'under the sun' perspective here breaks open to acknowledge something beyond.",
-            "now": "This verse offers hope beyond the grave that the rest of Ecclesiastes mostly avoids. While the body returns to dust, the spirit returns to God. The book's 'under the sun' perspective here breaks open to acknowledge something beyond."
+            "then": "Israelites knew from Genesis 2:7 that God formed man from dust and breathed life into him. Death meant the body returning to the ground and the life-breath returning to God.",
+            "now": "This verse reminds us that our lives come from God and return to him. Many readers find hope here that death is not simply the end, though the verse itself says little about what follows."
           }
         },
         {
@@ -2897,7 +2912,7 @@
         {
           "number": 9,
           "text": "Further, because the Preacher was wise, he still taught the people knowledge. Yes, he pondered, sought out, and set in order many proverbs.",
-          "explainer": "An editorial epilogue begins: the Preacher was wise and taught the people knowledge. He pondered, searched out, and arranged many proverbs. A third person validates Qoheleth's authority.",
+          "explainer": "The voice now shifts to a narrator speaking about the Preacher in the third person. This epilogue describes Qoheleth as a wise teacher who carefully weighed, studied, and arranged many proverbs to teach ordinary people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2924,25 +2939,25 @@
         {
           "number": 12,
           "text": "Furthermore, my son, be admonished: of making many books there is no end; and much study is a weariness of the flesh.",
-          "explainer": "Furthermore, my son, be warned: of making many books there is no end, and much study is a weariness of the flesh. Endless intellectual pursuit without wisdom is exhausting and fruitless.",
+          "explainer": "The Teacher warns his son that people will never stop writing books, and that endless study wears a person out. Learning pursued without the fear of God is exhausting and fruitless; true wisdom comes from the few faithful words given by the one Shepherd (12:11).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Written in an era of relatively few books, this warning about information overload is vastly more applicable in the digital age. The modern flood of content makes the advice to stop reading and start living more urgent than ever.",
-            "now": "Written in an era of relatively few books, this warning about information overload is vastly more applicable in the digital age. The modern flood of content makes the advice to stop reading and start living more urgent than ever."
+            "then": "Even in an age when books were handwritten scrolls, the writer warned that endless study could wear a person out and never reach an end.",
+            "now": "With endless books, articles, and videos at our fingertips, the warning fits even better today. Learning is good, but it should lead to wisdom and to living for God, not just more information."
           }
         },
         {
           "number": 13,
           "text": "This is the end of the matter. All has been heard. Fear God, and keep his commandments; for this is the whole duty of man.",
-          "explainer": "The conclusion of the matter, when all has been heard: fear God and keep His commandments, for this is the whole duty of humanity.",
+          "explainer": "After all the searching, the book's conclusion is simple: revere God and obey him. This is what human life is ultimately for, and these closing words frame the whole book.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "After exhaustive philosophical investigation, the answer is remarkably simple: fear God and obey Him. This conclusion may seem anticlimactic to modern readers, but it is the hard-won result of Qoheleth's lifetime of searching.",
-            "now": "After exhaustive philosophical investigation, the answer is remarkably simple: fear God and obey Him. This conclusion may seem anticlimactic to modern readers, but it is the hard-won result of Qoheleth's lifetime of searching."
+            "then": "For Israel, fearing God and keeping his commandments meant living within the covenant God had given through Moses.",
+            "now": "When life's questions feel unanswerable, this verse offers a clear starting point: honor God and do what he asks. Purpose is found in relationship with him, not in achievement or pleasure."
           }
         },
         {
@@ -2953,8 +2968,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The book's final verse breaks the 'under the sun' framework completely. If God judges every hidden act, then nothing is truly 'hevel' in the ultimate sense. Every act matters eternally, even if it appears vaporous in the moment.",
-            "now": "The book's final verse breaks the 'under the sun' framework completely. If God judges every hidden act, then nothing is truly 'hevel' in the ultimate sense. Every act matters eternally, even if it appears vaporous in the moment."
+            "then": "The book closes by reminding Israel that God sees everything, even secret acts, and will judge them, giving weight to choices that might seem meaningless 'under the sun.'",
+            "now": "Even our hidden choices matter to God. This gives lasting meaning to everyday faithfulness and a sober warning against secret wrongdoing."
           }
         }
       ]

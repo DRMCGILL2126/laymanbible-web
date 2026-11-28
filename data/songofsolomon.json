@@ -3,9 +3,9 @@
     "id": "songofsolomon",
     "name": "Song of Solomon",
     "testament": "Old Testament",
-    "author": "Attributed to Solomon, though scholars debate whether he composed or inspired it",
-    "dateWritten": "c. 960-930 BC (traditional), though some scholars date it later",
-    "writtenFrom": "Jerusalem, during the height of Solomon's reign",
+    "author": "Solomon, king of Israel (1:1)",
+    "dateWritten": "c. 960-930 BC, during Solomon's reign",
+    "writtenFrom": "Uncertain -- traditionally Jerusalem during Solomon's reign",
     "writtenTo": "Israel -- a celebration of love within the covenant community",
     "chapterCount": 8,
     "verseCount": 117,
@@ -28,7 +28,7 @@
         "name": "Solomon",
         "description": "King of Israel, son of David, renowned for wisdom, wealth, and -- notably -- his many marriages (1 Kings 11:3). The Song is attributed to him and he appears as the male lover, though some scholars see the shepherd-lover as a different figure.",
         "role": "King of Israel, son of David, renowned for wisdom, wealth, and -- notably -- his many marriages (1 Kings 11:3). The Song is attributed to him and he appears as the male lover, though some scholars see the shepherd-lover as a different figure.",
-        "bio": "King of Israel, son of David, renowned for wisdom, wealth, and -- notably -- his many marriages (1 Kings 11:3). The Song is attributed to him and he appears as the male lover, though some scholars see the shepherd-lover as a different figure.",
+        "bio": "King of Israel, son of David, renowned for wisdom, wealth, and -- notably -- his many marriages (1 Kings 11:3). The Song bears his name, and he appears in it as the royal bridegroom.",
         "culturalContext": ""
       },
       {
@@ -43,8 +43,8 @@
         "id": "daughters_jerusalem",
         "name": "Daughters of Jerusalem",
         "description": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'awaken love until it pleases.' They may represent court women or a literary device for advancing the poem.",
-        "role": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'awaken love until it pleases.' They may represent court women or a literary device for advancing the poem.",
-        "bio": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'awaken love until it pleases.' They may represent court women or a literary device for advancing the poem.",
+        "role": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'nor awaken love, until it so desires.' They may represent court women or a literary device for advancing the poem.",
+        "bio": "A chorus of young women who serve as the Shulamite's audience and dialogue partners. They ask questions, offer commentary, and are repeatedly charged not to 'nor awaken love, until it so desires.' They may represent court women or a literary device for advancing the poem.",
         "culturalContext": ""
       }
     ],
@@ -111,25 +111,25 @@
       "wordStudies": [
         {
           "id": "song_of_songs",
-          "greek": "Shir HaShirim (Hebrew)",
-          "transliteration": "Song of Songs",
-          "translatedAs": "The superlative form meaning 'the greatest song' -",
+          "greek": "Hebrew: שִׁיר הַשִּׁירִים (shir hashirim)",
+          "transliteration": "shir hashirim",
+          "translatedAs": "The Song of songs",
           "meaning": "The superlative form meaning 'the greatest song' -- like 'King of Kings' or 'Holy of Holies.' It signals this is the supreme love poem.",
           "significance": "1:1"
         },
         {
           "id": "kiss",
-          "greek": "nashaq (Hebrew)",
-          "transliteration": "Kiss",
-          "translatedAs": "To kiss, to touch gently",
+          "greek": "Hebrew: נָשַׁק (nashaq)",
+          "transliteration": "nashaq",
+          "translatedAs": "Kiss",
           "meaning": "To kiss, to touch gently. In the ancient Near East, a kiss was a sign of intimacy, greeting, or allegiance. Here it conveys romantic and physical desire.",
           "significance": "1:2"
         },
         {
           "id": "dark",
-          "greek": "shechorah (Hebrew)",
-          "transliteration": "Dark",
-          "translatedAs": "Black or dark-skinned",
+          "greek": "Hebrew: שְׁחוֹרָה (shechorah)",
+          "transliteration": "shechorah",
+          "translatedAs": "Dark",
           "meaning": "Black or dark-skinned. The Shulamite's complexion comes from outdoor labor. In the ancient world, tanned skin indicated lower social class, yet she asserts her beauty despite this.",
           "significance": "1:5"
         }
@@ -138,7 +138,7 @@
         {
           "number": 1,
           "text": "The Song of songs, which is Solomon’s.",
-          "explainer": "The title identifies this as Solomon's greatest song -- the superlative 'Song of Songs' means the best of all songs, like 'King of Kings' means the greatest king.",
+          "explainer": "The title calls this the 'Song of Songs' -- Hebrew's way of saying the finest song of all, like 'King of Kings.' 'Which is Solomon's' marks it as his song, from the king who wrote over a thousand (1 Kings 4:32).",
           "annotations": [
             {
               "type": "word",
@@ -151,9 +151,24 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Ancient audiences recognized 'Song of Songs' as the highest possible praise for a literary work. Today we might say 'the greatest love song ever written.'",
-            "now": "Ancient audiences recognized 'Song of Songs' as the highest possible praise for a literary work. Today we might say 'the greatest love song ever written.'"
-          }
+            "then": "Calling it the 'Song of Songs' was the Hebrew way of ranking it above all others -- the finest song there is.",
+            "now": "Readers today can approach it as a carefully crafted masterpiece about love, worth reading slowly rather than skipping as awkward or embarrassing."
+          },
+          "twoViews": [
+            {
+              "title": "Is the Song a love poem or a picture of Christ and the church?",
+              "views": [
+                {
+                  "label": "Allegorical reading",
+                  "text": "The Song pictures the love between God and his people. Jewish tradition read it of God and Israel, and Rabbi Akiva called it the holy of holies among the writings. Christians from Origen to Bernard of Clairvaux read it of Christ and the church or the believer's soul, since Scripture often describes God's people as his bride (Hosea 2; Ephesians 5:25-32; Revelation 19:7)."
+                },
+                {
+                  "label": "Love poem reading",
+                  "text": "The Song is a collection of poems celebrating love between a man and a woman. God made romantic and physical love good within marriage (Genesis 2:24-25), and the Song's images of gardens, vineyards and the beloved's beauty describe that joy. God is not named directly in the book. Many Christians today read it this way, often alongside a secondary picture of Christ's love."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 2,
@@ -162,7 +177,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "A Woman Speaks First",
               "note": "In the patriarchal ancient Near East, it was unusual for a woman to initiate romantic speech. The Song is remarkable for centering female desire and agency."
             }
           ],
@@ -176,7 +191,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Precious Perfumed Oils",
               "note": "Perfumed oils were expensive commodities in ancient Israel, imported from Arabia and Egypt. They were associated with celebration, royalty, and sensory pleasure."
             }
           ],
@@ -191,8 +206,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Being brought into 'the king's chambers' signified the highest intimacy and privilege in the ancient world. Today it would be like being invited into someone's most private space.",
-            "now": "Being brought into 'the king's chambers' signified the highest intimacy and privilege in the ancient world. Today it would be like being invited into someone's most private space."
+            "then": "Being brought into a king's private rooms signaled the highest closeness and favor a person could receive.",
+            "now": "Today it pictures the joy of being welcomed into someone's most private world -- trusted, wanted, and not kept at arm's length."
           }
         },
         {
@@ -210,14 +225,14 @@
           ],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Skin Tone and Class",
               "note": "In ancient Mediterranean cultures, lighter skin indicated aristocratic status (indoor life), while darker skin meant laboring class. The Shulamite challenges this social prejudice."
             }
           ],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Ancient beauty standards favored lighter skin as a sign of wealth and leisure. The Shulamite subverts this by declaring herself dark AND beautiful -- not dark BUT beautiful.",
-            "now": "Ancient beauty standards favored lighter skin as a sign of wealth and leisure. The Shulamite subverts this by declaring herself dark AND beautiful -- not dark BUT beautiful."
+            "then": "Lighter skin signaled a life of leisure, so sun-darkened skin marked a laborer. Her Hebrew can be read 'dark and lovely' as easily as 'dark but lovely,' and either way she refuses to be shamed.",
+            "now": "Beauty standards tied to skin, class, and appearance still exist. Her confidence invites us to reject those judgments, in ourselves and in how we see others."
           }
         },
         {
@@ -227,7 +242,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Brothers' Authority",
               "note": "Brothers had authority over unmarried sisters in ancient Israel. They could assign her work and even influence her marriage prospects (see 8:8-9)."
             }
           ],
@@ -251,8 +266,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In an agrarian society, everyone knew shepherding rhythms. This exchange is flirtatious banter, like today's 'you know where I'll be.'",
-            "now": "In an agrarian society, everyone knew shepherding rhythms. This exchange is flirtatious banter, like today's 'you know where I'll be.'"
+            "then": "In a shepherding culture, everyone knew where flocks rested at midday, so this reply reads like playful teasing.",
+            "now": "It is the ancient version of 'you know where to find me' -- the light, flirtatious banter that still marks a happy relationship."
           }
         },
         {
@@ -262,7 +277,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Egypt's Prized Horses",
               "note": "Egypt was the premier horse-breeding nation. Solomon imported horses from Egypt (1 Kings 10:28-29). Comparing a woman to a fine horse was a high compliment in ancient Near Eastern love poetry."
             }
           ],
@@ -276,7 +291,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Jewelry as Wealth",
               "note": "Jewelry in the ancient Near East was both decorative and a form of portable wealth. Ornamental chains on the cheeks were common bridal adornments."
             }
           ],
@@ -299,7 +314,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Costly Spikenard",
               "note": "Spikenard (nard) was imported from India through extensive trade routes. A pound of it cost a year's wages in Jesus' time, and it was similarly precious in Solomon's era."
             }
           ],
@@ -313,7 +328,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Myrrh in the Ancient World",
               "note": "Myrrh was a resin harvested from trees in Arabia and East Africa. It was used in perfume, medicine, and embalming. It appears at both Jesus' birth and death."
             }
           ],
@@ -341,13 +356,13 @@
         {
           "number": 16,
           "text": "Behold, you are beautiful, my beloved, yes, pleasant;\nand our couch is verdant.",
-          "explainer": "She returns the compliment with equal directness: 'You are handsome, my beloved, and so pleasant.' Their bed is surrounded by the lush greenery of nature itself.",
+          "explainer": "She returns the compliment with equal directness: 'Behold, you are beautiful, my beloved, yes, pleasant; and our couch is verdant.' Their bed is surrounded by the lush greenery of nature itself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The lovers' 'bed' being green and outdoors reflects pastoral romance. In agrarian cultures, nature was the setting for courtship. Today's equivalent might be a romantic outdoor retreat.",
-            "now": "The lovers' 'bed' being green and outdoors reflects pastoral romance. In agrarian cultures, nature was the setting for courtship. Today's equivalent might be a romantic outdoor retreat."
+            "then": "In a rural culture, fields and groves were natural places for courtship, and the lovers picture the green countryside as their couch.",
+            "now": "Couples today still find that time away in nature, free from busy routines, can renew their delight in each other."
           }
         },
         {
@@ -376,25 +391,25 @@
       "wordStudies": [
         {
           "id": "rose_of_sharon",
-          "greek": "chavatzelet ha-Sharon (Hebrew)",
-          "transliteration": "Rose of Sharon",
-          "translatedAs": "Likely a common wildflower (crocus or narcissus) o",
+          "greek": "Hebrew: חֲבַצֶּלֶת הַשָּׁרוֹן (chavatselet hasharon)",
+          "transliteration": "chavatselet hasharon",
+          "translatedAs": "Rose of Sharon",
           "meaning": "Likely a common wildflower (crocus or narcissus) of the Sharon plain, not the modern 'Rose of Sharon.' The Shulamite modestly calls herself ordinary.",
           "significance": "2:1"
         },
         {
           "id": "foxes",
-          "greek": "shu'alim (Hebrew)",
-          "transliteration": "Foxes",
-          "translatedAs": "Small foxes or jackals that damaged vineyards by d",
+          "greek": "Hebrew: שׁוּעָלִים (shu'alim)",
+          "transliteration": "shu'alim",
+          "translatedAs": "Foxes",
           "meaning": "Small foxes or jackals that damaged vineyards by digging at roots and eating young grapes. Metaphorically, small problems that can ruin a developing relationship.",
           "significance": "2:15"
         },
         {
           "id": "gazelle",
-          "greek": "tsvi (Hebrew)",
-          "transliteration": "Gazelle",
-          "translatedAs": "A swift, graceful desert animal symbolizing beauty",
+          "greek": "Hebrew: צְבִי (tsevi)",
+          "transliteration": "tsevi",
+          "translatedAs": "Roe, gazelle",
           "meaning": "A swift, graceful desert animal symbolizing beauty, speed, and vitality. Used throughout the Song to describe the beloved's attractiveness and agility.",
           "significance": "2:9"
         }
@@ -415,7 +430,7 @@
           ],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Wildflowers of Sharon",
               "note": "The Sharon plain was a fertile coastal region known for its abundant wildflowers in spring. Calling oneself a 'flower of the field' was a modest self-description."
             }
           ],
@@ -430,8 +445,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "His response transforms her self-deprecation into a compliment. Ancient love poetry frequently used this pattern of the lover elevating what the beloved downplays.",
-            "now": "His response transforms her self-deprecation into a compliment. Ancient love poetry frequently used this pattern of the lover elevating what the beloved downplays."
+            "then": "Ancient love poetry often had the lover lift up what the beloved downplayed; he turns her modest 'wildflower' into a lily among thorns.",
+            "now": "Healthy love still answers a partner's self-doubt with honest, specific encouragement rather than agreement or indifference."
           }
         },
         {
@@ -441,7 +456,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Shade and Fruit Trees",
               "note": "In the arid climate of the ancient Near East, a fruit-bearing shade tree was a treasure. The imagery combines protection from harsh sun with sensory delight."
             }
           ],
@@ -456,8 +471,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In ancient warfare, a banner identified whose protection you were under. Being under someone's 'banner of love' meant being publicly claimed and protected. Today we might say 'he's proud to be seen with me.'",
-            "now": "In ancient warfare, a banner identified whose protection you were under. Being under someone's 'banner of love' meant being publicly claimed and protected. Today we might say 'he's proud to be seen with me.'"
+            "then": "In ancient warfare a banner marked whose side you were on and whose protection you were under. Being under his 'banner of love' meant being publicly claimed.",
+            "now": "Today we might say he is proud to be seen with her. Love that is open and unashamed gives a partner security."
           }
         },
         {
@@ -467,7 +482,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Lovesickness in Ancient Poetry",
               "note": "Being 'sick with love' was a recognized condition in ancient Near Eastern literature. Love was understood to have genuine physical effects -- weakness, loss of appetite, sleeplessness."
             }
           ],
@@ -486,13 +501,13 @@
         {
           "number": 7,
           "text": "I adjure you, daughters of Jerusalem,\nby the roes, or by the hinds of the field,\nthat you not stir up, nor awaken love,\nuntil it so desires.",
-          "explainer": "The first of three identical refrains: she charges the daughters of Jerusalem by the gazelles and deer not to awaken love until it is ready. Love must not be forced or rushed.",
+          "explainer": "The first of three refrains (2:7, 3:5, 8:4): she has the young women swear by the gazelles and does of the field not to stir up love until it is ready. Love must not be forced or rushed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This refrain is the Song's most practical wisdom: love has its own timing and cannot be manufactured or hurried. Modern culture's impatience with relationships makes this ancient advice still deeply relevant.",
-            "now": "This refrain is the Song's most practical wisdom: love has its own timing and cannot be manufactured or hurried. Modern culture's impatience with relationships makes this ancient advice still deeply relevant."
+            "then": "The young women are put under oath, by the gazelles and does of the field, not to rush or force love before its time.",
+            "now": "In a culture of instant everything, the Song's counsel still stands: love grows best when it is not hurried, pressured, or manufactured."
           }
         },
         {
@@ -503,14 +518,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Before phones or messaging, lovers watched and listened for each other's physical approach. The excitement of hearing footsteps is something modern technology has largely replaced.",
-            "now": "Before phones or messaging, lovers watched and listened for each other's physical approach. The excitement of hearing footsteps is something modern technology has largely replaced."
+            "then": "With no way to send word ahead, a lover's arrival was something you watched and listened for, and his bounding approach shows how eager he is.",
+            "now": "Even with constant texting, few things match the joy of seeing someone you love actually show up, glad to be with you."
           }
         },
         {
           "number": 9,
           "text": "My beloved is like a roe or a young deer.\nBehold, he stands behind our wall!\nHe looks in at the windows.\nHe glances through the lattice.",
-          "explainer": "He is like a gazelle or young deer -- swift, graceful, and beautiful in motion. He stands behind their wall, gazing through the windows, peering through the lattice.",
+          "explainer": "Comparing him to a gazelle or young stag highlights his speed and grace. Now he has reached her family's home and stands just outside the wall, peeking through the window lattice -- eager and playful, yet still waiting on the other side of the boundary.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -519,7 +534,7 @@
         {
           "number": 10,
           "text": "My beloved spoke, and said to me,\n“Rise up, my love, my beautiful one, and come away.",
-          "explainer": "He speaks the poem's most famous invitation: 'Rise up, my love, my beautiful one, and come away.' Direct, passionate, and urgent.",
+          "explainer": "This opens his springtime invitation, which runs through verse 13 and closes with the same words. 'Rise up' and 'come away' call her out of hiding and indoor confinement into the open world with him -- love inviting her to step into something new.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -528,18 +543,18 @@
         {
           "number": 11,
           "text": "For, behold, the winter is past.\nThe rain is over and gone.",
-          "explainer": "The reason to come: winter is past, the rain is over and gone. The season of hardship and separation has ended.",
+          "explainer": "The beloved gives his reason for calling her to come away with him: the cold, rainy season is over and spring has arrived. The season of hardship and separation has ended, and it is time for love and new life to bloom.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Israel's Rainy Season",
               "note": "Israel's 'winter' is the rainy season (November-March), when travel was difficult and people stayed indoors. Spring's arrival opened up the world again for travel, work, and courtship."
             }
           ],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In ancient Israel, winter rains made roads impassable and confined people indoors. Spring literally opened doors. The seasonal metaphor applies to relationships emerging from difficult seasons into new joy.",
-            "now": "In ancient Israel, winter rains made roads impassable and confined people indoors. Spring literally opened doors. The seasonal metaphor applies to relationships emerging from difficult seasons into new joy."
+            "then": "Winter rains in Israel made roads muddy and kept people indoors, so spring literally opened the way to travel, work, and courtship.",
+            "now": "The image still speaks to relationships coming out of a hard or cold season into renewed warmth and joy."
           }
         },
         {
@@ -558,7 +573,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Signs of Spring Harvest",
               "note": "The fig tree's first fruits and the grapevine's blossoms were eagerly awaited signs of agricultural bounty. These images made the invitation both romantic and connected to the land's fertility cycle."
             }
           ],
@@ -590,8 +605,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Ancient vinedressers knew that small pests caused the most damage. In relationships, it is often the 'little foxes' -- minor irritations, unresolved tensions, outside interference -- that do the most harm.",
-            "now": "Ancient vinedressers knew that small pests caused the most damage. In relationships, it is often the 'little foxes' -- minor irritations, unresolved tensions, outside interference -- that do the most harm."
+            "then": "Small foxes could quietly ruin a vineyard just as it blossomed, so vinedressers had to watch for them.",
+            "now": "In relationships, the 'little foxes' -- minor irritations, unresolved tension, outside interference -- often do the most harm, so they are worth dealing with early."
           }
         },
         {
@@ -602,14 +617,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This declaration of mutual belonging was remarkable in a culture where wives were often considered property. The relationship here is reciprocal: she possesses him as much as he possesses her.",
-            "now": "This declaration of mutual belonging was remarkable in a culture where wives were often considered property. The relationship here is reciprocal: she possesses him as much as he possesses her."
+            "then": "Marriages were usually arranged by families, and wives could be treated as property, so this declaration is striking: she claims him just as he claims her.",
+            "now": "It still describes love at its best -- two people freely and equally giving themselves to each other."
           }
         },
         {
           "number": 17,
           "text": "Until the day is cool, and the shadows flee away,\nturn, my beloved,\nand be like a roe or a young deer on the mountains of Bether.",
-          "explainer": "She asks him to return quickly before dawn ('until the day breaks and the shadows flee'). The 'mountains of Bether' (or 'divided mountains') may suggest separation or the contours of her body.",
+          "explainer": "She asks him to 'turn' -- either to come back to her or to bound away -- like a gazelle until the day 'breathes' and the shadows flee, which may mean dawn or the cool of evening. 'Bether' may be a place name or mean 'divided' mountains, possibly a veiled image of her body.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -632,25 +647,25 @@
       "wordStudies": [
         {
           "id": "palanquin",
-          "greek": "appiryon (Hebrew)",
-          "transliteration": "Palanquin",
-          "translatedAs": "A portable enclosed sedan chair carried by servant",
-          "meaning": "A portable enclosed sedan chair carried by servants, used for royal processions. The word may derive from Sanskrit, reflecting Solomon's international trade connections.",
+          "greek": "Hebrew: אַפִּרְיוֹן (appiryon)",
+          "transliteration": "appiryon",
+          "translatedAs": "Carriage",
+          "meaning": "A portable royal litter or sedan chair carried by servants in processions. The word appears only here in the Bible and is probably a foreign loanword, fitting a luxury item imported for a king.",
           "significance": "3:9"
         },
         {
           "id": "watchmen",
-          "greek": "shomrim (Hebrew)",
-          "transliteration": "Watchmen",
-          "translatedAs": "Night guards who patrolled the city streets",
+          "greek": "Hebrew: שֹׁמְרִים (shomerim)",
+          "transliteration": "shomerim",
+          "translatedAs": "Watchmen",
           "meaning": "Night guards who patrolled the city streets. They were responsible for maintaining order and security after dark.",
           "significance": "3:3"
         },
         {
           "id": "crown",
-          "greek": "atarah (Hebrew)",
-          "transliteration": "Crown",
-          "translatedAs": "A royal wreath or diadem, distinct from the priest",
+          "greek": "Hebrew: עֲטָרָה (atarah)",
+          "transliteration": "atarah",
+          "translatedAs": "Crown",
           "meaning": "A royal wreath or diadem, distinct from the priestly crown. Here Solomon's mother crowns him for his wedding -- a personal, family celebration.",
           "significance": "3:11"
         }
@@ -664,8 +679,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The anxiety of not being able to reach a loved one at night was far more acute before phones or messaging. She literally must get up and search the dark city.",
-            "now": "The anxiety of not being able to reach a loved one at night was far more acute before phones or messaging. She literally must get up and search the dark city."
+            "then": "With no way to reach someone at night, a missing loved one meant getting up and searching dark, unsafe streets.",
+            "now": "Phones have made people easier to reach, but the ache of longing for someone who feels absent is as real as ever."
           }
         },
         {
@@ -675,7 +690,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Women Alone at Night",
               "note": "A woman alone on city streets at night was highly unusual and potentially dangerous in the ancient world. Her willingness to take this risk underscores the desperation of her love."
             }
           ],
@@ -720,11 +735,11 @@
         {
           "number": 6,
           "text": "Who is this who comes up from the wilderness like pillars of smoke,\nperfumed with myrrh and frankincense,\nwith all spices of the merchant?",
-          "explainer": "The scene shifts dramatically. A procession approaches from the wilderness -- pillars of smoke, perfumed with myrrh, frankincense, and exotic spices. Something magnificent is coming.",
+          "explainer": "The scene shifts suddenly. Onlookers spot a procession rising from the desert, so heavy with burning incense that it looks like columns of smoke. Myrrh and frankincense were costly imports, so the fragrance alone signals that someone of great wealth and importance is arriving.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Royal Processions",
               "note": "Royal processions in the ancient Near East were theatrical events. Incense, armed guards, and elaborate transport displayed the king's wealth and power."
             }
           ],
@@ -743,11 +758,11 @@
         {
           "number": 8,
           "text": "They all handle the sword, and are expert in war.\nEvery man has his sword on his thigh,\nbecause of fear in the night.",
-          "explainer": "Every warrior carries a sword and is trained for battle. They guard against 'terrors of the night' -- bandits, wild animals, or supernatural fears that haunted travelers.",
+          "explainer": "Every warrior carries a sword and is trained for battle. They guard against 'because of fear in the night' -- bandits, wild animals, or supernatural fears that haunted travelers.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Dangers of Night Travel",
               "note": "Travel between cities was genuinely dangerous in the ancient Near East. Bandits, predators, and the belief in nocturnal demons made armed escorts necessary for valuable processions."
             }
           ],
@@ -770,7 +785,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Costly Tyrian Purple",
               "note": "A single gram of Tyrian purple required thousands of sea snails. Purple garments were literally worth more than their weight in gold."
             }
           ],
@@ -780,13 +795,13 @@
         {
           "number": 11,
           "text": "Go out, you daughters of Zion, and see king Solomon,\nwith the crown with which his mother has crowned him,\nin the day of his weddings,\nin the day of the gladness of his heart.",
-          "explainer": "The daughters of Zion are called to come see King Solomon wearing the crown his mother gave him on his wedding day -- the day his heart rejoiced. A tender, personal moment amid royal splendor.",
+          "explainer": "The women of Jerusalem are invited out to see the groom in all his glory. Strikingly, the crown comes from his mother rather than a priest or official -- a warm family touch amid royal splendor, on a day described simply as the 'gladness of his heart.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In ancient Israel, a mother's blessing at a wedding was deeply significant. The mother's role in crowning the groom shows that weddings were family events centered on blessing and joy.",
-            "now": "In ancient Israel, a mother's blessing at a wedding was deeply significant. The mother's role in crowning the groom shows that weddings were family events centered on blessing and joy."
+            "then": "A groom's mother crowning him for his wedding shows that marriage was a family celebration of blessing and joy.",
+            "now": "Weddings today still gather families to bless a couple -- a reminder that love is meant to be celebrated in community."
           }
         }
       ]
@@ -801,30 +816,30 @@
           "Purity and exclusivity",
           "Invitation to intimacy"
         ],
-        "contextInBook": "Chapter 4 is the wedding night. The wasf (body poem) was a traditional form in ancient Near Eastern wedding celebrations. The 'locked garden' imagery and its opening represent the consummation of the marriage."
+        "contextInBook": "Chapter 4 is the wedding night -- he now calls her 'my bride.' Poems praising the beloved's body part by part (called wasfs) also appear in ancient Egyptian love songs. The 'locked garden' imagery and its opening represent the consummation of the marriage."
       },
       "wordStudies": [
         {
           "id": "garden_locked",
-          "greek": "gan na'ul (Hebrew)",
-          "transliteration": "Garden locked",
-          "translatedAs": "A walled garden sealed for the owner's exclusive u",
+          "greek": "Hebrew: גַּן נָעוּל (gan na'ul)",
+          "transliteration": "gan na'ul",
+          "translatedAs": "Locked up garden",
           "meaning": "A walled garden sealed for the owner's exclusive use. Metaphorically, it represents the bride's sexuality reserved for her husband. When she 'opens' the garden, it is an invitation to consummation.",
           "significance": "4:12"
         },
         {
           "id": "wasf",
-          "greek": "wasf (Arabic literary term)",
-          "transliteration": "Wasf",
-          "translatedAs": "A descriptive love poem cataloging the beloved's b",
-          "meaning": "A descriptive love poem cataloging the beloved's body parts with metaphors. This was a recognized poetic genre across the ancient Near East, commonly performed at weddings.",
+          "greek": "Arabic: وَصْف (wasf)",
+          "transliteration": "wasf",
+          "translatedAs": "Description",
+          "meaning": "Not a Hebrew word but a term scholars borrowed from Arabic poetry, meaning 'description,' for a poem that praises the beloved's body part by part. Similar descriptions appear in ancient Egyptian love songs, and nineteenth-century travelers recorded such songs at Syrian village weddings.",
           "significance": "4:1-7"
         },
         {
           "id": "lebanon",
-          "greek": "Levanon (Hebrew)",
-          "transliteration": "Lebanon",
-          "translatedAs": "From 'lavan' (white), referring to the snow-capped",
+          "greek": "Hebrew: לְבָנוֹן (levanon)",
+          "transliteration": "levanon",
+          "translatedAs": "Lebanon",
           "meaning": "From 'lavan' (white), referring to the snow-capped mountains. Lebanon represented the pinnacle of natural beauty, fragrance, and majesty in Israelite imagination.",
           "significance": "4:8"
         }
@@ -833,12 +848,12 @@
         {
           "number": 1,
           "text": "Behold, you are beautiful, my love.\nBehold, you are beautiful.\nYour eyes are doves behind your veil.\nYour hair is as a flock of goats,\nthat descend from Mount Gilead.",
-          "explainer": "He begins the wasf: 'You are beautiful, my love.' Her eyes behind her veil are like doves. Her hair is like a flock of goats streaming down Mount Gilead -- dark, flowing, and alive.",
+          "explainer": "He opens a long poem praising her body, moving downward from her eyes. Doves suggest gentleness, and the veil adds mystery. Her dark hair flowing over her shoulders reminds him of black goats streaming down the slopes of Gilead, the hilly grazing land east of the Jordan.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "The wasf (body poem) was performed at weddings throughout the ancient Near East. Modern readers may find the comparisons strange, but each image conveyed specific beauty ideals to the original audience."
+              "title": "The Body-Praise Poem",
+              "note": "Scholars call this kind of poem a wasf, borrowing an Arabic word for 'description.' Similar head-to-toe praise appears in ancient Egyptian love songs and in later Arab village wedding songs. The comparisons may sound odd today, but each conveyed a recognizable beauty ideal to the first audience."
             }
           ],
           "crossReferences": [],
@@ -847,19 +862,19 @@
         {
           "number": 2,
           "text": "Your teeth are like a newly shorn flock,\nwhich have come up from the washing,\nwhere every one of them has twins.\nNone is bereaved among them.",
-          "explainer": "Her teeth are like newly shorn ewes coming up from washing -- white, uniform, and complete. Each tooth has its twin; none is missing.",
+          "explainer": "Her smile is pictured as a flock of freshly washed sheep: white, clean, and evenly matched. 'Every one has twins' means each tooth has its matching partner, and none is missing -- real praise in an age with little dental care.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In the ancient world, having a full set of white, even teeth was rare and a genuine sign of health and beauty. Dental care was minimal, so this was high praise.",
-            "now": "In the ancient world, having a full set of white, even teeth was rare and a genuine sign of health and beauty. Dental care was minimal, so this was high praise."
+            "then": "With little dental care, a full set of white, even teeth was rare and a genuine sign of health and beauty.",
+            "now": "What counts as beautiful changes from culture to culture, but noticing and naming specific things you love about someone never goes out of style."
           }
         },
         {
           "number": 3,
           "text": "Your lips are like scarlet thread.\nYour mouth is lovely.\nYour temples are like a piece of a pomegranate behind your veil.",
-          "explainer": "Her lips are like a scarlet thread -- thin, red, and beautiful. Her mouth is lovely. Her temples behind her veil glow like the halves of a pomegranate -- rosy and luminous.",
+          "explainer": "Scarlet thread pictures lips that are red and finely shaped, and he praises her speech as well (the Hebrew word for 'mouth' can also mean speech). A cut pomegranate, with its rosy blush, describes her cheeks or temples glowing softly through the veil.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -872,7 +887,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Shields on Towers",
               "note": "Warriors hung their shields on fortress towers as displays of military might. A woman's neck adorned with necklaces evoked this same sense of proud display."
             }
           ],
@@ -900,13 +915,13 @@
         {
           "number": 7,
           "text": "You are all beautiful, my love.\nThere is no spot in you.",
-          "explainer": "The wasf concludes: 'You are altogether beautiful, my love. There is no flaw in you.' Complete, unreserved acceptance of the whole person.",
+          "explainer": "The wasf concludes: 'You are all beautiful, my love. There is no spot in you.' Complete, unreserved acceptance of the whole person.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a world where women were often valued primarily for utility (bearing children, domestic labor), this unconditional declaration of beauty as a whole person was revolutionary.",
-            "now": "In a world where women were often valued primarily for utility (bearing children, domestic labor), this unconditional declaration of beauty as a whole person was revolutionary."
+            "then": "Women were often valued mainly for bearing children and running a household, so praising her as wholly beautiful, without a single flaw, honored her as a whole person.",
+            "now": "Love still sees the beloved as a whole person to be cherished, not a list of uses or flaws."
           }
         },
         {
@@ -938,11 +953,11 @@
         {
           "number": 10,
           "text": "How beautiful is your love, my sister, my bride!\nHow much better is your love than wine!\nThe fragrance of your perfumes than all kinds of spices!",
-          "explainer": "He reverses her earlier words back to her: 'How beautiful is your love, my sister, my bride!' Her love is better than wine, her perfumes better than any spice.",
+          "explainer": "He gives her own opening words back to her (1:2): her love is better than wine. He adds that her perfume outshines every spice. Calling her 'my sister, my bride' joins tender closeness with the commitment of marriage.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Sister as Love Term",
               "note": "In Egyptian love poetry, 'brother' and 'sister' were standard terms for lovers. This convention emphasized partnership and affection rather than hierarchy."
             }
           ],
@@ -952,25 +967,25 @@
         {
           "number": 11,
           "text": "Your lips, my bride, drip like the honeycomb.\nHoney and milk are under your tongue.\nThe smell of your garments is like the smell of Lebanon.",
-          "explainer": "Her lips drip honey; honey and milk are under her tongue. The fragrance of her garments is like Lebanon's cedars. Every sense is engaged -- taste, smell, touch.",
+          "explainer": "Honey and milk recall the 'land flowing with milk and honey,' Israel's picture of the promised land's richness. Her kisses and words are sweet, and even her clothes carry the fresh, woody scent of Lebanon's cedar forests -- everything good about the land in one person.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The Proverbs passage warns about seductive speech from the wrong person; here the same imagery celebrates the right person. Context determines whether sweetness is dangerous or delightful.",
-            "now": "The Proverbs passage warns about seductive speech from the wrong person; here the same imagery celebrates the right person. Context determines whether sweetness is dangerous or delightful."
+            "then": "Proverbs 5:3 warns that an adulteress's lips 'drip honey'; here the same picture celebrates a bride's kisses within committed love.",
+            "now": "The difference is context: the same delight that destroys outside of faithfulness becomes a gift within it."
           }
         },
         {
           "number": 12,
           "text": "A locked up garden is my sister, my bride;\na locked up spring,\na sealed fountain.",
-          "explainer": "She is a 'garden locked, a spring shut up, a fountain sealed.' These images all convey exclusive access -- her intimacy is reserved and protected.",
+          "explainer": "She is a 'a locked up garden is my sister, my bride; a locked up spring, a sealed fountain.' These images all convey exclusive access -- her intimacy is reserved and protected.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In the ancient world, a family's honor was connected to a daughter's virginity. The 'locked garden' imagery reflects this cultural value, but within the Song it becomes a positive image of love's exclusivity rather than mere social control.",
-            "now": "In the ancient world, a family's honor was connected to a daughter's virginity. The 'locked garden' imagery reflects this cultural value, but within the Song it becomes a positive image of love's exclusivity rather than mere social control."
+            "then": "A family's honor was tied to a daughter's virginity, and a locked garden or sealed spring pictured something reserved for its rightful owner.",
+            "now": "Within the Song the image becomes positive: love that is exclusive and protected, a private garden shared with one person."
           }
         },
         {
@@ -989,7 +1004,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "The Ancient Spice Trade",
               "note": "These spices came from across the ancient world: nard from India, cinnamon from Sri Lanka, frankincense from Arabia. The list represents the entire spice trade, making her a garden of global wealth."
             }
           ],
@@ -1008,13 +1023,13 @@
         {
           "number": 16,
           "text": "Awake, north wind; and come, you south!\nBlow on my garden, that its spices may flow out.\nLet my beloved come into his garden,\nand taste his precious fruits.",
-          "explainer": "The bride responds to all this praise by opening her garden: let the winds blow and carry its fragrance to her beloved. 'Let my beloved come into his garden and eat his precious fruits.' The garden is unlocked -- consummation is invited.",
+          "explainer": "The bride responds to all this praise by opening her garden: let the winds blow and carry its fragrance to her beloved. 'Let my beloved come into his garden, and taste his precious fruits.' The garden is unlocked -- consummation is invited.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The bride's agency here is remarkable: she is the one who opens the garden and invites her beloved in. This is not a taking but a giving, not passive submission but active desire.",
-            "now": "The bride's agency here is remarkable: she is the one who opens the garden and invites her beloved in. This is not a taking but a giving, not passive submission but active desire."
+            "then": "Here the bride herself opens the garden and invites her beloved in -- not passive submission but active, willing desire.",
+            "now": "It pictures intimacy as a mutual gift, freely offered and gladly received, rather than something one person takes."
           }
         }
       ]
@@ -1034,25 +1049,25 @@
       "wordStudies": [
         {
           "id": "myrrh",
-          "greek": "mor (Hebrew)",
-          "transliteration": "Myrrh",
-          "translatedAs": "A fragrant resin that becomes a recurring symbol o",
+          "greek": "Hebrew: מוֹר (mor)",
+          "transliteration": "mor",
+          "translatedAs": "Myrrh",
           "meaning": "A fragrant resin that becomes a recurring symbol of the beloved throughout the Song. It represents his attractive, lingering presence.",
           "significance": "5:5"
         },
         {
           "id": "outstanding",
-          "greek": "dagul (Hebrew)",
-          "transliteration": "Outstanding",
-          "translatedAs": "Literally 'bannered' or 'distinguished' -- standin",
+          "greek": "Hebrew: דָּגוּל (dagul)",
+          "transliteration": "dagul",
+          "translatedAs": "The best",
           "meaning": "Literally 'bannered' or 'distinguished' -- standing out like a flagbearer among troops. He is conspicuous, unmistakable among ten thousand.",
           "significance": "5:10"
         },
         {
           "id": "altogether_lovely",
-          "greek": "kullu machamaddim (Hebrew)",
-          "transliteration": "Altogether lovely",
-          "translatedAs": "Everything about him is desirable",
+          "greek": "Hebrew: כֻּלּוֹ מַחֲמַדִּים (kullo machamaddim)",
+          "transliteration": "kullo machamaddim",
+          "translatedAs": "Altogether lovely",
           "meaning": "Everything about him is desirable. 'Machamad' is related to the word used in the Ten Commandments for what one covets -- he is completely, irresistibly attractive.",
           "significance": "5:16"
         }
@@ -1061,23 +1076,23 @@
         {
           "number": 1,
           "text": "I have come into my garden, my sister, my bride.\nI have gathered my myrrh with my spice;\nI have eaten my honeycomb with my honey;\nI have drunk my wine with my milk.\nFriends\nEat, friends!\nDrink, yes, drink abundantly, beloved.",
-          "explainer": "The beloved has entered his garden, gathered his myrrh and spice, eaten his honeycomb and honey, drunk his wine and milk. A voice (possibly God's) tells the lovers to eat, drink, and be deeply satisfied.",
+          "explainer": "The beloved has entered his garden, gathered his myrrh and spice, eaten his honeycomb and honey, drunk his wine and milk. Then a voice -- the WEB marks it as friends, though some readers hear the poet or even God -- urges the lovers to eat, drink, and be deeply satisfied.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Some interpreters see this as a divine blessing on marital intimacy -- God approving and encouraging the lovers' union. This counters any notion that the Bible views physical love negatively.",
-            "now": "Some interpreters see this as a divine blessing on marital intimacy -- God approving and encouraging the lovers' union. This counters any notion that the Bible views physical love negatively."
+            "then": "The closing call to eat and drink is like wedding guests cheering on the couple; some interpreters even hear God's own blessing.",
+            "now": "Either way, it counters the idea that the Bible views physical love within marriage as shameful -- it is something to celebrate."
           }
         },
         {
           "number": 2,
           "text": "I was asleep, but my heart was awake.\nIt is the voice of my beloved who knocks:\n“Open to me, my sister, my love, my dove, my undefiled;\nfor my head is filled with dew,\nand my hair with the dampness of the night.”",
-          "explainer": "She sleeps, but her heart is awake -- a dream state. Her beloved knocks, calling her 'my sister, my love, my dove, my perfect one.' His head is wet with dew from waiting outside.",
+          "explainer": "She sleeps, but her heart is awake -- a dream state. Her beloved knocks, calling her 'my sister, my love, my dove, my undefiled.' His head is wet with dew from waiting outside.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Heavy Night Dew",
               "note": "Night dew in Israel's climate could be substantial. A person covered in dew had been outdoors for hours, exposed to the cold."
             }
           ],
@@ -1092,8 +1107,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Her excuse is remarkably relatable across millennia: 'I'm already in bed, I don't want to get up.' The mundane can override the meaningful in any era.",
-            "now": "Her excuse is remarkably relatable across millennia: 'I'm already in bed, I don't want to get up.' The mundane can override the meaningful in any era."
+            "then": "Undressed, with feet washed after walking dusty roads, she was settled for the night, and getting up meant getting dirty again.",
+            "now": "Her excuse is remarkably familiar: 'I'm already in bed.' Small comforts can still keep us from moments that matter."
           }
         },
         {
@@ -1122,8 +1137,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The agony of missed opportunity in love is universal. She hesitated for comfort and lost his presence. This dynamic -- taking love for granted until it withdraws -- resonates in every generation.",
-            "now": "The agony of missed opportunity in love is universal. She hesitated for comfort and lost his presence. This dynamic -- taking love for granted until it withdraws -- resonates in every generation."
+            "then": "She hesitated for comfort, and by the time she opened the door he was gone.",
+            "now": "The pain of taking love for granted until it slips away is universal -- a reminder to respond to love while it is offered."
           }
         },
         {
@@ -1133,7 +1148,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Watchmen's Suspicion",
               "note": "A lone woman on the streets at night could be assumed to be a prostitute. The watchmen's violence reflects the danger women faced when they violated social norms, even for innocent reasons."
             }
           ],
@@ -1143,7 +1158,7 @@
         {
           "number": 8,
           "text": "I adjure you, daughters of Jerusalem,\nIf you find my beloved,\nthat you tell him that I am faint with love.",
-          "explainer": "Despite her injuries, she charges the daughters of Jerusalem: if you find my beloved, tell him I am sick with love. Even beaten and shamed, her devotion is unshaken.",
+          "explainer": "Her beating by the watchmen has not cooled her love. She enlists the young women of Jerusalem to carry a message if they find him: she is faint, even sick, with love. The wording echoes the refrain of 2:7, but now it is an urgent plea for help.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1152,13 +1167,13 @@
         {
           "number": 9,
           "text": "How is your beloved better than another beloved,\nyou fairest among women?\nHow is your beloved better than another beloved,\nthat you do so adjure us?",
-          "explainer": "The daughters ask the pivotal question: 'What makes your beloved better than any other? Why should we help you find him?' This prompts her famous response.",
+          "explainer": "The daughters ask the pivotal question: 'How is your beloved better than another beloved, you fairest among women? How is your beloved better than another beloved, that you do so adjure us?' This prompts her famous response.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The question is one every person in love has faced: 'What's so special about them?' The Shulamite's detailed answer shows she knows exactly what she loves and why.",
-            "now": "The question is one every person in love has faced: 'What's so special about them?' The Shulamite's detailed answer shows she knows exactly what she loves and why."
+            "then": "The daughters' question -- what makes him so special? -- sets up her long, detailed praise of him.",
+            "now": "Anyone in love may face the same question. Her answer shows the value of knowing exactly what you love about someone and why."
           }
         },
         {
@@ -1177,7 +1192,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Dark Hair and Youth",
               "note": "Dark, thick hair was a sign of youth and vigor in the ancient Near East. Gray hair brought respect but black hair signaled prime-of-life attractiveness."
             }
           ],
@@ -1187,7 +1202,7 @@
         {
           "number": 12,
           "text": "His eyes are like doves beside the water brooks,\nwashed with milk, mounted like jewels.",
-          "explainer": "His eyes are like doves beside streams of water, washed in milk, mounted like jewels. The layered imagery combines gentleness (doves), purity (milk-washed), and beauty (gem-set).",
+          "explainer": "The bride praises her beloved's eyes with layered pictures. Doves by flowing streams suggest gentleness, washing in milk suggests purity and clear bright eyes, and being set like jewels suggests beauty and worth. Every image says she finds him lovely.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1196,19 +1211,19 @@
         {
           "number": 13,
           "text": "His cheeks are like a bed of spices with towers of perfumes.\nHis lips are like lilies, dropping liquid myrrh.",
-          "explainer": "His cheeks are like beds of spices, his lips like lilies dripping liquid myrrh. Every part of him is fragrant and desirable.",
+          "explainer": "Her praise moves to his face. His cheeks and beard are fragrant like garden beds of spices -- men often perfumed their beards with oil -- and his lips are like lilies dripping myrrh, which may point to sweet words as much as to kisses.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In the ancient world, spiced oils and perfumes were applied to the face and beard. A well-groomed man's face literally smelled of spices. Today's equivalent might be tasteful cologne.",
-            "now": "In the ancient world, spiced oils and perfumes were applied to the face and beard. A well-groomed man's face literally smelled of spices. Today's equivalent might be tasteful cologne."
+            "then": "Men applied spiced oils and perfumes to the face and beard, so a well-groomed man literally smelled of spices.",
+            "now": "Today's equivalent might be cologne, but the point is her delight in every detail of him."
           }
         },
         {
           "number": 14,
           "text": "His hands are like rings of gold set with beryl.\nHis body is like ivory work overlaid with sapphires.",
-          "explainer": "His arms are rods of gold set with beryl. His body is polished ivory decorated with sapphires. He is a work of art -- sculpted, precious, and luminous.",
+          "explainer": "She describes him like a priceless statue. His hands (or arms) are gold set with gemstones, and his body is polished ivory inlaid with sapphires -- probably the deep-blue lapis lazuli prized in the ancient world. To her, he is a masterpiece made of the finest materials.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1217,7 +1232,7 @@
         {
           "number": 15,
           "text": "His legs are like pillars of marble set on sockets of fine gold.\nHis appearance is like Lebanon, excellent as the cedars.",
-          "explainer": "His legs are marble pillars set on gold bases. His appearance is like Lebanon, as excellent as its cedars. He is as majestic and enduring as the famous mountain range.",
+          "explainer": "His legs are as strong and steady as marble columns on golden bases, like those in royal buildings. Lebanon's towering cedars were the most impressive trees Israelites knew, so comparing his whole appearance to them means he stands out as majestic, solid, and choice.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1226,7 +1241,7 @@
         {
           "number": 16,
           "text": "His mouth is sweetness;\nyes, he is altogether lovely.\nThis is my beloved, and this is my friend,\ndaughters of Jerusalem.",
-          "explainer": "His mouth is sweetness itself. He is altogether lovely -- 'altogether desirable.' This is her beloved, this is her friend. The wasf ends with the most intimate word: friend.",
+          "explainer": "She ends with his mouth -- his kisses and his words alike are sweetness. 'Altogether lovely' means everything about him is desirable. Then comes the surprising climax of her description: he is not only her beloved but her friend, the one she trusts and enjoys.",
           "annotations": [
             {
               "type": "word",
@@ -1239,8 +1254,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Ending the passionate description with 'this is my friend' reveals that the Song's vision of love integrates physical attraction with deep companionship. Modern relationship wisdom echoes this: the best partnerships are built on friendship.",
-            "now": "Ending the passionate description with 'this is my friend' reveals that the Song's vision of love integrates physical attraction with deep companionship. Modern relationship wisdom echoes this: the best partnerships are built on friendship."
+            "then": "Ending a passionate description with 'this is my friend' joins physical attraction with deep companionship.",
+            "now": "Many couples still find that the strongest, longest-lasting partnerships are built on friendship."
           }
         }
       ]
@@ -1260,25 +1275,25 @@
       "wordStudies": [
         {
           "id": "tirzah",
-          "greek": "Tirtsah (Hebrew)",
-          "transliteration": "Tirzah",
-          "translatedAs": "A city whose name means 'pleasure' or 'delight",
+          "greek": "Hebrew: תִּרְצָה (tirtsah)",
+          "transliteration": "tirtsah",
+          "translatedAs": "Tirzah",
           "meaning": "A city whose name means 'pleasure' or 'delight.' It served as the early capital of the northern kingdom and was renowned for its beauty.",
           "significance": "6:4"
         },
         {
           "id": "awesome",
-          "greek": "ayummah (Hebrew)",
-          "transliteration": "Awesome",
-          "translatedAs": "Terrifying, awe-inspiring, overwhelming",
+          "greek": "Hebrew: אֲיֻמָּה (ayummah)",
+          "transliteration": "ayummah",
+          "translatedAs": "Awesome",
           "meaning": "Terrifying, awe-inspiring, overwhelming. Her beauty is not just pleasant -- it is formidable, like an army with banners. She overwhelms him.",
           "significance": "6:4"
         },
         {
           "id": "only_one",
-          "greek": "achat (Hebrew)",
-          "transliteration": "Only one",
-          "translatedAs": "One, unique, singular",
+          "greek": "Hebrew: אַחַת (achat)",
+          "transliteration": "achat",
+          "translatedAs": "Unique",
           "meaning": "One, unique, singular. She is not merely the best of many options -- she is the only one. This word emphasizes absolute uniqueness.",
           "significance": "6:9"
         }
@@ -1292,14 +1307,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "After hearing someone describe the person they love with such detail and devotion, it is natural to want to help. The daughters' response mirrors how genuine love inspires others.",
-            "now": "After hearing someone describe the person they love with such detail and devotion, it is natural to want to help. The daughters' response mirrors how genuine love inspires others."
+            "then": "After hearing her describe him so vividly, the young women who once questioned her now want to help find him.",
+            "now": "Genuine love, spoken about honestly, still has a way of winning over the people around us."
           }
         },
         {
           "number": 2,
           "text": "My beloved has gone down to his garden,\nto the beds of spices,\nto feed in the gardens, and to gather lilies.",
-          "explainer": "She knows where he is: he has gone down to his garden, to the beds of spices, to feed in the gardens and gather lilies. The garden imagery continues from chapter 4.",
+          "explainer": "Despite her frantic search, she knows exactly where he is: in 'his garden.' Since chapter 4 used the garden as an image of the bride herself, this answer likely means he has come back to her. The separation ends before the daughters can even begin searching.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1313,8 +1328,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The reversed order (from 'mine/his' to 'his/mine') may reflect growing maturity in love -- moving from 'what I get' to 'what I give.' Healthy love grows more generous over time.",
-            "now": "The reversed order (from 'mine/his' to 'his/mine') may reflect growing maturity in love -- moving from 'what I get' to 'what I give.' Healthy love grows more generous over time."
+            "then": "After a painful separation she repeats her claim of belonging from 2:16, reaffirming that they still belong to each other.",
+            "now": "Commitment spoken again after hard times renews trust; couples still need to say 'I am yours' more than once."
           }
         },
         {
@@ -1367,8 +1382,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Repeating the same compliments after a conflict shows that his admiration is not superficial or temporary. He sees her the same way through difficulty -- a mark of deep, stable love.",
-            "now": "Repeating the same compliments after a conflict shows that his admiration is not superficial or temporary. He sees her the same way through difficulty -- a mark of deep, stable love."
+            "then": "He repeats his earlier compliments almost word for word after their painful separation, showing his admiration has not cooled.",
+            "now": "Steady love sees a partner the same way through conflict and difficulty, not only on good days."
           }
         },
         {
@@ -1383,7 +1398,7 @@
         {
           "number": 9,
           "text": "My dove, my perfect one, is unique.\nShe is her mother’s only daughter.\nShe is the favorite one of her who bore her.\nThe daughters saw her, and called her blessed;\nthe queens and the concubines, and they praised her.",
-          "explainer": "She is unique: 'My dove, my perfect one, is the only one.' Even the other queens and concubines praise her. Her own mother considers her the favored one.",
+          "explainer": "She is unique: 'My dove, my perfect one, is unique.' Even the other queens and concubines praise her. Her own mother considers her the favored one.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1392,7 +1407,7 @@
         {
           "number": 10,
           "text": "Who is she who looks out as the morning,\nbeautiful as the moon,\nclear as the sun,\nand awesome as an army with banners?",
-          "explainer": "Others ask: 'Who is this who looks down like the dawn, fair as the moon, clear as the sun, awesome as an army with banners?' She is compared to celestial bodies -- beyond earthly comparison.",
+          "explainer": "Others ask: 'Who is she who looks out as the morning, beautiful as the moon, clear as the sun, and awesome as an army with banners?' She is compared to celestial bodies -- beyond earthly comparison.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1401,11 +1416,11 @@
         {
           "number": 11,
           "text": "I went down into the nut tree grove,\nto see the green plants of the valley,\nto see whether the vine budded,\nand the pomegranates were in flower.",
-          "explainer": "She (or he) went down to the nut garden to see the new growth in the valley, to check if the vines had budded and the pomegranates bloomed. Agriculture and love intertwine.",
+          "explainer": "Someone -- probably the woman, though possibly the man -- goes down to a walnut orchard to look for signs of spring: budding vines and blossoming pomegranates. As elsewhere in the Song, spring growth mirrors love ripening, so this visit is also a check on whether their love is ready.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Spring in the Nut Grove",
               "note": "Nut groves (especially walnut) were valuable orchards. Checking on spring growth was both practical agriculture and a metaphor for examining the state of the relationship."
             }
           ],
@@ -1415,7 +1430,7 @@
         {
           "number": 12,
           "text": "Without realizing it,\nmy desire set me with my royal people’s chariots.",
-          "explainer": "A notoriously difficult verse to translate. She was surprised to find herself among the royal chariots -- perhaps swept up in the procession or overwhelmed by her own emotions. The meaning is debated by scholars.",
+          "explainer": "A difficult verse to translate. She was surprised to find herself among the royal chariots -- perhaps swept up in the procession or overwhelmed by her own emotions.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1424,7 +1439,7 @@
         {
           "number": 13,
           "text": "Return, return, Shulammite!\nReturn, return, that we may gaze at you.\nLover\nWhy do you desire to gaze at the Shulammite,\nas at the dance of Mahanaim?",
-          "explainer": "The daughters call out: 'Return, return, O Shulamite! Return that we may look at you.' She (or the beloved) asks why they stare as at a dance of two camps (Mahanaim).",
+          "explainer": "Onlookers call her to turn back so they can watch her, probably as she dances. Only here is she named 'the Shulammite,' possibly meaning a woman of Shunem or a feminine echo of Solomon's name. 'Mahanaim' means 'two camps,' perhaps a well-known dance performed between two rows of people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1447,25 +1462,25 @@
       "wordStudies": [
         {
           "id": "mandrakes",
-          "greek": "duda'im (Hebrew)",
-          "transliteration": "Mandrakes",
-          "translatedAs": "A plant believed to be an aphrodisiac and fertilit",
+          "greek": "Hebrew: דּוּדָאִים (duda'im)",
+          "transliteration": "duda'im",
+          "translatedAs": "Mandrakes",
           "meaning": "A plant believed to be an aphrodisiac and fertility aid in the ancient world. Its root resembles a human form. Rachel and Leah negotiated over mandrakes in Genesis 30.",
           "significance": "7:13"
         },
         {
           "id": "navel",
-          "greek": "shor (Hebrew)",
-          "transliteration": "Navel",
-          "translatedAs": "While traditionally translated 'navel,' many schol",
-          "meaning": "While traditionally translated 'navel,' many scholars believe this refers to the vulva or lower abdomen. The 'rounded goblet' filled with wine is sensual imagery for fertility and pleasure.",
+          "greek": "Hebrew: שֹׁרֶר (shorer)",
+          "transliteration": "shorer",
+          "translatedAs": "Body (traditionally 'navel')",
+          "meaning": "Usually translated 'navel'; the WEB renders it 'body,' and it may refer more intimately to the lower body. The 'round goblet' that never lacks wine is imagery of fertility and pleasure.",
           "significance": "7:2"
         },
         {
           "id": "stature",
-          "greek": "qomah (Hebrew)",
-          "transliteration": "Stature",
-          "translatedAs": "Height, bearing, or full figure",
+          "greek": "Hebrew: קוֹמָה (qomah)",
+          "transliteration": "qomah",
+          "translatedAs": "Stature",
           "meaning": "Height, bearing, or full figure. Comparing her stature to a palm tree emphasizes her tall, graceful, upright bearing.",
           "significance": "7:7"
         }
@@ -1478,7 +1493,7 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "A Dance Seen Upward",
               "note": "This wasf moves from feet upward (the reverse of ch. 4), and may describe her dancing. The audience would watch her movements from the ground up as she performed."
             }
           ],
@@ -1506,7 +1521,7 @@
         {
           "number": 4,
           "text": "Your neck is like an ivory tower.\nYour eyes are like the pools in Heshbon by the gate of Bathrabbim.\nYour nose is like the tower of Lebanon which looks toward Damascus.",
-          "explainer": "Her neck is an ivory tower. Her eyes are pools in Heshbon by the gate of Bath Rabbim. Her nose is like the tower of Lebanon looking toward Damascus.",
+          "explainer": "Each image pictures stately beauty. Ivory suggests smooth, pale skin. Heshbon, a city east of the Jordan, was known for its reservoirs, so her eyes are deep, clear pools. A tower facing toward Damascus suggests a dignified, striking profile.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1515,7 +1530,7 @@
         {
           "number": 5,
           "text": "Your head on you is like Carmel.\nThe hair of your head like purple.\nThe king is held captive in its tresses.",
-          "explainer": "Her head crowns her like Mount Carmel. Her flowing hair is like purple tapestry -- a king is held captive in its tresses. Her beauty literally imprisons him.",
+          "explainer": "Mount Carmel rises majestically above the Mediterranean coast, and her head crowns her body the same way. 'Purple' may describe dark hair with a rich sheen, the color of royalty. Playfully, he admits that a king can be captured -- tangled up and held prisoner -- by her flowing locks.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1524,13 +1539,13 @@
         {
           "number": 6,
           "text": "How beautiful and how pleasant you are,\nlove, for delights!",
-          "explainer": "He summarizes: 'How beautiful and how pleasant you are, O love, for delights!' She is the embodiment of both beauty and pleasure.",
+          "explainer": "He summarizes: 'How beautiful and how pleasant you are, love, for delights!' She is the embodiment of both beauty and pleasure.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The combination of 'beautiful' and 'pleasant' (or delightful) covers both visual attraction and experiential joy. The best relationships, then and now, offer both.",
-            "now": "The combination of 'beautiful' and 'pleasant' (or delightful) covers both visual attraction and experiential joy. The best relationships, then and now, offer both."
+            "then": "He praises her as both beautiful to look at and delightful to be with.",
+            "now": "The best relationships still offer both attraction and the everyday enjoyment of each other's company."
           }
         },
         {
@@ -1545,19 +1560,19 @@
         {
           "number": 8,
           "text": "I said, “I will climb up into the palm tree.\nI will take hold of its fruit.”\nLet your breasts be like clusters of the vine,\nthe smell of your breath like apples,",
-          "explainer": "He declares his intention to 'climb the palm tree' and take hold of its fruit. Her breasts are like grape clusters, her breath like apples. The imagery is explicitly physical and passionate.",
+          "explainer": "Having compared her to a palm tree, he resolves to 'climb' it and take its fruit -- frank language of married desire. His wish piles up sensory images: her breasts like grape clusters, her breath fragrant like apples. The poem celebrates physical love openly, without embarrassment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The boldness of this imagery reminds modern readers that the Bible is not prudish about marital sexuality. Physical desire within committed love is celebrated, not censored.",
-            "now": "The boldness of this imagery reminds modern readers that the Bible is not prudish about marital sexuality. Physical desire within committed love is celebrated, not censored."
+            "then": "This bold imagery shows that Israel's Scriptures did not shy away from married desire.",
+            "now": "It reminds modern readers that the Bible is not prudish: physical desire within committed love is celebrated, not censored."
           }
         },
         {
           "number": 9,
           "text": "Your mouth like the best wine,\nthat goes down smoothly for my beloved,\ngliding through the lips of those who are asleep.",
-          "explainer": "Her mouth is like the best wine -- going down smoothly for her beloved, gliding over lips and teeth. She (or the wine of her kisses) is intoxicating.",
+          "explainer": "He compares her kisses to the finest wine. Mid-sentence the voice seems to shift: 'for my beloved' suggests she breaks in to finish his line, saying the wine flows to him. The last phrase is difficult in Hebrew; it may picture wine so smooth it stirs even sleepers' lips.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1566,35 +1581,35 @@
         {
           "number": 10,
           "text": "I am my beloved’s.\nHis desire is toward me.",
-          "explainer": "She speaks the declaration of belonging for the third and final time: 'I am my beloved's, and his desire is toward me.' The evolution is complete -- from mutual claiming to pure self-giving.",
+          "explainer": "Her third statement of belonging (after 2:16 and 6:3) drops 'he is mine' and rests in being wanted. The same rare Hebrew word for 'desire' appears in Genesis 3:16, where the woman's desire is for her husband; here his desire is for her, which many readers see as love restored to mutual delight.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The three declarations of belonging (2:16, 6:3, 7:10) show a progression: from 'mine then his' to 'his then mine' to simply 'his, and he desires me.' Mature love focuses on belonging to the other rather than possessing them.",
-            "now": "The three declarations of belonging (2:16, 6:3, 7:10) show a progression: from 'mine then his' to 'his then mine' to simply 'his, and he desires me.' Mature love focuses on belonging to the other rather than possessing them."
+            "then": "Her three statements of belonging (2:16, 6:3, 7:10) shift from 'mine...his' to 'his...mine' to simply 'I am my beloved’s. His desire is toward me,' which many readers see as love maturing.",
+            "now": "Growing love may focus less on possessing the other and more on resting secure in being wanted."
           }
         },
         {
           "number": 11,
           "text": "Come, my beloved, let us go out into the field.\nLet us lodge in the villages.",
-          "explainer": "She takes the initiative: 'Come, my beloved, let us go out into the field and lodge in the villages.' She plans a romantic escape to the countryside.",
+          "explainer": "She takes the initiative: 'Come, my beloved, let us go out into the field. Let us lodge in the villages.' She plans a romantic escape to the countryside.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Her confident initiative would have been notable in a patriarchal society. She does not wait to be asked -- she plans and invites. The Song consistently portrays love as a partnership of equals.",
-            "now": "Her confident initiative would have been notable in a patriarchal society. She does not wait to be asked -- she plans and invites. The Song consistently portrays love as a partnership of equals."
+            "then": "A woman openly planning a romantic getaway would have stood out in a patriarchal society; she does not wait to be asked.",
+            "now": "The Song pictures love as a partnership where either person can take the lead in pursuing the other."
           }
         },
         {
           "number": 12,
           "text": "Let’s go early up to the vineyards.\nLet’s see whether the vine has budded,\nits blossom is open,\nand the pomegranates are in flower.\nThere I will give you my love.",
-          "explainer": "They will rise early to check the vineyards, see if the vines have budded and the pomegranates bloomed. 'There I will give you my love.' The vineyard becomes the setting for romance.",
+          "explainer": "She plans an early-morning trip to the vineyards to see whether spring has come -- the same signs he once used to invite her (2:13). This time she is the one inviting, and she promises to give him her love there. The budding season matches the fullness of their love.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Vineyards in Spring Bloom",
               "note": "Early morning in the vineyards during spring bloom was one of the most sensory-rich experiences in ancient Israel -- cool air, birdsong, fragrant blossoms, new growth. It was the ideal romantic setting."
             }
           ],
@@ -1623,7 +1638,7 @@
     {
       "number": 8,
       "explainer": {
-        "summary": "The final chapter brings the Song to its climax and resolution. The Shulamite wishes she could display affection publicly. The refrain about not awakening love appears for the last time. The poem reaches its theological peak: 'Love is as strong as death... many waters cannot quench love.' The brothers from chapter 1 reappear, and the book closes as it began -- with the Shulamite in her vineyard, freely giving her love.",
+        "summary": "The final chapter brings the Song to its climax and resolution. The Shulamite wishes she could display affection publicly. The refrain about not awakening love appears for the last time. The poem reaches its theological peak: 'love is strong as death … Many waters can’t quench love.' The brothers from chapter 1 reappear, and the book closes as it began -- with the Shulamite in her vineyard, freely giving her love.",
         "themes": [
           "Love's supreme power",
           "Love stronger than death",
@@ -1635,26 +1650,26 @@
       "wordStudies": [
         {
           "id": "seal",
-          "greek": "chotam (Hebrew)",
-          "transliteration": "Seal",
-          "translatedAs": "A signet ring or cylinder seal used to authenticat",
+          "greek": "Hebrew: חוֹתָם (chotam)",
+          "transliteration": "chotam",
+          "translatedAs": "Seal",
           "meaning": "A signet ring or cylinder seal used to authenticate documents and mark ownership. Being set as a seal means being permanently, officially claimed.",
           "significance": "8:6"
         },
         {
           "id": "jealousy",
-          "greek": "qin'ah (Hebrew)",
-          "transliteration": "Jealousy",
-          "translatedAs": "Not petty jealousy but fierce, protective passion ",
+          "greek": "Hebrew: קִנְאָה (qin'ah)",
+          "transliteration": "qin'ah",
+          "translatedAs": "Jealousy",
           "meaning": "Not petty jealousy but fierce, protective passion -- the kind of exclusive devotion that refuses to share what rightfully belongs together. God describes His own love this way.",
           "significance": "8:6"
         },
         {
           "id": "flame",
-          "greek": "shalhevet-yah (Hebrew)",
-          "transliteration": "Flame",
-          "translatedAs": "Literally 'flame of Yah' -- a flame of God",
-          "meaning": "Literally 'flame of Yah' -- a flame of God. This is the only explicit mention of God in the Song. Love's fire is divine in origin and intensity.",
+          "greek": "Hebrew: שַׁלְהֶבֶתְיָה (shalhevetyah)",
+          "transliteration": "shalhevetyah",
+          "translatedAs": "A very flame of Yahweh",
+          "meaning": "Literally 'flame of Yah,' using a short form of God's name -- possibly the Song's only mention of God, though the ending can also simply mean 'a mighty flame.' Either way, love burns with overwhelming intensity.",
           "significance": "8:6"
         }
       ],
@@ -1666,20 +1681,20 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Public Affection Taboos",
               "note": "Public displays of romantic affection were inappropriate in ancient Israelite society. But siblings could greet each other with kisses openly. She wishes for the freedom to express love without social judgment."
             }
           ],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Ancient social codes restricted public romantic affection far more than most modern Western cultures. Her frustration with these limitations is something people in more conservative societies still experience.",
-            "now": "Ancient social codes restricted public romantic affection far more than most modern Western cultures. Her frustration with these limitations is something people in more conservative societies still experience."
+            "then": "Public romantic affection was frowned upon, but siblings could kiss openly, so she wishes he were her brother.",
+            "now": "People in more conservative cultures still feel this tension, and the longing for love that can be openly expressed is universal."
           }
         },
         {
           "number": 2,
           "text": "I would lead you, bringing you into my mother’s house,\nwho would instruct me.\nI would have you drink spiced wine,\nof the juice of my pomegranate.",
-          "explainer": "She would bring him to her mother's house (as in 3:4) to learn from her -- or to the room where she was conceived. The mother's chamber represents the deepest intimacy.",
+          "explainer": "She imagines bringing him into her mother's house, as in 3:4, where she would be taught -- by her mother or, as the Hebrew can also mean, by him. There she would offer him spiced wine and pomegranate juice, images of her own love freely shared.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1697,19 +1712,16 @@
         {
           "number": 4,
           "text": "I adjure you, daughters of Jerusalem,\nthat you not stir up, nor awaken love,\nuntil it so desires.",
-          "explainer": "The refrain appears for the final time: 'Do not awaken love until it pleases.' Three times this warning has sounded (2:7, 3:5, 8:4), framing the entire Song with the counsel of patience.",
+          "explainer": "The refrain appears for the final time: 'that you not stir up, nor awaken love, until it so desires.' Three times this warning has sounded (2:7, 3:5, 8:4), framing the entire Song with the counsel of patience.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
-          "thenVsNow": {
-            "then": "Repeated three times across the Song, this is its most consistent practical message: love has a proper time and cannot be manufactured or rushed. It remains the Song's most relevant advice for every generation.",
-            "now": "Repeated three times across the Song, this is its most consistent practical message: love has a proper time and cannot be manufactured or rushed. It remains the Song's most relevant advice for every generation."
-          }
+          "thenVsNow": null
         },
         {
           "number": 5,
           "text": "Who is this who comes up from the wilderness,\nleaning on her beloved?\nUnder the apple tree I aroused you.\nThere your mother conceived you.\nThere she was in labor and bore you.",
-          "explainer": "Someone asks: 'Who is this coming up from the wilderness, leaning on her beloved?' He awakened her under the apple tree, where her mother conceived her. Love's origin connects to the most intimate family spaces.",
+          "explainer": "Onlookers see her coming up from the wilderness, now leaning on her beloved -- echoing 3:6, but this time she arrives with him. Then she speaks to him (the Hebrew 'you' is masculine), recalling how she awakened his love under the apple tree, the very place where his mother gave birth to him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1718,7 +1730,7 @@
         {
           "number": 6,
           "text": "Set me as a seal on your heart,\nas a seal on your arm;\nfor love is strong as death.\nJealousy is as cruel as Sheol.\nIts flashes are flashes of fire,\na very flame of Yahweh.",
-          "explainer": "The theological climax of the entire Song: 'Set me as a seal upon your heart, as a seal upon your arm; for love is strong as death, jealousy is fierce as Sheol. Its flashes are flashes of fire, a flame of Yah.'",
+          "explainer": "Here the Song reaches its high point. She asks to be his seal, worn over his heart and on his arm like a signet that marks identity and ownership. Love is as unyielding as death, its devotion as relentless as the grave (Sheol), and its fire burns like 'a very flame of Yahweh' -- or simply a mighty blaze.",
           "annotations": [
             {
               "type": "word",
@@ -1730,36 +1742,36 @@
           ],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Seals as Identity",
               "note": "Seals in the ancient Near East were cylinder or stamp seals pressed into clay to authenticate documents. They were worn on a cord around the neck (over the heart) or on the finger (the arm). They represented one's very identity."
             }
           ],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse is often read at weddings and is the Song's greatest theological statement. Love's divine origin ('flame of Yah') means human love participates in something sacred and eternal. Even death cannot extinguish genuine love.",
-            "now": "This verse is often read at weddings and is the Song's greatest theological statement. Love's divine origin ('flame of Yah') means human love participates in something sacred and eternal. Even death cannot extinguish genuine love."
+            "then": "A seal was a person's signature and identity, worn close on a cord or ring. Asking to be his seal meant asking to be permanently and personally his.",
+            "now": "Often read at weddings, this verse still describes the commitment love longs for: belonging to someone in a way not even death can undo."
           }
         },
         {
           "number": 7,
           "text": "Many waters can’t quench love,\nneither can floods drown it.\nIf a man would give all the wealth of his house for love,\nhe would be utterly scorned.",
-          "explainer": "Many waters cannot quench love; floods cannot drown it. If someone offered all their wealth for love, they would be utterly scorned. Love cannot be purchased at any price.",
+          "explainer": "Floods were the ancient picture of overwhelming chaos, yet even they cannot put out the fire of love described in verse 6. Love also cannot be bought: anyone who tried to purchase it with a fortune would earn only contempt. It can be given freely, never sold.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a world where marriages were often economic transactions, this verse insists that genuine love transcends commerce. Love cannot be bought, earned, or bargained for -- only freely given and received.",
-            "now": "In a world where marriages were often economic transactions, this verse insists that genuine love transcends commerce. Love cannot be bought, earned, or bargained for -- only freely given and received."
+            "then": "Marriages often involved bride-prices and family bargaining, yet this verse insists real love cannot be bought.",
+            "now": "Love still cannot be purchased, earned, or bargained for; it can only be freely given and received."
           }
         },
         {
           "number": 8,
           "text": "We have a little sister.\nShe has no breasts.\nWhat shall we do for our sister\nin the day when she is to be spoken for?",
-          "explainer": "The brothers speak: 'We have a little sister whose breasts are not yet developed. What shall we do for her when she is spoken for?' They are planning for her future.",
+          "explainer": "Her brothers, last seen in 1:6 sending her to work the vineyards, now speak. They describe her as a young girl, not yet physically mature, and ask how to protect her until a man comes asking to marry her. In that culture, brothers often helped arrange a sister's betrothal.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
+              "title": "Brothers and Betrothal",
               "note": "In ancient Israel, brothers had significant authority over unmarried sisters, especially regarding marriage. A girl's sexual maturity ('breasts not yet developed') determined when marriage negotiations could begin."
             }
           ],
@@ -1778,19 +1790,19 @@
         {
           "number": 10,
           "text": "I am a wall, and my breasts like towers,\nthen I was in his eyes like one who found peace.",
-          "explainer": "The Shulamite asserts herself: 'I am a wall, and my breasts are like towers.' She has guarded herself. In his eyes, she has found peace (shalom). She doesn't need their protection -- she has matured into her own strength.",
+          "explainer": "The Shulamite asserts herself: 'I am a wall, and my breasts like towers.' She has guarded herself. In his eyes, she has found peace (shalom). She doesn't need their protection -- she has matured into her own strength.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The Shulamite's self-assertion here is striking: she has done what her brothers wanted (been a 'wall') but on her own terms. She defines her own maturity and chooses her own beloved.",
-            "now": "The Shulamite's self-assertion here is striking: she has done what her brothers wanted (been a 'wall') but on her own terms. She defines her own maturity and chooses her own beloved."
+            "then": "Her brothers wanted to guard her, and she declares she has been a 'wall' -- but she claims it on her own terms.",
+            "now": "She models a maturity that owns its choices rather than simply being protected or controlled by others."
           }
         },
         {
           "number": 11,
           "text": "Solomon had a vineyard at Baal Hamon.\nHe leased out the vineyard to keepers.\nEach was to bring a thousand shekels of silver for its fruit.",
-          "explainer": "Solomon had a vineyard at Baal Hamon that he leased to tenant farmers, each paying a thousand silver pieces for its fruit. Solomon's vineyard represents commercial, transactional relationships.",
+          "explainer": "Baal Hamon, a place otherwise unknown whose name means 'lord of a multitude,' held a royal vineyard so productive that each tenant paid a thousand silver shekels for its harvest. This sets up a contrast: Solomon's vast holdings are measured in money, but the speaker's own 'vineyard' is not for sale.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1799,37 +1811,37 @@
         {
           "number": 12,
           "text": "My own vineyard is before me.\nThe thousand are for you, Solomon;\ntwo hundred for those who tend its fruit.",
-          "explainer": "She declares: 'My vineyard is my own. The thousand silver pieces are yours, Solomon, and two hundred for the tenant farmers.' She has something Solomon's wealth cannot buy.",
+          "explainer": "She declares: 'My own vineyard is before me. The thousand are for you, Solomon; two hundred for those who tend its fruit.' She has something Solomon's wealth cannot buy.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a culture where women were often exchanged as economic assets, the Shulamite insists her 'vineyard' (her love, her body, her self) is her own to give freely. This is a radical assertion of agency and the Song's practical application of 8:7.",
-            "now": "In a culture where women were often exchanged as economic assets, the Shulamite insists her 'vineyard' (her love, her body, her self) is her own to give freely. This is a radical assertion of agency and the Song's practical application of 8:7."
+            "then": "Women could be treated as economic assets, but the speaker insists her 'vineyard' -- herself and her love -- is hers to give freely, echoing 8:7.",
+            "now": "No amount of money or power can buy what a person chooses to give in love."
           }
         },
         {
           "number": 13,
           "text": "You who dwell in the gardens, with friends in attendance,\nlet me hear your voice!",
-          "explainer": "The beloved speaks last to the Shulamite: 'You who dwell in the gardens, the companions listen for your voice. Let me hear it.' He still longs to hear her speak.",
+          "explainer": "The beloved speaks last to the Shulamite: 'You who dwell in the gardens, with friends in attendance, let me hear your voice!' He still longs to hear her speak.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Even at the poem's end, the beloved wants to hear her voice. The Song closes as it began -- with desire, longing, and the joy of being in each other's presence.",
-            "now": "Even at the poem's end, the beloved wants to hear her voice. The Song closes as it began -- with desire, longing, and the joy of being in each other's presence."
+            "then": "Even at the poem's end he longs to hear her voice, just as he did in 2:14.",
+            "now": "Lasting love keeps wanting to hear from the other person, long after the first excitement fades."
           }
         },
         {
           "number": 14,
           "text": "Come away, my beloved!\nBe like a gazelle or a young stag on the mountains of spices!",
-          "explainer": "Her final words mirror her first: 'Hurry, my beloved! Be like a gazelle or a young stag on the mountains of spices.' The Song ends as it began -- with longing, desire, and joyful invitation.",
+          "explainer": "Her final words mirror her first: 'Come away, my beloved! Be like a gazelle or a young stag on the mountains of spices.' The Song ends as it began -- with longing, desire, and joyful invitation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The Song ends with longing rather than resolution -- love is never fully satisfied, always desiring more of the beloved. This open ending has led Jewish and Christian readers to see in it the soul's eternal longing for God.",
-            "now": "The Song ends with longing rather than resolution -- love is never fully satisfied, always desiring more of the beloved. This open ending has led Jewish and Christian readers to see in it the soul's eternal longing for God."
+            "then": "The Song ends with an invitation rather than a tidy resolution, and Jewish and Christian readers have often heard in it the soul's longing for God.",
+            "now": "Love is never 'finished'; healthy relationships keep desiring and pursuing each other year after year."
           }
         }
       ]

@@ -10,7 +10,7 @@
     "chapterCount": 5,
     "verseCount": 108,
     "explainer": {
-      "overview": "James is the most practical book in the New Testament. It reads less like a letter and more like a collection of sermon notes or wisdom sayings, covering topics from handling trials and temptation to controlling the tongue, showing no favoritism, caring for the poor, and the relationship between faith and works. James' central argument -- that 'faith without works is dead' -- has made it one of the most discussed and debated books in Christian history. Martin Luther famously called it 'an epistle of straw,' while others consider it essential for keeping Christianity honest.",
+      "overview": "James is the most practical book in the New Testament. It reads less like a letter and more like a collection of sermon notes or wisdom sayings, covering topics from handling trials and temptation to controlling the tongue, showing no favoritism, caring for the poor, and the relationship between faith and works. Its central line -- that 'faith apart from works is dead' -- has made it one of the most quoted books in Christian history. James does not contradict the teaching that we are saved by faith; he shows what genuine, saving faith looks like in everyday life.",
       "historicalContext": "James likely wrote from Jerusalem before Paul's letters were widely circulated, making this possibly the earliest surviving Christian document. The community he addresses is Jewish-Christian, still attending synagogue services and operating within a Jewish cultural framework. Economic inequality is a major concern: rich members are exploiting and humiliating the poor. The letter reflects a church that is beginning to confuse intellectual belief with genuine faith.",
       "whyItMatters": "James is Christianity's conscience. When faith becomes purely intellectual or otherworldly, James insists that real faith produces visible results: caring for orphans and widows, bridling the tongue, resisting favoritism, and living with integrity. The letter's argument that faith without corresponding action is dead has been one of the most important correctives in Christian history, preventing the gospel of grace from becoming a license for complacency.",
       "keyThemes": [
@@ -98,17 +98,17 @@
       "wordStudies": [
         {
           "id": "trials/testing",
-          "greek": "Greek: peirasmos",
-          "transliteration": "Trials/Testing",
-          "translatedAs": "The same Greek word can mean either 'trial' (an ex",
+          "greek": "Greek: πειρασμός (peirasmos)",
+          "transliteration": "peirasmos",
+          "translatedAs": "temptations, trials",
           "meaning": "The same Greek word can mean either 'trial' (an external test) or 'temptation' (an internal enticement to sin). James uses both senses: in 1:2, trials are external and produce endurance; in 1:13-14, temptation is internal and comes from desire. The distinction is crucial for his theology.",
           "significance": "1:2"
         },
         {
           "id": "double-minded",
-          "greek": "Greek: dipsychos",
-          "transliteration": "Double-minded",
-          "translatedAs": "Literally 'two-souled' -- a person divided between",
+          "greek": "Greek: δίψυχος (dipsychos)",
+          "transliteration": "dipsychos",
+          "translatedAs": "double-minded",
           "meaning": "Literally 'two-souled' -- a person divided between trust in God and trust in the world. James may have coined this word; it appears nowhere in earlier Greek literature. The double-minded person is unstable because they have not committed fully in either direction.",
           "significance": "1:8"
         }
@@ -117,7 +117,7 @@
         {
           "number": 1,
           "text": "James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings.",
-          "explainer": "James identifies himself simply as 'a servant of God and of the Lord Jesus Christ.' He does not mention being Jesus' brother -- a remarkable act of humility. He writes to 'the twelve tribes in the Dispersion,' addressing Jewish Christians scattered throughout the Roman world.",
+          "explainer": "James identifies himself simply as 'a servant of God and of the Lord Jesus Christ.' He does not mention being Jesus' brother -- a remarkable act of humility. He writes to 'the twelve tribes which are in the Dispersion,' addressing Jewish Christians scattered throughout the Roman world.",
           "annotations": [
             {
               "type": "person",
@@ -164,7 +164,7 @@
         {
           "number": 5,
           "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach; and it will be given to him.",
-          "explainer": "If any of you lacks wisdom, let him ask God, who gives generously to all without reproach, and it will be given him. God does not give wisdom grudgingly or with conditions. He gives 'generously' (haplos -- simply, without strings attached) and 'without reproach' -- he will not shame you for asking.",
+          "explainer": "God does not hand out wisdom grudgingly. He gives 'liberally' (Greek haplōs -- simply, with no strings attached) and 'without reproach,' meaning he will never shame you for asking. Anyone who needs wisdom only has to ask.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -207,8 +207,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Lowly brother', 'explanation': 'In the honor-shame culture of the ancient Mediterranean, economic status largely determined social honor. James subverts this: the poor believer has been exalted by God, making their true status higher than their visible one.'}"
+              "title": "Honor and the poor",
+              "note": "In the honor-shame culture of the ancient Mediterranean, economic status largely determined social honor. James turns this upside down: the poor believer has been lifted up by God, so their true status is higher than their visible one."
             }
           ],
           "crossReferences": [],
@@ -232,8 +232,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 40:6-8",
-              "text": "",
-              "connection": ""
+              "text": "The voice of one saying, “Cry!” One said, “What shall I cry?” “All flesh is like grass, and all its glory is like the flower of the field. The grass withers, the flower fades, because Yahweh’s breath blows on it. Surely the people are like grass. The grass withers, the flower fades; but the word of our God stands…",
+              "connection": "James borrows Isaiah's picture: 'All flesh is like grass... the grass withers, the flower fades, but the word of our God stands forever.' Human glory, including wealth, is temporary."
             }
           ],
           "thenVsNow": null
@@ -250,7 +250,7 @@
         {
           "number": 13,
           "text": "Let no man say when he is tempted, “I am tempted by God,” for God can’t be tempted by evil, and he himself tempts no one.",
-          "explainer": "Let no one say when he is tempted, 'I am being tempted by God,' for God cannot be tempted with evil, and he himself tempts no one. James now distinguishes trials (external tests, v.2) from temptation (internal enticement to evil, here). God sends the former for growth; he never sends the latter. Blaming God for temptation is a misunderstanding of his character.",
+          "explainer": "James now separates trials (outside tests, verse 2) from temptation (an inner pull toward evil). God allows trials to help us grow, but he never tempts anyone to sin. Blaming God for temptation misunderstands his holy character.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -286,14 +286,14 @@
         {
           "number": 17,
           "text": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation, nor turning shadow.",
-          "explainer": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom there is no variation or shadow due to change. God is the source of every good thing, and he never changes. Unlike the sun, which creates shifting shadows, God's character is constant. He gives good gifts, never evil temptations.",
+          "explainer": "Every good thing comes from God, the 'Father of lights' who made the sun and stars. Unlike the sun, which moves and casts shifting shadows, God never changes. He gives only good gifts, never temptations to evil.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Matthew 7:11",
-              "text": "",
-              "connection": ""
+              "text": "If you then, being evil, know how to give good gifts to your children, how much more will your Father who is in heaven give good things to those who ask him!",
+              "connection": "Jesus taught that if sinful parents know how to give good gifts, 'how much more will your Father who is in heaven give good things to those who ask him.' James echoes this: every good gift comes from God."
             }
           ],
           "thenVsNow": null
@@ -301,7 +301,7 @@
         {
           "number": 18,
           "text": "Of his own will he gave birth to us by the word of truth, that we should be a kind of first fruits of his creatures.",
-          "explainer": "Of his own will he brought us forth by the word of truth, that we should be a kind of firstfruits of his creatures. God's greatest gift: new birth through the gospel. Believers are 'firstfruits' -- the initial harvest of a much larger crop to come. The agricultural metaphor promises that more will follow.",
+          "explainer": "God's greatest gift: new birth through the gospel, the word of truth, given by his own choice. Believers are 'first fruits' -- the first part of a harvest with much more to come. The farming picture promises that more will follow.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -322,7 +322,7 @@
         {
           "number": 20,
           "text": "for the anger of man doesn’t produce the righteousness of God.",
-          "explainer": "For the anger of man does not produce the righteousness of God. Human anger -- even righteous-sounding anger about injustice -- does not accomplish God's purposes. This does not deny that anger can be appropriate but insists it is rarely productive.",
+          "explainer": "Human anger -- even anger that sounds righteous -- does not accomplish what God wants. James does not say anger is never right, but he warns it rarely produces the right living God is looking for.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -331,7 +331,7 @@
         {
           "number": 21,
           "text": "Therefore, putting away all filthiness and overflowing of wickedness, receive with humility the implanted word, which is able to save your souls.",
-          "explainer": "Therefore put away all filthiness and rampant wickedness and receive with meekness the implanted word, which is able to save your souls. The 'implanted word' is the gospel message already planted in them. It needs to be received with humility, not resisted with anger or pride.",
+          "explainer": "Believers are to throw off moral filth and receive God's word with humility. That 'implanted word' is the gospel already planted in their hearts. It has power to save, but it must be welcomed humbly, not resisted with anger or pride.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -349,7 +349,7 @@
         {
           "number": 23,
           "text": "For if anyone is a hearer of the word and not a doer, he is like a man looking at his natural face in a mirror;",
-          "explainer": "For if anyone is a hearer of the word and not a doer, he is like a man who looks intently at his natural face in a mirror. The mirror analogy begins: you look at yourself carefully...",
+          "explainer": "James begins his mirror picture. Hearing God's word without doing it is like glancing at your face in a mirror: you see what is there, but the look changes nothing. The next verse finishes the thought.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -367,7 +367,7 @@
         {
           "number": 25,
           "text": "But he who looks into the perfect law of freedom, and continues, not being a hearer who forgets, but a doer of the work, this man will be blessed in what he does.",
-          "explainer": "But the one who looks into the perfect law, the law of liberty, and perseveres, being no hearer who forgets but a doer who acts, he will be blessed in his doing. The 'perfect law of liberty' is the gospel understood as a way of life. It is both freeing (liberty) and demanding (law). True blessing comes from doing, not just knowing.",
+          "explainer": "But the one who looks into the perfect law, the law of liberty, and perseveres, being no hearer who forgets but a doer who acts, he will be blessed in his doing. The 'perfect law of freedom' is the gospel understood as a way of life. It is both freeing (liberty) and demanding (law). True blessing comes from doing, not just knowing.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -399,7 +399,7 @@
     {
       "number": 2,
       "explainer": {
-        "summary": "Chapter 2 contains James' two most famous arguments. First, he attacks favoritism in the church: giving preferential treatment to rich visitors while humiliating the poor violates the royal law of love. Second, he makes his central theological argument: faith without works is dead. Using Abraham and Rahab as examples, he insists that genuine faith always produces corresponding action. The slogan 'faith without works is dead' has echoed through every century of Christian history.",
+        "summary": "Chapter 2 contains James' two most famous arguments. First, he attacks favoritism in the church: giving preferential treatment to rich visitors while humiliating the poor violates the royal law of love. Second, he makes his central theological argument: faith without works is dead. Using Abraham and Rahab as examples, he insists that genuine faith always produces corresponding action. The slogan 'faith apart from works is dead' has echoed through every century of Christian history.",
         "themes": [
           "No partiality in the church",
           "The royal law of love",
@@ -412,17 +412,17 @@
       "wordStudies": [
         {
           "id": "favoritism",
-          "greek": "Greek: prosopolempsia",
-          "transliteration": "Favoritism",
-          "translatedAs": "Literally 'receiving a face' -- judging people by ",
+          "greek": "Greek: προσωπολημψία (prosōpolēmpsia)",
+          "transliteration": "prosōpolēmpsia",
+          "translatedAs": "partiality",
           "meaning": "Literally 'receiving a face' -- judging people by their external appearance. The word was coined by Jewish-Christian authors to describe the sin of treating people differently based on their status. God himself shows no favoritism (Acts 10:34), and neither should his people.",
           "significance": "2:1"
         },
         {
           "id": "justified",
-          "greek": "Greek: dikaioo",
-          "transliteration": "Justified",
-          "translatedAs": "Declared righteous, vindicated",
+          "greek": "Greek: δικαιόω (dikaioō)",
+          "transliteration": "dikaioō",
+          "translatedAs": "justified",
           "meaning": "Declared righteous, vindicated. James and Paul use this word differently: Paul emphasizes justification by faith before God (forensic declaration), while James emphasizes justification by works before people (visible demonstration). They are not contradicting each other but addressing different questions.",
           "significance": "2:24"
         }
@@ -440,12 +440,12 @@
         {
           "number": 2,
           "text": "For if a man with a gold ring, in fine clothing, comes into your synagogue, and a poor man in filthy clothing also comes in;",
-          "explainer": "For if a man wearing a gold ring and fine clothing comes into your assembly, and a poor man in shabby clothing also comes in... James sets up a vivid scenario: two visitors arrive at a Christian gathering, one rich and one poor.",
+          "explainer": "James paints a vivid scene: two visitors walk into a Christian gathering, one rich with a gold ring and fine clothes, the other poor in filthy clothes. The word he uses is 'synagogue,' a natural term for a meeting of Jewish believers.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Gold ring and fine clothing', 'explanation': \"Gold rings were markers of the equestrian class in Rome -- the second-highest social rank. Fine clothing (lampros -- bright, splendid) indicated wealth and status. The contrast with 'shabby clothing' (rhyparos -- filthy, vile) represents the extreme poles of social status.\"}"
+              "title": "Gold rings and fine clothes",
+              "note": "Gold rings were a mark of the equestrian class in Rome -- the second-highest social rank. Fine clothing (lampros -- bright, splendid) signaled wealth and status. The contrast with 'filthy clothing' (rhyparos -- dirty, grimy) pictures the two extreme ends of the social ladder walking into the same gathering."
             }
           ],
           "crossReferences": [],
@@ -454,7 +454,7 @@
         {
           "number": 3,
           "text": "and you pay special attention to him who wears the fine clothing, and say, “Sit here in a good place”; and you tell the poor man, “Stand there,” or “Sit by my footstool”;",
-          "explainer": "...and if you pay attention to the one who wears the fine clothing and say 'You sit here in a good place,' while you say to the poor man 'You stand over there,' or 'Sit down at my feet'... The preferential treatment is blatant: a seat of honor for the rich, standing room or the floor for the poor.",
+          "explainer": "...and if you pay attention to the one who wears the fine clothing and say 'Sit here in a good place,' while you say to the poor man 'Stand there,' or 'Sit by my footstool'... The preferential treatment is blatant: a seat of honor for the rich, standing room or the floor for the poor.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -481,8 +481,8 @@
           "crossReferences": [
             {
               "reference": "Luke 6:20",
-              "text": "",
-              "connection": ""
+              "text": "He lifted up his eyes to his disciples, and said, “Blessed are you who are poor, God’s Kingdom is yours.",
+              "connection": "Jesus said, 'Blessed are you who are poor, for God's Kingdom is yours.' James echoes his brother's teaching that the poor are heirs of the Kingdom."
             }
           ],
           "thenVsNow": null
@@ -508,14 +508,14 @@
         {
           "number": 8,
           "text": "However, if you fulfill the royal law, according to the Scripture, “You shall love your neighbor as yourself,” you do well.",
-          "explainer": "If you really fulfill the royal law according to the Scripture, 'You shall love your neighbor as yourself,' you are doing well. The 'royal law' is the law of the kingdom: love your neighbor. If favoritism is the disease, the love command is the cure.",
+          "explainer": "The 'royal law' is the King's own law, the law of his kingdom: love your neighbor as yourself (Leviticus 19:18). If favoritism is the disease, this command is the cure. Keeping it is doing well.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Leviticus 19:18",
-              "text": "",
-              "connection": ""
+              "text": "“‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am Yahweh.",
+              "connection": "The 'royal law' James quotes comes from Leviticus 19:18: 'You shall love your neighbor as yourself.' Jesus named it the second greatest commandment."
             }
           ],
           "thenVsNow": null
@@ -523,7 +523,7 @@
         {
           "number": 9,
           "text": "But if you show partiality, you commit sin, being convicted by the law as transgressors.",
-          "explainer": "But if you show partiality, you are committing sin and are convicted by the law as transgressors. Favoritism is not a minor social blunder; it is sin. The law that commands love convicts those who practice discrimination.",
+          "explainer": "Favoritism is not a small social slip; it is sin. The very law that commands love for neighbor exposes those who treat people unequally and finds them guilty as lawbreakers.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -541,7 +541,7 @@
         {
           "number": 11,
           "text": "For he who said, “Do not commit adultery,” also said, “Do not commit murder.” Now if you do not commit adultery, but murder, you have become a transgressor of the law.",
-          "explainer": "For he who said 'Do not commit adultery' also said 'Do not murder.' If you do not commit adultery but do murder, you have become a transgressor of the law. The same God stands behind every command. Violating any one of them makes you a lawbreaker, not just a partial failure.",
+          "explainer": "The same God gave every command. Avoiding adultery does not excuse murder -- breaking any one of God's laws makes you a lawbreaker, not just someone who partly failed. God's law stands together as one whole.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -576,8 +576,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In the early church, some may have reduced faith to intellectual assent -- believing the right doctrines without any corresponding lifestyle change. James attacks this reduction head-on.",
-            "now": "The faith-works debate has dominated Protestant theology since Luther. The key insight is that James is not contradicting Paul; he is addressing a different problem. Paul fought legalism (earning salvation by works); James fights antinomianism (claiming salvation without any evidence of transformation)."
+            "then": "In the early church, some may have reduced faith to intellectual agreement -- believing the right doctrines without any change in how they lived. James attacks this head-on.",
+            "now": "James and Paul fit together: Paul teaches that we cannot earn salvation by our works; James teaches that real saving faith always shows itself in how we live. Today it is a check on any faith that stays only in our heads."
           }
         },
         {
@@ -625,8 +625,8 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 6:4",
-              "text": "",
-              "connection": ""
+              "text": "Hear, Israel: Yahweh is our God. Yahweh is one.",
+              "connection": "The Shema, Israel's daily confession: 'Hear, Israel: Yahweh is our God. Yahweh is one.' James says even demons accept this truth -- believing it alone is not saving faith."
             }
           ],
           "thenVsNow": null
@@ -649,13 +649,13 @@
           "crossReferences": [
             {
               "reference": "Genesis 22:1-19",
-              "text": "",
-              "connection": ""
+              "text": "After these things, God tested Abraham, and said to him, “Abraham!” He said, “Here I am.” He said, “Now take your son, your only son, whom you love, even Isaac, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of.” Abraham rose early in the morning,…",
+              "connection": "The account of Abraham offering Isaac on Mount Moriah, the act of obedience James points to as the proof that Abraham's faith was real."
             },
             {
               "reference": "Romans 4:1-5",
-              "text": "",
-              "connection": ""
+              "text": "What then will we say that Abraham, our forefather, has found according to the flesh? For if Abraham was justified by works, he has something to boast about, but not toward God. For what does the Scripture say? “Abraham believed God, and it was accounted to him for righteousness.” Now to him who works, the reward…",
+              "connection": "Paul uses Abraham to show that righteousness is credited by faith, not earned by works. James and Paul agree: Paul shows how Abraham was accepted by God; James shows how that faith proved itself in action."
             }
           ],
           "thenVsNow": null
@@ -672,14 +672,14 @@
         {
           "number": 23,
           "text": "and the Scripture was fulfilled which says, “Abraham believed God, and it was accounted to him as righteousness”; and he was called the friend of God.",
-          "explainer": "And the Scripture was fulfilled that says 'Abraham believed God, and it was counted to him as righteousness' -- and he was called a friend of God. Abraham's belief (Genesis 15:6) was fulfilled -- brought to completion -- by his obedience (Genesis 22). The earlier faith was proven genuine by the later action.",
+          "explainer": "Abraham's faith (Genesis 15:6) was 'fulfilled' -- brought to completion -- years later when he obeyed God at Mount Moriah (Genesis 22). His actions proved his earlier faith was real, and God called him his friend.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Genesis 15:6",
-              "text": "",
-              "connection": ""
+              "text": "He believed in Yahweh, who credited it to him for righteousness.",
+              "connection": "'He believed in Yahweh, who credited it to him for righteousness.' This came years before Genesis 22; James says the later act of obedience 'fulfilled' this earlier statement of faith."
             }
           ],
           "thenVsNow": null
@@ -687,11 +687,26 @@
         {
           "number": 24,
           "text": "You see then that by works, a man is justified, and not only by faith.",
-          "explainer": "You see that a person is justified by works and not by faith alone. James' most provocative statement, seemingly contradicting Paul's 'justified by faith apart from works of the law' (Romans 3:28). The resolution: James means 'demonstrated to be genuinely faithful' by works; Paul means 'accepted by God' through faith. Different questions, complementary answers.",
+          "explainer": "You see that a person is justified by works and not by faith alone. James' most provocative statement, seemingly contradicting Paul's 'justified by faith apart from the works of the law' (Romans 3:28). The resolution: James means 'demonstrated to be genuinely faithful' by works; Paul means 'accepted by God' through faith. Different questions, complementary answers.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "Do James and Paul disagree about faith and works?",
+              "views": [
+                {
+                  "label": "Harmony view",
+                  "text": "Many Christians see no contradiction, since Paul and James use \"justified\" and \"works\" in different senses. Paul denies that keeping the law earns right standing with God (Romans 3:28), while James insists real faith shows itself in deeds, as when Abraham offered Isaac (2:21). Paul also speaks of \"faith working through love\" (Galatians 5:6). Both oppose a faith that is only words."
+                },
+                {
+                  "label": "Real tension view",
+                  "text": "Martin Luther, and many critical scholars since, have seen a real difference between the two. James and Paul both cite Abraham and Genesis 15:6 and use the same words, faith, works, and justified, to reach opposite-sounding conclusions. Some scholars think James was answering Paul's teaching, or a popular version of it, by stressing deeds where Paul stressed grace."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 25,
@@ -702,13 +717,13 @@
           "crossReferences": [
             {
               "reference": "Joshua 2:1-21",
-              "text": "",
-              "connection": ""
+              "text": "Joshua the son of Nun secretly sent two men out of Shittim as spies, saying, “Go, view the land, including Jericho.” They went and came into the house of a prostitute whose name was Rahab, and slept there. The king of Jericho was told, “Behold, men of the children of Israel came in here tonight to spy out the…",
+              "connection": "Rahab hid the Israelite spies in Jericho and sent them out another way, risking her life because she believed Israel's God was the true God."
             },
             {
               "reference": "Hebrews 11:31",
-              "text": "",
-              "connection": ""
+              "text": "By faith, Rahab the prostitute, didn’t perish with those who were disobedient, having received the spies in peace.",
+              "connection": "Hebrews also names Rahab as an example of faith: 'By faith Rahab the prostitute didn't perish... having received the spies in peace.' Her faith and her action went together."
             }
           ],
           "thenVsNow": null
@@ -716,7 +731,7 @@
         {
           "number": 26,
           "text": "For as the body apart from the spirit is dead, even so faith apart from works is dead.",
-          "explainer": "For as the body apart from the spirit is dead, so also faith apart from works is dead. The final analogy: a body without breath is a corpse. Faith without works is a corpse of faith -- it has the form but not the life. This is the most memorable summary of James' central argument.",
+          "explainer": "James's final picture: a body without its spirit is a corpse. In the same way, faith that produces no works is dead -- it has the outward form but no life. This line sums up the whole argument of the chapter.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -735,22 +750,22 @@
           "Blessing and cursing from the same mouth",
           "Two kinds of wisdom: earthly vs. heavenly"
         ],
-        "contextInBook": "Chapter 3 develops the tongue theme introduced in 1:19 ('slow to speak') and 1:26 ('bridle his tongue'). The wisdom section connects to 1:5 ('if any lacks wisdom'). Both sections illustrate the gap between profession and practice that James has been attacking since chapter 1."
+        "contextInBook": "Chapter 3 develops the tongue theme introduced in 1:19 ('slow to speak') and 1:26 ('bridle his tongue'). The wisdom section connects to 1:5 ('if any of you lacks wisdom'). Both sections illustrate the gap between profession and practice that James has been attacking since chapter 1."
       },
       "wordStudies": [
         {
           "id": "gehenna",
-          "greek": "Greek: geenna",
-          "transliteration": "Gehenna",
-          "translatedAs": "The Valley of Hinnom outside Jerusalem, where chil",
-          "meaning": "The Valley of Hinnom outside Jerusalem, where child sacrifices were once offered to Molech. By Jesus' time, it was used as a garbage dump where fires burned constantly. It became the standard Jewish image for the place of final punishment. James says the tongue itself is set on fire by hell.",
+          "greek": "Greek: γέεννα (geenna)",
+          "transliteration": "geenna",
+          "translatedAs": "Gehenna",
+          "meaning": "The Greek form of the Hebrew name for the Valley of Hinnom just outside Jerusalem, where kings like Ahaz and Manasseh had sacrificed children to Molech (2 Kings 23:10; Jeremiah 7:31). Because of that horror, the valley became the Bible's picture of the place of final punishment, and Jesus used it that way often. James says the tongue's destructive fire is lit from hell itself.",
           "significance": "3:6"
         },
         {
           "id": "wisdom_from_above",
-          "greek": "Greek: he anothen sophia",
-          "transliteration": "Wisdom from above",
-          "translatedAs": "Wisdom that comes down from God (as opposed to ear",
+          "greek": "Greek: ἡ ἄνωθεν σοφία (hē anōthen sophia)",
+          "transliteration": "hē anōthen sophia",
+          "translatedAs": "the wisdom that is from above",
           "meaning": "Wisdom that comes down from God (as opposed to earthly, unspiritual, demonic wisdom). It is characterized by moral qualities (purity, peace, gentleness) rather than intellectual capacity. This echoes the Jewish wisdom tradition where wisdom is fundamentally about how you live, not what you know.",
           "significance": "3:17"
         }
@@ -834,7 +849,7 @@
         {
           "number": 9,
           "text": "With it we bless our God and Father, and with it we curse men, who are made in the image of God.",
-          "explainer": "With it we bless our Lord and Father, and with it we curse people who are made in the likeness of God. The contradiction is the heart of the indictment: the same mouth that praises God slanders people made in God's image. To curse a person is to curse God's image.",
+          "explainer": "Here is the contradiction at the heart of James's charge: the same tongue that praises God curses people made in his image. To curse a person is to insult the image of God they carry.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -861,7 +876,7 @@
         {
           "number": 12,
           "text": "Can a fig tree, my brothers, yield olives, or a vine figs? Thus no spring yields both salt water and fresh water.",
-          "explainer": "Can a fig tree, my brothers, bear olives, or a grapevine produce figs? Neither can a salt pond yield fresh water. Three rhetorical questions, all expecting the answer 'no.' Nature is consistent: figs come from fig trees, olives from olive trees. Human speech should be equally consistent -- consistently good.",
+          "explainer": "Can a fig tree, my brothers, bear olives, or a grapevine produce figs? Neither can a salt pond yield fresh water. Two rhetorical questions, both expecting the answer 'no,' followed by a plain statement. Nature is consistent: figs come from fig trees, olives from olive trees. Human speech should be equally consistent -- consistently good.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -891,7 +906,7 @@
         {
           "number": 15,
           "text": "This wisdom is not that which comes down from above, but is earthly, sensual, and demonic.",
-          "explainer": "This is not the wisdom that comes down from above, but is earthly, unspiritual, demonic. Three damning adjectives for false wisdom: earthly (limited to this world), unspiritual (psychike -- merely human, not Spirit-directed), and demonic (energized by evil forces, echoing the tongue 'set on fire by hell').",
+          "explainer": "This is not the wisdom that comes down from above, but is earthly, unspiritual, demonic. Three damning adjectives for false wisdom: earthly (limited to this world), unspiritual (psychike -- merely human, not Spirit-directed), and demonic (energized by evil forces, echoing the tongue 'set on fire by Gehenna').",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -945,9 +960,9 @@
       "wordStudies": [
         {
           "id": "friendship_with_the_world",
-          "greek": "Greek: philia tou kosmou",
-          "transliteration": "Friendship with the world",
-          "translatedAs": "Not casual friendliness but deep alliance with the",
+          "greek": "Greek: ἡ φιλία τοῦ κόσμου (hē philia tou kosmou)",
+          "transliteration": "hē philia tou kosmou",
+          "translatedAs": "friendship with the world",
           "meaning": "Not casual friendliness but deep alliance with the world system -- its values, priorities, and methods. James says this friendship makes you God's enemy. The word philia implies a chosen, deliberate alliance, not accidental proximity.",
           "significance": "4:4"
         }
@@ -992,8 +1007,8 @@
           "crossReferences": [
             {
               "reference": "Hosea 1-3",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh’s word that came to Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel. When Yahweh spoke at first by Hosea, Yahweh said to Hosea, “Go, take for yourself a wife of prostitution and children of unfaithfulness; …",
+              "connection": "Hosea's marriage to unfaithful Gomer pictures Israel's spiritual adultery against God. James uses the same image when he calls worldly believers 'adulterers.'"
             }
           ],
           "thenVsNow": null
@@ -1001,7 +1016,7 @@
         {
           "number": 5,
           "text": "Or do you think that the Scripture says in vain, “The Spirit who lives in us yearns jealously”?",
-          "explainer": "Or do you suppose it is to no purpose that the Scripture says, 'He yearns jealously over the spirit that he has made to dwell in us'? God's jealousy is not petty possessiveness but the fierce love of a spouse who will not share. He placed his Spirit in us and will not tolerate divided loyalty.",
+          "explainer": "Or do you suppose it is to no purpose that the Scripture says, 'The Spirit who lives in us yearns jealously'? God's jealousy is not petty possessiveness but the fierce love of a spouse who will not share. He placed his Spirit in us and will not tolerate divided loyalty.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1010,19 +1025,19 @@
         {
           "number": 6,
           "text": "But he gives more grace. Therefore it says, “God resists the proud, but gives grace to the humble.”",
-          "explainer": "But he gives more grace. Therefore it says, 'God opposes the proud but gives grace to the humble.' After the fierce warning, grace appears. God does not merely demand; he gives what he demands. The Proverbs quotation (3:34) sets up the commands that follow: humility opens the door to grace; pride slams it shut.",
+          "explainer": "But he gives more grace. Therefore it says, 'God resists the proud, but gives grace to the humble.' After the fierce warning, grace appears. God does not merely demand; he gives what he demands. The Proverbs quotation (3:34) sets up the commands that follow: humility opens the door to grace; pride slams it shut.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Proverbs 3:34",
-              "text": "",
-              "connection": ""
+              "text": "Surely he mocks the mockers, but he gives grace to the humble.",
+              "connection": "James quotes Proverbs 3:34 in its Greek form: 'God resists the proud, but gives grace to the humble.'"
             },
             {
               "reference": "1 Peter 5:5",
-              "text": "",
-              "connection": ""
+              "text": "Likewise, you younger ones, be subject to the elder. Yes, all of you clothe yourselves with humility, to subject yourselves to one another; for “God resists the proud, but gives grace to the humble.”",
+              "connection": "Peter quotes the same proverb, 'God resists the proud, but gives grace to the humble,' and like James follows it with a call to humble yourselves before God."
             }
           ],
           "thenVsNow": null
@@ -1035,8 +1050,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a world where demonic forces were taken seriously, the promise that the devil would flee from those who resisted was practically empowering. Believers were not helpless against spiritual evil.",
-            "now": "Whether understood as a personal spiritual being or as the personification of evil, the instruction to submit to God and resist evil remains a fundamental pattern for spiritual life."
+            "then": "James' readers knew the devil as a real enemy. The promise that he would flee from those who resisted him meant they were not helpless against spiritual evil.",
+            "now": "The devil is still real, and so is the promise. A believer who stays close to God and says no to temptation does not have to live in fear of him."
           }
         },
         {
@@ -1060,14 +1075,14 @@
         {
           "number": 10,
           "text": "Humble yourselves in the sight of the Lord, and he will exalt you.",
-          "explainer": "Humble yourselves before the Lord, and he will exalt you. The promise echoes Jesus' teaching: 'everyone who exalts himself will be humbled, and the one who humbles himself will be exalted' (Luke 14:11). The path to true honor goes through voluntary humility.",
+          "explainer": "Humble yourselves before the Lord, and he will exalt you. The promise echoes Jesus' teaching: 'everyone who exalts himself will be humbled, and whoever humbles himself will be exalted' (Luke 14:11). The path to true honor goes through voluntary humility.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Luke 14:11",
-              "text": "",
-              "connection": ""
+              "text": "For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”",
+              "connection": "Jesus taught, 'Everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.' James repeats the same promise."
             }
           ],
           "thenVsNow": null
@@ -1093,12 +1108,12 @@
         {
           "number": 13,
           "text": "Come now, you who say, “Today or tomorrow let’s go into this city, and spend a year there, trade, and make a profit.”",
-          "explainer": "Come now, you who say, 'Today or tomorrow we will go into such and such a town and spend a year there and trade and make a profit.' James addresses traveling merchants who plan their business ventures with no thought of God. The plans are detailed and specific -- city, duration, activity, outcome -- but God is absent from every element.",
+          "explainer": "Come now, you who say, 'Today or tomorrow let’s go into this city, and spend a year there, trade, and make a profit.' James addresses traveling merchants who plan their business ventures with no thought of God. The plans are detailed and specific -- city, duration, activity, outcome -- but God is absent from every element.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Traveling merchants', 'explanation': \"The Roman Empire's extensive road network and relative peace (Pax Romana) enabled widespread commerce. Jewish merchants were active throughout the diaspora. James' audience included businesspeople who traveled between cities buying and selling goods. Their detailed planning assumed control over the future that no human actually possesses.\"}"
+              "title": "Traveling merchants",
+              "note": "The Roman Empire's road network and relative peace (the Pax Romana) made long-distance trade common. Jewish merchants were active throughout the scattered communities, and James' audience included businesspeople who traveled between cities buying and selling. Their detailed plans assumed a control over the future that no human actually has."
             }
           ],
           "crossReferences": [],
@@ -1116,7 +1131,7 @@
         {
           "number": 15,
           "text": "For you ought to say, “If the Lord wills, we will both live, and do this or that.”",
-          "explainer": "Instead you ought to say, 'If the Lord wills, we will live and do this or that.' The corrective is not to stop planning but to hold plans loosely: 'if the Lord wills' (Deo volente). This phrase acknowledges that God's sovereignty overrides all human intentions.",
+          "explainer": "Instead you ought to say, 'If the Lord wills, we will both live, and do this or that.' The corrective is not to stop planning but to hold plans loosely: 'if the Lord wills' (Deo volente). This phrase acknowledges that God's sovereignty overrides all human intentions.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1159,9 +1174,9 @@
       "wordStudies": [
         {
           "id": "patience",
-          "greek": "Greek: makrothymia",
-          "transliteration": "Patience",
-          "translatedAs": "Long-suffering, the ability to endure over an exte",
+          "greek": "Greek: μακροθυμία (makrothymia)",
+          "transliteration": "makrothymia",
+          "translatedAs": "be patient, patience",
           "meaning": "Long-suffering, the ability to endure over an extended period without giving up or retaliating. Distinguished from hypomone (endurance under pressure, 1:3-4), makrothymia is patience with people and circumstances over time. The farmer's patience while waiting for the harvest is the defining image.",
           "significance": "5:7"
         }
@@ -1170,14 +1185,14 @@
         {
           "number": 1,
           "text": "Come now, you rich, weep and howl for your miseries that are coming on you.",
-          "explainer": "Come now, you rich, weep and howl for the miseries that are coming upon you. James addresses the wealthy in the harshest terms in the New Testament epistles. The command to 'weep and howl' echoes Old Testament prophetic judgment oracles against the oppressive rich.",
+          "explainer": "James turns to the wealthy who oppress others, and his words are among the harshest in the New Testament letters. The call to 'weep and howl' echoes the Old Testament prophets, who announced God's judgment on the oppressive rich.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Amos 5:11-12",
-              "text": "",
-              "connection": ""
+              "text": "Therefore, because you trample on the poor, and take taxes from him of wheat: You have built houses of cut stone, but you will not dwell in them. You have planted pleasant vineyards, but you shall not drink their wine. For I know how many your offenses, and how great are your sins— you who afflict the just, who…",
+              "connection": "Amos condemned the rich who trampled the poor and took bribes. James stands in the same prophetic line when he warns the oppressive rich."
             }
           ],
           "thenVsNow": null
@@ -1185,7 +1200,7 @@
         {
           "number": 2,
           "text": "Your riches are corrupted and your garments are moth-eaten.",
-          "explainer": "Your riches have rotted and your garments are moth-eaten. Wealth is already decaying. Fine garments -- a primary form of stored wealth in the ancient world -- are being consumed by moths. The present tense suggests that the corruption is already underway, not merely predicted.",
+          "explainer": "James speaks of their wealth as already ruined. Fine clothing was a main way people stored wealth in the ancient world, yet moths are already eating it. Riches hoarded instead of shared are decaying even before judgment comes.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1206,14 +1221,14 @@
         {
           "number": 4,
           "text": "Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out, and the cries of those who reaped have entered into the ears of the Lord of Armies.",
-          "explainer": "Behold, the wages of the laborers who mowed your fields, which you kept back by fraud, are crying out, and the cries of the harvesters have reached the ears of the Lord of hosts. Wage theft is not just a crime against workers; it is a cry that reaches God's ears. The 'Lord of hosts' (Sabaoth -- the Lord of armies) hears the oppressed and will act.",
+          "explainer": "Cheating workers out of their pay is not just a crime against them; it is a cry that reaches God. He is the 'Lord of Armies' (Sabaoth), the all-powerful one who hears the oppressed and will act on their behalf.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Deuteronomy 24:14-15",
-              "text": "",
-              "connection": ""
+              "text": "You shall not oppress a hired servant who is poor and needy, whether he is one of your brothers, or one of the foreigners who are in your land within your gates. In his day you shall give him his hire, neither shall the sun go down on it; for he is poor, and sets his heart on it; lest he cry against you to Yahweh,…",
+              "connection": "The law commanded Israel to pay a hired worker his wages the same day, 'lest he cry against you to Yahweh, and it be sin to you.' James says those unpaid wages are crying out."
             }
           ],
           "thenVsNow": null
@@ -1243,8 +1258,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Early and late rains', 'explanation': \"In Palestine, the early rains (October-November) softened the ground for plowing and planting, and the late rains (March-April) brought the crops to maturity before harvest. Both were essential, and both were entirely in God's hands. The farmer's patience was not passivity but trust.\"}"
+              "title": "Early and late rains",
+              "note": "In Israel, the early rains (October-November) softened the ground for plowing and planting, and the late rains (March-April) brought the crops to maturity before harvest. Both were essential, and both were entirely in God's hands. The farmer's patience was not passivity but trust."
             }
           ],
           "crossReferences": [],
@@ -1277,8 +1292,8 @@
           "crossReferences": [
             {
               "reference": "Hebrews 11:32-38",
-              "text": "",
-              "connection": ""
+              "text": "What more shall I say? For the time would fail me if I told of Gideon, Barak, Samson, Jephthah, David, Samuel, and the prophets; who, through faith subdued kingdoms, worked out righteousness, obtained promises, stopped the mouths of lions, quenched the power of fire, escaped the edge of the sword, from weakness…",
+              "connection": "Hebrews lists faithful people, including prophets, who were mocked, imprisoned, stoned, and killed -- examples of the patient suffering James holds up."
             }
           ],
           "thenVsNow": null
@@ -1292,8 +1307,8 @@
           "crossReferences": [
             {
               "reference": "Job 42:10-17",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh turned the captivity of Job, when he prayed for his friends. Yahweh gave Job twice as much as he had before. Then came there to him all his brothers, and all his sisters, and all those who had been of his acquaintance before, and ate bread with him in his house. They comforted him, and consoled him…",
+              "connection": "The end of Job's story, where the Lord restored his fortunes and gave him twice as much as before -- 'the outcome' James says shows the Lord's compassion and mercy."
             }
           ],
           "thenVsNow": null
@@ -1307,8 +1322,8 @@
           "crossReferences": [
             {
               "reference": "Matthew 5:34-37",
-              "text": "",
-              "connection": ""
+              "text": "but I tell you, don’t swear at all: neither by heaven, for it is the throne of God; nor by the earth, for it is the footstool of his feet; nor by Jerusalem, for it is the city of the great King. Neither shall you swear by your head, for you can’t make one hair white or black. But let your ‘Yes’ be ‘Yes’ and your…",
+              "connection": "Jesus taught, 'Don't swear at all... let your yes be yes and your no be no.' James repeats his brother's teaching almost word for word."
             }
           ],
           "thenVsNow": {
@@ -1332,8 +1347,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Anointing with oil', 'explanation': \"Oil had both medicinal and symbolic uses in the ancient world. Olive oil was used as a basic medicine (see Luke 10:34, the Good Samaritan). Anointing also symbolized the Holy Spirit's presence and power. James may intend both dimensions: practical care and spiritual intercession combined.\"}"
+              "title": "Anointing with oil",
+              "note": "Olive oil was a basic medicine in the ancient world (see Luke 10:34, where the Good Samaritan pours oil on the man's wounds). In Scripture, anointing also marked someone or something as set apart for God. James joins both ideas: practical care for the sick and prayer that brings them before the Lord."
             }
           ],
           "crossReferences": [],
@@ -1347,8 +1362,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In the ancient world, illness was commonly associated with sin or divine displeasure. James does not endorse this theology universally but acknowledges the connection in some cases while emphasizing prayer and community care as the response.",
-            "now": "This passage is the basis for the practice of anointing the sick in many Christian traditions (Catholic, Orthodox, charismatic). The relationship between prayer, faith, and physical healing remains one of the most debated topics in practical theology."
+            "then": "In the ancient world, illness was commonly assumed to be punishment for sin. James does not say every sickness comes from sin, but allows that it sometimes does, and points the sick to prayer and the care of the church.",
+            "now": "This passage is the basis for anointing the sick in many churches today. It invites sick believers to ask their church leaders to pray with them, trusting the Lord to raise them up and forgive."
           }
         },
         {
@@ -1369,13 +1384,13 @@
           "crossReferences": [
             {
               "reference": "1 Kings 17:1",
-              "text": "",
-              "connection": ""
+              "text": "Elijah the Tishbite, who was one of the settlers of Gilead, said to Ahab, “As Yahweh, the God of Israel, lives, before whom I stand, there shall not be dew nor rain these years, but according to my word.”",
+              "connection": "Elijah announces to King Ahab that there will be no dew or rain except by his word -- the beginning of the drought James mentions."
             },
             {
               "reference": "1 Kings 18:41-45",
-              "text": "",
-              "connection": ""
+              "text": "Elijah said to Ahab, “Get up, eat and drink; for there is the sound of abundance of rain.” So Ahab went up to eat and to drink. Elijah went up to the top of Carmel; and he bowed himself down on the earth, and put his face between his knees. He said to his servant, “Go up now, and look toward the sea.” He went up,…",
+              "connection": "Elijah prays on Mount Carmel and the long drought ends with heavy rain -- the second prayer James describes in verse 18."
             }
           ],
           "thenVsNow": null
@@ -1392,7 +1407,7 @@
         {
           "number": 19,
           "text": "Brothers, if any among you wanders from the truth and someone turns him back,",
-          "explainer": "My brothers, if anyone among you wanders from the truth and someone brings him back... The letter's final topic is the restoration of those who stray. No formal closing, no benediction -- just one more practical instruction about caring for each other.",
+          "explainer": "James turns to his final concern: bringing back those who wander from the truth. He ends with no formal goodbye or blessing -- just one more practical instruction about caring for one another.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1407,8 +1422,8 @@
           "crossReferences": [
             {
               "reference": "Proverbs 10:12",
-              "text": "",
-              "connection": ""
+              "text": "Hatred stirs up strife, but love covers all wrongs.",
+              "connection": "'Love covers all wrongs.' James' closing promise that turning a sinner back 'will cover a multitude of sins' echoes this proverb (also quoted in 1 Peter 4:8)."
             }
           ],
           "thenVsNow": null

@@ -15,6 +15,7 @@
   --c-cultural: #ec4899;
   --c-cross: #6366f1;
   --c-then: #8b5cf6;
+  --c-views: #ca8a04;
   --c-word: #0ea5e9;
   --c-person: #8b5cf6;
 }
@@ -165,6 +166,11 @@ a:hover { text-decoration: underline; }
 .exp-then .exp-label { color: var(--c-then); }
 .exp-then .tn-row { margin-top: 6px; }
 .exp-then .tn-row b { color: var(--c-then); }
+.toggle-chip.t-views[data-on="true"] { color: var(--c-views); }
+.exp-views { border-color: color-mix(in srgb, var(--c-views) 35%, var(--border)); background: color-mix(in srgb, var(--c-views) 7%, var(--surface)); }
+.exp-views .exp-label { color: var(--c-views); }
+.exp-views .tn-row { margin-top: 6px; }
+.exp-views .tn-row b { color: var(--c-views); }
 .exp-cross .xref { margin-top: 7px; }
 .exp-cross .xref .ref { font-weight: 700; }
 

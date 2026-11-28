@@ -27,14 +27,14 @@
         "id": "jeremiah_prophet",
         "name": "Jeremiah (traditional author)",
         "role": "Prophet and traditional author of Lamentations",
-        "bio": "Known as the 'weeping prophet,' Jeremiah spent over 40 years warning Judah that destruction was coming if the nation did not repent. He was mocked, imprisoned, thrown into a cistern, and largely ignored. When Jerusalem finally fell, his warnings proved tragically correct. Tradition holds that he wrote Lamentations as an eyewitness to the destruction he had predicted.",
+        "bio": "Known as the 'weeping prophet,' Jeremiah spent over 40 years warning Judah that destruction was coming if the nation did not repent. He was mocked, imprisoned, thrown into a cistern, and largely ignored. When Jerusalem finally fell, his warnings proved tragically correct. The book names no author, but from ancient times it has been recognized as his, written as an eyewitness to the destruction he had predicted.",
         "culturalContext": "Prophets in ancient Israel served as God's spokespeople, often delivering messages the people did not want to hear. Jeremiah's emotional style -- weeping openly over the nation's fate -- was unusual and earned him ridicule, but it reflected the heart of God grieving over His people."
       },
       {
         "id": "nebuchadnezzar",
         "name": "Nebuchadnezzar II",
         "role": "King of Babylon who destroyed Jerusalem",
-        "bio": "Nebuchadnezzar II ruled the Neo-Babylonian Empire from 605-562 BC, making it the dominant power in the ancient Near East. He besieged Jerusalem multiple times, finally destroying the city and Temple in 586 BC. He deported tens of thousands of Jews to Babylon. Though he is the instrument of destruction in Lamentations, the book portrays the devastation as ultimately God's judgment, not merely Babylonian aggression.",
+        "bio": "Nebuchadnezzar II ruled the Neo-Babylonian Empire from 605-562 BC, making it the dominant power in the ancient Near East. He besieged Jerusalem multiple times, finally destroying the city and Temple in 586 BC. He deported thousands of Judeans to Babylon in several waves. Though he is the instrument of destruction in Lamentations, the book portrays the devastation as ultimately God's judgment, not merely Babylonian aggression.",
         "culturalContext": "Babylonian kings saw themselves as agents of their god Marduk. Nebuchadnezzar's destruction of Jerusalem would have been interpreted by Babylonians as Marduk's triumph over Yahweh -- a theological crisis for the Jewish people that Lamentations directly addresses."
       },
       {
@@ -67,7 +67,7 @@
       {
         "id": "babylon",
         "name": "Babylon",
-        "description": "The capital of the Neo-Babylonian Empire, located along the Euphrates River in modern Iraq. It was one of the largest and most magnificent cities in the ancient world, famous for its hanging gardens, massive walls, and the Ishtar Gate.",
+        "description": "The capital of the Neo-Babylonian Empire, located along the Euphrates River in modern Iraq. It was one of the largest and most magnificent cities in the ancient world, famous for its massive walls, the Ishtar Gate, and the Hanging Gardens described by ancient writers.",
         "culturalSignificance": "Babylon represented the pinnacle of pagan power and culture. For the Jewish exiles, it was both a place of captivity and a symbol of everything opposed to God's purposes. The name 'Babylon' became shorthand in biblical literature for worldly power set against God.",
         "modernLocation": "Hillah, Babil Governorate, Iraq",
         "latitude": 32.5422,
@@ -92,7 +92,7 @@
       },
       {
         "date": "597 BC",
-        "event": "Second deportation after King Jehoiachin rebels; Ezekiel taken to Babylon",
+        "event": "Second deportation after King Jehoiakim's rebellion; his son King Jehoiachin and the prophet Ezekiel are taken to Babylon",
         "isThisBook": false
       },
       {
@@ -138,25 +138,25 @@
       "wordStudies": [
         {
           "id": "solitary",
-          "greek": "בָּדָד (badad)",
-          "transliteration": "solitary",
-          "translatedAs": "Alone, isolated, in solitude",
+          "greek": "Hebrew: בָּדָד (badad)",
+          "transliteration": "badad",
+          "translatedAs": "solitary",
           "meaning": "Alone, isolated, in solitude. Describes a state of complete abandonment -- not peaceful solitude but devastating loneliness.",
           "significance": "This word opens the entire book, immediately establishing the theme of a once-great city now utterly alone."
         },
         {
           "id": "widow",
-          "greek": "אַלְמָנָה (almanah)",
-          "transliteration": "widow",
-          "translatedAs": "A woman whose husband has died, left without prote",
+          "greek": "Hebrew: אַלְמָנָה (almanah)",
+          "transliteration": "almanah",
+          "translatedAs": "widow",
           "meaning": "A woman whose husband has died, left without protection or provision. In the ancient world, widows were among the most vulnerable people in society.",
           "significance": "Jerusalem is compared to a widow -- she has lost her divine 'husband' (God's protective presence) and is now defenseless."
         },
         {
           "id": "comfort",
-          "greek": "נָחַם (nacham)",
-          "transliteration": "comfort",
-          "translatedAs": "To console, to ease grief, to bring relief from su",
+          "greek": "Hebrew: נָחַם (nacham)",
+          "transliteration": "nacham",
+          "translatedAs": "comfort; comforter",
           "meaning": "To console, to ease grief, to bring relief from suffering. The root carries the idea of taking a deep breath of relief.",
           "significance": "The word 'comfort' appears repeatedly in this chapter (vv.2,9,16,17,21). The refrain 'no one to comfort her' is the chapter's haunting chorus."
         }
@@ -166,21 +166,7 @@
           "number": 1,
           "text": "How the city sits solitary,\nthat was full of people!\nShe has become as a widow,\nwho was great among the nations!\nShe who was a princess among the provinces\nhas become a slave!",
           "explainer": "The book opens with a single devastating word in Hebrew: 'Ekah!' -- 'How!' It is a cry of disbelief. Jerusalem, once teeming with life and internationally respected, now sits alone like a widow. The triple comparison (solitary/widow/slave) traces a downward spiral from loneliness to vulnerability to complete subjugation.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "city",
-              "personId": null,
-              "wordId": "city",
-              "startIndex": 8
-            },
-            {
-              "type": "word",
-              "word": "solitary",
-              "wordId": "badad",
-              "startIndex": 18
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [
             {
               "title": "Ancient Acrostic Poetry",
@@ -191,31 +177,24 @@
             {
               "reference": "Isaiah 1:21",
               "connection": "Isaiah also mourned Jerusalem's fall from faithfulness, calling her a 'faithful city' that had become a 'prostitute.'",
-              "text": ""
+              "text": "How the faithful city has become a prostitute! She was full of justice; righteousness lodged in her, but now murderers."
             },
             {
               "reference": "Revelation 18:7",
-              "connection": "Babylon's fall uses similar imagery: 'I sit as a queen and am no widow.'",
-              "text": ""
+              "connection": "Babylon's fall uses similar imagery: 'I sit a queen, and am no widow.'",
+              "text": "However much she glorified herself, and grew wanton, so much give her of torment and mourning. For she says in her heart, ‘I sit a queen, and am no widow, and will in no way see mourning.’"
             }
           ],
           "thenVsNow": {
-            "then": "In the ancient world, a city's population was its strength and pride. A depopulated city was a dead city. Today we might compare this to seeing a once-thriving metropolis become a ghost town overnight.",
-            "now": "In the ancient world, a city's population was its strength and pride. A depopulated city was a dead city. Today we might compare this to seeing a once-thriving metropolis become a ghost town overnight."
+            "then": "For an ancient city, a large population meant strength, wealth, and divine favor. An emptied Jerusalem looked like a city God had abandoned.",
+            "now": "Anyone who has watched a hometown, church, or business that once bustled sit empty knows this ache, and Lamentations gives words to grieve it honestly."
           }
         },
         {
           "number": 2,
           "text": "She weeps bitterly in the night.\nHer tears are on her cheeks.\nAmong all her lovers\nshe has no one to comfort her.\nAll her friends have dealt treacherously with her.\nThey have become her enemies.",
           "explainer": "Jerusalem weeps through the night with no one to comfort her. The 'lovers' and 'friends' who have betrayed her are the foreign nations Judah relied on for political alliances instead of trusting God. Egypt, Edom, and other allies all abandoned Judah when Babylon attacked.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "comfort",
-              "wordId": "nacham",
-              "startIndex": 101
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [
             {
               "title": "Political Alliances as 'Lovers'",
@@ -225,18 +204,18 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 30:14",
-              "connection": "Jeremiah used the same 'lovers' metaphor: 'All your lovers have forgotten you; they care nothing for you.'",
-              "text": ""
+              "connection": "Jeremiah used the same 'lovers' metaphor: 'All your lovers have forgotten you. They don’t seek you.'",
+              "text": "All your lovers have forgotten you. They don’t seek you. For I have wounded you with the wound of an enemy, with the chastisement of a cruel one, for the greatness of your iniquity, because your sins were increased."
             },
             {
               "reference": "Ezekiel 23:22",
               "connection": "Ezekiel's allegory of Oholah and Oholibah portrays the same theme of trusting foreign allies who ultimately turn against you.",
-              "text": ""
+              "text": "“Therefore, Oholibah, thus says the Lord Yahweh: ‘Behold, I will raise up your lovers against you, from whom your soul is alienated, and I will bring them against you on every side:"
             }
           ],
           "thenVsNow": {
-            "then": "The experience of being abandoned by allies in your darkest hour is timeless. Nations, organizations, and individuals still discover that fair-weather friends vanish when real trouble comes.",
-            "now": "The experience of being abandoned by allies in your darkest hour is timeless. Nations, organizations, and individuals still discover that fair-weather friends vanish when real trouble comes."
+            "then": "Judah had leaned on alliances with Egypt and neighboring kingdoms instead of on God, and those allies vanished or turned hostile when Babylon came.",
+            "now": "People still discover that fair-weather friends disappear in a crisis. The verse invites us to ask where we place our ultimate trust."
           }
         },
         {
@@ -253,33 +232,25 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 28:65",
-              "connection": "Moses warned that disobedience would lead to exile where 'you will find no rest' -- the exact language Lamentations uses.",
-              "text": ""
+              "connection": "Moses warned that disobedience would lead to exile where 'you will find no ease' -- the exact language Lamentations uses.",
+              "text": "Among these nations you will find no ease, and there will be no rest for the sole of your foot; but Yahweh will give you there a trembling heart, failing of eyes, and pining of soul."
             },
             {
               "reference": "2 Kings 25:11",
               "connection": "The historical account of the Babylonian deportation of Jerusalem's surviving population.",
-              "text": ""
+              "text": "Nebuzaradan the captain of the guard carried away captive the residue of the people who were left in the city, and those who fell away, who fell to the king of Babylon, and the residue of the multitude."
             }
           ],
           "thenVsNow": {
-            "then": "The refugee experience described here -- fleeing violence only to find no safe haven -- remains tragically familiar in the modern world.",
-            "now": "The refugee experience described here -- fleeing violence only to find no safe haven -- remains tragically familiar in the modern world."
+            "then": "Judah's people were driven into exile, losing home, Temple, and the promised land itself, and found no place of rest.",
+            "now": "The plight of refugees who flee violence only to find no safe haven remains tragically familiar, and this verse calls readers to notice them."
           }
         },
         {
           "number": 4,
           "text": "The roads to Zion mourn,\nbecause no one comes to the solemn assembly.\nAll her gates are desolate.\nHer priests sigh.\nHer virgins are afflicted,\nand she herself is in bitterness.",
           "explainer": "The roads to Zion mourn because no one travels them for the sacred festivals anymore. The Temple festivals (Passover, Weeks, Tabernacles) were the heartbeat of Jewish national and religious life. With Jerusalem destroyed, the pilgrim roads lie empty and the gates are desolate.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "Zion",
-              "personId": null,
-              "wordId": "zion",
-              "startIndex": 13
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [
             {
               "title": "Pilgrimage Festivals",
@@ -289,13 +260,13 @@
           "crossReferences": [
             {
               "reference": "Psalm 122:1",
-              "connection": "'I was glad when they said to me, let us go to the house of the Lord' -- the joy of pilgrimage that is now gone.",
-              "text": ""
+              "connection": "'I was glad when they said to me, “Let’s go to Yahweh’s house!”' -- the joy of pilgrimage that is now gone.",
+              "text": "I was glad when they said to me, “Let’s go to Yahweh’s house!”"
             },
             {
               "reference": "Isaiah 35:8-10",
               "connection": "Isaiah prophesied a future 'Highway of Holiness' where the redeemed would return to Zion with joy.",
-              "text": ""
+              "text": "A highway will be there, a road, and it will be called The Holy Way. The unclean shall not pass over it, but it will be for those who walk in the Way. Wicked fools will not go there. No lion will be there, nor will any ravenous animal go up on it. They will not be found there; but the redeemed will walk there. The…"
             }
           ],
           "thenVsNow": null
@@ -314,34 +285,26 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 28:41",
-              "connection": "Moses warned: 'You will have sons and daughters but they will not remain yours, because they will go into captivity.'",
-              "text": ""
+              "connection": "Moses warned: 'You will father sons and daughters, but they will not be yours; for they will go into captivity.'",
+              "text": "You will father sons and daughters, but they will not be yours; for they will go into captivity."
             }
           ],
           "thenVsNow": {
-            "then": "The idea that a nation's suffering can be connected to its moral failures is uncomfortable in modern culture, but Lamentations holds both truths together: the suffering is real AND the people bear responsibility.",
-            "now": "The idea that a nation's suffering can be connected to its moral failures is uncomfortable in modern culture, but Lamentations holds both truths together: the suffering is real AND the people bear responsibility."
+            "then": "The poet traced Jerusalem's ruin to its long rebellion against God, just as the covenant warnings had foretold.",
+            "now": "Linking suffering to wrongdoing is uncomfortable today, but the verse holds two truths together: the pain is real, and so is responsibility. It is not a license to blame every sufferer."
           }
         },
         {
           "number": 6,
           "text": "All majesty has departed from the daughter of Zion.\nHer princes have become like deer that find no pasture.\nThey have gone without strength before the pursuer.",
           "explainer": "Jerusalem's former glory and splendor have completely departed. Her leaders -- compared to deer that cannot find pasture -- flee weakly before their pursuers. The image of starving deer captures the desperation of leaders who once had power but now have nothing.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "daughter of Zion",
-              "personId": null,
-              "wordId": "daughter_of_zion",
-              "startIndex": 34
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Jeremiah 52:7-8",
               "connection": "The historical account of King Zedekiah and his officials fleeing Jerusalem at night, only to be captured by the Babylonians on the plains of Jericho.",
-              "text": ""
+              "text": "Then a breach was made in the city, and all the men of war fled, and went out of the city by night by the way of the gate between the two walls, which was by the king’s garden. Now the Chaldeans were against the city all around. The men of war went toward the Arabah, but the army of the Chaldeans pursued the king,…"
             }
           ],
           "thenVsNow": null
@@ -360,13 +323,13 @@
           "crossReferences": [
             {
               "reference": "Psalm 137:1",
-              "connection": "'By the rivers of Babylon, there we sat down and wept when we remembered Zion' -- the same agonizing act of remembering.",
-              "text": ""
+              "connection": "'By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion' -- the same agonizing act of remembering.",
+              "text": "By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion."
             }
           ],
           "thenVsNow": {
-            "then": "The experience of looking back on happy times during a season of grief is universal. Nostalgia mixed with loss is one of the deepest human pains.",
-            "now": "The experience of looking back on happy times during a season of grief is universal. Nostalgia mixed with loss is one of the deepest human pains."
+            "then": "Remembering past glory was a central part of ancient lament, and the contrast between then and now gave the grief its shape.",
+            "now": "Happy memories can sharpen the pain during a season of loss. Naming them honestly before God is part of healthy grieving."
           }
         },
         {
@@ -384,7 +347,7 @@
             {
               "reference": "Ezekiel 16:37",
               "connection": "Ezekiel used similar imagery of Jerusalem being publicly exposed and shamed before the nations she had allied with.",
-              "text": ""
+              "text": "therefore see, I will gather all your lovers, with whom you have taken pleasure, and all those who you have loved, with all those who you have hated. I will even gather them against you on every side, and will uncover your nakedness to them, that they may see all your nakedness."
             }
           ],
           "thenVsNow": null
@@ -392,7 +355,7 @@
         {
           "number": 9,
           "text": "Her filthiness was in her skirts.\nShe didn’t remember her latter end.\nTherefore she has come down astoundingly.\nShe has no comforter.\n“See, Yahweh, my affliction;\nfor the enemy has magnified himself.”",
-          "explainer": "Jerusalem's uncleanness clings to her skirts -- she did not consider where her sin would lead. The cry 'Look, Yahweh, on my affliction' is the first direct address to God in the book, marking a shift from description to desperate prayer.",
+          "explainer": "Jerusalem's uncleanness clings to her skirts -- she did not consider where her sin would lead. The cry 'See, Yahweh, my affliction' is the first direct address to God in the book, marking a shift from description to desperate prayer.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -403,8 +366,8 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 13:22",
-              "connection": "Jeremiah used the same image: 'Your skirts have been pulled up and your body mistreated' -- public exposure of sin.",
-              "text": ""
+              "connection": "Jeremiah used the same image: 'Your skirts are uncovered because of the greatness of your iniquity, and your heels suffer violence' -- public exposure of sin.",
+              "text": "If you say in your heart, “Why have these things come on me?” Your skirts are uncovered because of the greatness of your iniquity, and your heels suffer violence."
             }
           ],
           "thenVsNow": null
@@ -413,36 +376,28 @@
           "number": 10,
           "text": "The adversary has spread out his hand on all her pleasant things;\nfor she has seen that the nations have entered into her sanctuary,\nconcerning whom you commanded that they should not enter into your assembly.",
           "explainer": "The enemy has plundered everything sacred -- even entering the Temple, which Gentiles were explicitly forbidden to enter. This was the ultimate violation: pagan soldiers trampling through God's holy place and looting its treasures.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "sanctuary",
-              "personId": null,
-              "wordId": "sanctuary",
-              "startIndex": 122
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [
             {
               "title": "Temple Access Restrictions",
-              "note": "Non-Israelites were prohibited from entering the inner courts of the Temple. A stone inscription found by archaeologists (the Soreg inscription) warned that any Gentile who passed the barrier would have only themselves to blame for their ensuing death. The Babylonians violated this boundary completely."
+              "note": "Deuteronomy 23:3 barred Ammonites and Moabites from entering 'Yahweh’s assembly,' and outsiders had no place in the Temple's sacred precincts. Centuries later, Herod's Temple even posted stone warning inscriptions (one survives today) threatening death to any Gentile who passed its inner barrier. Babylonian soldiers marching into the sanctuary violated these boundaries completely."
             }
           ],
           "crossReferences": [
             {
               "reference": "Psalm 74:3-7",
               "connection": "Psalm 74 describes the same devastating scene: enemies raging in God's sanctuary, breaking down its carved panels, and setting it on fire.",
-              "text": ""
+              "text": "Lift up your feet to the perpetual ruins, all the evil that the enemy has done in the sanctuary. Your adversaries have roared in the middle of your assembly. They have set up their standards as signs. They behaved like men wielding axes, cutting through a thicket of trees. Now they break all its carved work down…"
             },
             {
               "reference": "2 Kings 25:13-17",
               "connection": "The historical account of the Babylonians stripping the Temple of its bronze, gold, and silver furnishings.",
-              "text": ""
+              "text": "The Chaldeans broke up the pillars of brass that were in Yahweh’s house and the bases and the bronze sea that were in Yahweh’s house, and carried the brass pieces to Babylon. They took away the pots, the shovels, the snuffers, the spoons, and all the vessels of brass with which they ministered. The captain of the…"
             }
           ],
           "thenVsNow": {
-            "then": "The violation of sacred space strikes a deep chord in any culture. Whether it is a church, mosque, or memorial, the desecration of a holy place feels like an attack on the community's soul.",
-            "now": "The violation of sacred space strikes a deep chord in any culture. Whether it is a church, mosque, or memorial, the desecration of a holy place feels like an attack on the community's soul."
+            "then": "Foreign soldiers entering and looting the Temple was the ultimate desecration -- outsiders handling what only priests were allowed to touch.",
+            "now": "The desecration of a church, mosque, synagogue, or memorial still feels like an attack on a community's soul."
           }
         },
         {
@@ -460,7 +415,7 @@
             {
               "reference": "2 Kings 6:25",
               "connection": "During an earlier siege of Samaria, food became so scarce that a donkey's head sold for 80 shekels of silver -- showing the extreme inflation famine causes.",
-              "text": ""
+              "text": "There was a great famine in Samaria. Behold, they besieged it, until a donkey’s head was sold for eighty pieces of silver, and the fourth part of a kab of dove’s dung for five pieces of silver."
             }
           ],
           "thenVsNow": null
@@ -479,13 +434,13 @@
           "crossReferences": [
             {
               "reference": "Isaiah 53:3",
-              "connection": "The Suffering Servant who is 'despised and rejected by men, a man of sorrows' echoes this same plea for someone to witness and acknowledge the depth of suffering.",
-              "text": ""
+              "connection": "The Suffering Servant who is 'despised, and rejected by men; a man of suffering' echoes this same plea for someone to witness and acknowledge the depth of suffering.",
+              "text": "He was despised, and rejected by men; a man of suffering, and acquainted with disease. He was despised as one from whom men hide their face; and we didn’t respect him."
             }
           ],
           "thenVsNow": {
-            "then": "The cry 'Does anyone see my pain?' resonates with anyone who has suffered in silence while the world walks by indifferent.",
-            "now": "The cry 'Does anyone see my pain?' resonates with anyone who has suffered in silence while the world walks by indifferent."
+            "then": "Jerusalem calls on passing travelers to stop and take in a suffering they are ignoring.",
+            "now": "Many people still suffer while the world walks by. The verse asks readers to stop and see -- and Christians have long heard in it an echo of Christ's suffering."
           }
         },
         {
@@ -498,7 +453,7 @@
             {
               "reference": "Ezekiel 12:13",
               "connection": "Ezekiel also used the image of God spreading a net to catch the king of Judah as he tried to flee.",
-              "text": ""
+              "text": "I will also spread my net on him, and he will be taken in my snare. I will bring him to Babylon to the land of the Chaldeans; yet he will not see it, though he will die there."
             }
           ],
           "thenVsNow": null
@@ -518,7 +473,7 @@
             {
               "reference": "Jeremiah 27:2",
               "connection": "God told Jeremiah to make a yoke and wear it, symbolizing Babylon's coming domination of Judah and surrounding nations.",
-              "text": ""
+              "text": "Yahweh says to me: “Make bonds and bars, and put them on your neck."
             }
           ],
           "thenVsNow": null
@@ -526,7 +481,7 @@
         {
           "number": 15,
           "text": "“The Lord has set at nothing all my mighty men within me.\nHe has called a solemn assembly against me to crush my young men.\nThe Lord has trodden the virgin daughter of Judah as in a wine press.",
-          "explainer": "God has rejected all of Jerusalem's warriors -- the mighty men who were supposed to defend the city. He has called an appointed time against her, like summoning an army for a set battle. The 'virgin daughter of Judah' is trampled like grapes in a winepress.",
+          "explainer": "Jerusalem's finest soldiers proved worthless in battle, because the Lord himself had rejected them. With bitter irony, the word for 'solemn assembly' -- normally a joyful festival gathering -- now describes an army summoned to crush her young men. The winepress pictures a people trampled until their lifeblood runs out like grape juice.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -538,12 +493,12 @@
             {
               "reference": "Isaiah 63:3",
               "connection": "God describes treading the winepress alone in judgment, with the 'blood' of nations staining his garments.",
-              "text": ""
+              "text": "“I have trodden the wine press alone; and of the peoples, no one was with me: Yes, I trod them in my anger, and trampled them in my wrath. Their lifeblood is sprinkled on my garments, and I have stained all my clothing."
             },
             {
               "reference": "Revelation 14:19-20",
               "connection": "The apocalyptic vision of God's winepress of wrath, drawing on this same Old Testament imagery.",
-              "text": ""
+              "text": "The angel thrust his sickle into the earth, and gathered the vintage of the earth, and threw it into the great wine press of the wrath of God. The wine press was trodden outside of the city, and blood came out of the wine press, even to the bridles of the horses, as far as one thousand six hundred stadia."
             }
           ],
           "thenVsNow": null
@@ -551,21 +506,14 @@
         {
           "number": 16,
           "text": "“For these things I weep.\nMy eye, my eye runs down with water,\nbecause the comforter who should refresh my soul is far from me.\nMy children are desolate,\nbecause the enemy has prevailed.”",
-          "explainer": "Now Jerusalem herself speaks, weeping until her eyes overflow. The comforter who could restore her soul is far away. Her children are desolate because the enemy has prevailed. The refrain of having 'no comforter' continues to echo.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "comforter",
-              "wordId": "nacham",
-              "startIndex": 75
-            }
-          ],
+          "explainer": "The doubled cry 'my eye, my eye' is a sob put into words. Jerusalem's deepest pain is not only what she has lost but that the one who could revive her -- the comforter -- is far away. Her children, the city's future, are left desolate because the enemy has won.",
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "John 14:16",
               "connection": "Jesus promises to send 'another Comforter' (the Holy Spirit) -- the very thing Jerusalem desperately lacks in Lamentations.",
-              "text": ""
+              "text": "I will pray to the Father, and he will give you another Counselor,  that he may be with you forever,—"
             }
           ],
           "thenVsNow": null
@@ -574,15 +522,7 @@
           "number": 17,
           "text": "Zion spreads out her hands.\nThere is no one to comfort her.\nYahweh has commanded concerning Jacob,\nthat those who are around him should be his adversaries.\nJerusalem is among them as an unclean thing.",
           "explainer": "Zion stretches out her hands in a gesture of desperate pleading, but no one reaches back. God has commanded that Jerusalem's neighbors become her enemies. She has become something unclean and repulsive to those around her.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "Zion",
-              "personId": null,
-              "wordId": "zion",
-              "startIndex": 0
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": null
@@ -590,7 +530,7 @@
         {
           "number": 18,
           "text": "“Yahweh is righteous;\nfor I have rebelled against his commandment.\nPlease hear all you peoples,\nand see my sorrow.\nMy virgins and my young men have gone into captivity.",
-          "explainer": "For the first time, Jerusalem openly admits: 'The Lord is righteous, for I have rebelled against his commandment.' This is a crucial theological turning point -- even in the depths of grief, the sufferer acknowledges that God's judgment is just. But that admission does not lessen the pain.",
+          "explainer": "For the first time, Jerusalem openly admits: 'Yahweh is righteous; for I have rebelled against his commandment.' This is a crucial theological turning point -- even in the depths of grief, the sufferer acknowledges that God's judgment is just. But that admission does not lessen the pain.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -601,18 +541,18 @@
           "crossReferences": [
             {
               "reference": "Daniel 9:7",
-              "connection": "Daniel's prayer of confession uses the same formula: 'Righteousness belongs to you, Lord, but to us, shame.'",
-              "text": ""
+              "connection": "Daniel's prayer of confession uses the same formula: 'Righteousness belongs to you, but to us confusion.'",
+              "text": "“Lord, righteousness belongs to you, but to us confusion of face, as it is today; to the men of Judah, and to the inhabitants of Jerusalem, and to all Israel, who are near, and who are far off, through all the countries where you have driven them, because of their trespass that they have trespassed against you."
             },
             {
               "reference": "Nehemiah 9:33",
-              "connection": "'You are just in all that has happened to us; you have been faithful, while we have been wicked.'",
-              "text": ""
+              "connection": "'However you are just in all that has come on us; for you have dealt truly, but we have done wickedly.'",
+              "text": "However you are just in all that has come on us; for you have dealt truly, but we have done wickedly."
             }
           ],
           "thenVsNow": {
-            "then": "Admitting 'I brought this on myself' in the middle of suffering is one of the hardest things a person can do. Lamentations models this painful honesty.",
-            "now": "Admitting 'I brought this on myself' in the middle of suffering is one of the hardest things a person can do. Lamentations models this painful honesty."
+            "then": "Even while grieving, Jerusalem confessed that God's judgment was just and that she had rebelled.",
+            "now": "Admitting 'I had a part in this' in the middle of pain is one of the hardest things a person can do. Lamentations models that honesty without minimizing the hurt."
           }
         },
         {
@@ -625,7 +565,7 @@
             {
               "reference": "Jeremiah 37:7",
               "connection": "Jeremiah warned that Egypt (one of Judah's 'allies') would not save them from Babylon: 'Pharaoh's army will go back to Egypt.'",
-              "text": ""
+              "text": "“Yahweh, the God of Israel, says, ‘You shall tell the king of Judah, who sent you to me to inquire of me: “Behold, Pharaoh’s army, which has come out to help you, will return to Egypt into their own land."
             }
           ],
           "thenVsNow": null
@@ -639,8 +579,8 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 32:25",
-              "connection": "Moses warned: 'Outside the sword will bereave, and inside terror' -- the exact scenario Lamentations describes.",
-              "text": ""
+              "connection": "Moses warned: 'Outside the sword will bereave, and in the rooms, terror' -- the exact scenario Lamentations describes.",
+              "text": "Outside the sword will bereave, and in the rooms, terror; on both young man and virgin, the nursing infant with the gray-haired man."
             }
           ],
           "thenVsNow": null
@@ -648,19 +588,19 @@
         {
           "number": 21,
           "text": "“They have heard that I sigh.\nThere is no one to comfort me.\nAll my enemies have heard of my trouble.\nThey are glad that you have done it.\nYou will bring the day that you have proclaimed,\nand they will be like me.",
-          "explainer": "Jerusalem asks God to bring the same judgment on her enemies that He brought on her. This is not petty revenge but an appeal to God's justice -- if sin deserves punishment, then the sins of Babylon deserve it too.",
+          "explainer": "Jerusalem's enemies have heard her groaning, and instead of pity they feel glee that God has struck her. Yet she clings to one hope: the 'day' God has announced, a coming day of judgment on the nations, when those who gloat will share her fate. Her appeal is to God's justice, not to her own power to strike back.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 137:8",
-              "connection": "'O daughter of Babylon, doomed to destruction, blessed is the one who repays you for what you have done to us.'",
-              "text": ""
+              "connection": "'Daughter of Babylon, doomed to destruction, he will be happy who rewards you, as you have served us.'",
+              "text": "Daughter of Babylon, doomed to destruction, he will be happy who rewards you, as you have served us."
             },
             {
               "reference": "Jeremiah 50:15",
               "connection": "Jeremiah prophesied that Babylon itself would be repaid for destroying Jerusalem.",
-              "text": ""
+              "text": "Shout against her all around. She has submitted herself. Her bulwarks have fallen. Her walls have been thrown down, for it is the vengeance of Yahweh. Take vengeance on her. As she has done, do to her."
             }
           ],
           "thenVsNow": null
@@ -668,13 +608,13 @@
         {
           "number": 22,
           "text": "“Let all their wickedness come before you.\nDo to them as you have done to me for all my transgressions.\nFor my sighs are many,\nand my heart is faint.",
-          "explainer": "The chapter closes with a plea for God to deal with the enemies as He has dealt with Jerusalem. The repetition of 'my groans are many and my heart is faint' summarizes the entire chapter -- exhaustion, grief, and a desperate hope that God will act.",
+          "explainer": "The chapter closes with a plea for God to deal with the enemies as He has dealt with Jerusalem. The repetition of 'my sighs are many, and my heart is faint' summarizes the entire chapter -- exhaustion, grief, and a desperate hope that God will act.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The desire for justice when you have been wronged is deeply human. Lamentations channels that desire toward God rather than toward personal vengeance.",
-            "now": "The desire for justice when you have been wronged is deeply human. Lamentations channels that desire toward God rather than toward personal vengeance."
+            "then": "Jerusalem asked God to judge the nations that had gloated over her and shared in her destruction.",
+            "now": "The longing for justice when we are wronged is deeply human. Lamentations hands that longing to God rather than turning it into personal revenge."
           }
         }
       ]
@@ -694,25 +634,25 @@
       "wordStudies": [
         {
           "id": "swallowed_up",
-          "greek": "בָּלַע (bala)",
-          "transliteration": "swallowed up",
-          "translatedAs": "To swallow, devour, or engulf completely",
+          "greek": "Hebrew: בָּלַע (bala)",
+          "transliteration": "bala",
+          "translatedAs": "swallowed up",
           "meaning": "To swallow, devour, or engulf completely. Implies total consumption with nothing left over.",
           "significance": "Used repeatedly in this chapter to describe God's comprehensive destruction -- He has 'swallowed up' dwellings, strongholds, and the entire kingdom."
         },
         {
           "id": "wrath",
-          "greek": "אַף (aph)",
-          "transliteration": "wrath",
-          "translatedAs": "Literally 'nose' or 'nostril,' used figuratively f",
+          "greek": "Hebrew: אַף (aph)",
+          "transliteration": "aph",
+          "translatedAs": "anger; wrath",
           "meaning": "Literally 'nose' or 'nostril,' used figuratively for anger because of the heavy breathing associated with rage.",
           "significance": "The image of God's 'burning nostrils' appears throughout this chapter, emphasizing that Jerusalem's destruction came from divine fury, not divine indifference."
         },
         {
           "id": "appointed_feast",
-          "greek": "מוֹעֵד (moed)",
-          "transliteration": "appointed feast",
-          "translatedAs": "An appointed time or assembly, especially the sacr",
+          "greek": "Hebrew: מוֹעֵד (moed)",
+          "transliteration": "moed",
+          "translatedAs": "solemn assembly",
           "meaning": "An appointed time or assembly, especially the sacred festivals God commanded Israel to observe.",
           "significance": "God has caused the appointed feasts to be forgotten in Zion -- the very celebrations He established are now impossible because the Temple lies in ruins."
         }
@@ -721,22 +661,8 @@
         {
           "number": 1,
           "text": "How has the Lord covered the daughter of Zion with a cloud in his anger!\nHe has cast the beauty of Israel down from heaven to the earth,\nand hasn’t remembered his footstool in the day of his anger.",
-          "explainer": "God has covered Jerusalem with a cloud of His anger -- not a rain cloud but a storm of wrath. He has thrown down the 'beauty of Israel' (the Temple) from heaven to earth. The footstool of God is the Ark of the Covenant, which God has abandoned.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "daughter of Zion",
-              "personId": null,
-              "wordId": "daughter_of_zion",
-              "startIndex": 29
-            },
-            {
-              "type": "word",
-              "word": "anger",
-              "wordId": "aph",
-              "startIndex": 66
-            }
-          ],
+          "explainer": "The chapter opens with the same cry of 'How!' that began chapter 1, but now the focus is on who caused the ruin: the Lord himself. A dark cloud of anger settles over the city. The 'beauty of Israel' -- likely the Temple or Jerusalem itself -- is flung from heaven to earth, and even God's 'footstool,' the Ark in its Temple, seems forgotten.",
+          "annotations": [],
           "culturalNotes": [
             {
               "title": "God's Footstool",
@@ -747,12 +673,12 @@
             {
               "reference": "1 Chronicles 28:2",
               "connection": "David called the Ark of the Covenant 'the footstool of our God.'",
-              "text": ""
+              "text": "Then David the king stood up on his feet, and said, “Hear me, my brothers, and my people! As for me, it was in my heart to build a house of rest for the ark of Yahweh’s covenant, and for the footstool of our God; and I had prepared for the building."
             },
             {
               "reference": "Psalm 99:5",
-              "connection": "'Worship at his footstool, for he is holy.'",
-              "text": ""
+              "connection": "'Worship at his footstool. He is Holy.'",
+              "text": "Exalt Yahweh our God. Worship at his footstool. He is Holy!"
             }
           ],
           "thenVsNow": null
@@ -761,20 +687,13 @@
           "number": 2,
           "text": "The Lord has swallowed up all the dwellings of Jacob\nwithout pity.\nHe has thrown down in his wrath the strongholds of the daughter of Judah.\nHe has brought them down to the ground.\nHe has profaned the kingdom and its princes.",
           "explainer": "God has demolished Judah's strongholds without pity. The repeated phrase 'without pity' is devastating -- the God known for mercy and compassion has set compassion aside in this moment of judgment.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "swallowed up",
-              "wordId": "bala",
-              "startIndex": 13
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Jeremiah 21:7",
-              "connection": "God warned through Jeremiah: 'I will not pity or spare or have compassion.'",
-              "text": ""
+              "connection": "God warned through Jeremiah: 'I will not pity, spare, or have compassion.'",
+              "text": "Afterward,” says Yahweh, “I will deliver Zedekiah king of Judah, his servants, and the people, even those who are left in this city from the pestilence, from the sword, and from the famine, into the hand of Nebuchadnezzar king of Babylon, and into the hand of their enemies, and into the hand of those who seek their…"
             }
           ],
           "thenVsNow": null
@@ -793,8 +712,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 89:17",
-              "connection": "'You are the glory of their strength; by your favor our horn is exalted' -- the exact opposite of what happens here.",
-              "text": ""
+              "connection": "'You are the glory of their strength. In your favor, our horn will be exalted' -- the exact opposite of what happens here.",
+              "text": "For you are the glory of their strength. In your favor, our horn will be exalted."
             }
           ],
           "thenVsNow": null
@@ -808,27 +727,20 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 32:23",
-              "connection": "'I will heap miseries upon them; I will spend my arrows upon them.'",
-              "text": ""
+              "connection": "'I will heap evils on them. I will spend my arrows on them.'",
+              "text": "“I will heap evils on them. I will spend my arrows on them."
             }
           ],
           "thenVsNow": {
-            "then": "The image of God as an enemy attacking His own people is one of the most disturbing in all of Scripture. It forces readers to reckon with the severity of divine judgment.",
-            "now": "The image of God as an enemy attacking His own people is one of the most disturbing in all of Scripture. It forces readers to reckon with the severity of divine judgment."
+            "then": "Israel thought of God as the divine warrior who fought for them; here the poet sees him aiming his bow at his own people.",
+            "now": "This image unsettles modern readers too. It forces us to take sin and judgment seriously rather than picturing God as harmless."
           }
         },
         {
           "number": 5,
           "text": "The Lord has become as an enemy.\nHe has swallowed up Israel.\nHe has swallowed up all her palaces.\nHe has destroyed his strongholds.\nHe has multiplied mourning and lamentation in the daughter of Judah.",
-          "explainer": "God has become like an enemy -- this is stated directly, not metaphorically. He has swallowed up Israel's palaces and fortifications and multiplied mourning and lamentation throughout the land.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "swallowed up",
-              "wordId": "bala",
-              "startIndex": 40
-            }
-          ],
+          "explainer": "The poet says it bluntly, with no softening: the Lord has acted like an enemy toward his own people. He has swallowed up Israel's palaces and fortifications and multiplied mourning and lamentation throughout the land.",
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": null
@@ -837,15 +749,7 @@
           "number": 6,
           "text": "He has violently taken away his tabernacle,\nas if it were of a garden.\nHe has destroyed his place of assembly.\nYahweh has caused solemn assembly and Sabbath to be forgotten in Zion.\nIn the indignation of his anger, he has despised the king and the priest.",
           "explainer": "God has destroyed His own Temple ('tabernacle') as easily as tearing down a garden shed. He has abolished the appointed feasts and Sabbaths -- the entire rhythm of worship that structured Israel's calendar and identity.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "tabernacle",
-              "personId": null,
-              "wordId": "tabernacle",
-              "startIndex": 32
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [
             {
               "title": "Sabbath and Festival Abolition",
@@ -855,8 +759,8 @@
           "crossReferences": [
             {
               "reference": "Hosea 2:11",
-              "connection": "God warned through Hosea: 'I will put an end to all her celebrations: her annual festivals, her New Moons, her Sabbath days.'",
-              "text": ""
+              "connection": "God warned through Hosea: 'I will also cause all her celebrations to cease: her feasts, her new moons, her Sabbaths, and all her solemn assemblies.'",
+              "text": "I will also cause all her celebrations to cease: her feasts, her new moons, her Sabbaths, and all her solemn assemblies."
             }
           ],
           "thenVsNow": null
@@ -870,13 +774,13 @@
           "crossReferences": [
             {
               "reference": "Psalm 74:4",
-              "connection": "'Your foes roared in the place of your assembly; they set up their own signs as signs.'",
-              "text": ""
+              "connection": "'Your adversaries have roared in the middle of your assembly. They have set up their standards as signs.'",
+              "text": "Your adversaries have roared in the middle of your assembly. They have set up their standards as signs."
             }
           ],
           "thenVsNow": {
-            "then": "The image of enemies celebrating in a sacred space where worshippers once gathered is deeply unsettling in any era.",
-            "now": "The image of enemies celebrating in a sacred space where worshippers once gathered is deeply unsettling in any era."
+            "then": "Babylonian soldiers shouted in the Temple courts where Israel's worshipers once raised festival songs.",
+            "now": "Seeing a place of worship overrun or turned to other uses still stirs deep grief for those who once gathered there."
           }
         },
         {
@@ -893,8 +797,8 @@
           "crossReferences": [
             {
               "reference": "2 Kings 21:13",
-              "connection": "God said He would 'stretch over Jerusalem the measuring line of Samaria' -- measuring it for the same destruction that befell the northern kingdom.",
-              "text": ""
+              "connection": "God said He would 'stretch over Jerusalem the line of Samaria' -- measuring it for the same destruction that befell the northern kingdom.",
+              "text": "I will stretch over Jerusalem the line of Samaria, and the plummet of Ahab’s house; and I will wipe Jerusalem as a man wipes a dish, wiping it and turning it upside down."
             }
           ],
           "thenVsNow": null
@@ -908,18 +812,18 @@
           "crossReferences": [
             {
               "reference": "Ezekiel 7:26",
-              "connection": "'Disaster will come upon disaster, and rumor upon rumor. They will seek a vision from the prophet, but the law will perish from the priest.'",
-              "text": ""
+              "connection": "'Mischief will come on mischief, and rumor will be on rumor. They will seek a vision of the prophet; but the law will perish from the priest.'",
+              "text": "Mischief will come on mischief, and rumor will be on rumor. They will seek a vision of the prophet; but the law will perish from the priest, and counsel from the elders."
             },
             {
               "reference": "Psalm 74:9",
-              "connection": "'We see no signs; there is no longer any prophet, and there is none among us who knows how long.'",
-              "text": ""
+              "connection": "'We see no miraculous signs. There is no longer any prophet, neither is there among us anyone who knows how long.'",
+              "text": "We see no miraculous signs. There is no longer any prophet, neither is there among us anyone who knows how long."
             }
           ],
           "thenVsNow": {
-            "then": "Losing access to spiritual guidance and community institutions simultaneously is devastating. Modern parallels include communities that lose their churches, courts, and civic leaders in one blow.",
-            "now": "Losing access to spiritual guidance and community institutions simultaneously is devastating. Modern parallels include communities that lose their churches, courts, and civic leaders in one blow."
+            "then": "With gates broken, the king exiled, the law no longer taught, and prophets silent, Jerusalem lost every source of guidance at once.",
+            "now": "Communities that lose their churches, courts, and leaders together know this disorientation. The verse names it honestly instead of offering quick fixes."
           }
         },
         {
@@ -937,7 +841,7 @@
             {
               "reference": "Job 2:13",
               "connection": "Job's friends sat with him on the ground for seven days in silence when they saw how great his suffering was.",
-              "text": ""
+              "text": "So they sat down with him on the ground seven days and seven nights, and no one spoke a word to him, for they saw that his grief was very great."
             }
           ],
           "thenVsNow": null
@@ -945,19 +849,19 @@
         {
           "number": 11,
           "text": "My eyes fail with tears.\nMy heart is troubled.\nMy liver is poured on the earth,\nbecause of the destruction of the daughter of my people,\nbecause the young children and the infants swoon in the streets of the city.",
-          "explainer": "The author's own eyes fail from weeping, and his stomach churns. His heart is poured out in grief because children and infants faint from hunger in the city streets. This is personal -- the author is not a detached observer but a fellow sufferer.",
+          "explainer": "The poet's own eyes are worn out from weeping, and his insides churn. In Hebrew he says his 'liver' is poured out on the ground -- grief so deep it seems to empty him from the inside -- because children and infants are fainting from hunger in the city streets. He is not a detached observer but a fellow sufferer.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Lamentations 3:48-49",
-              "connection": "The author returns to this theme in chapter 3: 'Streams of water flow from my eyes because of the destruction of my people.'",
-              "text": ""
+              "connection": "The author returns to this theme in chapter 3: 'My eye runs down with streams of water, for the destruction of the daughter of my people.'",
+              "text": "My eye runs down with streams of water, for the destruction of the daughter of my people. My eye pours down and doesn’t cease, without any intermission,"
             }
           ],
           "thenVsNow": {
-            "then": "The sight of children suffering is universally devastating. The author's physical reaction -- eyes failing, stomach churning -- reflects how deep grief manifests in the body.",
-            "now": "The sight of children suffering is universally devastating. The author's physical reaction -- eyes failing, stomach churning -- reflects how deep grief manifests in the body."
+            "then": "The poet's whole body reacted to the sight of children fainting from hunger in Jerusalem's streets.",
+            "now": "Grief still shows up in the body -- tears, a sick stomach, exhaustion. Scripture treats those reactions as a normal part of mourning, not a lack of faith."
           }
         },
         {
@@ -975,7 +879,7 @@
             {
               "reference": "Lamentations 4:4",
               "connection": "The same horrifying image returns: 'The infant's tongue sticks to the roof of its mouth for thirst; the children beg for bread, but no one gives to them.'",
-              "text": ""
+              "text": "The tongue of the nursing child clings to the roof of his mouth for thirst. The young children ask bread, and no one breaks it for them."
             }
           ],
           "thenVsNow": null
@@ -989,8 +893,8 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 30:12-15",
-              "connection": "'Your wound is incurable, your injury beyond healing... because of your great guilt and many sins, I have done these things to you.'",
-              "text": ""
+              "connection": "'Your pain is incurable. For the greatness of your iniquity, because your sins have increased, I have done these things to you.'",
+              "text": "For Yahweh says, “Your hurt is incurable. Your wound is grievous. There is no one to plead your cause, that you may be bound up. You have no healing medicines. All your lovers have forgotten you. They don’t seek you. For I have wounded you with the wound of an enemy, with the chastisement of a cruel one, for the…"
             }
           ],
           "thenVsNow": null
@@ -1009,36 +913,36 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 23:16-17",
-              "connection": "'Do not listen to the prophets who prophesy to you, filling you with vain hopes. They speak visions from their own minds, not from the mouth of the Lord.'",
-              "text": ""
+              "connection": "'Don’t listen to the words of the prophets who prophesy to you. They teach you vanity. They speak a vision of their own heart, and not out of the mouth of Yahweh.'",
+              "text": "Yahweh of Armies says, “Don’t listen to the words of the prophets who prophesy to you. They teach you vanity. They speak a vision of their own heart, and not out of the mouth of Yahweh. They say continually to those who despise me, ‘Yahweh has said, “You will have peace;”’ and to everyone who walks in the…"
             },
             {
               "reference": "Ezekiel 13:10",
-              "connection": "'They have misled my people, saying Peace! when there is no peace.'",
-              "text": ""
+              "connection": "'They have seduced my people, saying, “Peace;” and there is no peace.'",
+              "text": "“‘Because, even because they have seduced my people, saying, “Peace;” and there is no peace. When one builds up a wall, behold, they plaster it with whitewash."
             }
           ],
           "thenVsNow": {
-            "then": "The danger of leaders who tell people only what they want to hear rather than what they need to hear is as relevant today as it was in ancient Jerusalem.",
-            "now": "The danger of leaders who tell people only what they want to hear rather than what they need to hear is as relevant today as it was in ancient Jerusalem."
+            "then": "Jerusalem's prophets promised peace and safety instead of exposing the sins that were leading to ruin.",
+            "now": "Leaders who tell people only what they want to hear are still a danger. Real care sometimes means saying hard things."
           }
         },
         {
           "number": 15,
           "text": "All that pass by clap their hands at you.\nThey hiss and wag their head at the daughter of Jerusalem, saying,\n“Is this the city that men called ‘The perfection of beauty,\nthe joy of the whole earth’?”",
-          "explainer": "Passersby clap their hands, hiss, and wag their heads at fallen Jerusalem. They mock: 'Is this the city that was called the perfection of beauty, the joy of all the earth?' The taunts use Jerusalem's own self-descriptions against her.",
+          "explainer": "Clapping, hissing, and head-wagging were ancient gestures of scorn, much like jeering today. Travelers passing the ruins throw Jerusalem's proud titles back in her face: 'the perfection of beauty' and 'the joy of the whole earth' were phrases from Israel's own worship songs (Psalm 48:2; 50:2). The city that once inspired praise now inspires ridicule.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 48:2",
-              "connection": "'Beautiful in its loftiness, the joy of the whole earth... is Mount Zion' -- the very praise now turned into mockery.",
-              "text": ""
+              "connection": "'Beautiful in elevation, the joy of the whole earth, is Mount Zion' -- the very praise now turned into mockery.",
+              "text": "Beautiful in elevation, the joy of the whole earth, is Mount Zion, on the north sides, the city of the great King."
             },
             {
               "reference": "Psalm 50:2",
-              "connection": "'From Zion, the perfection of beauty, God shines forth.'",
-              "text": ""
+              "connection": "'Of Zion, the perfection of beauty, God shines out.'",
+              "text": "Out of Zion, the perfection of beauty, God shines out."
             }
           ],
           "thenVsNow": null
@@ -1046,14 +950,14 @@
         {
           "number": 16,
           "text": "All your enemies have opened their mouth wide against you.\nThey hiss and gnash their teeth.\nThey say, “We have swallowed her up.\nCertainly this is the day that we looked for.\nWe have found it.\nWe have seen it.”",
-          "explainer": "Jerusalem's enemies gloat openly, saying 'We have swallowed her up! This is the day we have waited for!' They bare their teeth in triumph. What the enemies celebrate, Jerusalem mourns -- the complete reversal of power.",
+          "explainer": "Jerusalem's enemies gloat openly, saying 'We have swallowed her up. Certainly this is the day that we looked for!' They bare their teeth in triumph. What the enemies celebrate, Jerusalem mourns -- the complete reversal of power.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 35:21",
-              "connection": "'They open their mouths wide against me and say, Aha! Aha! Our eyes have seen!'",
-              "text": ""
+              "connection": "'Yes, they opened their mouth wide against me. They said, “Aha! Aha! Our eye has seen it!”'",
+              "text": "Yes, they opened their mouth wide against me. They said, “Aha! Aha! Our eye has seen it!”"
             }
           ],
           "thenVsNow": null
@@ -1067,18 +971,18 @@
           "crossReferences": [
             {
               "reference": "Leviticus 26:31-33",
-              "connection": "God's covenant warnings: 'I will lay waste your cities... I will scatter you among the nations and draw out the sword after you.'",
-              "text": ""
+              "connection": "God's covenant warnings: 'I will scatter you among the nations, and I will draw out the sword after you. Your land will be a desolation, and your cities shall be a waste.'",
+              "text": "I will lay your cities waste, and will bring your sanctuaries to desolation. I will not take delight in the sweet fragrance of your offerings. I will bring the land into desolation; and your enemies that dwell therein will be astonished at it. I will scatter you among the nations, and I will draw out the sword…"
             },
             {
               "reference": "Deuteronomy 28:49-52",
               "connection": "Moses warned of a foreign nation coming to besiege and destroy Israel's cities -- centuries before Babylon fulfilled this warning.",
-              "text": ""
+              "text": "Yahweh will bring a nation against you from far, from the end of the earth, as the eagle flies; a nation whose language you will not understand; a nation of fierce facial expressions, that doesn’t respect the elderly, nor show favor to the young, and they will eat the fruit of your livestock, and the fruit of your…"
             }
           ],
           "thenVsNow": {
-            "then": "The idea that God gives warnings long in advance and follows through on them challenges the modern assumption that God is too nice to judge.",
-            "now": "The idea that God gives warnings long in advance and follows through on them challenges the modern assumption that God is too nice to judge."
+            "then": "The destruction fulfilled warnings God had given centuries earlier in the covenant (Leviticus 26; Deuteronomy 28).",
+            "now": "This challenges the modern assumption that God never follows through. It also means his promises of restoration can be trusted just as much."
           }
         },
         {
@@ -1089,8 +993,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse gives permission for extended, unrestrained grief -- a stark contrast to cultures that expect people to 'move on' quickly after loss.",
-            "now": "This verse gives permission for extended, unrestrained grief -- a stark contrast to cultures that expect people to 'move on' quickly after loss."
+            "then": "The poet urged Jerusalem's wall, and its people, to weep day and night and give themselves no rest from mourning.",
+            "now": "Many cultures expect people to 'move on' quickly after loss. This verse gives permission for long, unrestrained grief poured out to God."
           }
         },
         {
@@ -1107,8 +1011,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 62:8",
-              "connection": "'Trust in him at all times, O people; pour out your hearts to him, for God is our refuge.'",
-              "text": ""
+              "connection": "'Trust in him at all times, you people. Pour out your heart before him. God is a refuge.'",
+              "text": "Trust in him at all times, you people. Pour out your heart before him. God is a refuge for us. Selah."
             }
           ],
           "thenVsNow": null
@@ -1127,13 +1031,13 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 28:53",
-              "connection": "Moses warned: 'Because of the suffering your enemy will inflict on you during the siege, you will eat the fruit of the womb, the flesh of the sons and daughters the Lord your God has given you.'",
-              "text": ""
+              "connection": "Moses warned: 'You will eat the fruit of your own body, the flesh of your sons and of your daughters, whom Yahweh your God has given you, in the siege and in the distress with which your enemies will distress you.'",
+              "text": "You will eat the fruit of your own body, the flesh of your sons and of your daughters, whom Yahweh your God has given you, in the siege and in the distress with which your enemies will distress you."
             },
             {
               "reference": "2 Kings 6:28-29",
               "connection": "An earlier incident during the siege of Samaria where two women agreed to eat their children.",
-              "text": ""
+              "text": "The king said to her, “What is your problem?” She answered, “This woman said to me, ‘Give your son, that we may eat him today, and we will eat my son tomorrow.’ So we boiled my son, and ate him: and I said to her on the next day, ‘Give your son, that we may eat him;’ and she has hidden her son.”"
             }
           ],
           "thenVsNow": null
@@ -1147,8 +1051,8 @@
           "crossReferences": [
             {
               "reference": "Ezekiel 9:6",
-              "connection": "God commanded: 'Kill old men, young men, maidens, women, and children' -- the same comprehensive judgment described here.",
-              "text": ""
+              "connection": "God commanded: 'Kill utterly the old man, the young man, the virgin, little children and women' -- the same comprehensive judgment described here.",
+              "text": "Kill utterly the old man, the young man, the virgin, little children and women; but don’t come near any man on whom is the mark. Begin at my sanctuary.” Then they began at the old men who were before the house."
             }
           ],
           "thenVsNow": null
@@ -1163,12 +1067,12 @@
             {
               "reference": "Jeremiah 6:25",
               "connection": "'Terror on every side!' was one of Jeremiah's repeated warnings, now fulfilled in full.",
-              "text": ""
+              "text": "Don’t go out into the field, nor walk by the way; for the sword of the enemy and terror are on every side."
             }
           ],
           "thenVsNow": {
-            "then": "The image of terrors being 'invited' like festival guests is deeply unsettling -- suggesting that judgment was a deliberate, planned event, not a random catastrophe.",
-            "now": "The image of terrors being 'invited' like festival guests is deeply unsettling -- suggesting that judgment was a deliberate, planned event, not a random catastrophe."
+            "then": "God summoned terrors against Jerusalem like guests invited to a festival, and no one escaped the day of his anger.",
+            "now": "The image reminds readers that judgment in Scripture is deliberate, not random -- which makes the hope of chapter 3 all the more striking."
           }
         }
       ]
@@ -1176,7 +1080,7 @@
     {
       "number": 3,
       "explainer": {
-        "summary": "Chapter 3 is the longest and most theologically rich chapter in Lamentations. An individual speaker describes intense personal suffering, reaching the absolute bottom before finding a glimmer of hope in God's faithfulness. The famous declaration 'His mercies are new every morning' (v.22-23) is remarkable because it comes from the pit of despair, not from comfort. The chapter then cycles between hope, continued suffering, and calls for both patience and justice.",
+        "summary": "Chapter 3 is the longest and most theologically rich chapter in Lamentations. An individual speaker describes intense personal suffering, reaching the absolute bottom before finding a glimmer of hope in God's faithfulness. The famous declaration 'They are new every morning' (v.22-23) is remarkable because it comes from the pit of despair, not from comfort. The chapter then cycles between hope, continued suffering, and calls for both patience and justice.",
         "themes": [
           "Personal suffering under God's hand",
           "Hope in the midst of despair",
@@ -1189,33 +1093,33 @@
       "wordStudies": [
         {
           "id": "loving_kindnesses",
-          "greek": "חֶסֶד (chesed)",
-          "transliteration": "loving kindnesses",
-          "translatedAs": "Covenant faithfulness, loyal love, steadfast mercy",
+          "greek": "Hebrew: חֶסֶד (chesed)",
+          "transliteration": "chesed",
+          "translatedAs": "loving kindnesses",
           "meaning": "Covenant faithfulness, loyal love, steadfast mercy. This is God's stubborn, committed love that refuses to let go even when the beloved is unfaithful. There is no single English word that captures it.",
           "significance": "In verse 22, chesed is the reason the people have not been completely consumed. Even in judgment, God's covenant love sets a limit."
         },
         {
           "id": "mercies",
-          "greek": "רַחֲמִים (rachamim)",
-          "transliteration": "mercies",
-          "translatedAs": "Deep compassion, from the root word for 'womb",
+          "greek": "Hebrew: רַחֲמִים (rachamim)",
+          "transliteration": "rachamim",
+          "translatedAs": "compassion",
           "meaning": "Deep compassion, from the root word for 'womb.' It describes the tender, instinctive love a mother feels for her child.",
           "significance": "In verse 22, God's rachamim (womb-like compassion) is described as never ceasing -- even when everything else has been destroyed."
         },
         {
           "id": "hope",
-          "greek": "יָחַל (yachal)",
-          "transliteration": "hope",
-          "translatedAs": "To wait, to hope, to expect",
+          "greek": "Hebrew: יָחַל (yachal)",
+          "transliteration": "yachal",
+          "translatedAs": "hope",
           "meaning": "To wait, to hope, to expect. It implies patient, active waiting rather than passive resignation.",
           "significance": "The speaker deliberately chooses to hope in God (v.24) even when all evidence suggests that hope is foolish. This is defiant hope, not optimistic hope."
         },
         {
           "id": "affliction",
-          "greek": "עֳנִי (oni)",
-          "transliteration": "affliction",
-          "translatedAs": "Poverty, misery, affliction",
+          "greek": "Hebrew: עֳנִי (oni)",
+          "transliteration": "oni",
+          "translatedAs": "affliction",
           "meaning": "Poverty, misery, affliction. Describes the condition of being humbled, oppressed, or brought low.",
           "significance": "The speaker asks God to remember his affliction (v.19), using the same word that describes Israel's slavery in Egypt -- suggesting this suffering is equally severe."
         }
@@ -1225,20 +1129,13 @@
           "number": 1,
           "text": "I am the man who has seen affliction\nby the rod of his wrath.",
           "explainer": "The speaker identifies himself as someone who has personally experienced God's wrath -- not secondhand, but through direct, intimate suffering. The 'rod of his wrath' suggests both punishment and correction.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "affliction",
-              "wordId": "oni",
-              "startIndex": 26
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Job 9:34",
-              "connection": "Job also spoke of suffering under God's rod: 'Let him take his rod away from me, and let not his fear terrify me.'",
-              "text": ""
+              "connection": "Job also spoke of suffering under God's rod: 'Let him take his rod away from me. Let his terror not make me afraid.'",
+              "text": "Let him take his rod away from me. Let his terror not make me afraid;"
             }
           ],
           "thenVsNow": null
@@ -1252,8 +1149,8 @@
           "crossReferences": [
             {
               "reference": "Exodus 13:21",
-              "connection": "'The Lord went before them by day in a pillar of cloud... and by night in a pillar of fire to give them light' -- the exact opposite of what is described here.",
-              "text": ""
+              "connection": "'Yahweh went before them by day in a pillar of cloud … and by night in a pillar of fire, to give them light' -- the exact opposite of what is described here.",
+              "text": "Yahweh went before them by day in a pillar of cloud, to lead them on their way, and by night in a pillar of fire, to give them light, that they might go by day and by night:"
             }
           ],
           "thenVsNow": null
@@ -1266,8 +1163,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The experience of unrelenting suffering -- where each day brings more pain instead of relief -- is one of the hardest things any person faces.",
-            "now": "The experience of unrelenting suffering -- where each day brings more pain instead of relief -- is one of the hardest things any person faces."
+            "then": "The speaker felt God's hand striking him again and again, with no break from suffering.",
+            "now": "Unrelenting hardship, where each day brings new pain, is still one of the hardest things a person faces. The Bible does not pretend it away."
           }
         },
         {
@@ -1279,8 +1176,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 102:3-5",
-              "connection": "'My bones burn like a furnace. My heart is struck down like grass and has withered; I even forget to eat my bread.'",
-              "text": ""
+              "connection": "'My bones are burned as a torch. My heart is blighted like grass, and withered, for I forget to eat my bread.'",
+              "text": "For my days consume away like smoke. My bones are burned as a torch. My heart is blighted like grass, and withered, for I forget to eat my bread. By reason of the voice of my groaning, my bones stick to my skin."
             }
           ],
           "thenVsNow": null
@@ -1294,8 +1191,8 @@
           "crossReferences": [
             {
               "reference": "Job 19:8",
-              "connection": "Job described the same experience: 'He has blocked my way so I cannot pass; he has set darkness over my paths.'",
-              "text": ""
+              "connection": "Job described the same experience: 'He has walled up my way so that I can’t pass, and has set darkness in my paths.'",
+              "text": "He has walled up my way so that I can’t pass, and has set darkness in my paths."
             }
           ],
           "thenVsNow": null
@@ -1309,8 +1206,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 143:3",
-              "connection": "'He makes me sit in darkness like those long dead' -- nearly identical language expressing the same despair.",
-              "text": ""
+              "connection": "'He has made me dwell in dark places, as those who have been long dead' -- nearly identical language expressing the same despair.",
+              "text": "For the enemy pursues my soul. He has struck my life down to the ground. He has made me live in dark places, as those who have been long dead."
             }
           ],
           "thenVsNow": null
@@ -1324,8 +1221,8 @@
           "crossReferences": [
             {
               "reference": "Job 19:8",
-              "connection": "'He has blocked my way so I cannot pass.'",
-              "text": ""
+              "connection": "'He has walled up my way so that I can’t pass.'",
+              "text": "He has walled up my way so that I can’t pass, and has set darkness in my paths."
             }
           ],
           "thenVsNow": null
@@ -1339,13 +1236,13 @@
           "crossReferences": [
             {
               "reference": "Psalm 22:1-2",
-              "connection": "'My God, my God, why have you forsaken me? Why are you so far from saving me? I cry by day, but you do not answer.'",
-              "text": ""
+              "connection": "'My God, my God, why have you forsaken me? Why are you so far from helping me … My God, I cry in the daytime, but you don’t answer.'",
+              "text": "My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning? My God, I cry in the daytime, but you don’t answer; in the night season, and am not silent."
             }
           ],
           "thenVsNow": {
-            "then": "The experience of praying and feeling like your prayers are hitting the ceiling is one of the most common spiritual struggles, and this verse validates that experience.",
-            "now": "The experience of praying and feeling like your prayers are hitting the ceiling is one of the most common spiritual struggles, and this verse validates that experience."
+            "then": "Even the speaker's cries for help seemed shut out, as though God had closed the door on prayer.",
+            "now": "Many believers know the feeling that prayers are hitting the ceiling. This verse shows that such feelings can be voiced honestly to God."
           }
         },
         {
@@ -1357,8 +1254,8 @@
           "crossReferences": [
             {
               "reference": "Hosea 2:6",
-              "connection": "God said: 'I will block her path with thornbushes; I will wall her in so that she cannot find her way.'",
-              "text": ""
+              "connection": "God said: 'Behold, I will hedge up your way with thorns, and I will build a wall against her, that she can’t find her way.'",
+              "text": "Therefore behold, I will hedge up your way with thorns, and I will build a wall against her, that she can’t find her way."
             }
           ],
           "thenVsNow": null
@@ -1372,8 +1269,8 @@
           "crossReferences": [
             {
               "reference": "Hosea 13:7-8",
-              "connection": "'I will be like a lion to them; like a leopard I will lurk beside the way. I will fall upon them like a bear.'",
-              "text": ""
+              "connection": "'Therefore I am like a lion to them. Like a leopard, I will lurk by the path. I will meet them like a bear.'",
+              "text": "Therefore I am like a lion to them. Like a leopard, I will lurk by the path. I will meet them like a bear that is bereaved of her cubs, and will tear the covering of their heart. There I will devour them like a lioness. The wild animal will tear them."
             }
           ],
           "thenVsNow": null
@@ -1387,8 +1284,8 @@
           "crossReferences": [
             {
               "reference": "Hosea 5:14",
-              "connection": "'I will be like a lion to Ephraim... I will tear them and go away; I will carry off, and no one shall rescue.'",
-              "text": ""
+              "connection": "'For I will be to Ephraim like a lion … I myself will tear in pieces and go away. I will carry off, and there will be no one to deliver.'",
+              "text": "For I will be to Ephraim like a lion, and like a young lion to the house of Judah. I myself will tear in pieces and go away. I will carry off, and there will be no one to deliver."
             }
           ],
           "thenVsNow": null
@@ -1402,8 +1299,8 @@
           "crossReferences": [
             {
               "reference": "Job 6:4",
-              "connection": "'The arrows of the Almighty are in me; my spirit drinks their poison.'",
-              "text": ""
+              "connection": "'The arrows of the Almighty are within me. My spirit drinks up their poison.'",
+              "text": "For the arrows of the Almighty are within me. My spirit drinks up their poison. The terrors of God set themselves in array against me."
             }
           ],
           "thenVsNow": null
@@ -1431,8 +1328,8 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 20:7",
-              "connection": "Jeremiah himself experienced this: 'I have become a laughingstock all the day; everyone mocks me.'",
-              "text": ""
+              "connection": "Jeremiah himself experienced this: 'I have become a laughing-stock all day. Everyone mocks me.'",
+              "text": "Yahweh, you have persuaded me, and I was persuaded. You are stronger than I, and have prevailed. I have become a laughing-stock all day. Everyone mocks me."
             }
           ],
           "thenVsNow": null
@@ -1446,8 +1343,8 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 9:15",
-              "connection": "'I will feed this people with wormwood and give them poisoned water to drink.'",
-              "text": ""
+              "connection": "'I will feed them, even this people, with wormwood, and give them water of gall to drink.'",
+              "text": "Therefore Yahweh of Armies, the God of Israel, says, “Behold, I will feed them, even this people, with wormwood, and give them water of gall to drink."
             }
           ],
           "thenVsNow": null
@@ -1474,8 +1371,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Prolonged suffering can actually cause a person to forget what joy feels like. This verse captures that psychological reality.",
-            "now": "Prolonged suffering can actually cause a person to forget what joy feels like. This verse captures that psychological reality."
+            "then": "The speaker had been without peace so long that he forgot what good days were like.",
+            "now": "Prolonged grief or depression can make joy feel like a lost memory. Naming that honestly is often the first step toward hope."
           }
         },
         {
@@ -1487,8 +1384,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 31:22",
-              "connection": "'I said in my alarm, I am cut off from your sight. But you heard the voice of my pleas.'",
-              "text": ""
+              "connection": "'I said in my haste, \"I am cut off from before your eyes.\" Nevertheless you heard the voice of my petitions.'",
+              "text": "As for me, I said in my haste, “I am cut off from before your eyes.” Nevertheless you heard the voice of my petitions when I cried to you."
             }
           ],
           "thenVsNow": null
@@ -1497,14 +1394,7 @@
           "number": 19,
           "text": "Remember my affliction and my misery,\nthe wormwood and the bitterness.",
           "explainer": "The speaker asks God to remember his affliction and wandering, his wormwood and gall. This is a turning point -- instead of abandoning God, the speaker turns toward God with his pain.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "affliction",
-              "wordId": "oni",
-              "startIndex": 12
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": null
@@ -1517,28 +1407,21 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The therapeutic value of honestly presenting your pain to God -- rather than suppressing it -- is increasingly recognized by both theology and psychology.",
-            "now": "The therapeutic value of honestly presenting your pain to God -- rather than suppressing it -- is increasingly recognized by both theology and psychology."
+            "then": "The speaker's soul kept replaying his suffering and sank under its weight.",
+            "now": "Bringing painful memories honestly to God, rather than burying them, is a practice both pastors and counselors recognize as healing."
           }
         },
         {
           "number": 21,
           "text": "This I recall to my mind;\ntherefore I have hope.",
-          "explainer": "Here the pivot happens: 'But this I call to mind, and therefore I have hope.' The speaker deliberately chooses to remember something else -- not the suffering, but God's character. This is an act of will, not a feeling.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "hope",
-              "wordId": "yachal",
-              "startIndex": 43
-            }
-          ],
+          "explainer": "Here the pivot happens: 'This I recall to my mind; therefore I have hope.' The speaker deliberately chooses to remember something else -- not the suffering, but God's character. This is an act of will, not a feeling.",
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 42:5",
-              "connection": "'Why are you cast down, O my soul? Hope in God, for I shall again praise him.'",
-              "text": ""
+              "connection": "'Why are you in despair, my soul? … Hope in God! For I shall still praise him.'",
+              "text": "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him for the saving help of his presence."
             }
           ],
           "thenVsNow": null
@@ -1546,15 +1429,8 @@
         {
           "number": 22,
           "text": "It is because of Yahweh’s loving kindnesses that we are not consumed,\nbecause his compassion doesn’t fail.",
-          "explainer": "The most famous verse in Lamentations: 'The steadfast love of the Lord never ceases; his mercies never come to an end.' This declaration is extraordinary given what has come before -- 21 verses of unrelenting suffering. This is not naive optimism but defiant faith spoken from the ashes.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "loving kindnesses",
-              "wordId": "chesed",
-              "startIndex": 26
-            }
-          ],
+          "explainer": "One of the best-loved lines in Lamentations: because of Yahweh's loving kindness (chesed), the people have not been wiped out, and his compassion has not run dry. Coming after twenty verses of unrelenting suffering -- and two chapters of ruin before that -- this is not naive optimism but defiant faith spoken from the ashes.",
+          "annotations": [],
           "culturalNotes": [
             {
               "title": "Chesed -- Covenant Love",
@@ -1564,18 +1440,18 @@
           "crossReferences": [
             {
               "reference": "Psalm 136:1",
-              "connection": "'Give thanks to the Lord, for he is good, for his steadfast love endures forever' -- the same chesed celebrated in Israel's worship.",
-              "text": ""
+              "connection": "'Give thanks to Yahweh, for he is good; for his loving kindness endures forever' -- the same chesed celebrated in Israel's worship.",
+              "text": "Give thanks to Yahweh, for he is good; for his loving kindness endures forever."
             },
             {
               "reference": "Exodus 34:6",
-              "connection": "God's self-description to Moses: 'The Lord, the Lord, a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness.'",
-              "text": ""
+              "connection": "God's self-description to Moses: 'Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth.'",
+              "text": "Yahweh passed by before him, and proclaimed, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth,"
             }
           ],
           "thenVsNow": {
-            "then": "This verse is quoted more than any other from Lamentations. Its power comes precisely from its context -- it is hope spoken in total darkness, not from a comfortable distance.",
-            "now": "This verse is quoted more than any other from Lamentations. Its power comes precisely from its context -- it is hope spoken in total darkness, not from a comfortable distance."
+            "then": "Amid Jerusalem's ruins, the speaker found reason to hope in God's covenant love, which had kept the people from being wiped out entirely.",
+            "now": "This is the most quoted passage in Lamentations. Its power comes from where it was spoken -- in total darkness, not from a comfortable distance."
           }
         },
         {
@@ -1587,38 +1463,31 @@
           "crossReferences": [
             {
               "reference": "Psalm 30:5",
-              "connection": "'Weeping may last through the night, but joy comes with the morning.'",
-              "text": ""
+              "connection": "'Weeping may stay for the night, but joy comes in the morning.'",
+              "text": "For his anger is but for a moment. His favor is for a lifetime. Weeping may stay for the night, but joy comes in the morning."
             }
           ],
           "thenVsNow": {
-            "then": "The hymn 'Great Is Thy Faithfulness' is based directly on this verse. Thomas Chisholm wrote it in 1923, drawing comfort from these words spoken in the ruins of Jerusalem.",
-            "now": "The hymn 'Great Is Thy Faithfulness' is based directly on this verse. Thomas Chisholm wrote it in 1923, drawing comfort from these words spoken in the ruins of Jerusalem."
+            "then": "For the grieving poet, each new morning was evidence that God's mercy had not run out.",
+            "now": "Thomas Chisholm drew on this verse for his 1923 hymn 'Great Is Thy Faithfulness,' still sung worldwide as a reminder that each day brings fresh mercy."
           }
         },
         {
           "number": 24,
           "text": "“Yahweh is my portion,” says my soul.\n“Therefore I will hope in him.”",
           "explainer": "The speaker declares that God is his portion -- his inheritance, his share, his everything. When everything else is gone, God himself remains. Therefore the speaker will hope in Him.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "hope",
-              "wordId": "yachal",
-              "startIndex": 56
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 73:26",
-              "connection": "'My flesh and my heart may fail, but God is the strength of my heart and my portion forever.'",
-              "text": ""
+              "connection": "'My flesh and my heart fails, but God is the strength of my heart and my portion forever.'",
+              "text": "My flesh and my heart fails, but God is the strength of my heart and my portion forever."
             },
             {
               "reference": "Psalm 16:5",
-              "connection": "'The Lord is my chosen portion and my cup.'",
-              "text": ""
+              "connection": "'Yahweh assigned my portion and my cup.'",
+              "text": "Yahweh assigned my portion and my cup. You made my lot secure."
             }
           ],
           "thenVsNow": null
@@ -1632,8 +1501,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 40:31",
-              "connection": "'Those who wait on the Lord shall renew their strength.'",
-              "text": ""
+              "connection": "'Those who wait for Yahweh will renew their strength.'",
+              "text": "But those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint."
             }
           ],
           "thenVsNow": null
@@ -1647,8 +1516,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 37:7",
-              "connection": "'Be still before the Lord and wait patiently for him.'",
-              "text": ""
+              "connection": "'Rest in Yahweh, and wait patiently for him.'",
+              "text": "Rest in Yahweh, and wait patiently for him. Don’t fret because of him who prospers in his way, because of the man who makes wicked plots happen."
             }
           ],
           "thenVsNow": null
@@ -1662,13 +1531,13 @@
           "crossReferences": [
             {
               "reference": "Hebrews 12:11",
-              "connection": "'No discipline seems pleasant at the time, but painful. Later on, however, it produces a harvest of righteousness and peace.'",
-              "text": ""
+              "connection": "'All chastening seems for the present to be not joyous but grievous; yet afterward it yields the peaceful fruit of righteousness.'",
+              "text": "All chastening seems for the present to be not joyous but grievous; yet afterward it yields the peaceful fruit of righteousness to those who have been exercised thereby."
             }
           ],
           "thenVsNow": {
-            "then": "While modern culture tends to shield young people from hardship, this verse suggests that early suffering can build resilience and depth.",
-            "now": "While modern culture tends to shield young people from hardship, this verse suggests that early suffering can build resilience and depth."
+            "then": "Ancient wisdom held that learning to carry burdens early in life produced endurance and maturity.",
+            "now": "While modern culture often shields young people from hardship, this verse suggests that difficulty faced early can build resilience and depth."
           }
         },
         {
@@ -1680,8 +1549,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 39:9",
-              "connection": "'I was silent; I would not open my mouth, for you are the one who has done this.'",
-              "text": ""
+              "connection": "'I was mute. I didn’t open my mouth, because you did it.'",
+              "text": "I was mute. I didn’t open my mouth, because you did it."
             }
           ],
           "thenVsNow": null
@@ -1709,13 +1578,13 @@
           "crossReferences": [
             {
               "reference": "Matthew 5:39",
-              "connection": "Jesus taught: 'If anyone slaps you on the right cheek, turn to them the other cheek also.'",
-              "text": ""
+              "connection": "Jesus taught: 'whoever strikes you on your right cheek, turn to him the other also.'",
+              "text": "But I tell you, don’t resist him who is evil; but whoever strikes you on your right cheek, turn to him the other also."
             },
             {
               "reference": "Isaiah 50:6",
-              "connection": "The Suffering Servant says: 'I gave my back to those who struck me, and my cheeks to those who pulled out the beard.'",
-              "text": ""
+              "connection": "The Suffering Servant says: 'I gave my back to those who beat me, and my cheeks to those who plucked off the hair.'",
+              "text": "I gave my back to those who beat me, and my cheeks to those who plucked off the hair. I didn’t hide my face from shame and spitting."
             }
           ],
           "thenVsNow": null
@@ -1729,38 +1598,31 @@
           "crossReferences": [
             {
               "reference": "Psalm 103:9",
-              "connection": "'He will not always accuse, nor will he harbor his anger forever.'",
-              "text": ""
+              "connection": "'He will not always accuse; neither will he stay angry forever.'",
+              "text": "He will not always accuse; neither will he stay angry forever."
             },
             {
               "reference": "Isaiah 54:7-8",
-              "connection": "'For a brief moment I abandoned you, but with deep compassion I will bring you back.'",
-              "text": ""
+              "connection": "'For a small moment I have forsaken you; but with great mercies will I gather you.'",
+              "text": "“For a small moment I have forsaken you; but with great mercies will I gather you. In overflowing wrath I hid my face from you for a moment; but with everlasting loving kindness I will have mercy on you,” says Yahweh your Redeemer."
             }
           ],
           "thenVsNow": {
-            "then": "The promise that suffering has an expiration date is one of the most comforting truths in Scripture.",
-            "now": "The promise that suffering has an expiration date is one of the most comforting truths in Scripture."
+            "then": "The speaker trusted that God's rejection of his people would not last forever.",
+            "now": "For anyone in a long season of pain, the promise that suffering has a limit is deeply comforting."
           }
         },
         {
           "number": 32,
           "text": "For though he causes grief,\nyet he will have compassion according to the multitude of his loving kindnesses.",
           "explainer": "Though God causes grief, He also shows compassion because of His great covenant love. Grief is not God's final word -- His chesed (steadfast love) is deeper than His anger.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "loving kindnesses",
-              "wordId": "chesed",
-              "startIndex": 90
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Isaiah 54:10",
-              "connection": "'Though the mountains be shaken and the hills be removed, yet my unfailing love for you will not be shaken.'",
-              "text": ""
+              "connection": "'For the mountains may depart, and the hills be removed; but my loving kindness will not depart from you.'",
+              "text": "For the mountains may depart, and the hills be removed; but my loving kindness will not depart from you, and my covenant of peace will not be removed,” says Yahweh who has mercy on you."
             }
           ],
           "thenVsNow": null
@@ -1774,13 +1636,13 @@
           "crossReferences": [
             {
               "reference": "Ezekiel 33:11",
-              "connection": "'I take no pleasure in the death of the wicked, but rather that they turn from their ways and live.'",
-              "text": ""
+              "connection": "'I have no pleasure in the death of the wicked; but that the wicked turn from his way and live.'",
+              "text": "Tell them, ‘“As I live,” says the Lord Yahweh, “I have no pleasure in the death of the wicked; but that the wicked turn from his way and live. Turn, turn from your evil ways! For why will you die, house of Israel?”’"
             },
             {
               "reference": "Hosea 11:8",
-              "connection": "'How can I give you up, Ephraim? My heart is changed within me; all my compassion is aroused.'",
-              "text": ""
+              "connection": "'How can I give you up, Ephraim? … My heart is turned within me, my compassion is aroused.'",
+              "text": "“How can I give you up, Ephraim? How can I hand you over, Israel? How can I make you like Admah? How can I make you like Zeboiim? My heart is turned within me, my compassion is aroused."
             }
           ],
           "thenVsNow": null
@@ -1795,7 +1657,7 @@
             {
               "reference": "Isaiah 10:5-7",
               "connection": "God used Assyria as His instrument of judgment but condemned Assyria for its cruelty in carrying out that judgment.",
-              "text": ""
+              "text": "Alas Assyrian, the rod of my anger, the staff in whose hand is my indignation! I will send him against a profane nation, and against the people who anger me will I give him a command to take the plunder and to take the prey, and to tread them down like the mire of the streets. However he doesn’t mean so, neither…"
             }
           ],
           "thenVsNow": null
@@ -1809,8 +1671,8 @@
           "crossReferences": [
             {
               "reference": "Amos 5:24",
-              "connection": "'Let justice roll on like a river, righteousness like a never-failing stream.'",
-              "text": ""
+              "connection": "'Let justice roll on like rivers, and righteousness like a mighty stream.'",
+              "text": "But let justice roll on like rivers, and righteousness like a mighty stream."
             }
           ],
           "thenVsNow": null
@@ -1824,8 +1686,8 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 16:19",
-              "connection": "'Do not pervert justice or show partiality. Do not accept a bribe.'",
-              "text": ""
+              "connection": "'You shall not pervert justice. You shall not show partiality. You shall not take a bribe.'",
+              "text": "You shall not pervert justice. You shall not show partiality. You shall not take a bribe, for a bribe blinds the eyes of the wise, and perverts the words of the righteous."
             }
           ],
           "thenVsNow": null
@@ -1839,13 +1701,13 @@
           "crossReferences": [
             {
               "reference": "Amos 3:6",
-              "connection": "'When disaster comes to a city, has not the Lord caused it?'",
-              "text": ""
+              "connection": "'Does evil happen to a city, and Yahweh hasn’t done it?'",
+              "text": "Does the trumpet alarm sound in a city, without the people being afraid? Does evil happen to a city, and Yahweh hasn’t done it?"
             },
             {
               "reference": "Isaiah 45:7",
-              "connection": "'I form light and create darkness; I bring prosperity and create disaster. I, the Lord, do all these things.'",
-              "text": ""
+              "connection": "'I form the light, and create darkness. I make peace, and create calamity. I am Yahweh, who does all these things.'",
+              "text": "I form the light, and create darkness. I make peace, and create calamity. I am Yahweh, who does all these things."
             }
           ],
           "thenVsNow": null
@@ -1859,8 +1721,8 @@
           "crossReferences": [
             {
               "reference": "Job 2:10",
-              "connection": "'Shall we accept good from God and not trouble?'",
-              "text": ""
+              "connection": "'Shall we receive good at the hand of God, and shall we not receive evil?'",
+              "text": "But he said to her, “You speak as one of the foolish women would speak. What? Shall we receive good at the hand of God, and shall we not receive evil?” In all this Job didn’t sin with his lips."
             }
           ],
           "thenVsNow": null
@@ -1873,8 +1735,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse challenges the modern tendency to see ourselves as victims. While suffering is real, sometimes it is also deserved -- and acknowledging that is part of honest faith.",
-            "now": "This verse challenges the modern tendency to see ourselves as victims. While suffering is real, sometimes it is also deserved -- and acknowledging that is part of honest faith."
+            "then": "The speaker reminded his people that their suffering was tied to their own sins, so complaint should turn into repentance (v.40).",
+            "now": "This challenges the habit of seeing ourselves only as victims. It does not mean all suffering is deserved -- the book of Job warns against that -- but honest self-examination is part of faith."
           }
         },
         {
@@ -1886,8 +1748,8 @@
           "crossReferences": [
             {
               "reference": "Haggai 1:5",
-              "connection": "'Give careful thought to your ways.'",
-              "text": ""
+              "connection": "'Consider your ways.'",
+              "text": "Now therefore this is what Yahweh of Armies says: Consider your ways."
             }
           ],
           "thenVsNow": null
@@ -1906,8 +1768,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 28:2",
-              "connection": "'Hear my cry for mercy as I call to you for help, as I lift up my hands toward your Most Holy Place.'",
-              "text": ""
+              "connection": "'Hear the voice of my petitions, when I cry to you, when I lift up my hands toward your Most Holy Place.'",
+              "text": "Hear the voice of my petitions, when I cry to you, when I lift up my hands toward your Most Holy Place."
             }
           ],
           "thenVsNow": null
@@ -1921,8 +1783,8 @@
           "crossReferences": [
             {
               "reference": "Daniel 9:5",
-              "connection": "'We have sinned and done wrong. We have been wicked and have rebelled.'",
-              "text": ""
+              "connection": "'We have sinned, and have dealt perversely, and have done wickedly, and have rebelled.'",
+              "text": "we have sinned, and have dealt perversely, and have done wickedly, and have rebelled, even turning aside from your precepts and from your ordinances."
             }
           ],
           "thenVsNow": null
@@ -1937,7 +1799,7 @@
             {
               "reference": "Lamentations 2:2",
               "connection": "The same 'without pity' language from chapter 2, showing the cyclical nature of grief.",
-              "text": ""
+              "text": "The Lord has swallowed up all the dwellings of Jacob without pity. He has thrown down in his wrath the strongholds of the daughter of Judah. He has brought them down to the ground. He has profaned the kingdom and its princes."
             }
           ],
           "thenVsNow": null
@@ -1951,8 +1813,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 59:2",
-              "connection": "'Your iniquities have separated you from your God; your sins have hidden his face from you, so that he will not hear.'",
-              "text": ""
+              "connection": "'Your iniquities have separated you and your God, and your sins have hidden his face from you, so that he will not hear.'",
+              "text": "But your iniquities have separated you and your God, and your sins have hidden his face from you, so that he will not hear."
             }
           ],
           "thenVsNow": null
@@ -1966,8 +1828,8 @@
           "crossReferences": [
             {
               "reference": "1 Corinthians 4:13",
-              "connection": "Paul echoed this: 'We have become the scum of the earth, the garbage of the world.'",
-              "text": ""
+              "connection": "Paul echoed this: 'We are made as the filth of the world, the dirt wiped off by all.'",
+              "text": "Being defamed, we entreat. We are made as the filth of the world, the dirt wiped off by all, even until now."
             }
           ],
           "thenVsNow": null
@@ -1981,8 +1843,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 22:13",
-              "connection": "'Roaring lions that tear their prey open their mouths wide against me.'",
-              "text": ""
+              "connection": "'They open their mouths wide against me, lions tearing prey and roaring.'",
+              "text": "They open their mouths wide against me, lions tearing prey and roaring."
             }
           ],
           "thenVsNow": null
@@ -1996,8 +1858,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 24:17",
-              "connection": "Isaiah used the same wordplay: 'Terror and pit and snare are upon you, O inhabitant of the earth.'",
-              "text": ""
+              "connection": "Isaiah used the same wordplay: 'Fear, the pit, and the snare, are on you.'",
+              "text": "Fear, the pit, and the snare, are on you who inhabitant the earth."
             }
           ],
           "thenVsNow": null
@@ -2011,8 +1873,8 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 9:1",
-              "connection": "'Oh that my head were waters, and my eyes a fountain of tears, that I might weep day and night for the slain of my people.'",
-              "text": ""
+              "connection": "'Oh that my head were waters, and my eyes a spring of tears, that I might weep day and night for the slain of the daughter of my people.'",
+              "text": "Oh that my head were waters, and my eyes a spring of tears, that I might weep day and night for the slain of the daughter of my people!"
             }
           ],
           "thenVsNow": null
@@ -2020,14 +1882,14 @@
         {
           "number": 49,
           "text": "My eye pours down\nand doesn’t cease,\nwithout any intermission,",
-          "explainer": "The speaker's eyes will flow without ceasing, without relief, until God looks down from heaven and sees. The tears will not stop until God responds.",
+          "explainer": "Three overlapping phrases -- pours down, doesn't cease, without intermission -- pile up to describe grief that will not let up. These tears are more than self-pity; they are a kind of prayer, kept up until God responds (v.50).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 80:14",
-              "connection": "'Look down from heaven and see! Have regard for this vine.'",
-              "text": ""
+              "connection": "'Look down from heaven, and see, and visit this vine.'",
+              "text": "Turn again, we beg you, God of Armies. Look down from heaven, and see, and visit this vine,"
             }
           ],
           "thenVsNow": null
@@ -2041,8 +1903,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 102:19-20",
-              "connection": "'The Lord looked down from his holy height; from heaven he viewed the earth, to hear the groans of the prisoners.'",
-              "text": ""
+              "connection": "'He has looked down from the height of his sanctuary. From heaven, Yahweh saw the earth; to hear the groans of the prisoner.'",
+              "text": "For he has looked down from the height of his sanctuary. From heaven, Yahweh saw the earth; to hear the groans of the prisoner; to free those who are condemned to death;"
             }
           ],
           "thenVsNow": null
@@ -2056,8 +1918,8 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 8:21",
-              "connection": "'Since my people are crushed, I am crushed; I mourn, and horror grips me.'",
-              "text": ""
+              "connection": "'For the hurt of the daughter of my people, I am hurt. I mourn. Dismay has taken hold of me.'",
+              "text": "For the hurt of the daughter of my people, I am hurt. I mourn. Dismay has taken hold of me."
             }
           ],
           "thenVsNow": null
@@ -2072,12 +1934,12 @@
             {
               "reference": "Jeremiah 38:6",
               "connection": "Jeremiah was thrown into a cistern and left to die -- literally 'hunted' by his own countrymen.",
-              "text": ""
+              "text": "Then took they Jeremiah and threw him into the dungeon of Malchijah the king’s son, that was in the court of the guard. They let down Jeremiah with cords. In the dungeon there was no water, but mire; and Jeremiah sank in the mire."
             },
             {
               "reference": "Psalm 124:7",
               "connection": "'We have escaped like a bird from the fowler's snare.'",
-              "text": ""
+              "text": "Our soul has escaped like a bird out of the fowler’s snare. The snare is broken, and we have escaped."
             }
           ],
           "thenVsNow": null
@@ -2092,7 +1954,7 @@
             {
               "reference": "Jeremiah 38:6-9",
               "connection": "Officials lowered Jeremiah by ropes into a cistern with only mud at the bottom, intending for him to die there.",
-              "text": ""
+              "text": "Then took they Jeremiah and threw him into the dungeon of Malchijah the king’s son, that was in the court of the guard. They let down Jeremiah with cords. In the dungeon there was no water, but mire; and Jeremiah sank in the mire. Now when Ebedmelech the Ethiopian, a eunuch, who was in the king’s house, heard that…"
             }
           ],
           "thenVsNow": null
@@ -2106,13 +1968,13 @@
           "crossReferences": [
             {
               "reference": "Jonah 2:5",
-              "connection": "Jonah prayed from inside the fish: 'The waters surrounded me, even to my soul; the deep closed around me.'",
-              "text": ""
+              "connection": "Jonah prayed from inside the fish: 'The waters surrounded me, even to the soul. The deep was around me.'",
+              "text": "The waters surrounded me, even to the soul. The deep was around me. The weeds were wrapped around my head."
             },
             {
               "reference": "Psalm 69:1-2",
-              "connection": "'Save me, O God, for the waters have come up to my neck... I have come into deep waters.'",
-              "text": ""
+              "connection": "'Save me, God, for the waters have come up to my neck! … I have come into deep waters.'",
+              "text": "Save me, God, for the waters have come up to my neck! I sink in deep mire, where there is no foothold. I have come into deep waters, where the floods overflow me."
             }
           ],
           "thenVsNow": null
@@ -2126,8 +1988,8 @@
           "crossReferences": [
             {
               "reference": "Jonah 2:2",
-              "connection": "'In my distress I called to the Lord, and he answered me. From deep in the realm of the dead I called for help.'",
-              "text": ""
+              "connection": "'I called because of my affliction to Yahweh. He answered me. Out of the belly of Sheol I cried.'",
+              "text": "He said, “I called because of my affliction to Yahweh. He answered me. Out of the belly of Sheol I cried. You heard my voice."
             }
           ],
           "thenVsNow": null
@@ -2135,14 +1997,14 @@
         {
           "number": 56,
           "text": "You heard my voice:\n“Don’t hide your ear from my sighing,\nand my cry.”",
-          "explainer": "God heard the speaker's plea -- 'Do not close your ear to my cry for relief.' After the earlier anguish of feeling unheard (v.8), this is a breakthrough: God did listen after all.",
+          "explainer": "God heard the speaker's plea -- 'Don’t hide your ear from my sighing, and my cry.' After the earlier anguish of feeling unheard (v.8), this is a breakthrough: God did listen after all.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 40:1",
-              "connection": "'I waited patiently for the Lord; he turned to me and heard my cry.'",
-              "text": ""
+              "connection": "'I waited patiently for Yahweh. He turned to me, and heard my cry.'",
+              "text": "I waited patiently for Yahweh. He turned to me, and heard my cry."
             }
           ],
           "thenVsNow": null
@@ -2156,13 +2018,13 @@
           "crossReferences": [
             {
               "reference": "Isaiah 41:10",
-              "connection": "'Do not fear, for I am with you.'",
-              "text": ""
+              "connection": "'Don’t you be afraid, for I am with you.'",
+              "text": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness."
             },
             {
               "reference": "James 4:8",
               "connection": "'Draw near to God and he will draw near to you.'",
-              "text": ""
+              "text": "Draw near to God, and he will draw near to you. Cleanse your hands, you sinners; and purify your hearts, you double-minded."
             }
           ],
           "thenVsNow": null
@@ -2181,8 +2043,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 119:154",
-              "connection": "'Defend my cause and redeem me; preserve my life according to your promise.'",
-              "text": ""
+              "connection": "'Plead my cause, and redeem me! Revive me according to your promise.'",
+              "text": "Plead my cause, and redeem me! Revive me according to your promise."
             }
           ],
           "thenVsNow": null
@@ -2196,8 +2058,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 35:23",
-              "connection": "'Awake, and rise to my defense! Contend for me, my God and Lord.'",
-              "text": ""
+              "connection": "'Wake up! Rise up to defend me, my God! My Lord, contend for me!'",
+              "text": "Wake up! Rise up to defend me, my God! My Lord, contend for me!"
             }
           ],
           "thenVsNow": null
@@ -2211,8 +2073,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 56:8",
-              "connection": "'You keep track of all my sorrows. You have collected all my tears in your bottle.'",
-              "text": ""
+              "connection": "'You count my wanderings. You put my tears into your bottle.'",
+              "text": "You count my wanderings. You put my tears into your bottle. Aren’t they in your book?"
             }
           ],
           "thenVsNow": null
@@ -2226,8 +2088,8 @@
           "crossReferences": [
             {
               "reference": "Nehemiah 4:4",
-              "connection": "Nehemiah prayed similarly: 'Hear us, our God, for we are despised. Turn their insults back on their own heads.'",
-              "text": ""
+              "connection": "Nehemiah prayed similarly: 'Hear, our God; for we are despised; and turn back their reproach on their own head.'",
+              "text": "“Hear, our God; for we are despised; and turn back their reproach on their own head, give them up for a plunder in a land of captivity;"
             }
           ],
           "thenVsNow": null
@@ -2241,8 +2103,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 56:5",
-              "connection": "'All day long they twist my words; all their schemes are for my ruin.'",
-              "text": ""
+              "connection": "'All day long they twist my words. All their thoughts are against me for evil.'",
+              "text": "All day long they twist my words. All their thoughts are against me for evil."
             }
           ],
           "thenVsNow": null
@@ -2256,8 +2118,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 69:12",
-              "connection": "'Those who sit at the gate mock me, and I am the song of the drunkards.'",
-              "text": ""
+              "connection": "'Those who sit in the gate talk about me. I am the song of the drunkards.'",
+              "text": "Those who sit in the gate talk about me. I am the song of the drunkards."
             }
           ],
           "thenVsNow": null
@@ -2271,8 +2133,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 28:4",
-              "connection": "'Repay them for their deeds and for their evil work; repay them for what their hands have done.'",
-              "text": ""
+              "connection": "'Give them according to their work, and according to the wickedness of their doings. Give them according to the operation of their hands.'",
+              "text": "Give them according to their work, and according to the wickedness of their doings. Give them according to the operation of their hands. Bring back on them what they deserve."
             }
           ],
           "thenVsNow": null
@@ -2286,8 +2148,8 @@
           "crossReferences": [
             {
               "reference": "Romans 1:28",
-              "connection": "'Since they did not think it worthwhile to retain the knowledge of God, he gave them over to a depraved mind.'",
-              "text": ""
+              "connection": "'Even as they refused to have God in their knowledge, God gave them up to a reprobate mind.'",
+              "text": "Even as they refused to have God in their knowledge, God gave them up to a reprobate mind, to do those things which are not fitting;"
             }
           ],
           "thenVsNow": null
@@ -2301,13 +2163,13 @@
           "crossReferences": [
             {
               "reference": "Psalm 143:12",
-              "connection": "'In your unfailing love, silence my enemies; destroy all my foes, for I am your servant.'",
-              "text": ""
+              "connection": "'In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, For I am your servant.'",
+              "text": "In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, For I am your servant."
             }
           ],
           "thenVsNow": {
-            "then": "The mix of hope, grief, anger, and calls for justice in this chapter mirrors the messy reality of human suffering. Lamentations does not clean up grief into neat categories.",
-            "now": "The mix of hope, grief, anger, and calls for justice in this chapter mirrors the messy reality of human suffering. Lamentations does not clean up grief into neat categories."
+            "then": "The chapter closes with a raw plea that God would pursue and destroy Jerusalem's persecutors.",
+            "now": "Hope, grief, anger, and a cry for justice sit side by side here. Lamentations shows that faith does not have to tidy up grief before bringing it to God."
           }
         }
       ]
@@ -2327,25 +2189,25 @@
       "wordStudies": [
         {
           "id": "gold",
-          "greek": "זָהָב (zahav)",
-          "transliteration": "gold",
-          "translatedAs": "Gold, the most precious and enduring metal",
+          "greek": "Hebrew: זָהָב (zahav)",
+          "transliteration": "zahav",
+          "translatedAs": "gold",
           "meaning": "Gold, the most precious and enduring metal. Used metaphorically for things of supreme value.",
           "significance": "The chapter opens with gold becoming dim -- the most valuable things in Jerusalem (including her people) have lost their worth and beauty."
         },
         {
           "id": "nazarites",
-          "greek": "נָזִיר (nazir)",
-          "transliteration": "Nazarites",
-          "translatedAs": "Consecrated one, set apart",
-          "meaning": "Consecrated one, set apart. Nazarites took special vows of dedication to God, abstaining from wine, cutting hair, and contact with the dead.",
-          "significance": "Once pure and ruddy, the Nazarites are now unrecognizable -- blackened, shriveled, and gaunt from famine."
+          "greek": "Hebrew: נָזִיר (nazir)",
+          "transliteration": "nazir",
+          "translatedAs": "nobles",
+          "meaning": "Consecrated, set apart. The word can refer to Nazirites, who vowed to abstain from wine, leave their hair uncut, and avoid contact with the dead (Numbers 6), or more broadly to princes and nobles set apart by rank -- which is how the WEB translates it in verse 7.",
+          "significance": "Whether consecrated Nazirites or the city's princes, those who were once radiant with health are now unrecognizable -- blackened, shriveled, and gaunt from famine."
         },
         {
           "id": "iniquity",
-          "greek": "עָוֹן (avon)",
-          "transliteration": "iniquity",
-          "translatedAs": "Sin, guilt, or the punishment for sin",
+          "greek": "Hebrew: עָוֹן (avon)",
+          "transliteration": "avon",
+          "translatedAs": "iniquity",
           "meaning": "Sin, guilt, or the punishment for sin. In Hebrew, the same word covers the sin itself, the guilt it produces, and the punishment it brings.",
           "significance": "The iniquity of Jerusalem is described as greater than the sin of Sodom -- a staggering comparison."
         }
@@ -2355,32 +2217,18 @@
           "number": 1,
           "text": "How the gold has become dim!\nThe most pure gold has changed!\nThe stones of the sanctuary are poured out\nat the head of every street.",
           "explainer": "Gold has become dim and the fine gold has changed. The sacred stones of the Temple are scattered at every street corner. The image is of total devaluation -- what was once priceless is now worthless rubble.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "gold",
-              "wordId": "zahav",
-              "startIndex": 8
-            },
-            {
-              "type": "word",
-              "word": "sanctuary",
-              "personId": null,
-              "wordId": "sanctuary",
-              "startIndex": 79
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "1 Kings 6:20-22",
               "connection": "Solomon covered the interior of the Temple with pure gold -- the very gold that now lies tarnished in the streets.",
-              "text": ""
+              "text": "Within the inner sanctuary was twenty cubits in length, and twenty cubits in width, and twenty cubits in its height; and he overlaid it with pure gold; and he covered the altar with cedar. So Solomon overlaid the house within with pure gold. He drew chains of gold across before the inner sanctuary, and he overlaid…"
             }
           ],
           "thenVsNow": {
-            "then": "The image of sacred objects scattered in the street like garbage captures the feeling of seeing something you cherished treated as worthless.",
-            "now": "The image of sacred objects scattered in the street like garbage captures the feeling of seeing something you cherished treated as worthless."
+            "then": "The Temple's gold had lost its shine, and its sacred stones lay scattered in Jerusalem's streets.",
+            "now": "Seeing something you cherished treated as worthless rubble is a deep grief, whether it is a home, a heritage, or a place of worship."
           }
         },
         {
@@ -2397,8 +2245,8 @@
           "crossReferences": [
             {
               "reference": "2 Corinthians 4:7",
-              "connection": "Paul later used this image positively: 'We have this treasure in jars of clay' -- fragile vessels containing divine glory.",
-              "text": ""
+              "connection": "Paul later used this image positively: 'we have this treasure in clay vessels' -- fragile vessels containing divine glory.",
+              "text": "But we have this treasure in clay vessels, that the exceeding greatness of the power may be of God, and not from ourselves."
             }
           ],
           "thenVsNow": null
@@ -2406,7 +2254,7 @@
         {
           "number": 3,
           "text": "Even the jackals offer their breast.\nThey nurse their young ones.\nBut the daughter of my people has become cruel,\nlike the ostriches in the wilderness.",
-          "explainer": "Even jackals nurse their young, but the daughters of the speaker's people have become cruel -- like ostriches in the desert that abandon their eggs. Starvation has overridden the most basic maternal instincts.",
+          "explainer": "The poet reaches into the animal world to show how far famine has pushed people. Jackals, scavengers of the ruins, still feed their pups, but Jerusalem's starving mothers could no longer care for their children, like the ostrich that was thought to leave its eggs untended. Hunger had broken the most basic bond there is.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -2417,8 +2265,8 @@
           "crossReferences": [
             {
               "reference": "Job 39:14-16",
-              "connection": "God describes the ostrich: 'She leaves her eggs on the ground... she treats her young harshly, as if they were not hers.'",
-              "text": ""
+              "connection": "God describes the ostrich: 'She deals harshly with her young ones, as if they were not hers.'",
+              "text": "For she leaves her eggs on the earth, warms them in the dust, and forgets that the foot may crush them, or that the wild animal may trample them. She deals harshly with her young ones, as if they were not hers. Though her labor is in vain, she is without fear,"
             }
           ],
           "thenVsNow": null
@@ -2433,12 +2281,12 @@
             {
               "reference": "Lamentations 2:11-12",
               "connection": "The same heartbreaking scene of children dying of hunger and thirst in their mothers' arms.",
-              "text": ""
+              "text": "My eyes fail with tears. My heart is troubled. My liver is poured on the earth, because of the destruction of the daughter of my people, because the young children and the infants swoon in the streets of the city. They ask their mothers, “Where is grain and wine?” when they swoon as the wounded in the streets of…"
             }
           ],
           "thenVsNow": {
-            "then": "Images of starving children continue to be among the most powerful catalysts for humanitarian response in the modern world.",
-            "now": "Images of starving children continue to be among the most powerful catalysts for humanitarian response in the modern world."
+            "then": "During the siege, nursing infants were dying of thirst and children begged for bread no one could give.",
+            "now": "Images of starving children still move people around the world to act. This verse asks readers not to look away."
           }
         },
         {
@@ -2451,7 +2299,7 @@
             {
               "reference": "Amos 6:4-7",
               "connection": "Amos warned the wealthy who lounged on ivory couches and ate choice lambs that they would be the first to go into exile.",
-              "text": ""
+              "text": "Who lie on beds of ivory, and stretch themselves on their couches, and eat the lambs out of the flock, and the calves out of the middle of the stall; who strum on the strings of a harp; who invent for themselves instruments of music, like David; who drink wine in bowls, and anoint themselves with the best oils; but…"
             }
           ],
           "thenVsNow": null
@@ -2460,43 +2308,36 @@
           "number": 6,
           "text": "For the iniquity of the daughter of my people is greater than the sin of Sodom,\nwhich was overthrown as in a moment.\nNo hands were laid on her.",
           "explainer": "The punishment of Jerusalem exceeds even the overthrow of Sodom, which was destroyed in a moment without human hands laying siege to it. Sodom's destruction was instant; Jerusalem's is prolonged, drawn-out agony.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "iniquity",
-              "wordId": "avon",
-              "startIndex": 8
-            }
-          ],
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Genesis 19:24-25",
               "connection": "God rained sulfur and fire on Sodom, destroying it instantly. Jerusalem's suffering, by comparison, has lasted months.",
-              "text": ""
+              "text": "Then Yahweh rained on Sodom and on Gomorrah sulfur and fire from Yahweh out of the sky. He overthrew those cities, all the plain, all the inhabitants of the cities, and that which grew on the ground."
             },
             {
               "reference": "Matthew 11:23-24",
               "connection": "Jesus said it would be more tolerable for Sodom on judgment day than for cities that rejected him.",
-              "text": ""
+              "text": "You, Capernaum, who are exalted to heaven, you will go down to Hades.  For if the mighty works had been done in Sodom which were done in you, it would have remained until today. But I tell you that it will be more tolerable for the land of Sodom, on the day of judgment, than for you.”"
             }
           ],
           "thenVsNow": {
-            "then": "The comparison to Sodom -- the Bible's poster city for divine judgment -- shows how extreme Jerusalem's suffering was. Quick destruction is one thing; slow, grinding devastation is another.",
-            "now": "The comparison to Sodom -- the Bible's poster city for divine judgment -- shows how extreme Jerusalem's suffering was. Quick destruction is one thing; slow, grinding devastation is another."
+            "then": "Sodom was destroyed in a moment, but Jerusalem's suffering dragged on through a long siege, so the poet judged its fate the heavier.",
+            "now": "Slow, grinding devastation can feel worse than sudden loss. The verse validates the particular pain of suffering that drags on."
           }
         },
         {
           "number": 7,
           "text": "Her nobles were purer than snow.\nThey were whiter than milk.\nThey were more ruddy in body than rubies.\nTheir polishing was like sapphire.",
-          "explainer": "The Nazarites were once purer than snow, whiter than milk, their bodies more ruddy than rubies, their appearance like sapphire. They were the physical embodiment of health, beauty, and consecration to God.",
+          "explainer": "Jerusalem's nobles -- the Hebrew word nazir can mean either a consecrated Nazirite or a prince 'set apart' by rank -- were once the picture of health: purer than snow, whiter than milk, ruddier than rubies, gleaming like sapphire. They embodied the beauty and blessing of the city's best days.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Numbers 6:2-8",
               "connection": "The Nazarite vow involved abstaining from wine, not cutting hair, and avoiding contact with the dead -- visible signs of total dedication to God.",
-              "text": ""
+              "text": "“Speak to the children of Israel, and tell them: ‘When either man or woman shall make a special vow, the vow of a Nazirite, to separate himself to Yahweh, he shall separate himself from wine and strong drink. He shall drink no vinegar of wine, or vinegar of fermented drink, neither shall he drink any juice of…"
             }
           ],
           "thenVsNow": null
@@ -2504,13 +2345,13 @@
         {
           "number": 8,
           "text": "Their appearance is blacker than a coal.\nThey are not known in the streets.\nTheir skin clings to their bones.\nIt is withered.\nIt has become like a stick.",
-          "explainer": "Now those same Nazarites are blacker than soot, unrecognizable in the streets. Their skin has shriveled on their bones and become as dry as a stick. Famine has transformed beautiful, dedicated people into living corpses.",
+          "explainer": "Now those same nobles are blacker than soot and unrecognizable in the streets. Their skin has shriveled onto their bones and become as dry as a stick. Famine has turned the city's most admired people into living skeletons.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The transformation of healthy, vibrant people into unrecognizable famine victims is documented in modern humanitarian crises with the same devastating impact.",
-            "now": "The transformation of healthy, vibrant people into unrecognizable famine victims is documented in modern humanitarian crises with the same devastating impact."
+            "then": "Famine had turned Jerusalem's healthiest, most admired people into blackened, shriveled figures no one recognized.",
+            "now": "Modern famines show the same devastating transformation, and the verse reminds readers of the human faces behind such crises."
           }
         },
         {
@@ -2522,8 +2363,8 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 14:18",
-              "connection": "'If I go into the countryside, I see those slain with the sword; if I go into the city, I see the ravages of famine.'",
-              "text": ""
+              "connection": "'If I go out into the field, then, behold, the slain with the sword! If I enter into the city, then, behold, those who are sick with famine.'",
+              "text": "If I go out into the field, then, behold, the slain with the sword! If I enter into the city, then, behold, those who are sick with famine! For both the prophet and the priest go about in the land, and have no knowledge.’”"
             }
           ],
           "thenVsNow": null
@@ -2543,12 +2384,12 @@
             {
               "reference": "Deuteronomy 28:53-57",
               "connection": "Moses warned that during a siege, even the most gentle and sensitive among the people would eat their own children.",
-              "text": ""
+              "text": "You will eat the fruit of your own body, the flesh of your sons and of your daughters, whom Yahweh your God has given you, in the siege and in the distress with which your enemies will distress you. The man who is tender among you, and very delicate, his eye will be evil toward his brother, toward the wife whom he…"
             },
             {
               "reference": "2 Kings 6:28-29",
               "connection": "During an earlier siege of Samaria, two women agreed to eat their children -- a horrifying precedent.",
-              "text": ""
+              "text": "The king said to her, “What is your problem?” She answered, “This woman said to me, ‘Give your son, that we may eat him today, and we will eat my son tomorrow.’ So we boiled my son, and ate him: and I said to her on the next day, ‘Give your son, that we may eat him;’ and she has hidden her son.”"
             }
           ],
           "thenVsNow": null
@@ -2556,14 +2397,14 @@
         {
           "number": 11,
           "text": "Yahweh has accomplished his wrath.\nHe has poured out his fierce anger.\nHe has kindled a fire in Zion,\nwhich has devoured its foundations.",
-          "explainer": "God has fully vented His wrath and poured out His fierce anger. He kindled a fire in Zion that consumed its foundations. The destruction was not partial but went all the way down to the city's foundations.",
+          "explainer": "Here the poet names the source behind all the horrors just described: God's anger has now run its full course. The fire was both literal and symbolic -- Babylon really did burn the city and the Temple (2 Kings 25:9) -- and the ruin went so deep that even Zion's foundations were consumed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Deuteronomy 32:22",
-              "connection": "'A fire will be kindled by my wrath, one that burns down to the realm of the dead below.'",
-              "text": ""
+              "connection": "'For a fire is kindled in my anger, that burns to the lowest Sheol.'",
+              "text": "For a fire is kindled in my anger, that burns to the lowest Sheol, devours the earth with its increase, and sets the foundations of the mountains on fire."
             }
           ],
           "thenVsNow": null
@@ -2582,8 +2423,8 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 7:4",
-              "connection": "'Do not trust in deceptive words and say, The temple of the Lord, the temple of the Lord, the temple of the Lord!'",
-              "text": ""
+              "connection": "'Don’t trust in lying words, saying, ‘Yahweh’s temple, Yahweh’s temple, Yahweh’s temple, are these.’'",
+              "text": "Don’t trust in lying words, saying, ‘Yahweh’s temple, Yahweh’s temple, Yahweh’s temple, are these.’"
             }
           ],
           "thenVsNow": null
@@ -2597,13 +2438,13 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 23:11",
-              "connection": "'Both prophet and priest are godless; even in my temple I find their wickedness.'",
-              "text": ""
+              "connection": "'Both prophet and priest are profane. Yes, in my house I have found their wickedness.'",
+              "text": "for both prophet and priest are profane. Yes, in my house I have found their wickedness,” says Yahweh."
             },
             {
               "reference": "Ezekiel 22:26",
-              "connection": "'Her priests do violence to my law and profane my holy things.'",
-              "text": ""
+              "connection": "'Her priests have done violence to my law, and have profaned my holy things.'",
+              "text": "Her priests have done violence to my law, and have profaned my holy things. They have made no distinction between the holy and the common, neither have they caused men to discern between the unclean and the clean, and have hidden their eyes from my Sabbaths. So I am profaned among them."
             }
           ],
           "thenVsNow": null
@@ -2617,8 +2458,8 @@
           "crossReferences": [
             {
               "reference": "Isaiah 59:3",
-              "connection": "'Your hands are stained with blood, your fingers with guilt.'",
-              "text": ""
+              "connection": "'Your hands are defiled with blood, and your fingers with iniquity.'",
+              "text": "For your hands are defiled with blood, and your fingers with iniquity. Your lips have spoken lies. Your tongue mutters wickedness."
             }
           ],
           "thenVsNow": null
@@ -2637,8 +2478,8 @@
           "crossReferences": [
             {
               "reference": "Leviticus 13:45",
-              "connection": "'Anyone with a defiling disease must wear torn clothes... and cry out, Unclean! Unclean!'",
-              "text": ""
+              "connection": "'The leper in whom the plague is shall wear torn clothes … and shall cry, ‘Unclean! Unclean!’'",
+              "text": "“The leper in whom the plague is shall wear torn clothes, and the hair of his head shall hang loose. He shall cover his upper lip, and shall cry, ‘Unclean! Unclean!’"
             }
           ],
           "thenVsNow": null
@@ -2652,8 +2493,8 @@
           "crossReferences": [
             {
               "reference": "Malachi 2:9",
-              "connection": "'I have made you despised and humiliated before all the people because you have not followed my ways.'",
-              "text": ""
+              "connection": "'I have also made you contemptible and wicked before all the people, according to the way you have not kept my ways.'",
+              "text": "“Therefore I have also made you contemptible and wicked before all the people, according to the way you have not kept my ways, but have had respect for persons in the law."
             }
           ],
           "thenVsNow": null
@@ -2668,12 +2509,12 @@
             {
               "reference": "Jeremiah 37:5-8",
               "connection": "Egypt's army briefly appeared during the siege but quickly retreated, abandoning Judah to Babylon.",
-              "text": ""
+              "text": "Pharaoh’s army had come out of Egypt; and when the Chaldeans who were besieging Jerusalem heard news of them, they broke up from Jerusalem. Then Yahweh’s word came to the prophet Jeremiah, saying, “Yahweh, the God of Israel, says, ‘You shall tell the king of Judah, who sent you to me to inquire of me: “Behold,…"
             }
           ],
           "thenVsNow": {
-            "then": "Waiting desperately for help that never arrives is a devastating experience, whether in ancient warfare or modern crisis.",
-            "now": "Waiting desperately for help that never arrives is a devastating experience, whether in ancient warfare or modern crisis."
+            "then": "Judah watched for Egypt's army to rescue them, but it turned back and never saved them (Jeremiah 37:5-8).",
+            "now": "Waiting for help that never comes is devastating. The verse warns against putting final trust in powers that cannot save."
           }
         },
         {
@@ -2686,7 +2527,7 @@
             {
               "reference": "Jeremiah 52:7",
               "connection": "When the city was breached, those trying to flee were hunted down by Babylonian forces.",
-              "text": ""
+              "text": "Then a breach was made in the city, and all the men of war fled, and went out of the city by night by the way of the gate between the two walls, which was by the king’s garden. Now the Chaldeans were against the city all around. The men of war went toward the Arabah,"
             }
           ],
           "thenVsNow": null
@@ -2700,8 +2541,8 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 28:49",
-              "connection": "Moses warned that the invading nation would come 'like an eagle swooping down' -- the exact image used here.",
-              "text": ""
+              "connection": "Moses warned that the invading nation would come 'as the eagle flies' -- the exact image used here.",
+              "text": "Yahweh will bring a nation against you from far, from the end of the earth, as the eagle flies; a nation whose language you will not understand;"
             }
           ],
           "thenVsNow": null
@@ -2709,7 +2550,7 @@
         {
           "number": 20,
           "text": "The breath of our nostrils,\nthe anointed of Yahweh,\nwas taken in their pits;\nof whom we said,\nunder his shadow we will live among the nations.",
-          "explainer": "The 'breath of our nostrils,' the Lord's anointed (the king), was captured in their pits. The people had said 'Under his shadow we will live among the nations,' but even the king could not save them.",
+          "explainer": "The king is described in the most tender terms: he was the people's very 'breath,' their life, and Yahweh's anointed -- King Zedekiah, heir of David. They hoped his protection, his 'shadow,' would let them survive among hostile nations. Instead he was caught like an animal in a trap as he fled, and with him went their last earthly security.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -2721,7 +2562,7 @@
             {
               "reference": "2 Kings 25:4-7",
               "connection": "King Zedekiah fled Jerusalem but was captured near Jericho, had his sons killed before his eyes, and was then blinded and taken to Babylon in chains.",
-              "text": ""
+              "text": "Then a breach was made in the city, and all the men of war fled by night by the way of the gate between the two walls, which was by the king’s garden (now the Chaldeans were against the city around it); and the king went by the way of the Arabah. But the Chaldean army pursued the king, and overtook him in the…"
             }
           ],
           "thenVsNow": null
@@ -2741,12 +2582,12 @@
             {
               "reference": "Obadiah 1:10-14",
               "connection": "The entire book of Obadiah condemns Edom for standing by while Jerusalem was destroyed and for participating in the looting.",
-              "text": ""
+              "text": "For the violence done to your brother Jacob, shame will cover you, and you will be cut off forever. In the day that you stood on the other side, in the day that strangers carried away his substance, and foreigners entered into his gates, and cast lots for Jerusalem, even you were like one of them. But don’t look…"
             },
             {
               "reference": "Psalm 137:7",
-              "connection": "'Remember, Lord, what the Edomites did on the day Jerusalem fell: Tear it down, tear it down to its foundations!'",
-              "text": ""
+              "connection": "'Remember, Yahweh, against the children of Edom, the day of Jerusalem; who said, “Raze it! Raze it even to its foundation!”'",
+              "text": "Remember, Yahweh, against the children of Edom, the day of Jerusalem; who said, “Raze it! Raze it even to its foundation!”"
             }
           ],
           "thenVsNow": null
@@ -2760,13 +2601,13 @@
           "crossReferences": [
             {
               "reference": "Isaiah 40:1-2",
-              "connection": "'Comfort, comfort my people... her hard service has been completed, her sin has been paid for.'",
-              "text": ""
+              "connection": "'Comfort, comfort my people … that her warfare is accomplished, that her iniquity is pardoned.'",
+              "text": "“Comfort, comfort my people,” says your God. “Speak comfortably to Jerusalem; and call out to her that her warfare is accomplished, that her iniquity is pardoned, that she has received of Yahweh’s hand double for all her sins.”"
             }
           ],
           "thenVsNow": {
-            "then": "The promise that suffering has a limit -- that exile will end -- is one of the most important theological statements in Lamentations. Pain is real but not permanent.",
-            "now": "The promise that suffering has a limit -- that exile will end -- is one of the most important theological statements in Lamentations. Pain is real but not permanent."
+            "then": "The poet announced that Zion's punishment was complete and her exile would not last forever, while Edom's judgment was still to come.",
+            "now": "Pain is real but not permanent. This verse holds out a future beyond suffering for those still in the middle of it."
           }
         }
       ]
@@ -2774,7 +2615,7 @@
     {
       "number": 5,
       "explainer": {
-        "summary": "The final chapter is a communal prayer, not an acrostic like the previous four poems (though it still has 22 verses, matching the Hebrew alphabet). The people describe their daily humiliations under foreign occupation: paying for their own water, wearing yokes on their necks, women being violated, elders dishonored. It ends with a haunting question: 'Have you utterly rejected us? Are you angry with us beyond measure?'",
+        "summary": "The final chapter is a communal prayer, not an acrostic like the previous four poems (though it still has 22 verses, matching the Hebrew alphabet). The people describe their daily humiliations under foreign occupation: paying for their own water, wearing yokes on their necks, women being violated, elders dishonored. It ends with a haunting question: 'But you have utterly rejected us. You are very angry against us.'",
         "themes": [
           "Communal lament and prayer",
           "Daily humiliation under occupation",
@@ -2786,16 +2627,16 @@
       "wordStudies": [
         {
           "id": "remember",
-          "greek": "זָכַר (zakar)",
-          "transliteration": "remember",
+          "greek": "Hebrew: זָכַר (zakar)",
+          "transliteration": "zakar",
           "translatedAs": "To remember, to call to mind, to pay attention to",
           "meaning": "To remember, to call to mind, to pay attention to. In Hebrew, remembering is not just mental recall but implies action -- when God remembers, He acts.",
           "significance": "The chapter opens with 'Remember, Yahweh' -- not asking God to recall information He has forgotten, but urging Him to act on what He already knows."
         },
         {
           "id": "renew",
-          "greek": "חָדַשׁ (chadash)",
-          "transliteration": "renew",
+          "greek": "Hebrew: חָדַשׁ (chadash)",
+          "transliteration": "chadash",
           "translatedAs": "To make new, to restore, to renew",
           "meaning": "To make new, to restore, to renew. Related to the word for 'new moon' -- the monthly renewal of the lunar cycle.",
           "significance": "The plea 'renew our days as of old' asks God to restore the relationship and circumstances the people once enjoyed."
@@ -2805,21 +2646,14 @@
         {
           "number": 1,
           "text": "Remember, Yahweh, what has come on us.\nLook, and see our reproach.",
-          "explainer": "The final poem begins with a direct appeal: 'Remember, Yahweh, what has happened to us. Look and see our disgrace.' This is a prayer that cuts straight to the point -- no preamble, no flattery, just raw honesty.",
-          "annotations": [
-            {
-              "type": "word",
-              "word": "Remember",
-              "wordId": "zakar",
-              "startIndex": 0
-            }
-          ],
+          "explainer": "The final poem begins with a direct appeal: 'Remember, Yahweh, what has come on us. Look, and see our reproach.' This is a prayer that cuts straight to the point -- no preamble, no flattery, just raw honesty.",
+          "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 74:2",
-              "connection": "'Remember the nation you purchased long ago, the people of your inheritance whom you redeemed.'",
-              "text": ""
+              "connection": "'Remember your congregation, which you purchased of old, which you have redeemed to be the tribe of your inheritance; Mount Zion, in which you have lived.'",
+              "text": "Remember your congregation, which you purchased of old, which you have redeemed to be the tribe of your inheritance; Mount Zion, in which you have lived."
             }
           ],
           "thenVsNow": null
@@ -2827,19 +2661,19 @@
         {
           "number": 2,
           "text": "Our inheritance has been turned over to strangers,\nour houses to aliens.",
-          "explainer": "Our inheritance has been turned over to strangers, our houses to foreigners. The promised land that God gave to Abraham's descendants is now occupied by people who have no covenant with God.",
+          "explainer": "The people mourn that their family land and homes now belong to foreigners. The promised land God gave to Abraham's descendants is occupied by people who have no covenant with God -- a painful sign that the judgment the prophets warned of has come.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 79:1",
-              "connection": "'O God, the nations have invaded your inheritance; they have defiled your holy temple; they have reduced Jerusalem to rubble.'",
-              "text": ""
+              "connection": "'God, the nations have come into your inheritance. They have defiled your holy temple. They have laid Jerusalem in heaps.'",
+              "text": "God, the nations have come into your inheritance. They have defiled your holy temple. They have laid Jerusalem in heaps."
             }
           ],
           "thenVsNow": {
-            "then": "The loss of ancestral land and homes to foreign occupiers is a pain that displaced and refugee communities around the world understand deeply.",
-            "now": "The loss of ancestral land and homes to foreign occupiers is a pain that displaced and refugee communities around the world understand deeply."
+            "then": "Family land in Israel was a gift from God, meant to pass down through the generations. Watching foreigners take over ancestral fields and homes felt like losing both livelihood and a piece of God's promise.",
+            "now": "Displaced and refugee communities today know this grief well. The verse gives words to anyone who has lost home and heritage, and invites them to bring that loss honestly to God."
           }
         },
         {
@@ -2851,8 +2685,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 68:5",
-              "connection": "'A father to the fatherless, a defender of widows, is God in his holy dwelling.'",
-              "text": ""
+              "connection": "'A father of the fatherless, and a defender of the widows, is God in his holy habitation.'",
+              "text": "A father of the fatherless, and a defender of the widows, is God in his holy habitation."
             }
           ],
           "thenVsNow": null
@@ -2870,21 +2704,21 @@
           ],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Being forced to pay for basic necessities on your own land is a form of economic oppression that continues in occupied territories today.",
-            "now": "Being forced to pay for basic necessities on your own land is a form of economic oppression that continues in occupied territories today."
+            "then": "Survivors in occupied Judah had to pay their conquerors for water and firewood from their own land -- a daily reminder that they no longer controlled even the basics of life.",
+            "now": "People living under occupation or exploitation still pay for what should be theirs. The verse calls readers to notice economic oppression and to pray and act for those who face it."
           }
         },
         {
           "number": 5,
           "text": "Our pursuers are on our necks.\nWe are weary, and have no rest.",
-          "explainer": "Pursuers are at our necks; we are weary and find no rest. The image is of yoked animals driven relentlessly by their masters -- the people are treated like beasts of burden.",
+          "explainer": "The survivors are hounded without relief, worn out with no rest. The picture is of yoked animals driven relentlessly by their masters -- God's people are being treated like beasts of burden by their conquerors.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Deuteronomy 28:48",
               "connection": "Moses warned: 'He will put an iron yoke on your neck until he has destroyed you.'",
-              "text": ""
+              "text": "therefore you will serve your enemies whom Yahweh sends against you, in hunger, in thirst, in nakedness, and in lack of all things. He will put an iron yoke on your neck, until he has destroyed you."
             }
           ],
           "thenVsNow": null
@@ -2892,14 +2726,14 @@
         {
           "number": 6,
           "text": "We have given our hands to the Egyptians,\nand to the Assyrians, to be satisfied with bread.",
-          "explainer": "We stretched out our hands to Egypt and Assyria just to get enough bread to eat. The surviving remnant is so desperate that they beg from the very empires that contributed to their downfall.",
+          "explainer": "To get enough bread, the survivors have had to hold out their hands to foreign powers. 'Egypt and Assyria' were the empires Israel and Judah had long courted for help instead of trusting God; 'Assyria' here may stand for the Mesopotamian powers generally, since Assyria itself had fallen before Jerusalem did. Now that dependence has become outright begging.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Hosea 7:11",
-              "connection": "'Ephraim is like a dove, easily deceived and senseless -- now calling to Egypt, now turning to Assyria.'",
-              "text": ""
+              "connection": "'Ephraim is like an easily deceived dove, without understanding. They call to Egypt. They go to Assyria.'",
+              "text": "“Ephraim is like an easily deceived dove, without understanding. They call to Egypt. They go to Assyria."
             }
           ],
           "thenVsNow": null
@@ -2914,17 +2748,17 @@
             {
               "reference": "Ezekiel 18:2",
               "connection": "'The parents eat sour grapes, and the children's teeth are set on edge' -- the same complaint, which Ezekiel addresses.",
-              "text": ""
+              "text": "“What do you mean, that you use this proverb concerning the land of Israel, saying, ‘The fathers have eaten sour grapes, and the children’s teeth are set on edge’?"
             },
             {
               "reference": "Exodus 20:5",
               "connection": "God visiting the iniquity of the fathers on the children to the third and fourth generation.",
-              "text": ""
+              "text": "you shall not bow yourself down to them, nor serve them, for I, Yahweh your God, am a jealous God, visiting the iniquity of the fathers on the children, on the third and on the fourth generation of those who hate me,"
             }
           ],
           "thenVsNow": {
-            "then": "The tension between individual responsibility and inherited consequences is a theological and social question that every generation wrestles with.",
-            "now": "The tension between individual responsibility and inherited consequences is a theological and social question that every generation wrestles with."
+            "then": "The survivors felt they were paying for their parents' generation of sin, a complaint also voiced in Jeremiah 31:29 and answered in Ezekiel 18, which stresses each person's own responsibility.",
+            "now": "We still inherit the fallout of earlier generations' choices -- in families, communities, and nations. The Bible holds both truths: consequences ripple outward, yet each person stands before God for their own life."
           }
         },
         {
@@ -2936,8 +2770,8 @@
           "crossReferences": [
             {
               "reference": "Nehemiah 5:15",
-              "connection": "Even after the return from exile, officials 'lorded it over the people.'",
-              "text": ""
+              "connection": "Even after the return from exile, officials 'ruled over the people.'",
+              "text": "But the former governors who were before me were supported by the people, and took bread and wine from them, plus forty shekels of silver; yes, even their servants ruled over the people; but I didn’t do so, because of the fear of God."
             }
           ],
           "thenVsNow": null
@@ -2945,14 +2779,14 @@
         {
           "number": 9,
           "text": "We get our bread at the peril of our lives,\nbecause of the sword of the wilderness.",
-          "explainer": "We get our bread at the risk of our lives because of the sword in the wilderness. Even gathering food means risking death from bandits or enemy patrols in the open countryside.",
+          "explainer": "Even getting food means risking death. Anyone who goes out to gather grain faces bandits or enemy raiders roaming the open countryside, so every loaf of bread is bought at the risk of one's life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Jeremiah 40:10",
-              "connection": "Even the remnant left in Judah after the exile lived under constant threat from surrounding enemies.",
-              "text": ""
+              "connection": "Gedaliah urged the remnant left in Judah to go out and gather wine, summer fruit, and oil -- but the countryside soon turned deadly when he was murdered (Jeremiah 41), showing how dangerous daily survival had become.",
+              "text": "As for me, behold, I will dwell at Mizpah, to stand before the Chaldeans who will come to us; but you, gather wine and summer fruits and oil, and put them in your vessels, and dwell in your cities that you have taken.”"
             }
           ],
           "thenVsNow": null
@@ -2960,14 +2794,14 @@
         {
           "number": 10,
           "text": "Our skin is black like an oven,\nbecause of the burning heat of famine.",
-          "explainer": "Our skin is hot as an oven because of the burning heat of famine. Severe malnutrition causes skin to become feverish, dark, and tight against the bones -- a medical symptom described with poetic precision.",
+          "explainer": "Famine has scorched the people's bodies. Severe hunger makes the skin feverish, dark, and tight against the bones -- a real physical symptom described with poetic precision, showing how desperate life in ruined Jerusalem had become.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Lamentations 4:8",
               "connection": "The same physical effects of famine described in the previous chapter: skin shriveled and blackened.",
-              "text": ""
+              "text": "Their appearance is blacker than a coal. They are not known in the streets. Their skin clings to their bones. It is withered. It has become like a stick."
             }
           ],
           "thenVsNow": null
@@ -2986,13 +2820,13 @@
           "crossReferences": [
             {
               "reference": "Isaiah 13:16",
-              "connection": "Isaiah warned: 'Their infants will be dashed to pieces... their wives violated.'",
-              "text": ""
+              "connection": "In his oracle against Babylon, Isaiah foretold the same horrors -- infants dashed to pieces and wives violated -- now suffered by Judah at Babylon's hands.",
+              "text": "Their infants also will be dashed in pieces before their eyes. Their houses will be ransacked, and their wives raped."
             },
             {
               "reference": "Zechariah 14:2",
               "connection": "A prophetic warning of the same horrors during future conflict.",
-              "text": ""
+              "text": "For I will gather all nations against Jerusalem to battle; and the city will be taken, the houses rifled, and the women ravished. Half of the city will go out into captivity, and the rest of the people will not be cut off from the city."
             }
           ],
           "thenVsNow": null
@@ -3007,7 +2841,7 @@
             {
               "reference": "2 Kings 25:18-21",
               "connection": "Nebuchadnezzar executed the chief priest, the second priest, and other officials at Riblah.",
-              "text": ""
+              "text": "The captain of the guard took Seraiah the chief priest, Zephaniah the second priest, and the three keepers of the threshold; and out of the city he took an officer who was set over the men of war; and five men of those who saw the king’s face, who were found in the city; and the scribe, the captain of the army, who…"
             }
           ],
           "thenVsNow": null
@@ -3027,7 +2861,7 @@
             {
               "reference": "Judges 16:21",
               "connection": "Samson, after his capture, was put to grinding grain in the Philistine prison -- the same deliberate degradation.",
-              "text": ""
+              "text": "The Philistines laid hold on him, and put out his eyes; and they brought him down to Gaza, and bound him with fetters of brass; and he ground at the mill in the prison."
             }
           ],
           "thenVsNow": null
@@ -3041,8 +2875,8 @@
           "crossReferences": [
             {
               "reference": "Amos 5:23",
-              "connection": "'Away with the noise of your songs! I will not listen to the music of your harps' -- God's earlier warning about the loss of music.",
-              "text": ""
+              "connection": "God once rejected Israel's festival songs because their worship was empty of justice; now the music has fallen silent altogether.",
+              "text": "Take away from me the noise of your songs! I will not listen to the music of your harps."
             }
           ],
           "thenVsNow": null
@@ -3056,8 +2890,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 30:11",
-              "connection": "The reverse of what is described here: 'You turned my mourning into dancing; you removed my sackcloth and clothed me with joy.'",
-              "text": ""
+              "connection": "The reverse of what is described here: 'You have turned my mourning into dancing for me. You have removed my sackcloth, and clothed me with gladness.'",
+              "text": "You have turned my mourning into dancing for me. You have removed my sackcloth, and clothed me with gladness,"
             }
           ],
           "thenVsNow": null
@@ -3072,7 +2906,7 @@
             {
               "reference": "Proverbs 12:4",
               "connection": "A virtuous wife is her husband's crown -- the image of honor and glory, now fallen.",
-              "text": ""
+              "text": "A worthy woman is the crown of her husband, but a disgraceful wife is as rottenness in his bones."
             }
           ],
           "thenVsNow": null
@@ -3087,7 +2921,7 @@
             {
               "reference": "Lamentations 2:11",
               "connection": "The same physical symptoms of grief -- failing eyes and faint hearts -- described earlier in the book.",
-              "text": ""
+              "text": "My eyes fail with tears. My heart is troubled. My liver is poured on the earth, because of the destruction of the daughter of my people, because the young children and the infants swoon in the streets of the city."
             }
           ],
           "thenVsNow": null
@@ -3106,8 +2940,8 @@
           "crossReferences": [
             {
               "reference": "Micah 3:12",
-              "connection": "'Therefore, because of you, Zion will be plowed like a field, Jerusalem will become a heap of rubble, the temple hill a mound overgrown with thickets.'",
-              "text": ""
+              "connection": "'Therefore Zion for your sake will be plowed like a field, and Jerusalem will become heaps of rubble, and the mountain of the temple like the high places of a forest.'",
+              "text": "Therefore Zion for your sake will be plowed like a field, and Jerusalem will become heaps of rubble, and the mountain of the temple like the high places of a forest."
             }
           ],
           "thenVsNow": null
@@ -3121,13 +2955,13 @@
           "crossReferences": [
             {
               "reference": "Psalm 102:12",
-              "connection": "'But you, Lord, sit enthroned forever; your renown endures through all generations.'",
-              "text": ""
+              "connection": "'But you, Yahweh, will remain forever; your renown endures to all generations.'",
+              "text": "But you, Yahweh, will remain forever; your renown endures to all generations."
             },
             {
               "reference": "Psalm 45:6",
-              "connection": "'Your throne, O God, will last for ever and ever.'",
-              "text": ""
+              "connection": "'Your throne, God, is forever and ever.'",
+              "text": "Your throne, God, is forever and ever. A scepter of equity is the scepter of your kingdom."
             }
           ],
           "thenVsNow": null
@@ -3141,18 +2975,18 @@
           "crossReferences": [
             {
               "reference": "Psalm 13:1",
-              "connection": "'How long, Lord? Will you forget me forever? How long will you hide your face from me?'",
-              "text": ""
+              "connection": "'How long, Yahweh? Will you forget me forever? How long will you hide your face from me?'",
+              "text": "How long, Yahweh? Will you forget me forever? How long will you hide your face from me?"
             },
             {
               "reference": "Psalm 44:24",
-              "connection": "'Why do you hide your face and forget our misery and oppression?'",
-              "text": ""
+              "connection": "'Why do you hide your face, and forget our affliction and our oppression?'",
+              "text": "Why do you hide your face, and forget our affliction and our oppression?"
             }
           ],
           "thenVsNow": {
-            "then": "The cry 'Why have you forgotten us?' is one of the most universal prayers in human experience. Every person of faith has felt God's apparent absence.",
-            "now": "The cry 'Why have you forgotten us?' is one of the most universal prayers in human experience. Every person of faith has felt God's apparent absence."
+            "then": "With the temple destroyed and no sign of rescue, the community openly asked God why he seemed to have forgotten them, voicing a lament prayer also found in many Psalms.",
+            "now": "Believers today still go through seasons when God seems absent. This verse shows that honest, even accusing questions can be a form of faithful prayer rather than its opposite."
           }
         },
         {
@@ -3164,24 +2998,24 @@
           "crossReferences": [
             {
               "reference": "Jeremiah 31:18",
-              "connection": "'Restore me, and I will return, because you are the Lord my God.'",
-              "text": ""
+              "connection": "'Turn me, and I will be turned; for you are Yahweh my God.'",
+              "text": "“I have surely heard Ephraim grieving thus, ‘You have chastised me, and I was chastised, as an untrained calf. Turn me, and I will be turned; for you are Yahweh my God."
             },
             {
               "reference": "Psalm 80:3",
-              "connection": "'Restore us, O God; make your face shine on us, that we may be saved.'",
-              "text": ""
+              "connection": "'Turn us again, God. Cause your face to shine, and we will be saved.'",
+              "text": "Turn us again, God. Cause your face to shine, and we will be saved."
             }
           ],
           "thenVsNow": {
-            "then": "The recognition that restoration requires God's initiative -- not just human effort -- is a foundational insight of biblical theology.",
-            "now": "The recognition that restoration requires God's initiative -- not just human effort -- is a foundational insight of biblical theology."
+            "then": "The people asked God to turn them back to himself and restore the life they once had, admitting they could not mend the broken relationship on their own.",
+            "now": "Many readers find that real change starts with asking God for help rather than trying harder alone. The prayer 'turn us back to you' still fits anyone longing for a fresh start."
           }
         },
         {
           "number": 22,
           "text": "But you have utterly rejected us.\nYou are very angry against us.",
-          "explainer": "The book ends with a question, not an answer: 'Unless You have utterly rejected us and are angry with us beyond measure.' This stunning conclusion leaves the reader hanging. There is no neat resolution, no happy ending -- just a desperate question launched into the silence. Jewish tradition requires that verse 21 be repeated after verse 22 in public reading, so the book does not end on this note of despair.",
+          "explainer": "The book closes without resolution. The Hebrew opening of this line is hard to translate: it can read 'But you have utterly rejected us,' 'Unless you have utterly rejected us,' or as a question, 'Or have you utterly rejected us?' Either way, the final word is the people's fear that God's anger has gone beyond measure -- left hanging for the reader to wrestle with.",
           "annotations": [],
           "culturalNotes": [
             {
@@ -3192,18 +3026,18 @@
           "crossReferences": [
             {
               "reference": "Psalm 77:7-9",
-              "connection": "'Will the Lord reject forever? Will he never show his favor again? Has his unfailing love vanished forever?'",
-              "text": ""
+              "connection": "'Will the Lord reject us forever? Will he be favorable no more? Has his loving kindness vanished forever?'",
+              "text": "“Will the Lord reject us forever? Will he be favorable no more? Has his loving kindness vanished forever? Does his promise fail for generations? Has God forgotten to be gracious? Has he, in anger, withheld his compassion?” Selah."
             },
             {
               "reference": "Romans 11:1",
-              "connection": "Paul answers the question Lamentations leaves open: 'Did God reject his people? By no means!'",
-              "text": ""
+              "connection": "Paul answers the question Lamentations leaves open: 'did God reject his people? May it never be!'",
+              "text": "I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin."
             }
           ],
           "thenVsNow": {
-            "then": "The decision to end a sacred book with an unanswered question is a radical literary and theological choice. It forces every generation to wrestle with the question for themselves rather than receiving a pre-packaged answer.",
-            "now": "The decision to end a sacred book with an unanswered question is a radical literary and theological choice. It forces every generation to wrestle with the question for themselves rather than receiving a pre-packaged answer."
+            "then": "The book's original audience was left with an open-ended ending: the people's fear of total rejection sits beside their plea for renewal, with no answer recorded.",
+            "now": "Readers today are invited to stay with hard questions rather than rush to tidy answers. Synagogues still repeat verse 21 after verse 22 when reading the book aloud, holding grief and hope together."
           }
         }
       ]

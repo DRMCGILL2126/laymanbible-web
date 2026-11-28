@@ -10,9 +10,9 @@
     "chapterCount": 5,
     "verseCount": 89,
     "explainer": {
-      "overview": "First Thessalonians is likely the earliest surviving letter of Paul and possibly the oldest document in the New Testament -- written less than twenty years after Jesus' crucifixion. Paul had been forced to leave Thessalonica after only a few weeks of ministry (Acts 17:1-10), and he writes to encourage a young church facing persecution and confusion. The letter is warm, affectionate, and pastoral. Paul defends his character (which opponents had attacked), expresses deep longing to see the Thessalonians again, and addresses their most pressing theological question: what happens to believers who die before Christ returns? Paul's answer -- the famous 'rapture' passage of 4:13-18 -- became one of the most influential and debated passages in Christian eschatology.",
+      "overview": "First Thessalonians is likely the earliest surviving letter of Paul and possibly the oldest document in the New Testament -- written less than twenty years after Jesus' crucifixion. Paul had been forced to leave Thessalonica after only a few weeks of ministry (Acts 17:1-10), and he writes to encourage a young church facing persecution and confusion. The letter is warm, affectionate, and pastoral. Paul defends his character (which opponents had attacked), expresses deep longing to see the Thessalonians again, and addresses their most pressing question: what happens to believers who die before Christ returns? Paul's answer -- the famous 'rapture' passage of 4:13-18 -- became one of the most influential passages in all of Christian teaching about Christ's return.",
       "historicalContext": "Paul arrived in Thessalonica around 49-50 AD during his second missionary journey. He preached in the synagogue for three Sabbaths, converting some Jews and many God-fearing Greeks, including prominent women (Acts 17:4). But Jewish opponents stirred up a mob, attacked Jason's house (where Paul was staying), and accused Paul of promoting 'another king, Jesus' -- a charge of sedition against Caesar. Paul was forced to flee by night to Berea and then Athens. He sent Timothy back to check on the church and wrote this letter from Corinth after Timothy returned with a largely positive report.",
-      "whyItMatters": "As the earliest Christian document, 1 Thessalonians provides a snapshot of what the church believed and how it functioned within two decades of Jesus' death. The letter shows that central Christian doctrines -- the resurrection, the second coming, the Holy Spirit, salvation through Christ, ethical holiness -- were already firmly established in the earliest period. The 'rapture' passage (4:13-18) continues to shape popular Christian imagination about the end times. Paul's pastoral tone reveals a leader who cares deeply about his converts and views them as his 'glory and joy.'",
+      "whyItMatters": "As one of the earliest Christian documents, 1 Thessalonians provides a snapshot of what the church believed and how it functioned within two decades of Jesus' death. The letter shows that central Christian doctrines -- the resurrection, the second coming, the Holy Spirit, salvation through Christ, ethical holiness -- were already firmly established in the earliest period. The 'rapture' passage (4:13-18) continues to shape how Christians think about the end times. Paul's pastoral tone reveals a leader who cares deeply about his converts and views them as his 'glory and joy.'",
       "keyThemes": [
         "Paul's pastoral love for the Thessalonians",
         "Faith under persecution",
@@ -93,7 +93,7 @@
       },
       {
         "date": "c. 51 AD",
-        "event": "Paul writes 2 Thessalonians (if authentic, shortly after 1 Thessalonians)",
+        "event": "Paul writes 2 Thessalonians, shortly after 1 Thessalonians",
         "isThisBook": false
       }
     ]
@@ -115,9 +115,9 @@
       "wordStudies": [
         {
           "id": "work_of_faith,_labor_of_love,_steadfastness_of_hope",
-          "greek": "Greek: ergon pisteos, kopos agapes, hypomone elpidos",
-          "transliteration": "Work of faith, labor of love, steadfastness of hope",
-          "translatedAs": "Paul's triad of faith, hope, and love (which he wi",
+          "greek": "Greek: ἔργον τῆς πίστεως, κόπος τῆς ἀγάπης, ὑπομονὴ τῆς ἐλπίδος (ergon tēs pisteōs, kopos tēs agapēs, hypomonē tēs elpidos)",
+          "transliteration": "ergon tēs pisteōs, kopos tēs agapēs, hypomonē tēs elpidos",
+          "translatedAs": "work of faith, labor of love, perseverance of hope",
           "meaning": "Paul's triad of faith, hope, and love (which he will later make famous in 1 Corinthians 13:13) appears here in its earliest form. Each virtue produces something: faith produces work, love produces labor, hope produces endurance.",
           "significance": "1:3"
         }
@@ -126,7 +126,7 @@
         {
           "number": 1,
           "text": "Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ.",
-          "explainer": "Paul, Silvanus, and Timothy, to the church of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace. The letter is from all three co-founders. The church is described as being 'in God the Father and the Lord Jesus Christ' -- a remarkable statement of divine intimacy.",
+          "explainer": "The letter comes from all three men who started the church in Thessalonica: Paul, Silvanus (Silas), and Timothy. Paul describes the church as living in God the Father and the Lord Jesus Christ -- a remarkable picture of how close believers are to God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -135,7 +135,7 @@
         {
           "number": 2,
           "text": "We always give thanks to God for all of you, mentioning you in our prayers,",
-          "explainer": "We give thanks to God always for all of you, constantly mentioning you in our prayers. Paul's gratitude is not occasional but constant. The Thessalonians are a regular subject of his prayers.",
+          "explainer": "Paul's thankfulness for the Thessalonians is not occasional but constant. They are a regular part of his prayers, and he never stops thanking God for what he has done in their lives.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -150,8 +150,8 @@
           "crossReferences": [
             {
               "reference": "1 Corinthians 13:13",
-              "text": "",
-              "connection": ""
+              "text": "But now faith, hope, and love remain—these three. The greatest of these is love.",
+              "connection": "Paul names the same three -- faith, hope, and love -- as the things that last, with love the greatest."
             }
           ],
           "thenVsNow": null
@@ -165,7 +165,7 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "In a world where identity was determined by family, ethnicity, and social class, being 'chosen by God' gave these mostly Gentile converts a new and exalted identity.",
-            "now": "The doctrine of election remains a source of both comfort and controversy. Paul's primary use here is pastoral: God chose you, so your suffering does not mean God has abandoned you."
+            "now": "Believers facing hardship today can draw on the same comfort Paul offers here: God chose you, so your suffering does not mean God has abandoned you."
           }
         },
         {
@@ -180,7 +180,7 @@
         {
           "number": 6,
           "text": "You became imitators of us, and of the Lord, having received the word in much affliction, with joy of the Holy Spirit,",
-          "explainer": "And you became imitators of us and of the Lord, for you received the word in much affliction, with the joy of the Holy Spirit. The pattern of joyful suffering -- receiving the gospel amid persecution yet experiencing supernatural joy -- mirrors the experience of both Paul and Jesus.",
+          "explainer": "The Thessalonians welcomed the gospel even though it brought them persecution, and the Holy Spirit gave them joy in the middle of it. That pattern of joyful suffering made them followers of both Paul and Jesus, who walked the same road before them.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -189,7 +189,7 @@
         {
           "number": 7,
           "text": "so that you became an example to all who believe in Macedonia and in Achaia.",
-          "explainer": "So that you became an example to all the believers in Macedonia and in Achaia. A church planted just weeks ago is already a model for established churches across two Roman provinces. The rapid spread of their reputation is remarkable.",
+          "explainer": "This church was planted only weeks before Paul had to leave, yet it already served as a model for believers across Macedonia and Achaia -- two whole Roman provinces in what is now Greece. Their reputation had spread remarkably fast.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -207,12 +207,12 @@
         {
           "number": 9,
           "text": "For they themselves report concerning us what kind of a reception we had from you; and how you turned to God from idols, to serve a living and true God,",
-          "explainer": "For they themselves report concerning us the kind of reception we had among you, and how you turned to God from idols to serve the living and true God. This confirms the church was predominantly Gentile -- they turned from idols, not from Judaism. The conversion was total: a complete reorientation from dead objects to the living God.",
+          "explainer": "People everywhere were talking about how the Thessalonians had welcomed Paul and turned from idols to the living God. That shows the church was mostly Gentile, since they left idol worship, not Judaism. Their conversion was total -- from lifeless objects to the true, living God.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Turning from idols', 'explanation': 'In Greco-Roman cities, idols were everywhere -- temples, homes, marketplaces, public buildings. To turn from idols meant a break with the entire social and religious fabric of the community. It was not a private spiritual decision but a public, costly, and visible act of defiance.'}"
+              "title": "Turning from idols",
+              "note": "In Greco-Roman cities, idols were everywhere -- temples, homes, marketplaces, public buildings. To turn from idols meant a break with the entire social and religious fabric of the community. It was not a private spiritual decision but a public, costly, and visible act."
             }
           ],
           "crossReferences": [],
@@ -226,8 +226,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The expectation of Jesus' imminent return was intense in the earliest decades. Paul and the Thessalonians likely expected it within their lifetimes.",
-            "now": "The 'delay' of the second coming has shaped Christian theology for two thousand years. Yet the posture of active waiting that Paul describes remains central to Christian identity."
+            "then": "The Thessalonians had turned from idols and were eagerly waiting for Jesus to come back, living as though it could happen any day.",
+            "now": "Christians still wait for the same Jesus to return from heaven. Paul's posture of active, hopeful waiting -- ready at any time, without setting dates -- remains central to Christian life."
           }
         }
       ]
@@ -248,18 +248,18 @@
       "wordStudies": [
         {
           "id": "flattery",
-          "greek": "Greek: kolakeia",
-          "transliteration": "Flattery",
-          "translatedAs": "Manipulative speech designed to exploit the hearer",
+          "greek": "Greek: κολακεία (kolakeia)",
+          "transliteration": "kolakeia",
+          "translatedAs": "flattery",
           "meaning": "Manipulative speech designed to exploit the hearer. The only use of this word in the New Testament. Paul distinguishes his message from the techniques of traveling charlatans who used flattery to extract money from gullible audiences.",
           "significance": "2:5"
         },
         {
           "id": "gentle/infants",
-          "greek": "Greek: epioi/nepioi",
-          "transliteration": "Gentle/Infants",
-          "translatedAs": "A famous textual variant: one Greek letter changes",
-          "meaning": "A famous textual variant: one Greek letter changes 'gentle' (epioi) to 'infants' (nepioi). If 'gentle,' Paul is the caring mother. If 'infants,' Paul was as vulnerable among them as a baby. Most scholars favor 'gentle' but the variant enriches the passage.",
+          "greek": "Greek: ἤπιοι / νήπιοι (ēpioi / nēpioi)",
+          "transliteration": "ēpioi / nēpioi",
+          "translatedAs": "gentle",
+          "meaning": "The Greek manuscripts differ by a single letter here: ēpioi ('gentle') or nēpioi ('little children'). The WEB follows 'gentle,' which fits the picture of a nursing mother that follows. The other reading would mean Paul made himself as unassuming as a little child among them. Either way, he came without heavy-handed demands.",
           "significance": "2:7"
         }
       ],
@@ -282,8 +282,8 @@
           "crossReferences": [
             {
               "reference": "Acts 16:22-24",
-              "text": "",
-              "connection": ""
+              "text": "The multitude rose up together against them, and the magistrates tore their clothes from them, and commanded them to be beaten with rods. When they had laid many stripes on them, they threw them into prison, charging the jailer to keep them safely, who, having received such a command, threw them into the inner…",
+              "connection": "Luke's account of the beating and jailing at Philippi that Paul calls being 'shamefully treated.'"
             }
           ],
           "thenVsNow": null
@@ -313,8 +313,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Itinerant charlatans', 'explanation': \"The Greco-Roman world was full of traveling speakers who used flattery, manipulation, and impressive rhetoric to extract money from their audiences. Philosophers like Dio Chrysostom complained about these frauds. Paul's opponents apparently tried to put him in this category.\"}"
+              "title": "Traveling charlatans",
+              "note": "The Greco-Roman world was full of traveling speakers who used flattery, manipulation, and impressive rhetoric to extract money from their audiences. Writers like Dio Chrysostom complained about these frauds. Paul's opponents apparently tried to put him in this category."
             }
           ],
           "crossReferences": [],
@@ -332,7 +332,7 @@
         {
           "number": 7,
           "text": "But we were gentle among you, like a nursing mother cherishes her own children.",
-          "explainer": "But we were gentle among you, like a nursing mother taking care of her own children. One of the most tender images in Paul's letters: a mother nursing her baby. The intimacy, vulnerability, and self-giving of a nursing mother describe Paul's pastoral care.",
+          "explainer": "Paul uses one of his most tender pictures: a mother nursing and caring for her own children. Rather than throwing his weight around as an apostle, he cared for the Thessalonians with that same gentleness, closeness, and self-giving love.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -357,8 +357,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Manual labor', 'explanation': \"Working with one's hands was considered degrading by the upper classes in Greco-Roman society. Paul's manual labor demonstrated his sincerity but may have lowered his status in the eyes of those who valued professional speakers.\"}"
+              "title": "Manual labor and status",
+              "note": "Working with one's hands was considered degrading by the upper classes in Greco-Roman society. Paul's manual labor demonstrated his sincerity but may have lowered his status in the eyes of those who valued professional speakers."
             }
           ],
           "crossReferences": [],
@@ -439,19 +439,19 @@
         {
           "number": 18,
           "text": "because we wanted to come to you—indeed, I, Paul, once and again—but Satan hindered us.",
-          "explainer": "Because we wanted to come to you -- I, Paul, again and again -- but Satan hindered us. Paul shifts to first person singular: 'I, Paul.' This is personal. He tried repeatedly to return but was blocked. He attributes the hindrance to Satan, not to circumstance.",
+          "explainer": "Paul switches to the first person to make it personal. He tried more than once to return to Thessalonica but was blocked. He doesn't blame bad luck or circumstances -- he says plainly that Satan stood in the way.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The attribution of travel disruption to Satan shows Paul's awareness of a spiritual dimension behind ordinary events. He does not see merely practical obstacles but cosmic opposition.",
-            "now": "Christians continue to debate how much to attribute to satanic activity vs. natural circumstances. Paul's perspective insists that spiritual warfare can manifest through ordinary disruptions."
+            "then": "The attribution of travel disruption to Satan shows Paul's awareness of a spiritual dimension behind ordinary events. He does not see merely practical obstacles but real spiritual opposition.",
+            "now": "Believers today need not see a demon behind every delay, but Paul reminds them that there is a real enemy who opposes God's work -- and that the right response is to keep praying and pressing on, as Paul did (3:10-11)."
           }
         },
         {
           "number": 19,
           "text": "For what is our hope, or joy, or crown of rejoicing? Isn’t it even you, before our Lord Jesus at his coming?",
-          "explainer": "For what is our hope or joy or crown of boasting before our Lord Jesus at his coming? Is it not you? The Thessalonians themselves are Paul's hope, joy, and crown. When Christ returns, Paul's 'trophy' will not be buildings or achievements but people.",
+          "explainer": "When Jesus returns, Paul's reward and pride won't be buildings or achievements but people. The Thessalonians themselves are his hope, his joy, and his crown -- the winner's wreath he will celebrate before the Lord.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -460,7 +460,7 @@
         {
           "number": 20,
           "text": "For you are our glory and our joy.",
-          "explainer": "For you are our glory and joy. Simple, direct, and deeply emotional. Paul's greatest glory is the transformed lives of his converts.",
+          "explainer": "Paul says it simply and with deep feeling: the Thessalonians are his glory and joy. His greatest honor is not his own success but the changed lives of the people who came to Christ through him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -483,8 +483,8 @@
       "wordStudies": [
         {
           "id": "establish/strengthen",
-          "greek": "Greek: sterizo",
-          "transliteration": "Establish/Strengthen",
+          "greek": "Greek: στηρίζω (stērizō)",
+          "transliteration": "stērizō",
           "translatedAs": "To fix firmly, to make stable",
           "meaning": "To fix firmly, to make stable. The word implies setting something on a solid foundation so it cannot be shaken. Paul wanted the Thessalonians established so firmly in their faith that persecution could not dislodge them.",
           "significance": "3:2, 13"
@@ -530,7 +530,7 @@
         {
           "number": 5,
           "text": "For this cause I also, when I couldn’t stand it any longer, sent that I might know your faith, for fear that by any means the tempter had tempted you, and our labor would have been in vain.",
-          "explainer": "For this reason, when Paul could bear it no longer, he sent Timothy to learn about their faith, for fear that somehow the tempter had tempted them and their labor would be in vain. The tempter is Satan. Paul feared that persecution might lead to apostasy, rendering his entire investment worthless.",
+          "explainer": "Paul repeats why he sent Timothy: he had to know whether 'the tempter' -- Satan -- had used the persecution to lure them away from the faith. If so, all his work among them would have been wasted, and he could not rest until he knew.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -560,7 +560,7 @@
         {
           "number": 8,
           "text": "For now we live, if you stand fast in the Lord.",
-          "explainer": "For now we live, if you are standing fast in the Lord. Extraordinary language: Paul's sense of being alive is tied to their faithfulness. Their perseverance gives him life.",
+          "explainer": "Paul had been anxious about them, but Timothy's good report has revived him. His own sense of being alive is bound up with their faithfulness. Knowing they are holding firm in the Lord gives him new life and energy.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -587,7 +587,7 @@
         {
           "number": 11,
           "text": "Now may our God and Father himself, and our Lord Jesus Christ, direct our way to you;",
-          "explainer": "Now may our God and Father himself, and our Lord Jesus, direct our way to you. Paul prays that God would remove the obstacles (2:18) and open the way for a visit.",
+          "explainer": "Satan had blocked Paul's way back (2:18), so Paul turns to prayer, asking God the Father and the Lord Jesus to clear the path for a visit. He trusts God to open a road no one else can.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -605,14 +605,14 @@
         {
           "number": 13,
           "text": "to the end he may establish your hearts blameless in holiness before our God and Father, at the coming of our Lord Jesus with all his saints.",
-          "explainer": "So that he may establish your hearts blameless in holiness before our God and Father, at the coming of our Lord Jesus with all his saints. The goal: hearts that are established, blameless, and holy when Christ returns. The 'coming' (parousia) of Jesus with 'all his saints' introduces the eschatological theme that will dominate chapters 4-5.",
+          "explainer": "Paul prays that God would make their hearts strong, holy, and blameless, ready for the day Jesus returns with all his holy ones. This mention of Christ's coming (Greek parousia) introduces the theme that fills chapters 4-5.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "1 Thessalonians 4:13-18",
-              "text": "",
-              "connection": ""
+              "text": "But we don’t want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don’t grieve like the rest, who have no hope. For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus. For this we tell you by the word of the Lord,…",
+              "connection": "Paul goes on to explain what will happen when Jesus comes, including the rising of believers who have died."
             }
           ],
           "thenVsNow": null
@@ -636,18 +636,18 @@
       "wordStudies": [
         {
           "id": "caught_up",
-          "greek": "Greek: harpazo",
-          "transliteration": "Caught up",
+          "greek": "Greek: ἁρπάζω (harpazō)",
+          "transliteration": "harpazō",
           "translatedAs": "To seize, to snatch away, to carry off by force",
-          "meaning": "To seize, to snatch away, to carry off by force. This is the word behind the Latin 'rapturo' and the English 'rapture.' It describes a sudden, powerful, divine action -- believers are snatched up to meet the Lord.",
+          "meaning": "To seize, to snatch away, to carry off by force. The Latin Bible translated it rapiemur (from rapio, 'to seize'), which is where the English word 'rapture' comes from. It describes a sudden, powerful act of God -- believers are snatched up to meet the Lord.",
           "significance": "4:17"
         },
         {
           "id": "parousia",
-          "greek": "Greek: parousia",
-          "transliteration": "Parousia",
-          "translatedAs": "Literally 'presence' or 'arrival",
-          "meaning": "Literally 'presence' or 'arrival.' In the Roman world, it was used for the official visit of an emperor or dignitary to a city. Citizens would go out to meet the arriving dignitary and escort him back into the city. Paul uses it for Christ's return -- believers go out to meet the Lord and escort him to earth.",
+          "greek": "Greek: παρουσία (parousia)",
+          "transliteration": "parousia",
+          "translatedAs": "coming",
+          "meaning": "Literally 'presence' or 'arrival.' In the Roman world it was used for the official visit of an emperor or dignitary to a city, when leading citizens went out to meet him and welcome him in. Paul uses it for Christ's return in glory -- the arrival of the true King.",
           "significance": "4:15"
         }
       ],
@@ -655,7 +655,7 @@
         {
           "number": 1,
           "text": "Finally then, brothers, we beg and exhort you in the Lord Jesus, that as you received from us how you ought to walk and to please God, that you abound more and more.",
-          "explainer": "Finally, brothers, we ask and urge you in the Lord Jesus, that as you received from us how you ought to walk and to please God, just as you are doing, that you do so more and more. Paul affirms what they are already doing and asks for intensification. His instruction is not correction but encouragement to continue.",
+          "explainer": "Paul praises the Thessalonians for already living in a way that pleases God, and urges them to keep growing in it more and more. This is not a correction but encouragement to keep going in the direction they are already headed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -685,7 +685,7 @@
         {
           "number": 4,
           "text": "that each one of you know how to control his own body in sanctification and honor,",
-          "explainer": "That each one of you know how to control his own body in holiness and honor. 'Control his own body' -- literally 'possess his own vessel.' The 'vessel' could refer to one's own body or to one's wife. Either way, the point is self-mastery in sexual matters.",
+          "explainer": "Paul calls believers to self-control in sexual matters. The Greek literally speaks of possessing one's own vessel, which may mean one's own body or one's wife. Either way, the point is the same: sexual life is to be lived in holiness and honor, not lust.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -730,7 +730,7 @@
         {
           "number": 9,
           "text": "But concerning brotherly love, you have no need that one write to you. For you yourselves are taught by God to love one another,",
-          "explainer": "Now concerning brotherly love you have no need for anyone to write to you, for you yourselves have been taught by God to love one another. God himself has taught them to love. Paul does not need to instruct them; he only needs to encourage them.",
+          "explainer": "God himself has taught the Thessalonians to love one another, so Paul doesn't need to give them a lesson on it. Instead, he encourages them to keep doing what they already do well, and to do it even more.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -752,8 +752,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Working with your hands', 'explanation': 'Some in Thessalonica may have quit their jobs because they expected Jesus to return immediately. Why work if the world is ending soon? Paul insists that waiting for Christ is not an excuse for idleness. This problem will intensify and require a sharper rebuke in 2 Thessalonians 3:6-12.'}"
+              "title": "Working With Your Hands",
+              "note": "Some believers in Thessalonica may have stopped working because they expected Jesus to return any day -- why keep a job if the world is about to end? Paul insists that waiting for Christ is no excuse for idleness. The problem grew, and he had to address it more sharply in 2 Thessalonians 3:6-12."
             }
           ],
           "crossReferences": [],
@@ -780,14 +780,14 @@
         {
           "number": 14,
           "text": "For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus.",
-          "explainer": "For since we believe that Jesus died and rose again, even so, through Jesus, God will bring with him those who have fallen asleep. The logic: if Jesus rose, his followers will rise. Christ's resurrection is the guarantee of the believers' resurrection. The dead in Christ will accompany him when he returns.",
+          "explainer": "Paul's logic is simple: if Jesus died and rose again, his followers will rise too. Christ's resurrection guarantees theirs. Believers who have died are not lost -- when Jesus returns, God will bring them with him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "1 Corinthians 15:20-23",
-              "text": "",
-              "connection": ""
+              "text": "But now Christ has been raised from the dead. He became the first fruits of those who are asleep. For since death came by man, the resurrection of the dead also came by man. For as in Adam all die, so also in Christ all will be made alive. But each in his own order: Christ the first fruits, then those who are…",
+              "connection": "Christ's resurrection is the 'firstfruits'; those who belong to him will be raised at his coming."
             }
           ],
           "thenVsNow": null
@@ -795,13 +795,13 @@
         {
           "number": 15,
           "text": "For this we tell you by the word of the Lord, that we who are alive, who are left until the coming of the Lord, will in no way precede those who have fallen asleep.",
-          "explainer": "For this we declare to you by a word from the Lord, that we who are alive, who are left until the coming of the Lord, will not precede those who have fallen asleep. Paul claims dominical authority ('by a word from the Lord') for what follows. The living will not have an advantage over the dead. Those who have died will not be left behind.",
+          "explainer": "Paul says this teaching comes with the Lord's own authority. Believers still alive when Jesus returns will have no advantage over those who have died. The dead in Christ will not miss out or be left behind.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The Thessalonians' anxiety was specific: they feared that believers who died before the parousia would miss it entirely. Paul's answer: the dead will actually go first.",
-            "now": "This verse indicates that Paul expected to be alive at Christ's return ('we who are alive'). The 'delay' of the parousia required subsequent theological adjustment, but Paul's point stands: the dead in Christ are not disadvantaged."
+            "then": "The Thessalonians' anxiety was specific: they feared that believers who died before Jesus' return would miss it entirely. Paul's answer: the dead will actually go first.",
+            "now": "Paul writes 'we who are alive' because he lived ready, counting himself among those who might still be living when Jesus returns. Christians who grieve today share the same comfort: believers who have died will not miss out."
           }
         },
         {
@@ -811,8 +811,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Parousia imagery', 'explanation': \"When a Roman emperor or dignitary visited a city (parousia), the citizens would go out to meet him on the road and escort him back into the city. The trumpet, the shout, and the procession all reflect this convention. Paul is describing Christ's royal visit to earth, with believers going out to meet him.\"}"
+              "title": "Welcoming a royal visitor",
+              "note": "When a Roman emperor or dignitary visited a city (a parousia), leading citizens went out to meet him on the road with fanfare and welcomed him. Paul's trumpet, shout, and 'meeting' language echo this kind of royal welcome: Christ's return is the arrival of the true King, and his people go out to meet him."
             }
           ],
           "crossReferences": [],
@@ -821,19 +821,34 @@
         {
           "number": 17,
           "text": "then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever.",
-          "explainer": "Then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air, and so we will always be with the Lord. The 'rapture' verse. Believers are 'caught up' (harpazo) to 'meet' (apantesis) the Lord in the air. The word 'meet' (apantesis) is the technical term for a delegation going out to greet an arriving dignitary and escort him back. The final promise: eternal togetherness with the Lord.",
+          "explainer": "Living believers will be caught up together with those raised from the dead to meet the Lord in the air. The Greek word for meet (apantēsis) was used for a delegation going out to greet an arriving dignitary and escort him in. Christians differ on the timing of these events, but the promise is clear: we will be with the Lord forever.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The parousia imagery implies that believers meet Christ in the air and accompany him back to earth -- not that they are taken away from earth. This fits the Roman convention of going out to welcome an arriving king.",
-            "now": "This verse is the primary text behind 'rapture' theology, particularly the 'pre-tribulation rapture' view popularized by the Left Behind novels. Scholars debate whether Paul envisions a secret removal or a public, glorious arrival. The central promise remains: believers will be with the Lord forever."
-          }
+            "then": "Paul's readers were grieving friends who had died. His picture of the dead rising and the living being caught up together promised them a reunion -- with one another and with the Lord.",
+            "now": "This verse is the source of the word 'rapture,' and Christians hold different views on the timing of these events. Whatever the timeline, the promise Paul wants believers to hold onto is the same: we will be with the Lord forever."
+          },
+          "twoViews": [
+            {
+              "title": "When does the 'catching up' (rapture) happen?",
+              "views": [
+                {
+                  "label": "Post-tribulation view",
+                  "text": "Believers are caught up to meet Christ at his one visible return, after the great tribulation. Supporters note that the Greek word for \"meet\" was used of citizens going out to welcome a visiting ruler and escort him back into the city, and that Matthew 24:29-31 places the gathering of God's people \"after the oppression of those days.\" Many Catholic, Orthodox, and Protestant Christians hold this view."
+                },
+                {
+                  "label": "Pre-tribulation view",
+                  "text": "Christ will come for his people before a seven-year tribulation, catching believers up to be with him, and later return with them to reign. Supporters point to promises that God did not appoint his people to wrath (1 Thessalonians 5:9; Revelation 3:10) and to the expectation that this could happen at any moment. Taught by John Nelson Darby in the 1830s, it is held by many evangelicals."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 18,
           "text": "Therefore comfort one another with these words.",
-          "explainer": "Therefore encourage one another with these words. The purpose of eschatology is not speculation but comfort. Paul gives this teaching not to fuel end-times charts but to alleviate grief and provide hope.",
+          "explainer": "Paul's teaching about Christ's return is meant to comfort, not to fuel speculation or end-times charts. Grieving believers in Thessalonica were to remind one another of this hope -- their loved ones in Christ are not lost, and they will all be together with the Lord.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -858,16 +873,16 @@
       "wordStudies": [
         {
           "id": "day_of_the_lord",
-          "greek": "Greek: hemera tou kyriou",
-          "transliteration": "Day of the Lord",
-          "translatedAs": "An Old Testament concept (the 'Day of YHWH') reapp",
+          "greek": "Greek: ἡμέρα κυρίου (hēmera kyriou)",
+          "transliteration": "hēmera kyriou",
+          "translatedAs": "the day of the Lord",
           "meaning": "An Old Testament concept (the 'Day of YHWH') reapplied to Christ's return. In the prophets, the Day of the Lord was a day of both judgment and salvation. Paul teaches that it will arrive suddenly and unexpectedly, like a thief.",
           "significance": "5:2"
         },
         {
           "id": "quench",
-          "greek": "Greek: sbennymi",
-          "transliteration": "Quench",
+          "greek": "Greek: σβέννυμι (sbennymi)",
+          "transliteration": "sbennymi",
           "translatedAs": "To extinguish a fire",
           "meaning": "To extinguish a fire. Used metaphorically for suppressing the Spirit's work -- particularly prophetic speech and spiritual manifestations. The Spirit is like a fire that can be doused if the community does not welcome its activity.",
           "significance": "5:19"
@@ -877,7 +892,7 @@
         {
           "number": 1,
           "text": "But concerning the times and the seasons, brothers, you have no need that anything be written to you.",
-          "explainer": "Now concerning the times and the seasons, brothers, you have no need to have anything written to you. Paul has already taught them about eschatological timing. This is reinforcement, not new information.",
+          "explainer": "Paul turns to the question of when the Lord will return. He had already taught the Thessalonians about this in person, so he does not need to write it all out again. What follows is a reminder, not new information.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -892,8 +907,8 @@
           "crossReferences": [
             {
               "reference": "Matthew 24:43-44",
-              "text": "",
-              "connection": ""
+              "text": "But know this, that if the master of the house had known in what watch of the night the thief was coming, he would have watched, and would not have allowed his house to be broken into. Therefore also be ready, for in an hour that you don’t expect, the Son of Man will come.",
+              "connection": "Jesus compared his coming to a thief breaking in at night, urging his followers to stay ready."
             }
           ],
           "thenVsNow": null
@@ -901,12 +916,12 @@
         {
           "number": 3,
           "text": "For when they are saying, “Peace and safety,” then sudden destruction will come on them, like birth pains on a pregnant woman; and they will in no way escape.",
-          "explainer": "While people are saying 'There is peace and security,' then sudden destruction will come upon them as labor pains come upon a pregnant woman, and they will not escape. False confidence precedes judgment. The labor metaphor adds inevitability: once contractions begin, there is no stopping the process.",
+          "explainer": "While people are saying 'Peace and safety,' then sudden destruction will come upon them as labor pains come upon a pregnant woman, and they will not escape. False confidence precedes judgment. The labor metaphor adds inevitability: once contractions begin, there is no stopping the process.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Peace and security', 'explanation': \"The Pax Romana promised 'peace and security' (eirene kai asphaleia) as the fruit of Roman imperial power. Roman coins bore these slogans. Paul may be directly subverting Roman imperial propaganda: true security comes from Christ, not Caesar.\"}"
+              "title": "'Peace and security' slogans",
+              "note": "Rome boasted that its empire brought 'peace and security' (in Greek, eirēnē kai asphaleia), and slogans like these appeared in public inscriptions and on coins. Paul may be deliberately echoing that propaganda: true security comes from Christ, not Caesar."
             }
           ],
           "crossReferences": [],
@@ -954,14 +969,14 @@
         {
           "number": 8,
           "text": "But let us, since we belong to the day, be sober, putting on the breastplate of faith and love, and, for a helmet, the hope of salvation.",
-          "explainer": "But since we belong to the day, let us be sober, having put on the breastplate of faith and love, and for a helmet the hope of salvation. A miniature armor of God: the faith-hope-love triad from 1:3 now appears as defensive armor. Faith and love protect the heart; hope protects the mind.",
+          "explainer": "Because believers belong to the day, they should stay alert and clear-headed. Paul pictures a soldier's armor: faith and love guard the heart like a breastplate, and the hope of salvation protects the mind like a helmet. It is the faith-hope-love trio from 1:3 again.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Ephesians 6:14-17",
-              "text": "",
-              "connection": ""
+              "text": "Stand therefore, having the utility belt of truth buckled around your waist, and having put on the breastplate of righteousness, and having fitted your feet with the preparation of the Good News of peace; above all, taking up the shield of faith, with which you will be able to quench all the fiery darts of the evil…",
+              "connection": "Paul develops the armor picture more fully, including the breastplate of righteousness and the helmet of salvation."
             }
           ],
           "thenVsNow": null
@@ -996,7 +1011,7 @@
         {
           "number": 12,
           "text": "But we beg you, brothers, to know those who labor among you, and are over you in the Lord, and admonish you,",
-          "explainer": "We ask you, brothers, to respect those who labor among you and are over you in the Lord and admonish you. Church leaders deserve recognition. Their work involves labor, oversight, and admonition -- none of which is easy or popular.",
+          "explainer": "Paul asks the church to know and respect its leaders -- those who work hard among them, watch over them in the Lord, and correct them when needed. That work is tiring and not always popular, so it deserves recognition.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1032,8 +1047,8 @@
           "crossReferences": [
             {
               "reference": "Romans 12:17-21",
-              "text": "",
-              "connection": ""
+              "text": "Repay no one evil for evil. Respect what is honorable in the sight of all men. If it is possible, as much as it is up to you, be at peace with all men. Don’t seek revenge yourselves, beloved, but give place to God’s wrath. For it is written, “Vengeance belongs to me; I will repay, says the Lord.” Therefore “If your…",
+              "connection": "Paul gives the same command not to repay evil for evil, but to overcome evil with good."
             }
           ],
           "thenVsNow": null
@@ -1094,8 +1109,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The early church had no fixed canon of Scripture and relied heavily on prophetic speech for guidance. Testing prophecy was essential to prevent abuse.",
-            "now": "The principle of testing everything while holding fast to what is good applies to all claims of spiritual insight, teaching, and revelation. Critical thinking and spiritual openness are not enemies but partners."
+            "then": "The New Testament was still being written, and churches relied heavily on prophetic words for guidance. Testing what was said against the apostles' teaching was essential to prevent abuse.",
+            "now": "The principle of testing everything while holding fast to what is good applies to every claim of spiritual insight, teaching, and revelation. Discernment and openness to the Spirit are not enemies but partners."
           }
         },
         {
@@ -1110,7 +1125,7 @@
         {
           "number": 23,
           "text": "May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ.",
-          "explainer": "Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. Paul's closing prayer: complete sanctification of the whole person -- spirit, soul, and body -- preserved blameless until Christ's return. Holiness is God's work, not human achievement.",
+          "explainer": "Paul closes with a prayer that God himself would make them holy through and through -- spirit, soul, and body -- and keep them blameless until Jesus returns. Holiness is ultimately God's work in his people, not a human achievement.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1119,7 +1134,7 @@
         {
           "number": 24,
           "text": "He who calls you is faithful, who will also do it.",
-          "explainer": "He who calls you is faithful; he will surely do it. The final assurance: God's faithfulness guarantees completion. What God starts, God finishes. The Thessalonians' perseverance depends not on their strength but on God's faithfulness.",
+          "explainer": "This is the assurance behind the prayer of verse 23: the God who called them is faithful, and he will finish what he started. Their perseverance rests not on their own strength but on his faithfulness.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1128,7 +1143,7 @@
         {
           "number": 25,
           "text": "Brothers, pray for us.",
-          "explainer": "Brothers, pray for us. Even Paul needs prayer. The request is brief but genuine.",
+          "explainer": "Paul has just prayed for the Thessalonians (vv. 23-24), and now he asks them to pray for him and his companions. The apostle doesn't see himself as above needing help. Prayer flows both ways in the church, and even mature leaders depend on the prayers of ordinary believers.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1141,8 +1156,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Holy kiss', 'explanation': 'A kiss on the cheek was a standard greeting in the ancient Mediterranean world. Early Christians adopted it as a sign of mutual love and peace, often practiced during worship gatherings. Paul mentions it in several letters (Romans 16:16, 1 Corinthians 16:20, 2 Corinthians 13:12).'}"
+              "title": "The holy kiss",
+              "note": "A kiss on the cheek was a standard greeting in the ancient Mediterranean world. Early Christians adopted it as a sign of mutual love and peace, often practiced during worship gatherings. Paul mentions it in several letters (Romans 16:16, 1 Corinthians 16:20, 2 Corinthians 13:12)."
             }
           ],
           "crossReferences": [],

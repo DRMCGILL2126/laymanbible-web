@@ -14,7 +14,7 @@ const STORE_LINKS = {
 const state = {
   manifest: null,
   bookCache: {},
-  toggles: loadJSON('lb_toggles', { chapter: true, verse: true, cultural: true, cross: true, then: true }),
+  toggles: Object.assign({ views: true }, loadJSON('lb_toggles', { chapter: true, verse: true, cultural: true, cross: true, then: true })),
 };
 
 // ---- utilities ----
@@ -103,7 +103,7 @@ async function renderChapters(bookId) {
 // ---- Reader ----
 function renderToggleBar() {
   const t = state.toggles;
-  const allOn = t.chapter && t.verse && t.cultural && t.cross && t.then;
+  const allOn = t.chapter && t.verse && t.cultural && t.cross && t.then && t.views;
   const chip = (cls, key, label) =>
     `<button class="toggle-chip t-${cls}" data-key="${key}" data-on="${key === 'all' ? allOn : !!t[key]}">
        <span class="dot"></span>${label}</button>`;
@@ -114,6 +114,7 @@ function renderToggleBar() {
     ${chip('cultural', 'cultural', 'Cultural')}
     ${chip('cross', 'cross', 'Cross-Ref')}
     ${chip('then', 'then', 'Then / Now')}
+    ${chip('views', 'views', 'Two Views')}
   </div>`;
 }
 
@@ -149,8 +150,8 @@ function bindToggles(rerender) {
     chip.addEventListener('click', () => {
       const key = chip.dataset.key, t = state.toggles;
       if (key === 'all') {
-        const turnOn = !(t.chapter && t.verse && t.cultural && t.cross && t.then);
-        t.chapter = t.verse = t.cultural = t.cross = t.then = turnOn;
+        const turnOn = !(t.chapter && t.verse && t.cultural && t.cross && t.then && t.views);
+        t.chapter = t.verse = t.cultural = t.cross = t.then = t.views = turnOn;
       } else { t[key] = !t[key]; }
       saveJSON('lb_toggles', t);
       // refresh chip states
@@ -190,6 +191,10 @@ function renderBody(chapter, peopleIndex, placesIndex) {
     if (t.then && v.thenVsNow)
       html += card('then', '⏳ Then vs Now',
         `<div class="tn-row"><b>Then:</b> ${esc(v.thenVsNow.then)}</div><div class="tn-row"><b>Now:</b> ${esc(v.thenVsNow.now)}</div>`);
+    if (t.views && v.twoViews?.length)
+      for (const tv of v.twoViews)
+        html += card('views', '⚖️ Two Views: ' + esc(tv.title),
+          tv.views.map(x => `<div class="tn-row"><b>${esc(x.label)}:</b> ${esc(x.text)}</div>`).join(''));
   }
   html += `</div>`;
 

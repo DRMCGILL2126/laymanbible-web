@@ -3,7 +3,7 @@
     "id": "hebrews",
     "name": "Hebrews",
     "testament": "New Testament",
-    "author": "Unknown (attributed variously to Paul, Barnabas, Apollos, Priscilla, or Luke)",
+    "author": "Not named in the letter; early church tradition attributed it to the apostle Paul, and others have suggested Barnabas, Apollos, or Luke",
     "dateWritten": "c. 60-70 AD (before the destruction of the Temple in 70 AD)",
     "writtenFrom": "Unknown (possibly Rome or Alexandria)",
     "writtenTo": "Jewish Christians tempted to return to Judaism",
@@ -11,8 +11,8 @@
     "verseCount": 303,
     "explainer": {
       "overview": "Hebrews is the New Testament's most sophisticated theological argument. Written to Jewish Christians who were tempted to abandon their faith and return to Judaism -- perhaps under pressure of persecution -- the author makes a sustained case that Jesus is superior to everything in the old covenant: superior to angels, to Moses, to Joshua, to the Levitical priesthood, and to the sacrificial system itself. The central argument is that Jesus is both the perfect high priest and the perfect sacrifice, rendering the entire Temple system obsolete. The letter alternates between theological exposition and urgent pastoral warnings, building to the great 'faith hall of fame' in chapter 11 and the call to endurance in chapter 12.",
-      "historicalContext": "The recipients appear to be second-generation Jewish Christians (2:3) who had endured earlier persecution (10:32-34) but are now flagging. The Temple in Jerusalem may still be standing (the author speaks of the sacrificial system in the present tense), placing the letter before 70 AD. The community may have been tempted to return to Judaism, which was a legally recognized religion under Rome (religio licita), while Christianity increasingly was not. Returning to the synagogue would have provided legal protection and social acceptance at the cost of abandoning Christ.",
-      "whyItMatters": "Hebrews provides the most detailed explanation of how Christ's death functions as a sacrifice and how the new covenant relates to the old. Its concept of Jesus as both high priest and sacrifice -- the one who offers and the one who is offered -- has profoundly shaped Christian theology, worship, and art. The 'faith hall of fame' in chapter 11 has inspired believers for two millennia. The letter's warnings about the danger of falling away remain some of the most debated and pastorally significant passages in the New Testament.",
+      "historicalContext": "The recipients appear to be second-generation Jewish Christians (2:3) who had endured earlier persecution (10:32-34) but are now flagging. The Temple in Jerusalem was evidently still standing (the author speaks of the sacrificial system in the present tense), placing the letter before 70 AD. The community was tempted to return to Judaism, which was a legally recognized religion under Rome, while Christianity increasingly was not. Returning to the synagogue would have provided legal protection and social acceptance at the cost of abandoning Christ.",
+      "whyItMatters": "Hebrews provides the most detailed explanation of how Christ's death functions as a sacrifice and how the new covenant relates to the old. Its concept of Jesus as both high priest and sacrifice -- the one who offers and the one who is offered -- has profoundly shaped Christian theology, worship, and art. The 'faith hall of fame' in chapter 11 has inspired believers for two millennia. The letter's warnings about the danger of falling away remain some of the most sobering and pastorally significant passages in the New Testament.",
       "keyThemes": [
         "The supremacy of Christ over all things",
         "Jesus as the great high priest",
@@ -27,7 +27,7 @@
         "id": "jesus_hebrews",
         "name": "Jesus Christ",
         "role": "Son of God, high priest, mediator of the new covenant",
-        "bio": "Hebrews presents the most exalted portrait of Jesus in the New Testament epistles. He is the radiance of God's glory and the exact imprint of his nature, sustaining all things by the word of his power. He is simultaneously the eternal Son through whom God created the worlds and the human brother who was 'made like his brothers in every respect' so he could serve as a merciful and faithful high priest. His sacrifice of himself is the one perfect offering that accomplishes what the endless animal sacrifices of the old covenant never could.",
+        "bio": "Hebrews presents the most exalted portrait of Jesus in the New Testament epistles. He is the radiance of God's glory and the exact imprint of his nature, sustaining all things by the word of his power. He is simultaneously the eternal Son through whom God created the worlds and the human brother who was 'made like his brothers' so he could serve as a merciful and faithful high priest. His sacrifice of himself is the one perfect offering that accomplishes what the endless animal sacrifices of the old covenant never could.",
         "culturalContext": "For Jewish Christians familiar with the Temple system, the claim that Jesus replaced the entire sacrificial apparatus was both liberating and terrifying. It meant freedom from an elaborate ritual system but also a complete break with the religious institution that defined Jewish identity."
       },
       {
@@ -35,7 +35,7 @@
         "name": "Melchizedek",
         "role": "Priest-king of Salem, type of Christ",
         "bio": "Melchizedek appears briefly in Genesis 14 as the king of Salem and 'priest of God Most High' who blessed Abraham and received his tithe. He has no recorded genealogy, no recorded birth or death. The author of Hebrews argues that this mysterious figure prefigured Christ: a priest not by Levitical descent but by divine appointment, whose priesthood is eternal. Psalm 110:4 -- 'You are a priest forever, after the order of Melchizedek' -- becomes the key text for the argument.",
-        "culturalContext": "In Jewish tradition, Melchizedek was a figure of great fascination. The Dead Sea Scrolls contain a text (11QMelch) that describes him as a heavenly deliverer. The author of Hebrews uses the silence of Genesis about Melchizedek's origins to argue for the superiority of his priesthood over Aaron's."
+        "culturalContext": "Melchizedek appears suddenly in Genesis 14, vanishes from the story, and is mentioned only once more in the Old Testament (Psalm 110:4). That brief, mysterious presence made him a figure of great interest to Jewish readers. The author of Hebrews uses the silence of Genesis about his origins to show that his priesthood was greater than Aaron's."
       },
       {
         "id": "moses_hebrews",
@@ -59,7 +59,7 @@
         "id": "mount_sinai_hebrews",
         "name": "Mount Sinai",
         "description": "The mountain where God gave the law to Moses and established the old covenant with Israel. Hebrews contrasts the terrifying experience of Sinai with the joyful approach to Mount Zion, the heavenly Jerusalem.",
-        "culturalSignificance": "Sinai represented the awesome, terrifying holiness of God. Even Moses said 'I am trembling with fear' (12:21). The old covenant was established in terror; the new covenant is established in grace.",
+        "culturalSignificance": "Sinai represented the awesome, terrifying holiness of God. Even Moses said 'I am terrified and trembling' (12:21). The old covenant was established in terror; the new covenant is established in grace.",
         "modernLocation": "Traditionally identified as Jebel Musa in the Sinai Peninsula, Egypt.",
         "latitude": 28.5394,
         "longitude": 33.9753
@@ -119,17 +119,17 @@
       "wordStudies": [
         {
           "id": "radiance",
-          "greek": "Greek: apaugasma",
-          "transliteration": "Radiance",
-          "translatedAs": "The shining forth, the effulgence",
+          "greek": "Greek: ἀπαύγασμα (apaugasma)",
+          "transliteration": "apaugasma",
+          "translatedAs": "radiance",
           "meaning": "The shining forth, the effulgence. As sunlight radiates from the sun and perfectly represents its nature, the Son radiates the Father's glory. He is not a reflection (like moonlight) but the direct outshining of God's being.",
           "significance": "1:3"
         },
         {
           "id": "exact_imprint",
-          "greek": "Greek: charakter",
-          "transliteration": "Exact imprint",
-          "translatedAs": "The precise reproduction made by a stamp or seal p",
+          "greek": "Greek: χαρακτήρ (charaktēr)",
+          "transliteration": "charaktēr",
+          "translatedAs": "very image",
           "meaning": "The precise reproduction made by a stamp or seal pressed into wax or metal. The Son is the perfect impression of God's nature -- every detail of God's character is reproduced in him. This is the strongest possible claim for the Son's deity.",
           "significance": "1:3"
         }
@@ -138,14 +138,29 @@
         {
           "number": 1,
           "text": "God, having in the past spoken to the fathers through the prophets at many times and in various ways,",
-          "explainer": "God spoke to the fathers through the prophets at many times and in various ways. The Old Testament revelation was genuine but fragmented -- delivered through multiple people over centuries in diverse forms: visions, dreams, laws, poetry, narrative, prophecy. No single prophet had the complete picture.",
+          "explainer": "Before Jesus came, God truly spoke to his people through the prophets, but in pieces -- through many people over centuries, in visions, dreams, laws, poetry, history, and prophecy. No single prophet had the whole picture; that came through God's Son (verse 2).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
             "then": "For Jewish Christians, the prophets were the authoritative voices of God. The author does not dismiss them but frames them as partial, preparatory communications leading to the definitive word.",
             "now": "This verse establishes a principle of progressive revelation: God's communication adapts to historical contexts while building toward a climax. It affirms the Old Testament while establishing the New Testament as its fulfillment."
-          }
+          },
+          "twoViews": [
+            {
+              "title": "Who wrote Hebrews?",
+              "views": [
+                {
+                  "label": "Pauline view",
+                  "text": "For centuries many Christians, starting in the Eastern church around AD 200, counted Hebrews among Paul's letters. It sits among his letters in the earliest surviving collection, the papyrus P46, mentions \"our brother Timothy\" (13:23), and shares Paul's themes of Christ's supremacy and the new covenant. Some early writers suggested Paul supplied the ideas while a companion such as Luke shaped the Greek."
+                },
+                {
+                  "label": "Other author view",
+                  "text": "Many readers, ancient and modern, think another early Christian leader wrote it. The letter never names its author, its polished Greek differs from Paul's style, and the writer says the message was confirmed to him by those who heard the Lord (2:3), while Paul stressed he received it directly (Galatians 1:12). Suggestions include Barnabas (Tertullian's view), Apollos (Luther's), Luke, and Priscilla."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 2,
@@ -165,13 +180,13 @@
           "crossReferences": [
             {
               "reference": "Colossians 1:15-17",
-              "text": "",
-              "connection": ""
+              "text": "who is the image of the invisible God, the firstborn of all creation. For by him all things were created, in the heavens and on the earth, things visible and things invisible, whether thrones or dominions or principalities or powers; all things have been created through him, and for him. He is before all things,…",
+              "connection": "Paul likewise calls the Son the image of the invisible God, through whom all things were made and in whom all things hold together."
             },
             {
               "reference": "Psalm 110:1",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”",
+              "connection": "God invites the Messiah to sit at his right hand -- the seat Jesus takes after finishing his work of purification."
             }
           ],
           "thenVsNow": null
@@ -188,19 +203,19 @@
         {
           "number": 5,
           "text": "For to which of the angels did he say at any time,\n“You are my Son.\nToday I have become your father?”\nand again,\n“I will be to him a Father,\nand he will be to me a Son?”",
-          "explainer": "For to which of the angels did God ever say, 'You are my Son, today I have begotten you'? Or again, 'I will be to him a father, and he shall be to me a son'? Two quotations (Psalm 2:7 and 2 Samuel 7:14) establish a father-son relationship that God never offered to any angel. Angels are servants; the Son is family.",
+          "explainer": "For to which of the angels did God ever say, 'You are my Son. Today I have become your father'? Or again, 'I will be to him a Father, and he will be to me a Son'? Two quotations (Psalm 2:7 and 2 Samuel 7:14) establish a father-son relationship that God never offered to any angel. Angels are servants; the Son is family.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 2:7",
-              "text": "",
-              "connection": ""
+              "text": "I will tell of the decree. Yahweh said to me, “You are my son. Today I have become your father.",
+              "connection": "God declares his anointed King to be his Son; Hebrews notes that no angel was ever addressed this way."
             },
             {
               "reference": "2 Samuel 7:14",
-              "text": "",
-              "connection": ""
+              "text": "I will be his father, and he will be my son. If he commits iniquity, I will chasten him with the rod of men, and with the stripes of the children of men;",
+              "connection": "God's promise about David's royal offspring -- 'I will be his father' -- fulfilled completely in Jesus, the Son of David."
             }
           ],
           "thenVsNow": null
@@ -213,9 +228,9 @@
           "culturalNotes": [],
           "crossReferences": [
             {
-              "reference": "Deuteronomy 32:43 (LXX)",
-              "text": "",
-              "connection": ""
+              "reference": "Deuteronomy 32:43",
+              "text": "Rejoice, you nations, with his people, for he will avenge the blood of his servants. He will take vengeance on his adversaries, and will make atonement for his land and for his people.",
+              "connection": "The Greek Old Testament version of Moses' song calls on God's angels to worship him; Hebrews applies this to the Son."
             }
           ],
           "thenVsNow": null
@@ -223,7 +238,7 @@
         {
           "number": 7,
           "text": "Of the angels he says,\n“Who makes his angels winds,\nand his servants a flame of fire.”",
-          "explainer": "Of the angels he says, 'He makes his angels winds, and his ministers a flame of fire.' Angels are described in the language of nature: wind and fire. They are powerful but created and mutable -- they serve at God's direction.",
+          "explainer": "Of the angels he says, 'Who makes his angels winds, and his servants a flame of fire.' Angels are described in the language of nature: wind and fire. They are powerful but created and mutable -- they serve at God's direction.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -238,8 +253,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 45:6-7",
-              "text": "",
-              "connection": ""
+              "text": "Your throne, God, is forever and ever. A scepter of equity is the scepter of your kingdom. You have loved righteousness, and hated wickedness. Therefore God, your God, has anointed you with the oil of gladness above your fellows.",
+              "connection": "The royal psalm celebrating a throne that lasts forever, which Hebrews applies to the Son, addressing him as God."
             }
           ],
           "thenVsNow": null
@@ -247,7 +262,7 @@
         {
           "number": 9,
           "text": "You have loved righteousness, and hated iniquity;\ntherefore God, your God, has anointed you with the oil of gladness above your fellows.”",
-          "explainer": "You have loved righteousness and hated wickedness; therefore God, your God, has anointed you with the oil of gladness beyond your companions. The Son's moral character -- loving righteousness, hating wickedness -- is the basis for his exaltation. He is anointed above his 'companions,' which may refer to angels or to all other beings.",
+          "explainer": "Quoting Psalm 45, the writer applies it directly to Jesus: the Son loves righteousness and hates iniquity, so God has anointed him with the oil of gladness above all others. His perfect character is the basis for his exaltation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -256,14 +271,14 @@
         {
           "number": 10,
           "text": "And,\n“You, Lord, in the beginning, laid the foundation of the earth.\nThe heavens are the works of your hands.",
-          "explainer": "And, 'You, Lord, laid the foundation of the earth in the beginning, and the heavens are the work of your hands.' Now Psalm 102:25-27, addressed to Yahweh the creator, is applied to the Son. The Son is the one who laid the earth's foundation. This is a direct claim of deity.",
+          "explainer": "And, 'You, Lord, in the beginning, laid the foundation of the earth. The heavens are the works of your hands.' Now Psalm 102:25-27, addressed to Yahweh the creator, is applied to the Son. The Son is the one who laid the earth's foundation. This is a direct claim of deity.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 102:25-27",
-              "text": "",
-              "connection": ""
+              "text": "Of old, you laid the foundation of the earth. The heavens are the work of your hands. They will perish, but you will endure. Yes, all of them will wear out like a garment. You will change them like a cloak, and they will be changed. But you are the same. Your years will have no end.",
+              "connection": "A prayer praising the Lord who made the earth and heavens and outlasts them; Hebrews applies it to the Son as Creator."
             }
           ],
           "thenVsNow": null
@@ -289,14 +304,14 @@
         {
           "number": 13,
           "text": "But which of the angels has he told at any time,\n“Sit at my right hand,\nuntil I make your enemies the footstool of your feet?”",
-          "explainer": "And to which of the angels has he ever said, 'Sit at my right hand until I make your enemies a footstool for your feet'? The chain of quotations ends where it began: at God's right hand. No angel has ever been invited to share God's throne. The Son alone occupies this position.",
+          "explainer": "And to which of the angels has he ever said, 'Sit at my right hand, until I make your enemies your footstool for your feet'? The chain of quotations ends where it began: at God's right hand. No angel has ever been invited to share God's throne. The Son alone occupies this position.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 110:1",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”",
+              "connection": "The invitation to sit at God's right hand until his enemies are subdued -- spoken to the Messiah, never to an angel."
             }
           ],
           "thenVsNow": null
@@ -315,7 +330,7 @@
     {
       "number": 2,
       "explainer": {
-        "summary": "Chapter 2 contains the first of five warning passages ('pay attention lest we drift away'), then makes a surprising move: after establishing the Son's superiority over angels, the author now emphasizes his full humanity. Jesus was made lower than the angels for a time, sharing in flesh and blood so he could die and thereby destroy the devil's power over death. He had to be made like his brothers 'in every respect' to become a merciful and faithful high priest.",
+        "summary": "Chapter 2 contains the first of five warning passages ('pay greater attention … lest perhaps we drift away'), then makes a surprising move: after establishing the Son's superiority over angels, the author now emphasizes his full humanity. Jesus was made lower than the angels for a time, sharing in flesh and blood so he could die and thereby destroy the devil's power over death. He had to be made like his brothers 'in every respect' to become a merciful and faithful high priest.",
         "themes": [
           "Warning: do not drift away",
           "Jesus made lower than angels temporarily",
@@ -328,10 +343,10 @@
       "wordStudies": [
         {
           "id": "propitiation",
-          "greek": "Greek: hilaskomai",
-          "transliteration": "Propitiation",
-          "translatedAs": "To make atonement, to expiate sins",
-          "meaning": "To make atonement, to expiate sins. In the Old Testament (hilasterion), this is the mercy seat where the high priest sprinkled blood on the Day of Atonement. Jesus becomes both the priest who offers and the place where atonement is made.",
+          "greek": "Greek: ἱλάσκομαι (hilaskomai)",
+          "transliteration": "hilaskomai",
+          "translatedAs": "make atonement",
+          "meaning": "To make atonement, to turn away God's wrath by dealing with sin. In the Greek Old Testament the related word hilasterion names the mercy seat, where the high priest sprinkled blood on the Day of Atonement. Jesus becomes both the priest who offers and the sacrifice by which atonement is made.",
           "significance": "2:17"
         }
       ],
@@ -387,14 +402,14 @@
         {
           "number": 6,
           "text": "But one has somewhere testified, saying,\n“What is man, that you think of him?\nOr the son of man, that you care for him?",
-          "explainer": "It has been testified somewhere, 'What is man, that you are mindful of him, or the son of man, that you care for him?' The author quotes Psalm 8, which marvels at human dignity: despite our smallness, God has given humanity authority over creation.",
+          "explainer": "It has been testified somewhere, 'What is man, that you think of him? Or the son of man, that you care for him?' The author quotes Psalm 8, which marvels at human dignity: despite our smallness, God has given humanity authority over creation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 8:4-6",
-              "text": "",
-              "connection": ""
+              "text": "what is man, that you think of him? What is the son of man, that you care for him? For you have made him a little lower than the angels, and crowned him with glory and honor. You make him ruler over the works of your hands. You have put all things under his feet:",
+              "connection": "David marvels that God crowned humanity with glory and put all things under its feet; Hebrews sees this fulfilled in Jesus."
             }
           ],
           "thenVsNow": null
@@ -402,7 +417,7 @@
         {
           "number": 7,
           "text": "You made him a little lower than the angels.\nYou crowned him with glory and honor.",
-          "explainer": "You made him for a little while lower than the angels; you have crowned him with glory and honor. In the psalm, this describes humanity's position. The author applies it to Christ: he was temporarily made lower than angels (the incarnation) and then crowned with glory (the exaltation).",
+          "explainer": "This line from Psalm 8 speaks of humanity's place in creation, and Hebrews applies it to Jesus: he was made a little lower than the angels when he became a man, and then crowned with glory and honor when he was raised and exalted.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -447,14 +462,14 @@
         {
           "number": 12,
           "text": "saying,\n“I will declare your name to my brothers.\nAmong of the congregation I will sing your praise.”",
-          "explainer": "Saying, 'I will tell of your name to my brothers; in the midst of the congregation I will sing your praise.' Psalm 22:22 is placed on Jesus' lips: he proclaims God's name among his 'brothers.' The psalm that begins with 'My God, my God, why have you forsaken me' ends in praise -- the same trajectory Hebrews traces for Christ.",
+          "explainer": "Saying, 'I will declare your name to my brothers. Among the congregation I will sing your praise.' Psalm 22:22 is placed on Jesus' lips: he proclaims God's name among his 'brothers.' The psalm that begins with 'My God, my God, why have you forsaken me' ends in praise -- the same trajectory Hebrews traces for Christ.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 22:22",
-              "text": "",
-              "connection": ""
+              "text": "I will declare your name to my brothers. Among the assembly, I will praise you.",
+              "connection": "The psalm of the suffering righteous one turns to praise among his brothers -- words Hebrews places on Jesus' lips."
             }
           ],
           "thenVsNow": null
@@ -462,7 +477,7 @@
         {
           "number": 13,
           "text": "Again, “I will put my trust in him.” Again, “Behold, here I am with the children whom God has given me.”",
-          "explainer": "And again, 'I will put my trust in him.' And again, 'Behold, I and the children God has given me.' Two more quotations (Isaiah 8:17-18) placed on Jesus' lips. Christ trusts God as we must, and he presents himself along with his spiritual children. He is not a distant savior but a brother who stands with us before the Father.",
+          "explainer": "And again, 'I will put my trust in him.' And again, 'Behold, here I am with the children whom God has given me.' Two more quotations (Isaiah 8:17-18) placed on Jesus' lips. Christ trusts God as we must, and he presents himself along with his spiritual children. He is not a distant savior but a brother who stands with us before the Father.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -510,7 +525,7 @@
         {
           "number": 18,
           "text": "For in that he himself has suffered being tempted, he is able to help those who are tempted.",
-          "explainer": "For because he himself has suffered when tempted, he is able to help those who are being tempted. The chapter ends with the pastoral payoff: Christ's suffering was not wasted experience. His temptations give him experiential knowledge of human struggle, which enables him to help those currently being tested.",
+          "explainer": "The chapter ends with comfort: Jesus himself suffered when he was tempted. He knows human struggle from the inside, so he is able to help those who are being tempted right now.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -521,7 +536,7 @@
     {
       "number": 3,
       "explainer": {
-        "summary": "Chapter 3 compares Jesus to Moses: both were faithful, but Jesus deserves more glory as the builder of the house exceeds the house itself, and as a son exceeds a servant. The chapter then launches into a sustained warning drawn from Psalm 95: do not harden your hearts as Israel did in the wilderness. That entire generation missed God's rest because of unbelief. The warning is directed at the present community: 'Today, if you hear his voice, do not harden your hearts.'",
+        "summary": "Chapter 3 compares Jesus to Moses: both were faithful, but Jesus deserves more glory as the builder of the house exceeds the house itself, and as a son exceeds a servant. The chapter then launches into a sustained warning drawn from Psalm 95: do not harden your hearts as Israel did in the wilderness. That entire generation missed God's rest because of unbelief. The warning is directed at the present community: 'Today if you will hear his voice, don’t harden your hearts.'",
         "themes": [
           "Jesus greater than Moses",
           "The builder vs. the house",
@@ -534,9 +549,9 @@
       "wordStudies": [
         {
           "id": "rest",
-          "greek": "Greek: katapausis",
-          "transliteration": "Rest",
-          "translatedAs": "Cessation from labor, a place of settled peace",
+          "greek": "Greek: κατάπαυσις (katapausis)",
+          "transliteration": "katapausis",
+          "translatedAs": "rest",
           "meaning": "Cessation from labor, a place of settled peace. In this context, it refers to the promised land that the wilderness generation forfeited through unbelief. The author will develop this into a multi-layered concept: Canaan rest, Sabbath rest, and the ultimate rest that remains for God's people.",
           "significance": "3:11"
         }
@@ -572,7 +587,7 @@
         {
           "number": 4,
           "text": "For every house is built by someone; but he who built all things is God.",
-          "explainer": "For every house is built by someone, but the builder of all things is God. The argument escalates: since God is the ultimate builder, and the Son shares in God's creative work, the Son's glory transcends anything within the created order.",
+          "explainer": "Every house has a builder, but God built everything. Since the Son shares in God's work of creation (1:2), his glory is far greater than that of Moses, who was only part of the house God built.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -587,8 +602,8 @@
           "crossReferences": [
             {
               "reference": "Numbers 12:7",
-              "text": "",
-              "connection": ""
+              "text": "My servant Moses is not so. He is faithful in all my house.",
+              "connection": "God calls Moses 'my servant' who is 'faithful in all my house' -- the very phrase Hebrews builds on."
             }
           ],
           "thenVsNow": null
@@ -596,19 +611,19 @@
         {
           "number": 6,
           "text": "but Christ is faithful as a Son over his house; whose house we are, if we hold fast our confidence and the glorying of our hope firm to the end.",
-          "explainer": "But Christ is faithful over God's house as a son. And we are his house, if indeed we hold fast our confidence and our boasting in our hope. The contrast is clear: servant vs. son. And the 'house' is not a building but the community of believers -- 'we are his house.' But there is a condition: 'if we hold fast.' Perseverance is the evidence of genuine belonging.",
+          "explainer": "But Christ is faithful over God's house as a son. And we are his house, if indeed we hold fast our confidence and our boasting in our hope. The contrast is clear: servant vs. son. And the 'house' is not a building but the community of believers -- 'whose house we are.' The 'if' matters: those who belong to God's household are the ones who keep holding on to their hope in Christ.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The 'if' would have been alarming to readers already tempted to drift away. Their membership in God's house was not unconditional; it required ongoing commitment.",
-            "now": "This verse fuels one of theology's great debates: can genuine believers lose their salvation? The conditional language ('if we hold fast') suggests that perseverance matters, whether as a condition or as evidence of authentic faith."
+            "then": "The 'if' would have been alarming to readers already tempted to drift away. Their place in God's house showed itself in ongoing commitment, not in a past decision alone.",
+            "now": "The 'if' still speaks today: belonging to God's household shows itself in holding on to Christ and his hope over a lifetime, not just in a single moment of decision."
           }
         },
         {
           "number": 7,
           "text": "Therefore, even as the Holy Spirit says,\n“Today if you will hear his voice,",
-          "explainer": "Therefore, as the Holy Spirit says, 'Today, if you hear his voice...' The extended quotation from Psalm 95 begins. The author attributes it to the Holy Spirit, affirming the divine origin of Scripture.",
+          "explainer": "Therefore, as the Holy Spirit says, 'Today if you will hear his voice...' The extended quotation from Psalm 95 begins. The author attributes it to the Holy Spirit, affirming the divine origin of Scripture.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -623,13 +638,13 @@
           "crossReferences": [
             {
               "reference": "Exodus 17:1-7",
-              "text": "",
-              "connection": ""
+              "text": "All the congregation of the children of Israel traveled from the wilderness of Sin, by their journeys, according to Yahweh’s commandment, and encamped in Rephidim; but there was no water for the people to drink. Therefore the people quarreled with Moses, and said, “Give us water to drink.” Moses said to them, “Why…",
+              "connection": "At Massah and Meribah, Israel quarreled with Moses and tested the Lord over a lack of water."
             },
             {
               "reference": "Psalm 95:7-11",
-              "text": "",
-              "connection": ""
+              "text": "for he is our God. We are the people of his pasture, and the sheep in his care. Today, oh that you would hear his voice! Don’t harden your heart, as at Meribah, as in the day of Massah in the wilderness, when your fathers tempted me, tested me, and saw my work. Forty long years I was grieved with that generation,…",
+              "connection": "The psalm Hebrews quotes, warning God's people not to harden their hearts like the wilderness generation."
             }
           ],
           "thenVsNow": null
@@ -646,7 +661,7 @@
         {
           "number": 10,
           "text": "Therefore I was displeased with that generation,\nand said, ‘They always err in their heart,\nbut they didn’t know my ways;’",
-          "explainer": "Therefore I was provoked with that generation, and said, 'They always go astray in their heart; they have not known my ways.' God was 'provoked' -- genuinely angered -- by their persistent waywardness. Their problem was not ignorance but a heart condition: they 'always go astray.'",
+          "explainer": "Therefore I was provoked with that generation, and said, 'They always err in their heart, but they didn’t know my ways.' God was 'provoked' -- genuinely angered -- by their persistent waywardness. Their problem was not ignorance but a heart condition: they 'always go astray.'",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -655,7 +670,7 @@
         {
           "number": 11,
           "text": "as I swore in my wrath,\n‘They will not enter into my rest.’”",
-          "explainer": "As I swore in my wrath, 'They shall not enter my rest.' God's oath is irreversible: the rebellious generation was permanently excluded from the promised land. God's rest was available but forfeited through unbelief.",
+          "explainer": "As I swore in my wrath, 'They will not enter into my rest.' God's oath is irreversible: the rebellious generation was permanently excluded from the promised land. God's rest was available but forfeited through unbelief.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -691,7 +706,7 @@
         {
           "number": 15,
           "text": "while it is said,\n“Today if you will hear his voice,\ndon’t harden your hearts, as in the rebellion.”",
-          "explainer": "As it is said, 'Today, if you hear his voice, do not harden your hearts as in the rebellion.' The Psalm 95 refrain returns. The emphasis on 'today' creates urgency: the window of opportunity is now, not indefinitely open.",
+          "explainer": "As it is said, 'Today if you will hear his voice, don’t harden your hearts, as in the rebellion.' The Psalm 95 refrain returns. The emphasis on 'today' creates urgency: the window of opportunity is now, not indefinitely open.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -718,7 +733,7 @@
         {
           "number": 18,
           "text": "To whom did he swear that they wouldn’t enter into his rest, but to those who were disobedient?",
-          "explainer": "And to whom did he swear that they would not enter his rest, but to those who were disobedient? The connection between unbelief and disobedience is made explicit: they did not enter because they disobeyed, and they disobeyed because they did not believe.",
+          "explainer": "The writer looks back to Israel in the wilderness. God swore that the generation who disobeyed would not enter his rest in the promised land. Their disobedience and their unbelief (verse 19) go together: they disobeyed because they did not believe.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -727,7 +742,7 @@
         {
           "number": 19,
           "text": "We see that they were not able to enter in because of unbelief.",
-          "explainer": "So we see that they were unable to enter because of unbelief. The chapter's final word is devastating in its simplicity: unbelief. Not insufficient effort, not inadequate knowledge, not bad luck -- unbelief locked them out of God's rest.",
+          "explainer": "The chapter ends with a simple, sobering word: unbelief. Not lack of effort, not lack of knowledge, not bad luck -- it was unbelief that kept Israel out of God's rest.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -750,17 +765,17 @@
       "wordStudies": [
         {
           "id": "living_and_active",
-          "greek": "Greek: zon kai energes",
-          "transliteration": "Living and active",
-          "translatedAs": "God's word is alive (zon -- not a dead text but a ",
+          "greek": "Greek: ζῶν καὶ ἐνεργής (zōn kai energēs)",
+          "transliteration": "zōn kai energēs",
+          "translatedAs": "living and active",
           "meaning": "God's word is alive (zon -- not a dead text but a living reality) and effective (energes -- from which we get 'energy'; it accomplishes what it sets out to do). It is sharper than any two-edged sword, penetrating to the deepest levels of the human person.",
           "significance": "4:12"
         },
         {
           "id": "sympathize",
-          "greek": "Greek: sympatheo",
-          "transliteration": "Sympathize",
-          "translatedAs": "To suffer along with, to share the feeling",
+          "greek": "Greek: συμπαθέω (sympatheō)",
+          "transliteration": "sympatheō",
+          "translatedAs": "touched with the feeling of",
           "meaning": "To suffer along with, to share the feeling. Not just intellectual understanding but experiential identification. Christ does not merely know about human weakness; he has felt it from the inside.",
           "significance": "4:15"
         }
@@ -787,7 +802,7 @@
         {
           "number": 3,
           "text": "For we who have believed do enter into that rest, even as he has said, “As I swore in my wrath, they will not enter into my rest”; although the works were finished from the foundation of the world.",
-          "explainer": "For we who have believed enter that rest, as he has said, 'As I swore in my wrath, they shall not enter my rest,' although his works were finished from the foundation of the world. God's rest has existed since creation -- it is not something God needs to create but something humans need to enter. Belief is the key that opens the door.",
+          "explainer": "Those who believe really do enter God's rest; the words from Psalm 95 recall the Israelites who were shut out. God's rest has existed since creation, when his works were finished. It is not something God still needs to make but something people enter by faith.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -796,14 +811,14 @@
         {
           "number": 4,
           "text": "For he has said this somewhere about the seventh day, “God rested on the seventh day from all his works”;",
-          "explainer": "For he has somewhere spoken of the seventh day in this way: 'And God rested on the seventh day from all his works.' God's Sabbath rest after creation is the original rest. The rest offered to believers participates in God's own rest -- not inactivity but the settled satisfaction of completed work.",
+          "explainer": "For he has somewhere spoken of the seventh day in this way: 'God rested on the seventh day from all his works.' God's Sabbath rest after creation is the original rest. The rest offered to believers participates in God's own rest -- not inactivity but the settled satisfaction of completed work.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Genesis 2:2",
-              "text": "",
-              "connection": ""
+              "text": "On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done.",
+              "connection": "God rested on the seventh day after finishing creation -- the original rest believers are invited to enter."
             }
           ],
           "thenVsNow": null
@@ -811,7 +826,7 @@
         {
           "number": 5,
           "text": "and in this place again, “They will not enter into my rest.”",
-          "explainer": "And again in this passage he said, 'They shall not enter my rest.' The psalmist's warning (Psalm 95) repeats the exclusion. But since God's rest exists and some were excluded from it, the offer must remain open for others.",
+          "explainer": "And again in this passage he said, 'They will not enter into my rest.' The psalmist's warning (Psalm 95) repeats the exclusion. But since God's rest exists and some were excluded from it, the offer must remain open for others.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -829,7 +844,7 @@
         {
           "number": 7,
           "text": "he again defines a certain day, today, saying through David so long a time afterward (just as has been said),\n“Today if you will hear his voice,\ndon’t harden your hearts.”",
-          "explainer": "Again he appoints a certain day, 'Today,' saying through David so long afterward, in the words already quoted, 'Today, if you hear his voice, do not harden your hearts.' The word 'today' in Psalm 95, written centuries after Joshua, proves the rest was still being offered long after the conquest of Canaan. If Joshua had provided the ultimate rest, there would be no need for David to renew the invitation.",
+          "explainer": "Again he appoints a certain day, 'Today,' saying through David so long afterward, in the words already quoted, 'Today if you will hear his voice, don’t harden your hearts.' The word 'today' in Psalm 95, written centuries after Joshua, proves the rest was still being offered long after the conquest of Canaan. If Joshua had provided the ultimate rest, there would be no need for David to renew the invitation.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -838,7 +853,7 @@
         {
           "number": 8,
           "text": "For if Joshua had given them rest, he would not have spoken afterward of another day.",
-          "explainer": "For if Joshua had given them rest, God would not have spoken of another day later on. Joshua brought Israel into the physical promised land, but this was not the ultimate rest. The fact that the invitation is repeated centuries later proves a greater rest remains.",
+          "explainer": "Joshua led Israel into the promised land, but that was not the final rest. Centuries later, God was still inviting people to enter his rest through David in Psalm 95 (4:7), which shows a greater rest still remains for God's people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -847,7 +862,7 @@
         {
           "number": 9,
           "text": "There remains therefore a Sabbath rest for the people of God.",
-          "explainer": "So then, there remains a Sabbath rest for the people of God. The conclusion: a rest (sabbatismos -- a unique word, used only here in the New Testament) still awaits. This is not merely Canaan or the weekly Sabbath but the ultimate rest that God himself enjoys.",
+          "explainer": "God's people still have a rest waiting for them. The word for rest here (sabbatismos, a 'Sabbath-keeping') is used only here in the New Testament. It means more than the land of Canaan or the weekly Sabbath -- it is the full, final rest God himself enjoys and shares with his people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -859,7 +874,7 @@
         {
           "number": 10,
           "text": "For he who has entered into his rest has himself also rested from his works, as God did from his.",
-          "explainer": "For whoever has entered God's rest has also rested from his works as God did from his. Entering God's rest means ceasing from your own works of self-salvation and trusting in what God has accomplished. The Sabbath principle extends from creation to redemption: God worked and rested; believers work and rest.",
+          "explainer": "Entering God's rest means stopping our own efforts to earn salvation and trusting what God has already done. Just as God finished creation and rested, believers rest from trying to save themselves. The Sabbath pattern runs from creation all the way to redemption.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -877,7 +892,7 @@
         {
           "number": 12,
           "text": "For the word of God is living and active, and sharper than any two-edged sword, piercing even to the dividing of soul and spirit, of both joints and marrow, and is able to discern the thoughts and intentions of the heart.",
-          "explainer": "For the word of God is living and active, sharper than any two-edged sword, piercing to the division of soul and of spirit, of joints and of marrow, and discerning the thoughts and intentions of the heart. One of the most powerful descriptions of Scripture in the Bible. God's word is not inert text but a living force that penetrates beyond what any human analysis can reach -- to the deepest motivations of the human heart.",
+          "explainer": "One of the Bible's most powerful pictures of Scripture. God's word is not dead ink on a page but a living force, sharper than any blade. It cuts deeper than any human analysis can reach, exposing the real motives and intentions of the heart.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -889,7 +904,7 @@
         {
           "number": 13,
           "text": "There is no creature that is hidden from his sight, but all things are naked and laid open before the eyes of him to whom we must give an account.",
-          "explainer": "And no creature is hidden from his sight, but all are naked and exposed to the eyes of him to whom we must give account. Total transparency before God. Nothing is hidden -- every thought, every motive, every secret is exposed before the one to whom we must answer. This creates both terror and liberation: terror for the hypocrite, liberation for the honest.",
+          "explainer": "Nothing is hidden from God. Every thought, motive, and secret lies open before the one we will all answer to. That truth is frightening for anyone pretending, but freeing for the honest -- there is nothing left to hide.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -898,7 +913,7 @@
         {
           "number": 14,
           "text": "Having then a great high priest, who has passed through the heavens, Jesus, the Son of God, let us hold tightly to our confession.",
-          "explainer": "Since then we have a great high priest who has passed through the heavens, Jesus, the Son of God, let us hold fast our confession. The high priest theme, introduced in 2:17 and 3:1, now moves to center stage. Christ has not just entered the earthly holy of holies but has passed through the heavens themselves into God's presence.",
+          "explainer": "The high priest theme, first raised in 2:17 and 3:1, now takes center stage. Jesus did not just enter the inner room of an earthly temple; he has gone through the heavens into God's very presence. Because of that, readers are urged to hold on to what they believe.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -919,7 +934,7 @@
         {
           "number": 16,
           "text": "Let us therefore draw near with boldness to the throne of grace, that we may receive mercy, and may find grace for help in time of need.",
-          "explainer": "Let us then with confidence draw near to the throne of grace, that we may receive mercy and find grace to help in time of need. The chapter's climactic invitation: approach God's throne with boldness, not fear. It is a 'throne of grace,' not a throne of judgment. What awaits is mercy (for past failures) and grace (for present and future needs).",
+          "explainer": "The chapter ends with a warm invitation: come to God boldly, not fearfully. His seat is a 'throne of grace,' not of condemnation. There we find mercy for past failures and grace for whatever we face now and next.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -938,14 +953,14 @@
           "Learning obedience through what he suffered",
           "Spiritual immaturity: milk vs. solid food"
         ],
-        "contextInBook": "Chapter 5 completes the introduction of the Melchizedek priesthood (which will be fully developed in chapters 7-10) and contains the second warning passage about spiritual immaturity. The warning transitions into the third and most severe warning in chapter 6."
+        "contextInBook": "Chapter 5 introduces Christ's priesthood 'after the order of Melchizedek' (developed fully in chapter 7) and then opens the third warning passage (5:11-6:12) with a rebuke for spiritual immaturity. That warning reaches its most severe point in chapter 6."
       },
       "wordStudies": [
         {
           "id": "perfected",
-          "greek": "Greek: teleiotheis",
-          "transliteration": "Perfected",
-          "translatedAs": "Brought to completion, made fully qualified",
+          "greek": "Greek: τελειωθείς (teleiōtheis)",
+          "transliteration": "teleiōtheis",
+          "translatedAs": "made perfect",
           "meaning": "Brought to completion, made fully qualified. Not moral perfection (Christ was already sinless) but vocational completion. Through suffering, Christ became everything a high priest needs to be -- fully experienced in human weakness, fully obedient to God, fully qualified to save.",
           "significance": "5:9"
         }
@@ -967,8 +982,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Dealing gently', 'explanation': \"The Greek metriopathein means to moderate one's emotions -- neither indifferent to sin nor harshly condemning. The ideal high priest strikes a balance between compassion and honesty. He takes sin seriously because he knows its power from personal experience.\"}"
+              "title": "Dealing Gently",
+              "note": "The Greek word here (metriopatheō) means to moderate one's feelings -- neither shrugging at sin nor harshly condemning it. The ideal high priest balanced compassion with honesty, taking sin seriously because he knew its pull from his own experience."
             }
           ],
           "crossReferences": [],
@@ -983,8 +998,8 @@
           "crossReferences": [
             {
               "reference": "Leviticus 16:6",
-              "text": "",
-              "connection": ""
+              "text": "“Aaron shall offer the bull of the sin offering, which is for himself, and make atonement for himself and for his house.",
+              "connection": "On the Day of Atonement the high priest first offered a bull for his own sin and his household's."
             }
           ],
           "thenVsNow": null
@@ -1001,14 +1016,14 @@
         {
           "number": 5,
           "text": "So also Christ didn’t glorify himself to be made a high priest, but it was he who said to him,\n“You are my Son.\nToday I have become your father.”",
-          "explainer": "So also Christ did not exalt himself to be made a high priest, but was appointed by him who said to him, 'You are my Son, today I have begotten you.' Christ, like Aaron, was appointed by God. The author quotes Psalm 2:7 again, connecting the Son's identity to his priestly appointment.",
+          "explainer": "So also Christ did not exalt himself to be made a high priest, but was appointed by him who said to him, 'You are my Son. Today I have become your father.' Christ, like Aaron, was appointed by God. The author quotes Psalm 2:7 again, connecting the Son's identity to his priestly appointment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 2:7",
-              "text": "",
-              "connection": ""
+              "text": "I will tell of the decree. Yahweh said to me, “You are my son. Today I have become your father.",
+              "connection": "God's declaration 'You are my Son,' which Hebrews ties to Christ's appointment as high priest."
             }
           ],
           "thenVsNow": null
@@ -1016,14 +1031,14 @@
         {
           "number": 6,
           "text": "As he says also in another place,\n“You are a priest forever,\nafter the order of Melchizedek.”",
-          "explainer": "As he says also in another place, 'You are a priest forever, after the order of Melchizedek.' The critical text: Psalm 110:4. Christ's priesthood is not Levitical (descended from Aaron) but Melchizedekan (by direct divine appointment, eternal in nature). This verse will be developed extensively in chapter 7.",
+          "explainer": "Here the writer brings in Psalm 110:4, a key text for his whole argument. Christ's priesthood does not come from descent from Aaron, like the Levites', but from God's direct appointment, like Melchizedek's -- and it lasts forever. Chapter 7 develops this at length.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 110:4",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh has sworn, and will not change his mind: “You are a priest forever in the order of Melchizedek.”",
+              "connection": "God's oath that the Messiah is a priest forever after the order of Melchizedek -- the key text of Hebrews 5-7."
             }
           ],
           "thenVsNow": null
@@ -1037,8 +1052,8 @@
           "crossReferences": [
             {
               "reference": "Luke 22:44",
-              "text": "",
-              "connection": ""
+              "text": "Being in agony he prayed more earnestly. His sweat became like great drops of blood falling down on the ground.",
+              "connection": "In Gethsemane Jesus prayed in such anguish that his sweat became like great drops of blood."
             }
           ],
           "thenVsNow": {
@@ -1067,7 +1082,7 @@
         {
           "number": 10,
           "text": "named by God a high priest after the order of Melchizedek.",
-          "explainer": "Being designated by God a high priest after the order of Melchizedek. The Melchizedek designation returns. The author wants to develop this theme but first must address a problem: his readers are not ready for advanced teaching.",
+          "explainer": "God himself has appointed Jesus high priest 'after the order of Melchizedek,' not in Aaron's line. The author wants to unpack this idea further, but first he pauses to deal with a problem: his readers are not yet ready for deeper teaching.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1097,7 +1112,7 @@
         {
           "number": 13,
           "text": "For everyone who lives on milk is not experienced in the word of righteousness, for he is a baby.",
-          "explainer": "For everyone who lives on milk is unskilled in the word of righteousness, since he is a child. Milk is appropriate for infants but not for adults. Remaining on milk indicates arrested development -- an inability to handle the word of righteousness with sophistication.",
+          "explainer": "Milk is right for babies, but not for grown adults. A believer who stays on milk shows stunted growth -- still unable to handle the deeper teaching about living rightly before God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1117,7 +1132,7 @@
     {
       "number": 6,
       "explainer": {
-        "summary": "Chapter 6 contains the most debated passage in Hebrews: the warning that it is 'impossible to restore again to repentance' those who have been enlightened, tasted the heavenly gift, shared in the Holy Spirit, and then fallen away. The chapter then pivots from warning to encouragement: God's promise to Abraham, confirmed by an oath, provides an anchor for the soul. The recipients have shown love and service that give the author confidence, and God's faithfulness is guaranteed by his unchangeable nature.",
+        "summary": "Chapter 6 contains the most sobering warning in Hebrews: it is 'impossible to renew them again to repentance' those who have been enlightened, tasted the heavenly gift, shared in the Holy Spirit, and then fallen away. The chapter then pivots from warning to encouragement: God's promise to Abraham, confirmed by an oath, provides an anchor for the soul. The recipients have shown love and service that give the author confidence, and God's faithfulness is guaranteed by his unchangeable nature.",
         "themes": [
           "The severe warning about falling away",
           "The impossibility of re-repentance for apostates",
@@ -1130,9 +1145,9 @@
       "wordStudies": [
         {
           "id": "anchor_of_the_soul",
-          "greek": "Greek: ankyran tes psyches",
-          "transliteration": "Anchor of the soul",
-          "translatedAs": "The anchor was a symbol of hope and stability in t",
+          "greek": "Greek: ἄγκυραν τῆς ψυχῆς (ankyran tēs psychēs)",
+          "transliteration": "ankyran tēs psychēs",
+          "translatedAs": "anchor of the soul",
           "meaning": "The anchor was a symbol of hope and stability in the ancient world. Christians adopted it as a symbol of their hope in Christ. Hebrews says this anchor enters the inner sanctuary behind the curtain -- connecting believers to the very presence of God.",
           "significance": "6:19"
         }
@@ -1159,7 +1174,7 @@
         {
           "number": 3,
           "text": "This will we do, if God permits.",
-          "explainer": "And this we will do if God permits. The humble acknowledgment that spiritual progress depends on God's enabling, not just human effort.",
+          "explainer": "The author plans to lead his readers on to maturity, but he adds a humble condition: 'if God permits.' Real spiritual growth depends on God making it possible, not on human effort alone. Even good plans rest in God's hands.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1168,19 +1183,34 @@
         {
           "number": 4,
           "text": "For concerning those who were once enlightened and tasted of the heavenly gift, and were made partakers of the Holy Spirit,",
-          "explainer": "For it is impossible, in the case of those who have once been enlightened, who have tasted the heavenly gift, and have shared in the Holy Spirit... The warning begins with a list of genuine spiritual experiences: enlightenment, tasting God's gift, and participation in the Holy Spirit. These are not nominal Christians but people who have experienced the real thing.",
+          "explainer": "The warning opens by describing people who have been deeply exposed to God's work: enlightened by the gospel, tasting the heavenly gift, and sharing in the Holy Spirit. These are real blessings, received up close -- which is exactly why turning away from them is so serious.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The list describes authentic Christian experience in first-century terms: enlightenment (conversion/baptism), tasting the heavenly gift (experiencing salvation), sharing in the Holy Spirit (genuine spiritual life). These are not hypothetical descriptions.",
-            "now": "This passage has generated enormous theological debate. Calvinists argue that true believers cannot ultimately fall away (those described were never truly saved). Arminians argue that genuine believers can commit apostasy. Both sides take the passage seriously."
-          }
+            "then": "For a community tempted to slip back from Christ, this list was a sobering reminder of how much they had already received. Turning away would mean rejecting grace they had known firsthand.",
+            "now": "The warning still calls believers to take God's grace seriously and keep holding on to Christ, rather than drifting away from the one who gave everything for them."
+          },
+          "twoViews": [
+            {
+              "title": "Can a true believer lose salvation?",
+              "views": [
+                {
+                  "label": "Salvation can be lost",
+                  "text": "Many Christians, including Wesleyan, Pentecostal, Catholic, and Orthodox believers, read this passage as describing genuine believers: people \"enlightened,\" who \"tasted of the heavenly gift\" and \"were made partakers of the Holy Spirit.\" Since such people can \"fall away\" (6:6), they hold that a true believer can decisively turn from Christ and lose salvation, which makes the warning real and urgent."
+                },
+                {
+                  "label": "Salvation is secure",
+                  "text": "Many Christians, especially in Reformed and Baptist traditions, hold that God keeps true believers so they cannot finally be lost (John 10:28-29; Philippians 1:6). Some read Hebrews 6 as describing people who shared the church's blessings without being born again, noting the writer expects of his readers \"things that accompany salvation\" (6:9). Others see the warning as God's means of keeping believers faithful."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 5,
           "text": "and tasted the good word of God, and the powers of the age to come,",
-          "explainer": "And have tasted the goodness of the word of God and the powers of the age to come... The experiences continue: the goodness of God's word and the power of the coming age. These people have had real encounters with divine reality.",
+          "explainer": "The list of experiences continues: these people have tasted the goodness of God's word and felt the power of the coming age -- the new world God is bringing. These are real encounters with God's work, not just secondhand knowledge about it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1195,8 +1225,8 @@
           "crossReferences": [
             {
               "reference": "Hebrews 10:26-31",
-              "text": "",
-              "connection": ""
+              "text": "For if we sin willfully after we have received the knowledge of the truth, there remains no more a sacrifice for sins, but a certain fearful expectation of judgment, and a fierceness of fire which will devour the adversaries. A man who disregards Moses’ law dies without compassion on the word of two or three…",
+              "connection": "A parallel warning in this letter about deliberately sinning after receiving the truth and trampling the Son of God underfoot."
             }
           ],
           "thenVsNow": null
@@ -1213,7 +1243,7 @@
         {
           "number": 8,
           "text": "but if it bears thorns and thistles, it is rejected and near being cursed, whose end is to be burned.",
-          "explainer": "But if it bears thorns and thistles, it is worthless and near to being cursed, and its end is to be burned. Land that receives the same rain but produces only thorns is cursed and burned. The same grace that blesses productive faith condemns unproductive apostasy.",
+          "explainer": "Ground that drinks in the same rain but grows only thorns and thistles is worthless and ends up burned. The same grace that brings a harvest in fruitful lives brings judgment where it produces nothing. The picture warns readers not to let God's blessings go to waste.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1258,14 +1288,14 @@
         {
           "number": 13,
           "text": "For when God made a promise to Abraham, since he could swear by no one greater, he swore by himself,",
-          "explainer": "For when God made a promise to Abraham, since he had no one greater by whom to swear, he swore by himself. The example of Abraham begins. God confirmed his promise with an oath, and since there is no one greater than God, he swore by his own name.",
+          "explainer": "Abraham becomes the example. To make his promise certain, God backed it with an oath. Since there is no one greater than God to swear by, he swore by himself -- staking his own name on keeping his word.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Genesis 22:16-17",
-              "text": "",
-              "connection": ""
+              "text": "and said, “I have sworn by myself, says Yahweh, because you have done this thing, and have not withheld your son, your only son, that I will bless you greatly, and I will multiply your offspring greatly like the stars of the heavens, and like the sand which is on the seashore. Your offspring will possess the gate…",
+              "connection": "After Abraham offered Isaac, God swore by himself to bless Abraham and multiply his offspring."
             }
           ],
           "thenVsNow": null
@@ -1273,7 +1303,7 @@
         {
           "number": 14,
           "text": "saying, “Surely blessing I will bless you, and multiplying I will multiply you.”",
-          "explainer": "Saying, 'Surely I will bless you and multiply you.' God's promise to Abraham: blessing and multiplication. The promise was unconditional and confirmed by divine oath.",
+          "explainer": "Saying, 'Surely blessing I will bless you, and multiplying I will multiply you.' God's promise to Abraham: blessing and multiplication. The promise was unconditional and confirmed by divine oath.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1354,9 +1384,9 @@
       "wordStudies": [
         {
           "id": "indestructible_life",
-          "greek": "Greek: zoes akatalytou",
-          "transliteration": "Indestructible life",
-          "translatedAs": "A life that cannot be dissolved or destroyed",
+          "greek": "Greek: ζωῆς ἀκαταλύτου (zōēs akatalytou)",
+          "transliteration": "zōēs akatalytou",
+          "translatedAs": "endless life",
           "meaning": "A life that cannot be dissolved or destroyed. Christ's priesthood rests not on legal descent (which ends at death) but on a life that death cannot terminate. His priesthood is permanent because he is permanently alive.",
           "significance": "7:16"
         }
@@ -1365,7 +1395,7 @@
         {
           "number": 1,
           "text": "For this Melchizedek, king of Salem, priest of God Most High, who met Abraham returning from the slaughter of the kings and blessed him,",
-          "explainer": "For this Melchizedek, king of Salem, priest of the Most High God, met Abraham returning from the slaughter of the kings and blessed him. Melchizedek holds two offices: king and priest. 'Salem' is understood as Jerusalem. He is a 'priest of the Most High God' -- a title that predates the Levitical system entirely.",
+          "explainer": "Melchizedek held two offices at once: king and priest. Salem is understood as Jerusalem. As 'priest of God Most High,' he served God long before the Levitical priesthood existed. He met Abraham after the battle with the kings in Genesis 14 and blessed him.",
           "annotations": [
             {
               "type": "person",
@@ -1379,8 +1409,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 14:17-20",
-              "text": "",
-              "connection": ""
+              "text": "The king of Sodom went out to meet him after his return from the slaughter of Chedorlaomer and the kings who were with him, at the valley of Shaveh (that is, the King’s Valley). Melchizedek king of Salem brought out bread and wine: and he was priest of God Most High. He blessed him, and said, “Blessed be Abram of…",
+              "connection": "The account of Melchizedek, king of Salem, bringing bread and wine, blessing Abraham, and receiving a tenth of everything."
             }
           ],
           "thenVsNow": null
@@ -1401,8 +1431,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Without genealogy', 'explanation': 'In the Levitical system, priestly legitimacy depended entirely on genealogy. You had to prove descent from Aaron to serve as priest. Melchizedek had no such genealogy, yet he was a priest of the Most High God. This breaks the pattern that priesthood requires Levitical descent.'}"
+              "title": "Priesthood by Genealogy",
+              "note": "In the Levitical system, a priest's right to serve depended entirely on proving descent from Aaron (see Ezra 2:62). Melchizedek had no recorded genealogy, yet Genesis calls him a priest of God Most High. His priesthood breaks the pattern that a priest must come from the right family line."
             }
           ],
           "crossReferences": [],
@@ -1567,7 +1597,7 @@
         {
           "number": 21,
           "text": "(for they indeed have been made priests without an oath), but he with an oath by him that says of him,\n“The Lord swore and will not change his mind,\n‘You are a priest forever,\naccording to the order of Melchizedek.’”",
-          "explainer": "But this one was made a priest with an oath by the one who said to him, 'The Lord has sworn and will not change his mind, You are a priest forever.' The oath is irrevocable: 'The Lord has sworn and will not change his mind.' This makes Christ's priesthood unalterable by divine decree.",
+          "explainer": "But this one was made a priest with an oath by the one who said to him, 'The Lord swore and will not change his mind, You are a priest forever.' The oath is irrevocable: 'The Lord swore and will not change his mind.' This makes Christ's priesthood unalterable by divine decree.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1603,7 +1633,7 @@
         {
           "number": 25,
           "text": "Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.",
-          "explainer": "Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them. Because Christ's priesthood never ends, his saving power never ends. He saves 'to the uttermost' -- completely, totally, permanently. His ongoing intercession guarantees ongoing salvation.",
+          "explainer": "Because Jesus' priesthood never ends, his power to save never ends either. He saves 'to the uttermost' -- completely and for all time. He lives forever, praying on behalf of everyone who comes to God through him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1624,7 +1654,7 @@
         {
           "number": 27,
           "text": "who doesn’t need, like those high priests, to offer up sacrifices daily, first for his own sins, and then for the sins of the people. For he did this once for all, when he offered up himself.",
-          "explainer": "He has no need, like those high priests, to offer sacrifices daily, first for his own sins and then for those of the people, since he did this once for all when he offered up himself. Two contrasts with the Levitical system: Christ had no sins of his own requiring sacrifice, and his sacrifice was once-for-all, not daily. He offered himself -- the priest became the sacrifice.",
+          "explainer": "Two contrasts with the old priests stand out. Jesus had no sins of his own needing a sacrifice, and he did not offer one every day -- he offered once for all. And what he offered was himself: the priest became the sacrifice.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1657,9 +1687,9 @@
       "wordStudies": [
         {
           "id": "copy_and_shadow",
-          "greek": "Greek: hypodeigmati kai skia",
-          "transliteration": "Copy and shadow",
-          "translatedAs": "A pale imitation and a dark outline",
+          "greek": "Greek: ὑποδείγματι καὶ σκιᾷ (hypodeigmati kai skia)",
+          "transliteration": "hypodeigmati kai skia",
+          "translatedAs": "copy and shadow",
           "meaning": "A pale imitation and a dark outline. The earthly tabernacle was not the real thing but a rough sketch pointing to the heavenly original. Just as an architect's model is not the actual building, the tabernacle was not the actual sanctuary.",
           "significance": "8:5"
         }
@@ -1686,7 +1716,7 @@
         {
           "number": 3,
           "text": "For every high priest is appointed to offer both gifts and sacrifices. Therefore it is necessary that this high priest also have something to offer.",
-          "explainer": "For every high priest is appointed to offer gifts and sacrifices; thus it is necessary for this priest also to have something to offer. If Christ is a priest, he must have a sacrifice to offer. The author will reveal what this sacrifice is in chapter 9: Christ himself.",
+          "explainer": "Every high priest is appointed to bring offerings to God, so if Jesus is a priest, he must have something to offer too. The author will reveal in chapter 9 exactly what that offering is: Christ himself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1695,7 +1725,7 @@
         {
           "number": 4,
           "text": "For if he were on earth, he would not be a priest at all, seeing there are priests who offer the gifts according to the law;",
-          "explainer": "Now if he were on earth, he would not be a priest at all, since there are priests who offer gifts according to the law. Christ cannot be an earthly priest because the Levitical system already occupies that role. His priesthood operates in a completely different sphere.",
+          "explainer": "If Jesus were serving on earth, he would not be a priest at all, because the law already had its priests from the tribe of Levi offering gifts. His priesthood belongs to a completely different realm -- heaven itself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1704,14 +1734,14 @@
         {
           "number": 5,
           "text": "who serve a copy and shadow of the heavenly things, even as Moses was warned by God when he was about to make the tabernacle, for he said, “See, you shall make everything according to the pattern that was shown to you on the mountain.”",
-          "explainer": "They serve a copy and shadow of the heavenly things. For when Moses was about to erect the tent, he was instructed by God, saying, 'See that you make everything according to the pattern that was shown you on the mountain.' The earthly tabernacle was built according to a heavenly pattern shown to Moses on Sinai. This proves that the earthly version was derivative -- a copy of the true original.",
+          "explainer": "They serve a copy and shadow of the heavenly things. For when Moses was about to erect the tent, he was instructed by God, saying, 'See, you shall make everything according to the pattern that was shown to you on the mountain.' The earthly tabernacle was built according to a heavenly pattern shown to Moses on Sinai. This proves that the earthly version was derivative -- a copy of the true original.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Exodus 25:40",
-              "text": "",
-              "connection": ""
+              "text": "See that you make them after their pattern, which has been shown to you on the mountain.",
+              "connection": "God tells Moses to make the tabernacle according to the pattern shown him on the mountain."
             }
           ],
           "thenVsNow": null
@@ -1737,14 +1767,14 @@
         {
           "number": 8,
           "text": "For finding fault with them, he said,\n“Behold, the days come”, says the Lord,\n“that I will make a new covenant with the house of Israel and with the house of Judah;",
-          "explainer": "For he finds fault with them when he says: 'Behold, the days are coming, declares the Lord, when I will establish a new covenant with the house of Israel and with the house of Judah.' The longest Old Testament quotation in the New Testament begins. God himself declared the old covenant insufficient and promised a new one.",
+          "explainer": "For he finds fault with them when he says: 'Behold, the days come\", says the Lord, \"that I will make a new covenant with the house of Israel and with the house of Judah.' The longest Old Testament quotation in the New Testament begins. God himself declared the old covenant insufficient and promised a new one.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Jeremiah 31:31-34",
-              "text": "",
-              "connection": ""
+              "text": "“Behold, the days come,” says Yahweh, “that I will make a new covenant with the house of Israel, and with the house of Judah: not according to the covenant that I made with their fathers in the day that I took them by the hand to bring them out of the land of Egypt; which covenant of mine they broke, although I was…",
+              "connection": "Jeremiah's promise of a new covenant with God's law written on hearts and sins forgiven, quoted in full in Hebrews 8:8-12."
             }
           ],
           "thenVsNow": null
@@ -1752,7 +1782,7 @@
         {
           "number": 9,
           "text": "not according to the covenant that I made with their fathers,\nin the day that I took them by the hand to lead them out of the land of Egypt;\nfor they didn’t continue in my covenant,\nand I disregarded them,” says the Lord.",
-          "explainer": "Not like the covenant that I made with their fathers on the day when I took them by the hand to lead them out of the land of Egypt. For they did not continue in my covenant, and so I showed no concern for them, declares the Lord. The new covenant is explicitly contrasted with the Sinai covenant. The problem was not the covenant itself but Israel's inability to keep it.",
+          "explainer": "Not like the covenant that I made with their fathers on the day when I took them by the hand to lead them out of the land of Egypt. For they did not continue in my covenant, and so I showed no concern for them, says the Lord. The new covenant is explicitly contrasted with the Sinai covenant. The problem was not the covenant itself but Israel's inability to keep it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1761,7 +1791,7 @@
         {
           "number": 10,
           "text": "“For this is the covenant that I will make with the house of Israel.\nAfter those days,” says the Lord;\n“I will put my laws into their mind,\nI will also write them on their heart.\nI will be their God,\nand they will be my people.",
-          "explainer": "For this is the covenant that I will make with the house of Israel after those days, declares the Lord: I will put my laws into their minds, and write them on their hearts, and I will be their God, and they shall be my people. The new covenant internalizes what the old covenant externalized. Instead of laws on stone tablets, laws on hearts. Instead of external compliance, internal transformation. The relationship formula -- 'I will be their God, they shall be my people' -- is the covenant's essence.",
+          "explainer": "The new covenant, promised in Jeremiah 31, moves God's law from stone tablets to human hearts. Instead of outward rule-keeping, God brings inner change. At its heart is a relationship: he will be their God, and they will be his people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1788,13 +1818,13 @@
           "crossReferences": [],
           "thenVsNow": {
             "then": "In the Levitical system, sacrifices had to be repeated because they could not permanently deal with sin. The Day of Atonement was annual, not final. The new covenant promises what the old system could never deliver: sins remembered no more.",
-            "now": "The promise that God 'remembers sins no more' has been a source of profound comfort and theological reflection for two millennia. It does not mean God literally forgets (omniscience cannot forget) but that he chooses not to hold forgiven sins against us."
+            "now": "The promise that God 'I will remember their sins and lawless deeds no more' has been a source of profound comfort and theological reflection for two millennia. It does not mean God literally forgets (omniscience cannot forget) but that he chooses not to hold forgiven sins against us."
           }
         },
         {
           "number": 13,
           "text": "In that he says, “A new covenant”, he has made the first old. But that which is becoming old and grows aged is near to vanishing away.",
-          "explainer": "In speaking of a new covenant, he makes the first one obsolete. And what is becoming obsolete and growing old is ready to vanish away. The final verse draws the conclusion: 'new' makes the old 'obsolete.' The old covenant is not just supplemented but replaced. If Hebrews was written before 70 AD, the Temple was still standing when this was written -- and was about to 'vanish away' in its destruction by Rome.",
+          "explainer": "In speaking of a new covenant, he makes the first one obsolete. And what is becoming obsolete and growing old is ready to vanish away. The word 'new' makes the old 'obsolete' -- not just supplemented but replaced. Hebrews was written while the Temple still stood, and within a few years it did vanish away when Rome destroyed it in 70 AD.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1818,17 +1848,17 @@
       "wordStudies": [
         {
           "id": "eternal_redemption",
-          "greek": "Greek: aionian lytrosis",
-          "transliteration": "Eternal redemption",
-          "translatedAs": "Liberation that lasts forever",
+          "greek": "Greek: αἰωνίαν λύτρωσιν (aiōnian lytrōsin)",
+          "transliteration": "aiōnian lytrōsin",
+          "translatedAs": "eternal redemption",
           "meaning": "Liberation that lasts forever. The old covenant provided annual redemption (the Day of Atonement); Christ provides permanent liberation. The word lytrosis evokes the price paid to free a slave or ransom a captive.",
           "significance": "9:12"
         },
         {
           "id": "conscience",
-          "greek": "Greek: syneidesis",
-          "transliteration": "Conscience",
-          "translatedAs": "Inner moral awareness, the faculty that accuses or",
+          "greek": "Greek: συνείδησις (syneidēsis)",
+          "transliteration": "syneidēsis",
+          "translatedAs": "conscience",
           "meaning": "Inner moral awareness, the faculty that accuses or excuses. The old sacrifices could not 'perfect the conscience' -- they could not remove the internal sense of guilt and alienation from God. Christ's sacrifice can.",
           "significance": "9:9"
         }
@@ -1850,8 +1880,8 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'The tabernacle layout', 'explanation': \"The tabernacle was a portable tent-shrine that served Israel during the wilderness wanderings. It had two rooms: the Holy Place (where priests entered daily) and the Most Holy Place or Holy of Holies (entered only once a year by the high priest). The design symbolized degrees of access to God's presence.\"}"
+              "title": "The Tabernacle's Two Rooms",
+              "note": "The tabernacle was a portable tent-sanctuary that served Israel in the wilderness. It had two rooms: the Holy Place, where priests entered daily, and the Most Holy Place (Holy of Holies), entered only once a year by the high priest. The layout pictured how limited access to God's presence was under the old covenant."
             }
           ],
           "crossReferences": [],
@@ -1869,19 +1899,19 @@
         {
           "number": 4,
           "text": "having a golden altar of incense, and the ark of the covenant overlaid on all sides with gold, in which was a golden pot holding the manna, Aaron’s rod that budded, and the tablets of the covenant;",
-          "explainer": "Having the golden altar of incense and the ark of the covenant covered on all sides with gold, in which was a golden urn holding the manna, and Aaron's staff that budded, and the tablets of the covenant. The Holy of Holies contained the ark of the covenant -- the most sacred object in Israelite worship -- along with three items that memorialized God's provision and authority.",
+          "explainer": "The innermost room centered on the ark of the covenant, a gold-covered chest holding three reminders of God's care and authority: a jar of manna from the wilderness, Aaron's staff that budded (Numbers 17), and the stone tablets of the law. The golden incense altar stood just outside the curtain but belonged to the inner room's service (1 Kings 6:22), so it is linked with it here.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Exodus 25:10-22",
-              "text": "",
-              "connection": ""
+              "text": "“They shall make an ark of acacia wood. Its length shall be two and a half cubits, its width a cubit and a half, and a cubit and a half its height. You shall overlay it with pure gold. You shall overlay it inside and outside, and you shall make a gold molding around it. You shall cast four rings of gold for it, and…",
+              "connection": "God's instructions for the gold-covered ark, the mercy seat, and the cherubim above it."
             },
             {
               "reference": "Exodus 16:33",
-              "text": "",
-              "connection": ""
+              "text": "Moses said to Aaron, “Take a pot, and put an omer-full of manna in it, and lay it up before Yahweh, to be kept throughout your generations.”",
+              "connection": "Moses has Aaron place a jar of manna before the Lord as a reminder for future generations."
             }
           ],
           "thenVsNow": null
@@ -1913,8 +1943,8 @@
           "crossReferences": [
             {
               "reference": "Leviticus 16",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh spoke to Moses, after the death of the two sons of Aaron, when they came near before Yahweh, and died; and Yahweh said to Moses, “Tell Aaron your brother, not to come at all times into the Most Holy Place within the veil, before the mercy seat which is on the ark; lest he die: for I will appear in the cloud …",
+              "connection": "The Day of Atonement rules: the high priest alone entered the Most Holy Place once a year, and only with blood."
             }
           ],
           "thenVsNow": null
@@ -1940,7 +1970,7 @@
         {
           "number": 10,
           "text": "being only (with meats and drinks and various washings) fleshly ordinances, imposed until a time of reformation.",
-          "explainer": "But deal only with food and drink and various washings, regulations for the body imposed until the time of reformation. The old regulations were external and temporary -- 'imposed until the time of reformation.' They were always meant to be replaced by something better.",
+          "explainer": "But deal only with food and drink and various washings, regulations for the body imposed until the time of reformation. The old regulations were external and temporary -- 'imposed until a time of reformation.' They were always meant to be replaced by something better.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1949,7 +1979,7 @@
         {
           "number": 11,
           "text": "But Christ having come as a high priest of the coming good things, through the greater and more perfect tabernacle, not made with hands, that is to say, not of this creation,",
-          "explainer": "But when Christ appeared as a high priest of the good things that have come, then through the greater and more perfect tent not made with hands, that is, not of this creation... The contrast begins: Christ entered not the earthly tabernacle but the heavenly one -- 'not made with hands,' meaning not part of the created order.",
+          "explainer": "Here the contrast begins. Christ came as high priest of the good things God promised, and he served not in the earthly tabernacle but in a greater, perfect one in heaven -- one 'not made with hands,' not part of this created world.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -1979,7 +2009,7 @@
         {
           "number": 14,
           "text": "how much more will the blood of Christ, who through the eternal Spirit offered himself without defect to God, cleanse your conscience from dead works to serve the living God?",
-          "explainer": "How much more will the blood of Christ, who through the eternal Spirit offered himself without blemish to God, purify our conscience from dead works to serve the living God. The argument from lesser to greater: if animal blood achieved external purification, how much more does Christ's blood achieve internal purification -- cleansing the conscience from 'dead works' (attempts to earn God's favor through effort) so that believers can serve 'the living God.'",
+          "explainer": "The argument moves from lesser to greater. If animal blood could make people outwardly clean, how much more can Christ's blood, offered through the eternal Spirit, cleanse the conscience. It frees us from 'dead works' -- trying to earn God's favor -- so we can serve the living God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2015,7 +2045,7 @@
         {
           "number": 18,
           "text": "Therefore even the first covenant has not been dedicated without blood.",
-          "explainer": "Therefore not even the first covenant was inaugurated without blood. The Sinai covenant was ratified with blood. No covenant has ever been established without the shedding of blood.",
+          "explainer": "Therefore not even the first covenant was inaugurated without blood. The author turns back to Sinai: the old covenant also began with blood, showing that a covenant between God and his people has always been sealed at the cost of a life.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2024,14 +2054,14 @@
         {
           "number": 19,
           "text": "For when every commandment had been spoken by Moses to all the people according to the law, he took the blood of the calves and the goats, with water and scarlet wool and hyssop, and sprinkled both the book itself and all the people,",
-          "explainer": "For when every commandment of the law had been declared by Moses to all the people, he took the blood of calves and goats, with water and scarlet wool and hyssop, and sprinkled both the book itself and all the people. The covenant ratification ceremony at Sinai: Moses sprinkled blood on the book of the law and on the people, sealing the covenant between God and Israel.",
+          "explainer": "This looks back to the covenant ceremony at Mount Sinai (Exodus 24). After Moses declared God's commands to the people, he sprinkled blood on the book of the law and on the people themselves, sealing the covenant between God and Israel.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Exodus 24:6-8",
-              "text": "",
-              "connection": ""
+              "text": "Moses took half of the blood and put it in basins, and half of the blood he sprinkled on the altar. He took the book of the covenant and read it in the hearing of the people, and they said, “All that Yahweh has spoken will we do, and be obedient.” Moses took the blood, and sprinkled it on the people, and said,…",
+              "connection": "Moses sprinkled the blood of the covenant on the altar and the people after reading the Book of the Covenant."
             }
           ],
           "thenVsNow": null
@@ -2039,14 +2069,14 @@
         {
           "number": 20,
           "text": "saying, “This is the blood of the covenant which God has commanded you.”",
-          "explainer": "Saying, 'This is the blood of the covenant that God commanded for you.' Moses' words at Sinai. Jesus echoed these words at the Last Supper: 'This is my blood of the new covenant.' The parallel is deliberate.",
+          "explainer": "Saying, 'This is the blood of the covenant which God has commanded you.' Moses' words at Sinai. Jesus echoed these words at the Last Supper: 'This is my blood of the new covenant.' The parallel is deliberate.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Matthew 26:28",
-              "text": "",
-              "connection": ""
+              "text": "for this is my blood of the new covenant, which is poured out for many for the remission of sins.",
+              "connection": "At the Last Supper Jesus calls the cup 'my blood of the new covenant,' echoing Moses' words at Sinai."
             }
           ],
           "thenVsNow": null
@@ -2081,7 +2111,7 @@
         {
           "number": 24,
           "text": "For Christ hasn’t entered into holy places made with hands, which are representations of the true, but into heaven itself, now to appear in the presence of God for us;",
-          "explainer": "For Christ has entered, not into holy places made with hands, which are copies of the true things, but into heaven itself, now to appear in the presence of God on our behalf. Christ is in heaven right now, representing us before God. He does not merely visit God's presence; he appears there permanently on our behalf.",
+          "explainer": "The earthly tabernacle was only a copy of the real thing. Christ has gone into heaven itself, and right now he stands in God's presence on our behalf. He does not just visit; he is there permanently, representing his people before God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2120,7 +2150,7 @@
         {
           "number": 28,
           "text": "so Christ also, having been offered once to bear the sins of many, will appear a second time, without sin, to those who are eagerly waiting for him for salvation.",
-          "explainer": "So Christ, having been offered once to bear the sins of many, will appear a second time, not to deal with sin but to save those who are eagerly waiting for him. Christ's first coming dealt with sin; his second coming brings salvation. The work of atonement is finished; the second coming is for deliverance, not sacrifice.",
+          "explainer": "Christ's first coming dealt with sin through his one sacrifice. When he appears a second time, it will not be to deal with sin again but to bring full salvation to those eagerly waiting for him. The work of atonement is finished.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2131,7 +2161,7 @@
     {
       "number": 10,
       "explainer": {
-        "summary": "Chapter 10 completes the sacrificial argument and pivots to application. The law's sacrifices were shadows that could never remove sin; Christ's single offering has perfected believers forever. The new covenant promise of Jeremiah 31 is fulfilled: where sins are forgiven, no more offering is needed. With this foundation, the author issues a threefold exhortation: draw near to God in full assurance, hold fast the confession of hope, and stir one another up to love and good works. The chapter concludes with the fourth and fifth warning passages: deliberate sin after knowledge of truth faces terrifying judgment, but the community has a strong track record of endurance that should give them confidence.",
+        "summary": "Chapter 10 completes the sacrificial argument and pivots to application. The law's sacrifices were shadows that could never remove sin; Christ's single offering has perfected believers forever. The new covenant promise of Jeremiah 31 is fulfilled: where sins are forgiven, no more offering is needed. With this foundation, the author issues a threefold exhortation: draw near to God in full assurance, hold fast the confession of hope, and stir one another up to love and good works. Then comes the fourth warning passage -- deliberate sin after knowing the truth faces terrifying judgment -- followed by encouragement: the community has a strong track record of endurance that should give them confidence to keep going.",
         "themes": [
           "The shadow vs. the reality",
           "Christ's once-for-all sacrifice",
@@ -2145,8 +2175,8 @@
       "wordStudies": [
         {
           "id": "perfected",
-          "greek": "Greek: teteleioken",
-          "transliteration": "Perfected",
+          "greek": "Greek: τετελείωκεν (teteleiōken)",
+          "transliteration": "teteleiōken",
           "translatedAs": "Brought to completion, made fully adequate",
           "meaning": "Brought to completion, made fully adequate. Christ's single offering has accomplished what the entire sacrificial system could not: making worshipers complete in their relationship with God. The perfect tense indicates a past action with continuing results -- permanently perfected.",
           "significance": "10:14"
@@ -2183,7 +2213,7 @@
         {
           "number": 4,
           "text": "For it is impossible that the blood of bulls and goats should take away sins.",
-          "explainer": "For it is impossible for the blood of bulls and goats to take away sins. Stated plainly: animal blood cannot solve the human sin problem. The disproportion between an animal's blood and a human's guilt is unbridgeable. Something qualitatively different was needed.",
+          "explainer": "Stated plainly: animal blood cannot fix humanity's sin problem. An animal's life could never pay for human guilt. The old sacrifices pointed forward to something -- someone -- far greater that was still needed.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2192,14 +2222,14 @@
         {
           "number": 5,
           "text": "Therefore when he comes into the world, he says,\n“Sacrifice and offering you didn’t desire,\nbut you prepared a body for me.",
-          "explainer": "Consequently, when Christ came into the world, he said, 'Sacrifices and offerings you have not desired, but a body you have prepared for me.' The author places Psalm 40:6-8 on Christ's lips: God did not ultimately want animal sacrifices but a body -- the incarnation. Christ came to do with his body what animals could never do with theirs.",
+          "explainer": "Consequently, when Christ came into the world, he said, 'Sacrifice and offering you didn’t desire, but you prepared a body for me.' The author places Psalm 40:6-8 on Christ's lips: God did not ultimately want animal sacrifices but a body -- the incarnation. Christ came to do with his body what animals could never do with theirs.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 40:6-8",
-              "text": "",
-              "connection": ""
+              "text": "Sacrifice and offering you didn’t desire. You have opened my ears. You have not required burnt offering and sin offering. Then I said, “Behold, I have come. It is written about me in the book in the scroll. I delight to do your will, my God. Yes, your law is within my heart.”",
+              "connection": "The psalm Hebrews quotes, where the speaker says God did not want sacrifices but obedience -- words the author hears on Christ's lips as he comes into the world."
             }
           ],
           "thenVsNow": null
@@ -2216,7 +2246,7 @@
         {
           "number": 7,
           "text": "Then I said, ‘Behold, I have come (in the scroll of the book it is written of me)\nto do your will, O God.’”",
-          "explainer": "Then I said, 'Behold, I have come to do your will, O God, as it is written of me in the scroll of the book.' Christ's mission statement: he came to do God's will. The entire Old Testament ('the scroll of the book') pointed to this moment.",
+          "explainer": "Then I said, 'Behold, I have come (in the scroll of the book it is written of me) to do your will, O God.' Christ's mission statement: he came to do God's will. The entire Old Testament ('the scroll of the book') pointed to this moment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2225,7 +2255,7 @@
         {
           "number": 8,
           "text": "Previously saying, “Sacrifices and offerings and whole burnt offerings and sacrifices for sin you didn’t desire, neither had pleasure in them” (those which are offered according to the law),",
-          "explainer": "When he said above, 'You have neither desired nor taken pleasure in sacrifices and offerings and burnt offerings and sin offerings' (these are offered according to the law)... The author draws out the implication: God was not satisfied with the law's sacrifices.",
+          "explainer": "When he said above, 'You had no pleasure in whole burnt offerings and sacrifices for sin' (these are offered according to the law)... The author draws out the implication: God was not satisfied with the law's sacrifices.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2243,13 +2273,13 @@
         {
           "number": 10,
           "text": "by which will we have been sanctified through the offering of the body of Jesus Christ once for all.",
-          "explainer": "And by that will we have been sanctified through the offering of the body of Jesus Christ once for all. God's will, accomplished through Christ's bodily sacrifice, has sanctified believers permanently. The phrase 'once for all' (ephapax) appears for the last time, cementing the finality of Christ's work.",
+          "explainer": "By God's will, carried out through Jesus offering his own body, believers have been made holy -- set apart for God. The phrase 'once for all' (Greek ephapax) appears here for the last time in the letter, underlining that Christ's work is complete.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
             "then": "For readers familiar with the endless cycle of Temple sacrifices, the claim that one offering accomplished permanent sanctification was both liberating and disorienting. It rendered the entire system they had grown up with unnecessary.",
-            "now": "The once-for-all nature of Christ's sacrifice remains the foundation of Protestant theology and is affirmed across Christian traditions. It means the work of salvation is complete -- not in process, not pending, but finished."
+            "now": "The once-for-all nature of Christ's sacrifice is affirmed across Christian traditions. It means the work that makes us right with God is complete -- not in process, not pending, but finished."
           }
         },
         {
@@ -2279,8 +2309,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 110:1",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”",
+              "connection": "God tells the king to sit at his right hand until his enemies become his footstool -- the promise Christ now waits to see completed."
             }
           ],
           "thenVsNow": null
@@ -2297,7 +2327,7 @@
         {
           "number": 15,
           "text": "The Holy Spirit also testifies to us, for after saying,",
-          "explainer": "And the Holy Spirit also bears witness to us; for after saying... The author returns to Jeremiah 31 to confirm the argument. The Holy Spirit's testimony through the prophet clinches the case.",
+          "explainer": "The author turns back to Jeremiah 31 to confirm his argument. These words are not just a prophet's opinion: the Holy Spirit himself speaks through the Scripture, and that testimony settles the case.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2306,7 +2336,7 @@
         {
           "number": 16,
           "text": "“This is the covenant that I will make with them:\n‘After those days,’ says the Lord,\n‘I will put my laws on their heart,\nI will also write them on their mind;’”\nthen he says,",
-          "explainer": "'This is the covenant that I will make with them after those days, declares the Lord: I will put my laws on their hearts, and write them on their minds.' The new covenant promise: internal transformation rather than external regulation.",
+          "explainer": "Here the author quotes Jeremiah 31:33, God's promise of a new covenant. Under the old covenant the law was carved on stone tablets outside people; now God promises to write it on their hearts and minds, changing them from the inside so they want to do his will.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2315,7 +2345,7 @@
         {
           "number": 17,
           "text": "“I will remember their sins and their iniquities no more.”",
-          "explainer": "Then he adds, 'I will remember their sins and their lawless deeds no more.' The clinching quotation: if God remembers sins no more, then the basis for further sacrifice is eliminated.",
+          "explainer": "Then he adds, 'I will remember their sins and lawless deeds no more.' The clinching quotation: if God remembers sins no more, then the basis for further sacrifice is eliminated.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2348,8 +2378,8 @@
           "crossReferences": [
             {
               "reference": "Mark 15:38",
-              "text": "",
-              "connection": ""
+              "text": "The veil of the temple was torn in two from the top to the bottom.",
+              "connection": "At Jesus' death the Temple curtain was torn from top to bottom, picturing the new and living way opened through his flesh."
             }
           ],
           "thenVsNow": null
@@ -2366,7 +2396,7 @@
         {
           "number": 22,
           "text": "let’s draw near with a true heart in fullness of faith, having our hearts sprinkled from an evil conscience, and having our body washed with pure water,",
-          "explainer": "Let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water. The first exhortation: draw near to God. The language combines baptismal imagery (bodies washed) with priestly purification (hearts sprinkled). Both internal and external cleansing enable approach to God.",
+          "explainer": "The first call: come close to God. The picture blends priestly cleansing (hearts sprinkled clean of a guilty conscience) with baptism (bodies washed with pure water). Inside and out, believers have been made clean to approach God with confident faith.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2384,13 +2414,13 @@
         {
           "number": 24,
           "text": "Let us consider how to provoke one another to love and good works,",
-          "explainer": "And let us consider how to stir one another up to love and good works. The third exhortation: mutual encouragement. 'Stir up' (paroxysmos -- from which we get 'paroxysm') means to provoke intensely. Christians should provoke each other -- not to anger but to love.",
+          "explainer": "Believers should think carefully about how to spur each other on. The Greek word behind 'provoke' (paroxysmos, source of the English 'paroxysm') means a sharp stirring up. Christians are meant to stir each other -- not to anger, but to love and good works.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
             "then": "In small house churches where every member was known, mutual encouragement was both possible and essential. There was no anonymity -- everyone knew who was growing and who was flagging.",
-            "now": "The instruction to 'stir one another up' challenges individualistic spirituality. Faith is not a solo project; it requires a community that notices, cares, and actively encourages."
+            "now": "The instruction to 'provoke one another' challenges individualistic spirituality. Faith is not a solo project; it requires a community that notices, cares, and actively encourages."
           }
         },
         {
@@ -2429,8 +2459,8 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 17:6",
-              "text": "",
-              "connection": ""
+              "text": "At the mouth of two witnesses, or three witnesses, he who is to die shall be put to death. At the mouth of one witness he shall not be put to death.",
+              "connection": "The law's rule that a death sentence required two or three witnesses -- the 'lesser case' Hebrews argues from."
             }
           ],
           "thenVsNow": null
@@ -2447,14 +2477,14 @@
         {
           "number": 30,
           "text": "For we know him who said, “Vengeance belongs to me,” says the Lord, “I will repay.” Again, “The Lord will judge his people.”",
-          "explainer": "For we know him who said, 'Vengeance is mine; I will repay.' And again, 'The Lord will judge his people.' God is the judge. The quotations from Deuteronomy 32 remind readers that divine judgment is real and personal -- God himself administers it.",
+          "explainer": "For we know him who said, 'Vengeance belongs to me … I will repay.' And again, 'The Lord will judge his people.' God is the judge. The quotations from Deuteronomy 32 remind readers that divine judgment is real and personal -- God himself administers it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Deuteronomy 32:35-36",
-              "text": "",
-              "connection": ""
+              "text": "Vengeance is mine, and recompense, at the time when their foot slides; for the day of their calamity is at hand. Their doom rushes at them.” For Yahweh will judge his people, and have compassion on his servants, when he sees that their power is gone; that there is no one remaining, shut up or left at large.",
+              "connection": "The Song of Moses, source of both quotations: 'Vengeance belongs to me' and 'The Lord will judge his people.'"
             }
           ],
           "thenVsNow": null
@@ -2471,7 +2501,7 @@
         {
           "number": 32,
           "text": "But remember the former days, in which, after you were enlightened, you endured a great struggle with sufferings;",
-          "explainer": "But recall the former days when, after you were enlightened, you endured a hard struggle with sufferings. The tone shifts to encouragement: remember what you have already survived. After their conversion, they endured severe persecution and did not break.",
+          "explainer": "The tone turns to encouragement: remember what you have already come through. Soon after these believers came to faith, they faced severe persecution -- and they held firm. That past faithfulness is a reason to keep going now.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2519,14 +2549,14 @@
         {
           "number": 37,
           "text": "“In a very little while,\nhe who comes will come, and will not wait.",
-          "explainer": "For, 'Yet a little while, and the coming one will come and will not delay.' A quotation from Habakkuk 2:3-4 promises that the wait will not last forever. The one who is coming will arrive on schedule.",
+          "explainer": "For, 'In a very little while, he who comes will come, and will not wait.' A quotation from Habakkuk 2:3-4 promises that the wait will not last forever. The one who is coming will arrive on schedule.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Habakkuk 2:3-4",
-              "text": "",
-              "connection": ""
+              "text": "For the vision is yet for the appointed time, and it hurries toward the end, and won’t prove false. Though it takes time, wait for it; because it will surely come. It won’t delay. Behold, his soul is puffed up. It is not upright in him, but the righteous will live by his faith.",
+              "connection": "Habakkuk's promise that the vision will surely come and that the righteous will live by faith, quoted here to urge patient endurance."
             }
           ],
           "thenVsNow": null
@@ -2534,14 +2564,14 @@
         {
           "number": 38,
           "text": "But the righteous will live by faith.\nIf he shrinks back, my soul has no pleasure in him.”",
-          "explainer": "But my righteous one shall live by faith, and if he shrinks back, my soul has no pleasure in him. The famous declaration that the righteous live by faith. Shrinking back is the opposite of faith and incurs God's displeasure.",
+          "explainer": "Quoting Habakkuk 2:4, the author restates the great truth that the righteous live by faith. Shrinking back from God is the opposite of faith, and God takes no pleasure in it. The call is to keep trusting and keep going.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Romans 1:17",
-              "text": "",
-              "connection": ""
+              "text": "For in it is revealed God’s righteousness from faith to faith. As it is written, “But the righteous shall live by faith.”",
+              "connection": "Paul quotes the same line from Habakkuk 2:4 -- 'the righteous will live by faith' -- as the theme of the gospel."
             }
           ],
           "thenVsNow": null
@@ -2574,8 +2604,8 @@
       "wordStudies": [
         {
           "id": "faith",
-          "greek": "Greek: pistis",
-          "transliteration": "Faith",
+          "greek": "Greek: πίστις (pistis)",
+          "transliteration": "pistis",
           "translatedAs": "Trust, confidence, assurance",
           "meaning": "Trust, confidence, assurance. In Hebrews 11:1, faith is defined not as wishful thinking but as the 'substance' (hypostasis -- underlying reality) of things hoped for and the 'evidence' (elenchos -- proof, conviction) of things not seen. Faith makes the invisible real and the future present.",
           "significance": "11:1"
@@ -2585,7 +2615,7 @@
         {
           "number": 1,
           "text": "Now faith is assurance of things hoped for, proof of things not seen.",
-          "explainer": "Now faith is the assurance of things hoped for, the conviction of things not seen. The most famous definition of faith in the Bible. Faith is not blind optimism but substantive confidence: it gives reality to what is hoped for and provides evidence for what cannot be seen. Faith sees what eyes cannot.",
+          "explainer": "The Bible's best-known definition of faith. Faith is not wishful thinking but solid confidence: it treats what God has promised as certain and stands as proof of realities we cannot see. Faith sees what the eyes cannot.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2606,7 +2636,7 @@
         {
           "number": 3,
           "text": "By faith, we understand that the universe has been framed by the word of God, so that what is seen has not been made out of things which are visible.",
-          "explainer": "By faith we understand that the universe was created by the word of God, so that what is seen was not made out of things that are visible. The first act of faith: believing that the visible world was made by an invisible God through an invisible word. Creation itself requires faith to understand properly.",
+          "explainer": "Faith's first lesson: the visible world was made by the invisible God, simply by his word. Everything we see came from nothing we can see. Understanding creation rightly is itself an act of faith.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2621,8 +2651,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 4:3-8",
-              "text": "",
-              "connection": ""
+              "text": "As time passed, Cain brought an offering to Yahweh from the fruit of the ground. Abel also brought some of the firstborn of his flock and of its fat. Yahweh respected Abel and his offering, but he didn’t respect Cain and his offering. Cain was very angry, and the expression on his face fell. Yahweh said to Cain,…",
+              "connection": "Cain and Abel bring their offerings; God accepts Abel's, and Cain murders him in jealousy."
             }
           ],
           "thenVsNow": null
@@ -2636,8 +2666,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 5:24",
-              "text": "",
-              "connection": ""
+              "text": "Enoch walked with God, and he was not found, for God took him.",
+              "connection": "Enoch walked with God, 'and he was not found, for God took him' -- he was taken without dying."
             }
           ],
           "thenVsNow": null
@@ -2660,8 +2690,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 6:13-22",
-              "text": "",
-              "connection": ""
+              "text": "God said to Noah, “I will bring an end to all flesh, for the earth is filled with violence through them. Behold, I will destroy them and the earth. Make a ship of gopher wood. You shall make rooms in the ship, and shall seal it inside and outside with pitch. This is how you shall make it. The length of the ship…",
+              "connection": "God warns Noah of the coming flood and gives him instructions for the ark, and Noah does everything God commands."
             }
           ],
           "thenVsNow": null
@@ -2675,8 +2705,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 12:1-4",
-              "text": "",
-              "connection": ""
+              "text": "Now Yahweh said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you. I will make of you a great nation. I will bless you and make your name great. You will be a blessing. I will bless those who bless you, and I will curse him who treates you with…",
+              "connection": "God calls Abram to leave his country and family for a land he will be shown, and Abram goes."
             }
           ],
           "thenVsNow": null
@@ -2702,7 +2732,7 @@
         {
           "number": 11,
           "text": "By faith, even Sarah herself received power to conceive, and she bore a child when she was past age, since she counted him faithful who had promised.",
-          "explainer": "By faith Sarah herself received power to conceive, even when she was past the age, since she considered him faithful who had promised. Sarah's faith overcame biological impossibility. She was past childbearing age, but she trusted that God could do what nature could not. Her body said impossible; her faith said God is faithful.",
+          "explainer": "Sarah's faith overcame what was biologically impossible. She was well past childbearing age, yet she trusted that God would keep his promise and do what nature could not. Her body said impossible; her faith said God is faithful.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2720,7 +2750,7 @@
         {
           "number": 13,
           "text": "These all died in faith, not having received the promises, but having seen them and embraced them from afar, and having confessed that they were strangers and pilgrims on the earth.",
-          "explainer": "These all died in faith, not having received the things promised, but having seen them and greeted them from afar, and having acknowledged that they were strangers and exiles on the earth. The patriarchs died without receiving the ultimate fulfillment. They saw the promises from a distance and greeted them like travelers spotting a far-off shore. Their lives were defined by what they were heading toward, not what they possessed.",
+          "explainer": "The patriarchs died before receiving the full fulfillment of God's promises. They saw them from far off and welcomed them, like travelers spotting a distant shore. They openly called themselves strangers and pilgrims on earth -- their lives were shaped by where they were heading, not by what they owned.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2765,8 +2795,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 22:1-19",
-              "text": "",
-              "connection": ""
+              "text": "After these things, God tested Abraham, and said to him, “Abraham!” He said, “Here I am.” He said, “Now take your son, your only son, whom you love, even Isaac, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of.” Abraham rose early in the morning,…",
+              "connection": "The account of God testing Abraham by asking him to offer Isaac on Mount Moriah, and providing a ram in his place."
             }
           ],
           "thenVsNow": null
@@ -2774,7 +2804,7 @@
         {
           "number": 18,
           "text": "to whom it was said, “your offspring will be accounted as from Isaac”;",
-          "explainer": "Of whom it was said, 'Through Isaac shall your offspring be named.' The contradiction is explicit: God promised descendants through Isaac, then told Abraham to kill Isaac. Faith holds onto both promises even when they appear mutually exclusive.",
+          "explainer": "Of whom it was said, 'your offspring will be accounted as from Isaac.' The contradiction is explicit: God promised descendants through Isaac, then told Abraham to kill Isaac. Faith holds onto both promises even when they appear mutually exclusive.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2819,14 +2849,14 @@
         {
           "number": 23,
           "text": "By faith, Moses, when he was born, was hidden for three months by his parents, because they saw that he was a beautiful child, and they were not afraid of the king’s commandment.",
-          "explainer": "By faith Moses, when he was born, was hidden for three months by his parents, because they saw that the child was beautiful, and they were not afraid of the king's edict. Moses' parents defied Pharaoh's death order because they trusted God more than they feared the king. Faith makes you unafraid of the most powerful people on earth.",
+          "explainer": "When Pharaoh ordered Israel's baby boys killed, Moses' parents hid him for three months. They trusted God more than they feared the king. Faith can make ordinary people unafraid of the most powerful rulers on earth.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Exodus 2:1-3",
-              "text": "",
-              "connection": ""
+              "text": "A man of the house of Levi went and took a daughter of Levi as his wife. The woman conceived, and bore a son. When she saw that he was a fine child, she hid him three months. When she could no longer hide him, she took a papyrus basket for him, and coated it with tar and with pitch. She put the child in it, and…",
+              "connection": "Moses' mother hides her baby for three months, then places him in a basket among the reeds of the Nile."
             }
           ],
           "thenVsNow": null
@@ -2834,7 +2864,7 @@
         {
           "number": 24,
           "text": "By faith, Moses, when he had grown up, refused to be called the son of Pharaoh’s daughter,",
-          "explainer": "By faith Moses, when he was grown up, refused to be called the son of Pharaoh's daughter. Moses chose rejection over privilege. He had the most powerful position available in the ancient world and walked away from it.",
+          "explainer": "Raised in Pharaoh's palace, Moses refused to be known as the son of Pharaoh's daughter. He chose to side with God's people over a life of privilege, walking away from one of the most powerful positions in the ancient world.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2864,7 +2894,7 @@
         {
           "number": 27,
           "text": "By faith, he left Egypt, not fearing the wrath of the king; for he endured, as seeing him who is invisible.",
-          "explainer": "By faith he left Egypt, not being afraid of the anger of the king, for he endured as seeing him who is invisible. Moses saw 'him who is invisible' -- the paradox of faith. He perceived a reality that could not be physically seen, and this invisible vision sustained him against the most powerful ruler on earth.",
+          "explainer": "Moses left Egypt without fear of the king's anger. What kept him going was a paradox of faith: he endured as one 'seeing him who is invisible.' He kept God in view, and that unseen reality held him steady against the most powerful ruler on earth.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2873,7 +2903,7 @@
         {
           "number": 28,
           "text": "By faith, he kept the Passover, and the sprinkling of the blood, that the destroyer of the firstborn should not touch them.",
-          "explainer": "By faith he kept the Passover and sprinkled the blood, so that the Destroyer of the firstborn might not touch them. Moses obeyed the Passover instructions, trusting that blood on a doorframe would turn away the angel of death. The command made no natural sense; only faith could motivate compliance.",
+          "explainer": "Moses obeyed God's Passover instructions, trusting that blood on the doorframes would keep the destroyer from striking Israel's firstborn. The command made no natural sense; only faith in God's word could lead someone to follow it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -2897,8 +2927,8 @@
           "crossReferences": [
             {
               "reference": "Joshua 6:1-20",
-              "text": "",
-              "connection": ""
+              "text": "Now Jericho was tightly shut up because of the children of Israel. No one went out, and no one came in. Yahweh said to Joshua, “Behold, I have given Jericho into your hand, with its king and the mighty men of valor. All of your men of war shall march around the city, going around the city once. You shall do this…",
+              "connection": "Israel marches around Jericho for seven days at God's command, and the walls fall down."
             }
           ],
           "thenVsNow": null
@@ -2912,13 +2942,13 @@
           "crossReferences": [
             {
               "reference": "Joshua 2:1-21",
-              "text": "",
-              "connection": ""
+              "text": "Joshua the son of Nun secretly sent two men out of Shittim as spies, saying, “Go, view the land, including Jericho.” They went and came into the house of a prostitute whose name was Rahab, and slept there. The king of Jericho was told, “Behold, men of the children of Israel came in here tonight to spy out the…",
+              "connection": "Rahab hides the Israelite spies in Jericho and is promised safety for her household."
             },
             {
               "reference": "Matthew 1:5",
-              "text": "",
-              "connection": ""
+              "text": "Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse.",
+              "connection": "Rahab appears in Jesus' family line as the mother of Boaz."
             }
           ],
           "thenVsNow": null
@@ -2941,8 +2971,8 @@
           "crossReferences": [
             {
               "reference": "Daniel 6:22",
-              "text": "",
-              "connection": ""
+              "text": "My God has sent his angel, and has shut the lions’ mouths, and they have not hurt me; because as before him innocence was found in me; and also before you, O king, I have done no harm.”",
+              "connection": "Daniel tells the king that God sent his angel and shut the lions' mouths."
             }
           ],
           "thenVsNow": null
@@ -3032,9 +3062,9 @@
       "wordStudies": [
         {
           "id": "pioneer_and_perfecter",
-          "greek": "Greek: archegon kai teleioten",
-          "transliteration": "Pioneer and perfecter",
-          "translatedAs": "The one who begins and completes, the originator a",
+          "greek": "Greek: ἀρχηγὸν καὶ τελειωτήν (archēgon kai teleiōtēn)",
+          "transliteration": "archēgon kai teleiōtēn",
+          "translatedAs": "Author and perfecter",
           "meaning": "The one who begins and completes, the originator and finisher. Jesus is both the first to walk the path of faith and the one who brings it to its intended goal. He is the alpha and omega of faith itself.",
           "significance": "12:2"
         }
@@ -3048,14 +3078,14 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "Athletic competitions were central to Greek culture. The image of stripping off weights and running with endurance would have been immediately vivid. Ancient athletes competed nearly naked to eliminate any drag.",
+            "then": "Athletic competitions were central to Greek culture. The image of stripping off weights and running with endurance would have been immediately vivid. Greek athletes competed naked to eliminate any drag.",
             "now": "The metaphor of life as a long-distance race requiring discipline, endurance, and the shedding of hindrances remains one of the most powerful images in Christian spiritual formation."
           }
         },
         {
           "number": 2,
           "text": "looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.",
-          "explainer": "Looking to Jesus, the founder and perfecter of our faith, who for the joy that was set before him endured the cross, despising the shame, and is seated at the right hand of the throne of God. The ultimate example: Jesus endured the cross not through grim determination but 'for the joy set before him.' He saw beyond the cross to the resurrection and exaltation. His strategy was to look past present suffering to future glory.",
+          "explainer": "Jesus is the ultimate example. He endured the cross not by grim willpower but 'for the joy that was set before him,' seeing past the suffering to the resurrection and his seat at God's right hand. Believers run their race by keeping their eyes fixed on him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3082,14 +3112,14 @@
         {
           "number": 5,
           "text": "and you have forgotten the exhortation which reasons with you as with children,\n“My son, don’t take lightly the chastening of the Lord,\nnor faint when you are reproved by him;",
-          "explainer": "And have you forgotten the exhortation that addresses you as sons? 'My son, do not regard lightly the discipline of the Lord, nor be weary when reproved by him.' The author quotes Proverbs 3:11-12 to reframe suffering as discipline. The word 'son' is key: only sons receive discipline. Suffering is evidence of God's fatherly care, not his absence.",
+          "explainer": "And have you forgotten the exhortation that addresses you as sons? 'My son, don’t take lightly the chastening of the Lord, nor faint when you are reproved by him.' The author quotes Proverbs 3:11-12 to reframe suffering as discipline. The word 'son' is key: only sons receive discipline. Suffering is evidence of God's fatherly care, not his absence.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Proverbs 3:11-12",
-              "text": "",
-              "connection": ""
+              "text": "My son, don’t despise Yahweh’s discipline, neither be weary of his reproof: for whom Yahweh loves, he reproves; even as a father reproves the son in whom he delights.",
+              "connection": "The proverb Hebrews quotes: the Lord disciplines the son he loves, as a father does."
             }
           ],
           "thenVsNow": null
@@ -3163,7 +3193,7 @@
         {
           "number": 13,
           "text": "and make straight paths for your feet, so what is lame may not be dislocated, but rather be healed.",
-          "explainer": "And make straight paths for your feet, so that what is lame may not be put out of joint but rather be healed. Clear the path: remove obstacles that could trip the already-weakened runner. The goal is healing, not further injury.",
+          "explainer": "Clear the path: remove whatever might trip up those who are already weak and struggling. The goal is healing, not further injury -- the stronger believers should make the way easier for the weak.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3196,8 +3226,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 25:29-34",
-              "text": "",
-              "connection": ""
+              "text": "Jacob boiled stew. Esau came in from the field, and he was famished. Esau said to Jacob, “Please feed me with that same red stew, for I am famished.” Therefore his name was called Edom. Jacob said, “First, sell me your birthright.” Esau said, “Behold, I am about to die. What good is the birthright to me?”",
+              "connection": "Esau, hungry from the field, sells his birthright to Jacob for a bowl of stew."
             }
           ],
           "thenVsNow": null
@@ -3232,7 +3262,7 @@
         {
           "number": 20,
           "text": "for they could not stand that which was commanded, “If even an animal touches the mountain, it shall be stoned”;",
-          "explainer": "For they could not endure the order that was given, 'If even a beast touches the mountain, it shall be stoned.' The holiness of Sinai was so intense that even an animal touching it would die. The mountain was a zone of lethal sanctity.",
+          "explainer": "For they could not endure the order that was given, 'If even an animal touches the mountain, it shall be stoned.' The holiness of Sinai was so intense that even an animal touching it would die. The mountain was a zone of lethal sanctity.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3241,7 +3271,7 @@
         {
           "number": 21,
           "text": "and so fearful was the appearance that Moses said, “I am terrified and trembling.”",
-          "explainer": "Indeed, so terrifying was the sight that Moses said, 'I tremble with fear.' Even Moses was terrified. The greatest figure of the old covenant was shaking with fear at Sinai.",
+          "explainer": "Indeed, so terrifying was the sight that Moses said, 'I am terrified and trembling.' Even Moses was terrified. The greatest figure of the old covenant was shaking with fear at Sinai.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3250,7 +3280,7 @@
         {
           "number": 22,
           "text": "But you have come to Mount Zion, and to the city of the living God, the heavenly Jerusalem, and to innumerable multitudes of angels,",
-          "explainer": "But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem, and to innumerable angels in festal gathering. The contrast: believers have not come to Sinai's terror but to Zion's celebration. The heavenly Jerusalem is a city of joy, populated by countless angels in festive assembly.",
+          "explainer": "Believers have not come to the terror of Mount Sinai but to the joy of Mount Zion. This heavenly Jerusalem is the city of the living God, filled with countless angels gathered in celebration.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3262,7 +3292,7 @@
         {
           "number": 23,
           "text": "to the festal gathering and assembly of the firstborn who are enrolled in heaven, to God the Judge of all, to the spirits of just men made perfect,",
-          "explainer": "And to the assembly of the firstborn who are enrolled in heaven, and to God, the judge of all, and to the spirits of the righteous made perfect. The heavenly community includes the 'firstborn' (all believers whose names are written in heaven), God the judge, and the perfected righteous (the chapter 11 heroes now made complete).",
+          "explainer": "The heavenly gathering includes the 'firstborn' -- God's people whose names are written in heaven -- along with God, the Judge of all, and the faithful who have died and are now made perfect, like the heroes of chapter 11.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3271,14 +3301,14 @@
         {
           "number": 24,
           "text": "to Jesus, the mediator of a new covenant, and to the blood of sprinkling that speaks better than that of Abel.",
-          "explainer": "And to Jesus, the mediator of a new covenant, and to the sprinkled blood that speaks a better word than the blood of Abel. Christ's blood speaks 'better' than Abel's: Abel's blood cried for vengeance; Christ's blood speaks forgiveness. The last blood in the Bible's story does not cry for punishment but for mercy.",
+          "explainer": "Abel's blood cried out from the ground for justice (Genesis 4:10). Jesus' blood speaks a better word: forgiveness. It does not call for punishment but secures mercy. Jesus is the go-between of the new covenant God has made with his people.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Genesis 4:10",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh said, “What have you done? The voice of your brother’s blood cries to me from the ground.",
+              "connection": "God tells Cain that Abel's blood cries out to him from the ground -- the blood Christ's 'speaks better' than."
             }
           ],
           "thenVsNow": null
@@ -3301,8 +3331,8 @@
           "crossReferences": [
             {
               "reference": "Haggai 2:6",
-              "text": "",
-              "connection": ""
+              "text": "For this is what Yahweh of Armies says: ‘Yet once, it is a little while, and I will shake the heavens, the earth, the sea, and the dry land;",
+              "connection": "God's promise through Haggai: 'Yet once more... I will shake the heavens and the earth.'"
             }
           ],
           "thenVsNow": null
@@ -3334,8 +3364,8 @@
           "crossReferences": [
             {
               "reference": "Deuteronomy 4:24",
-              "text": "",
-              "connection": ""
+              "text": "For Yahweh your God is a devouring fire, a jealous God.",
+              "connection": "Moses warns Israel that 'for Yahweh your God is a devouring fire' -- the line Hebrews repeats."
             }
           ],
           "thenVsNow": null
@@ -3353,14 +3383,14 @@
           "Obedience to leaders",
           "The great benediction"
         ],
-        "contextInBook": "Chapter 13 functions as the practical conclusion, grounding the letter's soaring theology in daily life. After thirteen chapters of argument about Christ's supremacy, the final word is about love, hospitality, contentment, and faithfulness in ordinary life."
+        "contextInBook": "Chapter 13 functions as the practical conclusion, grounding the letter's soaring theology in daily life. After twelve chapters of argument about Christ's supremacy, the final word is about love, hospitality, contentment, and faithfulness in ordinary life."
       },
       "wordStudies": [
         {
           "id": "outside_the_camp",
-          "greek": "Greek: exo tes paremboles",
-          "transliteration": "Outside the camp",
-          "translatedAs": "In the Levitical system, the carcasses of sin offe",
+          "greek": "Greek: ἔξω τῆς παρεμβολῆς (exō tēs parembolēs)",
+          "transliteration": "exō tēs parembolēs",
+          "translatedAs": "Outside the camp",
           "meaning": "In the Levitical system, the carcasses of sin offerings were burned 'outside the camp.' Jesus was crucified outside Jerusalem's walls. Believers are called to join him there -- accepting rejection by the religious establishment as the cost of following the true sacrifice.",
           "significance": "13:13"
         }
@@ -3369,7 +3399,7 @@
         {
           "number": 1,
           "text": "Let brotherly love continue.",
-          "explainer": "Let brotherly love continue. The first and most basic instruction: keep loving each other. In a community under pressure, the temptation to turn inward and self-protective is real. James insists: maintain the love.",
+          "explainer": "Let brotherly love continue. The first and most basic instruction: keep loving each other. In a community under pressure, the temptation to turn inward and self-protective is real. The author insists: maintain the love.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3384,8 +3414,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 18:1-8",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh appeared to him by the oaks of Mamre, as he sat in the tent door in the heat of the day. He lifted up his eyes and looked, and saw that three men stood opposite him. When he saw them, he ran to meet them from the tent door, and bowed himself to the earth, and said, “My lord, if now I have found favor in your…",
+              "connection": "Abraham welcomes three travelers at Mamre with a meal, not knowing at first that they are the Lord and his angels."
             }
           ],
           "thenVsNow": null
@@ -3393,12 +3423,12 @@
         {
           "number": 3,
           "text": "Remember those who are in bonds, as bound with them; and those who are ill-treated, since you are also in the body.",
-          "explainer": "Remember those who are in prison, as though in prison with them, and those who are mistreated, since you also are in the body. Solidarity with the imprisoned is not optional. The instruction 'as though in prison with them' demands imaginative empathy -- putting yourself in their place.",
+          "explainer": "Remember those who are in prison, as though in prison with them, and those who are mistreated, since you also are in the body. Solidarity with the imprisoned is not optional. The instruction 'as bound with them' demands imaginative empathy -- putting yourself in their place.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Prison in the ancient world', 'explanation': 'Roman prisons provided no food, clothing, or medical care. Prisoners depended entirely on visitors for survival. Visiting a prisoner meant providing their basic needs and also risking being associated with their alleged crimes.'}"
+              "title": "Prisons in the Roman World",
+              "note": "Roman prisons provided little or no food, clothing, or medical care. Prisoners depended on visitors for survival. Visiting a prisoner meant supplying their basic needs and also risking being associated with their alleged crimes."
             }
           ],
           "crossReferences": [],
@@ -3407,7 +3437,7 @@
         {
           "number": 4,
           "text": "Let marriage be held in honor among all, and let the bed be undefiled: but God will judge the sexually immoral and adulterers.",
-          "explainer": "Let marriage be held in honor among all, and let the marriage bed be undefiled, for God will judge the sexually immoral and adulterous. Marriage is to be honored universally ('among all'), and sexual fidelity within marriage is non-negotiable. God himself will judge violations.",
+          "explainer": "Marriage deserves honor from everyone, and sexual faithfulness within marriage is not optional. God himself will judge those who are sexually immoral or unfaithful. Keeping the marriage bed pure honors both one's spouse and God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3416,14 +3446,14 @@
         {
           "number": 5,
           "text": "Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.”",
-          "explainer": "Keep your life free from love of money, and be content with what you have, for he has said, 'I will never leave you nor forsake you.' Contentment is grounded in God's promise of permanent presence. If God never abandons you, anxiety about material provision is unnecessary.",
+          "explainer": "Keep your life free from love of money, and be content with what you have, for he has said, 'I will in no way leave you, neither will I in any way forsake you.' Contentment is grounded in God's promise of permanent presence. If God never abandons you, anxiety about material provision is unnecessary.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Deuteronomy 31:6",
-              "text": "",
-              "connection": ""
+              "text": "Be strong and courageous. Don’t be afraid or scared of them; for Yahweh your God himself is who goes with you. He will not fail you nor forsake you.”",
+              "connection": "Moses tells Israel that God will not fail or forsake them -- the promise Hebrews applies to every believer."
             }
           ],
           "thenVsNow": null
@@ -3437,8 +3467,8 @@
           "crossReferences": [
             {
               "reference": "Psalm 118:6",
-              "text": "",
-              "connection": ""
+              "text": "Yahweh is on my side. I will not be afraid. What can man do to me?",
+              "connection": "The psalm Hebrews quotes: 'Yahweh is on my side. I will not be afraid. What can man do to me?'"
             }
           ],
           "thenVsNow": null
@@ -3455,12 +3485,12 @@
         {
           "number": 8,
           "text": "Jesus Christ is the same yesterday, today, and forever.",
-          "explainer": "Jesus Christ is the same yesterday and today and forever. Leaders change; Christ does not. This declaration of Christ's unchangeability provides stability in a world of flux and the theological anchor for the entire letter.",
+          "explainer": "Leaders come and go; Jesus never changes. This short declaration gives believers stability in an unstable world and anchors the whole letter: the Christ who saved them is the same Christ they can trust today and forever.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "In a community where founding leaders were dying and false teachers were offering 'diverse and strange teachings,' the assertion of Christ's unchangeability provided the fixed point everything else could orbit.",
+            "then": "In a community where founding leaders were dying and false teachers were offering 'various and strange teachings,' the assertion of Christ's unchangeability provided the fixed point everything else could orbit.",
             "now": "This verse is one of the most quoted in Hebrews. It affirms that the Christ who acted in history continues to act in the present and will act in the future. His character, power, and faithfulness do not fluctuate."
           }
         },
@@ -3476,7 +3506,7 @@
         {
           "number": 10,
           "text": "We have an altar from which those who serve the holy tabernacle have no right to eat.",
-          "explainer": "We have an altar from which those who serve the tent have no right to eat. Christians have an 'altar' (Christ's sacrifice) that supersedes the old system. Those who still serve the old tent (tabernacle/Temple) have no access to what Christ's altar provides.",
+          "explainer": "Christians have an 'altar' -- Christ's sacrifice -- that surpasses the old system. Those who still look to the tabernacle and its rituals for access to God have no share in what Christ's sacrifice provides.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3485,7 +3515,7 @@
         {
           "number": 11,
           "text": "For the bodies of those animals, whose blood is brought into the holy place by the high priest as an offering for sin, are burned outside of the camp.",
-          "explainer": "For the bodies of those animals whose blood is brought into the holy places by the high priest as a sacrifice for sin are burned outside the camp. The Day of Atonement sin offering was burned outside the camp. This establishes the parallel with Christ.",
+          "explainer": "On the Day of Atonement, the high priest brought the blood of the sin offering into the holy place, but the animals' bodies were burned outside the camp. This sets up the parallel with Jesus, who suffered outside the city gate (verse 12).",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3524,7 +3554,7 @@
         {
           "number": 15,
           "text": "Through him, then, let us offer up a sacrifice of praise to God\n continually, that is, the fruit of lips which proclaim allegiance to his name.",
-          "explainer": "Through him then let us continually offer up a sacrifice of praise to God, that is, the fruit of lips that acknowledge his name. The sacrifice believers offer is not animals but praise -- 'the fruit of lips.' This is the worship that replaces the entire Temple system: verbal acknowledgment of God through Christ.",
+          "explainer": "The sacrifice believers now offer is not animals but praise -- 'the fruit of lips' that honor God's name. Offered through Jesus and offered continually, this worship replaces the whole temple system.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3551,7 +3581,7 @@
         {
           "number": 18,
           "text": "Pray for us, for we are persuaded that we have a good conscience, desiring to live honorably in all things.",
-          "explainer": "Pray for us, for we are sure that we have a clear conscience, desiring to act honorably in all things. The author requests prayer and affirms personal integrity. The first-person plural may include associates.",
+          "explainer": "The author asks his readers to pray for him and assures them of his integrity: he has a good conscience and wants to live honorably in everything. The 'us' may include those working alongside him.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3560,7 +3590,7 @@
         {
           "number": 19,
           "text": "I strongly urge you to do this, that I may be restored to you sooner.",
-          "explainer": "I urge you the more earnestly to do this in order that I may be restored to you the sooner. The author hopes to visit soon. This personal note suggests an actual relationship with the community, not just a theoretical audience.",
+          "explainer": "The author urges their prayers so he can be brought back to them sooner. This personal note shows a real relationship with these believers -- he knows them and longs to be with them again.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -3569,7 +3599,7 @@
         {
           "number": 20,
           "text": "Now may the God of peace, who brought again from the dead the great shepherd of the sheep with the blood of an eternal covenant, our Lord Jesus,",
-          "explainer": "Now may the God of peace who brought again from the dead our Lord Jesus, the great shepherd of the sheep, by the blood of the eternal covenant... The great benediction begins. It is the only explicit reference to the resurrection in Hebrews. God raised Jesus ('the great shepherd') through 'the blood of the eternal covenant' -- the sacrifice that established the new covenant.",
+          "explainer": "The great closing blessing begins. It is the only place in Hebrews that directly mentions Jesus' resurrection. God brought Jesus, 'the great shepherd of the sheep,' back from the dead through the blood of the eternal covenant -- the sacrifice that established the new covenant.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],

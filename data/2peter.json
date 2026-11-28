@@ -3,8 +3,8 @@
     "id": "2peter",
     "name": "2 Peter",
     "testament": "New Testament",
-    "author": "Simon Peter (disputed; possibly a follower writing in his name)",
-    "dateWritten": "c. 60-90 AD",
+    "author": "Simon Peter, the apostle",
+    "dateWritten": "c. AD 65-68, shortly before Peter's death",
     "writtenFrom": "Traditionally Rome",
     "writtenTo": "Christians in Asia Minor facing false teachers",
     "chapterCount": 3,
@@ -12,7 +12,7 @@
     "explainer": {
       "overview": "2 Peter reads like a last will and testament. Peter knows his death is approaching and writes urgently to prepare his readers for what lies ahead. The letter addresses two crises: false teachers who are infiltrating the church with destructive heresies, and scoffers who mock the promise of Christ's return because it has been delayed. Peter's response combines fiery warnings of divine judgment with pastoral encouragement to grow in knowledge and holiness. The letter's most distinctive contribution is its teaching on the 'day of the Lord' and the destruction and renewal of the cosmos.",
       "historicalContext": "The letter was written as second-generation Christianity grappled with the delay of Christ's return (the 'parousia'). The apostolic generation was dying, and some were asking whether Jesus' promise to return was simply wrong. Meanwhile, false teachers were exploiting this uncertainty to promote moral laxity. Peter addresses both problems by reaffirming the certainty of Christ's return and the reality of divine judgment.",
-      "whyItMatters": "2 Peter is the New Testament's most sustained engagement with the problem of Christ's delayed return. Its argument that God operates on a different timescale ('one day is like a thousand years') and that the delay is motivated by God's patience has shaped Christian eschatology for two millennia. The letter also provides one of the earliest references to Paul's letters as 'Scripture' (3:15-16), showing the process of canon formation already underway.",
+      "whyItMatters": "2 Peter is the New Testament's most sustained engagement with the problem of Christ's delayed return. Its argument that God operates on a different timescale ('one day is with the Lord as a thousand years') and that the delay is motivated by God's patience has shaped Christian eschatology for two millennia. The letter also provides one of the earliest references to Paul's letters as 'Scripture' (3:15-16), showing the process of canon formation already underway.",
       "keyThemes": [
         "Growing in godly character",
         "False teachers and their destruction",
@@ -26,8 +26,8 @@
         "id": "peter_author",
         "name": "Simon Peter",
         "role": "Apostle, author of the letter",
-        "bio": "Peter identifies himself as 'Simon Peter, a servant and apostle of Jesus Christ.' He claims to have been an eyewitness of Christ's majesty at the Transfiguration. He writes in the awareness that his death is imminent, calling his body a 'tent' that he will soon 'put off.' Whether this is Peter himself writing near the end of his life or a disciple writing in his name, the letter carries the weight of apostolic farewell.",
-        "culturalContext": "Farewell discourses and testaments were a recognized genre in Jewish and Greco-Roman literature. A dying leader would gather followers and warn them about future dangers. 2 Peter follows this pattern closely, making it either Peter's actual farewell or a tribute to his legacy in that literary form."
+        "bio": "Peter identifies himself as 'Simon Peter, a servant and apostle of Jesus Christ.' He was an eyewitness of Christ's majesty at the Transfiguration, and he writes knowing his death is near, calling his body a 'tent' that he will soon 'put off.' This letter is his final word to the churches, written from Rome shortly before his martyrdom.",
+        "culturalContext": "Farewell speeches were a familiar form in the ancient world: a dying leader would gather his followers and warn them about dangers to come. Peter writes in this way, as Moses did in Deuteronomy and Paul did in 2 Timothy, leaving his readers a lasting reminder after he is gone."
       },
       {
         "id": "false_teachers_2peter",
@@ -65,8 +65,8 @@
         "isThisBook": false
       },
       {
-        "date": "c. 60-90 AD",
-        "event": "2 Peter written as a farewell testament",
+        "date": "c. 65-68 AD",
+        "event": "Peter writes 2 Peter from Rome as his farewell letter",
         "isThisBook": true
       },
       {
@@ -97,16 +97,16 @@
       "wordStudies": [
         {
           "id": "partakers_of_the_divine_nature",
-          "greek": "Greek: theias koinonoi physeos",
-          "transliteration": "Partakers of the divine nature",
+          "greek": "Greek: θείας κοινωνοὶ φύσεως (theias koinōnoi physeōs)",
+          "transliteration": "theias koinōnoi physeōs",
           "translatedAs": "Sharers in God's own nature",
           "meaning": "Sharers in God's own nature. This striking phrase, unique in the New Testament, uses language familiar to Greek philosophy (especially Stoicism) but fills it with distinctly Christian meaning. It does not mean becoming God but participating in God's moral character through his promises.",
           "significance": "1:4"
         },
         {
           "id": "prophecy",
-          "greek": "Greek: propheteia",
-          "transliteration": "Prophecy",
+          "greek": "Greek: προφητεία (prophēteia)",
+          "transliteration": "prophēteia",
           "translatedAs": "A message from God delivered through human agents",
           "meaning": "A message from God delivered through human agents. Peter insists that prophecy never originated from human will but from the Holy Spirit carrying people along -- the same word used for a ship driven by the wind.",
           "significance": "1:20"
@@ -128,7 +128,22 @@
           ],
           "culturalNotes": [],
           "crossReferences": [],
-          "thenVsNow": null
+          "thenVsNow": null,
+          "twoViews": [
+            {
+              "title": "Did Peter write 2 Peter?",
+              "views": [
+                {
+                  "label": "Traditional view",
+                  "text": "The letter names Simon Peter as author, says he saw Jesus' glory on the mountain of the transfiguration (1:16-18), and expects his death soon, as Jesus foretold (1:14). Supporters date it to the mid-60s AD, shortly before Peter's death in Rome, and explain differences in style from 1 Peter by Peter using a different helper, since 1 Peter was written \"through Silvanus\" (5:12)."
+                },
+                {
+                  "label": "Critical scholars' view",
+                  "text": "Many critical scholars think a later follower wrote 2 Peter in his name, perhaps between AD 80 and 130, as a farewell message from the apostle. They point to Greek quite unlike 1 Peter, heavy borrowing from Jude, a reference to Paul's letters as a known collection alongside \"the other Scriptures\" (3:15-16), and doubts about the letter voiced by early writers such as Origen and Eusebius."
+                }
+              ]
+            }
+          ]
         },
         {
           "number": 2,
@@ -160,8 +175,8 @@
           "crossReferences": [
             {
               "reference": "2 Corinthians 3:18",
-              "text": "",
-              "connection": ""
+              "text": "But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory, even as from the Lord, the Spirit.",
+              "connection": "Paul describes the same transformation from another angle: believers are being changed into the Lord's likeness, which is what sharing in God's nature means."
             }
           ],
           "thenVsNow": null
@@ -169,7 +184,7 @@
         {
           "number": 5,
           "text": "Yes, and for this very cause adding on your part all diligence, in your faith supply moral excellence; and in moral excellence, knowledge;",
-          "explainer": "Peter introduces a chain of virtues to pursue: add to your faith virtue (moral excellence). This is the beginning of a spiritual growth ladder -- each quality builds on the previous one. The list is not random but progressive.",
+          "explainer": "Peter now starts a chain of qualities believers should work hard to build. Faith is the foundation, and on it they are to add moral excellence (goodness of character), and then knowledge. Each step grows out of the one before it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -178,7 +193,7 @@
         {
           "number": 6,
           "text": "and in knowledge, self-control; and in self-control perseverance; and in perseverance godliness;",
-          "explainer": "To virtue add knowledge, to knowledge add self-control, to self-control add perseverance. Knowledge without self-control leads to arrogance; self-control without perseverance collapses under pressure. Each quality stabilizes and completes the others.",
+          "explainer": "The chain continues: knowledge should lead to self-control, self-control to perseverance (staying power under pressure), and perseverance to godliness. Knowing the truth is not enough on its own -- it has to show up in disciplined, steady, God-honoring living.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -187,7 +202,7 @@
         {
           "number": 7,
           "text": "and in godliness brotherly affection; and in brotherly affection, love.",
-          "explainer": "To perseverance add godliness, to godliness add brotherly affection, to brotherly affection add love. The ladder culminates in love (agape) -- the crown of Christian character. The progression moves from inward qualities (faith, virtue) to outward ones (brotherly affection, love).",
+          "explainer": "The last links are brotherly affection -- warm, family-like care for fellow believers -- and finally love (agape), the self-giving love God shows. The ladder that began with faith reaches its peak in love, which is the crown of Christian character.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -223,8 +238,8 @@
           "crossReferences": [
             {
               "reference": "Philippians 2:12-13",
-              "text": "",
-              "connection": ""
+              "text": "So then, my beloved, even as you have always obeyed, not only in my presence, but now much more in my absence, work out your own salvation with fear and trembling. For it is God who works in you both to will and to work for his good pleasure.",
+              "connection": "Paul also links working out our salvation with God working in us -- the same balance as Peter's call to make our calling sure through diligent living."
             }
           ],
           "thenVsNow": null
@@ -259,14 +274,14 @@
         {
           "number": 14,
           "text": "knowing that the putting off of my tent comes swiftly, even as our Lord Jesus Christ made clear to me.",
-          "explainer": "Peter knows that 'the putting off of my tent will be soon, as our Lord Jesus Christ made clear to me.' This likely refers to Jesus' prediction in John 21:18-19 that Peter would die by crucifixion. Peter faces his approaching death with clear-eyed acceptance.",
+          "explainer": "Peter knows that 'the putting off of my tent comes swiftly, even as our Lord Jesus Christ made clear to me.' This likely refers to Jesus' prediction in John 21:18-19 that Peter would die by crucifixion. Peter faces his approaching death with clear-eyed acceptance.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "John 21:18-19",
-              "text": "",
-              "connection": ""
+              "text": "Most certainly I tell you, when you were young, you dressed yourself, and walked where you wanted to. But when you are old, you will stretch out your hands, and another will dress you, and carry you where you don’t want to go.” Now he said this, signifying by what kind of death he would glorify God. When he had…",
+              "connection": "Jesus told Peter that when he was old someone would lead him where he did not want to go, showing by what death he would glorify God. Peter now knows that time is near."
             }
           ],
           "thenVsNow": null
@@ -288,8 +303,8 @@
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The ancient world was full of religious myths and legends. Peter's claim to eyewitness testimony was a powerful counter-argument: this is not mythology but history testified to by people who were there.",
-            "now": "The relationship between faith and historical evidence remains one of the most debated topics in theology. Peter's insistence on eyewitness testimony places Christianity in the category of historical claims, not timeless myths."
+            "then": "The ancient world was full of religious myths and legends. Peter's claim to eyewitness testimony set the gospel apart: this was not mythology but history, told by people who were there.",
+            "now": "Christianity still rests on real events in history, not on timeless myths or private ideas. Readers today can trust the gospel because it comes from people who saw and heard Jesus for themselves."
           }
         },
         {
@@ -301,13 +316,13 @@
           "crossReferences": [
             {
               "reference": "Matthew 17:1-5",
-              "text": "",
-              "connection": ""
+              "text": "After six days, Jesus took with him Peter, James, and John his brother, and brought them up into a high mountain by themselves. He was transfigured before them. His face shone like the sun, and his garments became as white as the light. Behold, Moses and Elijah appeared to them talking with him. Peter answered, and…",
+              "connection": "Matthew's account of the Transfiguration, where the voice from the bright cloud says, 'This is my beloved Son, in whom I am well pleased. Listen to him.'"
             },
             {
               "reference": "Mark 9:2-7",
-              "text": "",
-              "connection": ""
+              "text": "After six days Jesus took with him Peter, James, and John, and brought them up onto a high mountain privately by themselves, and he was changed into another form in front of them. His clothing became glistening, exceedingly white, like snow, such as no launderer on earth can whiten them. Elijah and Moses appeared…",
+              "connection": "Mark's account of the same event, which Peter witnessed with James and John on the mountain."
             }
           ],
           "thenVsNow": null
@@ -315,12 +330,12 @@
         {
           "number": 18,
           "text": "We heard this voice come out of heaven when we were with him on the holy mountain.",
-          "explainer": "Peter says 'we ourselves heard this voice borne from heaven, for we were with him on the holy mountain.' The first-person plural ('we heard,' 'we were there') is the language of personal testimony. Peter stakes his credibility on what he saw and heard.",
+          "explainer": "Peter says 'we heard this voice come out of heaven when we were with him on the holy mountain.' The first-person plural ('we heard,' 'we were there') is the language of personal testimony. Peter stakes his credibility on what he saw and heard.",
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'The holy mountain', 'explanation': \"Peter does not name the mountain but calls it 'holy' -- sanctified by the divine event that occurred there. In Jewish tradition, places became holy through encounters with God (as Sinai became holy through the giving of the law). The mountain's identity matters less than what happened there.\"}"
+              "title": "The Holy Mountain",
+              "note": "Peter does not name the mountain but calls it 'holy' -- set apart by the event that happened there. In the Old Testament, places became holy through meeting with God, as Sinai did when the law was given. What matters most is not where the mountain was but what Peter saw and heard on it."
             }
           ],
           "crossReferences": [],
@@ -329,7 +344,7 @@
         {
           "number": 19,
           "text": "We have the more sure word of prophecy; and you do well that you heed it, as to a lamp shining in a dark place, until the day dawns, and the morning star arises in your hearts:",
-          "explainer": "The prophetic word is made 'more sure' -- confirmed by the Transfiguration experience. Peter tells them to pay attention to Scripture as to 'a lamp shining in a dark place, until the day dawns and the morning star rises in your hearts.' Scripture is the light they need until Christ returns.",
+          "explainer": "The prophetic word is made 'more sure' -- confirmed by the Transfiguration experience. Peter tells them to pay attention to Scripture as to 'a lamp shining in a dark place, until the day dawns, and the morning star arises in your hearts.' Scripture is the light they need until Christ returns.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -350,7 +365,7 @@
         {
           "number": 21,
           "text": "For no prophecy ever came by the will of man: but holy men of God spoke, being moved by the Holy Spirit.",
-          "explainer": "Prophecy never came by the will of man, but people spoke from God as they were 'carried along by the Holy Spirit.' The image is of a ship carried by the wind -- the human authors were real authors with real personalities, but the driving force behind their words was God's Spirit.",
+          "explainer": "Prophecy never came by the will of man, but people spoke from God as they were 'being moved by the Holy Spirit.' The image is of a ship carried by the wind -- the human authors were real authors with real personalities, but the driving force behind their words was God's Spirit.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -369,23 +384,23 @@
           "The tragedy of apostasy",
           "God rescues the godly"
         ],
-        "contextInBook": "Chapter 2 shares extensive material with Jude (almost all of Jude appears in some form here). Whether Peter drew on Jude or vice versa, the shared material shows how seriously the early church took the threat of false teaching."
+        "contextInBook": "Chapter 2 closely parallels much of Jude 4-18 -- the same examples of judgment, the same mention of Balaam, the same vivid images of empty clouds and waterless springs. Both letters show how seriously the apostles took the threat of false teaching inside the church."
       },
       "wordStudies": [
         {
           "id": "destructive_heresies",
-          "greek": "Greek: haireseis apoleias",
-          "transliteration": "Destructive heresies",
-          "translatedAs": "Hairesis originally meant 'a choice' or 'a school ",
+          "greek": "Greek: αἱρέσεις ἀπωλείας (haireseis apōleias)",
+          "transliteration": "haireseis apōleias",
+          "translatedAs": "Destructive heresies",
           "meaning": "Hairesis originally meant 'a choice' or 'a school of thought' (it gives us the word 'heresy'). Combined with apoleia (destruction), it describes teachings that lead to ruin. These are not merely wrong opinions but deadly distortions.",
           "significance": "2:1"
         },
         {
           "id": "tartarus",
-          "greek": "Greek: tartaroo",
-          "transliteration": "Tartarus",
-          "translatedAs": "The only New Testament use of the Greek mythologic",
-          "meaning": "The only New Testament use of the Greek mythological term for the deepest abyss of the underworld. Peter co-opts pagan terminology to describe where fallen angels are held for judgment. His Greek readers would have immediately understood the imagery.",
+          "greek": "Greek: ταρταρόω (tartaroō)",
+          "transliteration": "tartaroō",
+          "translatedAs": "Cast down to Tartarus",
+          "meaning": "A verb meaning 'to cast into Tartarus,' used only here in the New Testament. Tartarus was the Greek name for the deepest pit of the underworld. Peter uses a word his Greek-speaking readers knew to describe the dark prison where the angels who sinned are held until judgment.",
           "significance": "2:4"
         }
       ],
@@ -393,7 +408,7 @@
         {
           "number": 1,
           "text": "But false prophets also arose among the people, as false teachers will also be among you, who will secretly bring in destructive heresies, denying even the Master who bought them, bringing on themselves swift destruction.",
-          "explainer": "False prophets arose among God's people in the past, and false teachers will arise among the readers too. They will 'secretly introduce destructive heresies, even denying the Master who bought them.' The denial of Christ by those within the church -- not by outsiders -- is the greatest danger.",
+          "explainer": "False prophets arose among God's people in the past, and false teachers will arise among the readers too. They will 'secretly bring in destructive heresies, denying even the Master who bought them.' The denial of Christ by those within the church -- not by outsiders -- is the greatest danger.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -405,7 +420,7 @@
         {
           "number": 2,
           "text": "Many will follow their immoral ways, and as a result, the way of the truth will be maligned.",
-          "explainer": "Many will follow their 'sensuality' -- their immoral behavior -- and 'the way of truth will be blasphemed' because of them. The damage false teachers do is not just to their followers but to the reputation of Christianity itself.",
+          "explainer": "Many will follow their 'sensuality' -- their immoral behavior -- and 'the way of the truth will be maligned' because of them. The damage false teachers do is not just to their followers but to the reputation of Christianity itself.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -427,15 +442,15 @@
           "annotations": [],
           "culturalNotes": [
             {
-              "title": "Cultural Context",
-              "note": "{'term': 'Tartarus', 'explanation': 'In Greek mythology, Tartarus was the deepest region of the underworld, where the Titans were imprisoned after their defeat by the Olympian gods. Peter borrows this imagery to describe the holding place for fallen angels -- using a concept his Greek readers would immediately grasp.'}"
+              "title": "Tartarus, the Deepest Pit",
+              "note": "In Greek stories, Tartarus was the lowest region of the underworld, a prison far below the realm of the dead. Peter borrows the name to describe where God holds the angels who sinned until the final judgment -- using a picture his Greek readers would grasp at once."
             }
           ],
           "crossReferences": [
             {
               "reference": "Jude 6",
-              "text": "",
-              "connection": ""
+              "text": "Angels who didn’t keep their first domain, but deserted their own dwelling place, he has kept in everlasting bonds under darkness for the judgment of the great day.",
+              "connection": "Jude makes the same point: angels who left their proper place are kept in darkness, bound for the judgment of the great day."
             }
           ],
           "thenVsNow": null
@@ -449,13 +464,13 @@
           "crossReferences": [
             {
               "reference": "Genesis 6-8",
-              "text": "",
-              "connection": ""
+              "text": "When men began to multiply on the surface of the ground, and daughters were born to them, God’s sons saw that men’s daughters were beautiful, and they took any that they wanted for themselves as wives. …",
+              "connection": "The account of the flood, in which God judged the violent world but saved Noah and his family in the ark."
             },
             {
               "reference": "1 Peter 3:20",
-              "text": "",
-              "connection": ""
+              "text": "who before were disobedient, when God waited patiently in the days of Noah, while the ship was being built. In it, few, that is, eight souls, were saved through water.",
+              "connection": "Peter's first letter also mentions the eight people saved through water in Noah's ark while God patiently waited."
             }
           ],
           "thenVsNow": null
@@ -469,8 +484,8 @@
           "crossReferences": [
             {
               "reference": "Jude 7",
-              "text": "",
-              "connection": ""
+              "text": "Even as Sodom and Gomorrah, and the cities around them, having, in the same way as these, given themselves over to sexual immorality and gone after strange flesh, are shown as an example, suffering the punishment of eternal fire.",
+              "connection": "Jude also points to Sodom and Gomorrah as an example of God's judgment by fire on gross immorality."
             }
           ],
           "thenVsNow": null
@@ -478,7 +493,7 @@
         {
           "number": 7,
           "text": "and delivered righteous Lot, who was very distressed by the lustful life of the wicked",
-          "explainer": "But God rescued righteous Lot, who was 'greatly distressed by the sensual conduct of the wicked.' Even in the worst environment, God identifies and rescues those who remain faithful.",
+          "explainer": "But God rescued righteous Lot, who was 'very distressed by the lustful life of the wicked.' Even in the worst environment, God identifies and rescues those who remain faithful.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -487,7 +502,7 @@
         {
           "number": 8,
           "text": "(for that righteous man dwelling among them, was tormented in his righteous soul from day to day with seeing and hearing lawless deeds):",
-          "explainer": "Lot was 'tormented day after day' by the lawless deeds he saw and heard. Living in the midst of wickedness without becoming numb to it was its own form of suffering. Lot's righteousness was not passivity but agonized resistance.",
+          "explainer": "Lot was 'tormented in his righteous soul from day to day' by the lawless deeds he saw and heard. Living in the midst of wickedness without becoming numb to it was its own form of suffering. Lot's righteousness was not passivity but agonized resistance.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -496,7 +511,7 @@
         {
           "number": 9,
           "text": "the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment;",
-          "explainer": "The conclusion: 'the Lord knows how to rescue the godly from trials and to keep the unrighteous under punishment for the day of judgment.' This is the pastoral point of all three examples -- God is neither powerless nor indifferent. He can and does rescue the faithful while holding the wicked accountable.",
+          "explainer": "The conclusion: 'the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment.' This is the pastoral point of all three examples -- God is neither powerless nor indifferent. He can and does rescue the faithful while holding the wicked accountable.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -523,8 +538,8 @@
           "crossReferences": [
             {
               "reference": "Jude 9",
-              "text": "",
-              "connection": ""
+              "text": "But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, “May the Lord rebuke you!”",
+              "connection": "Jude gives an example of this restraint: even the archangel Michael, disputing with the devil, did not dare to bring a slanderous judgment but said, 'May the Lord rebuke you.'"
             }
           ],
           "thenVsNow": null
@@ -532,7 +547,7 @@
         {
           "number": 12,
           "text": "But these, as unreasoning creatures, born natural animals to be taken and destroyed, speaking evil in matters about which they are ignorant, will in their destroying surely be destroyed,",
-          "explainer": "These false teachers are like 'irrational animals, creatures of instinct, born to be caught and destroyed.' They blaspheme about things they do not understand and will be destroyed in the same destruction they bring on others. The language is harsh because the stakes are eternal.",
+          "explainer": "These false teachers are like 'unreasoning creatures, born natural animals to be taken and destroyed.' They blaspheme about things they do not understand and will be destroyed in the same destruction they bring on others. The language is harsh because the stakes are eternal.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -541,7 +556,7 @@
         {
           "number": 13,
           "text": "receiving the wages of unrighteousness; people who count it pleasure to revel in the daytime, spots and defects, reveling in their deceit while they feast with you;",
-          "explainer": "They count daytime revelry as pleasure -- they are 'blots and blemishes, reveling in their deceptions while they feast with you.' They participate in the community's fellowship meals while secretly undermining its foundations. They are parasites disguised as participants.",
+          "explainer": "They count daytime revelry as pleasure -- they are 'spots and defects, reveling in their deceit while they feast with you.' They participate in the community's fellowship meals while secretly undermining its foundations. They are parasites disguised as participants.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -559,19 +574,19 @@
         {
           "number": 15,
           "text": "forsaking the right way, they went astray, having followed the way of Balaam the son of Beor, who loved the wages of wrongdoing;",
-          "explainer": "They have followed the way of Balaam son of Beor, who 'loved the wages of unrighteousness.' Balaam was a prophet who sold his spiritual gift for money -- the original religious mercenary.",
+          "explainer": "They have followed the way of Balaam son of Beor, who 'loved the wages of wrongdoing.' Balaam was a prophet who sold his spiritual gift for money -- the original religious mercenary.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Numbers 22-24",
-              "text": "",
-              "connection": ""
+              "text": "The children of Israel traveled, and encamped in the plains of Moab beyond the Jordan at Jericho. Balak the son of Zippor saw all that Israel had done to the Amorites. …",
+              "connection": "The story of Balaam, hired by King Balak of Moab to curse Israel, whose donkey saw the angel of the Lord blocking the road."
             },
             {
               "reference": "Jude 11",
-              "text": "",
-              "connection": ""
+              "text": "Woe to them! For they went in the way of Cain, and ran riotously in the error of Balaam for hire, and perished in Korah’s rebellion.",
+              "connection": "Jude also names Balaam's error -- running after profit -- as the path false teachers follow."
             }
           ],
           "thenVsNow": null
@@ -579,7 +594,7 @@
         {
           "number": 16,
           "text": "but he was rebuked for his own disobedience. A mute donkey spoke with a man’s voice and stopped the madness of the prophet.",
-          "explainer": "Balaam was 'rebuked for his own transgression: a speechless donkey spoke with a human voice and restrained the prophet's madness.' The irony is devastating -- a donkey had more spiritual discernment than a professional prophet. The false teachers are worse than Balaam.",
+          "explainer": "The story is almost comic: Balaam's own donkey saw the angel of the Lord and spoke out to stop him, while the famous prophet saw nothing. Peter's point is that greed blinds people -- even an animal had more sense than a prophet bent on profit.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -588,14 +603,14 @@
         {
           "number": 17,
           "text": "These are wells without water, clouds driven by a storm; for whom the blackness of darkness has been reserved forever.",
-          "explainer": "The false teachers are 'waterless springs and mists driven by a storm.' They promise refreshment but deliver nothing. The 'gloom of utter darkness' is reserved for them. Every metaphor emphasizes emptiness -- they are form without substance.",
+          "explainer": "The false teachers are 'wells without water, clouds driven by a storm.' They promise refreshment but deliver nothing. The 'blackness of darkness' is reserved for them. Every metaphor emphasizes emptiness -- they are form without substance.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Jude 12-13",
-              "text": "",
-              "connection": ""
+              "text": "These are hidden rocky reefs in your love feasts when they feast with you, shepherds who without fear feed themselves; clouds without water, carried along by winds; autumn trees without fruit, twice dead, plucked up by the roots; wild waves of the sea, foaming out their own shame; wandering stars, for whom the …",
+              "connection": "Jude uses similar pictures for false teachers: clouds without water, fruitless trees, wild waves, and wandering stars."
             }
           ],
           "thenVsNow": null
@@ -612,7 +627,7 @@
         {
           "number": 19,
           "text": "promising them liberty, while they themselves are bondservants of corruption; for a man is brought into bondage by whoever overcomes him.",
-          "explainer": "They promise freedom while being slaves to corruption themselves. 'For by what a man is overcome, by this he is enslaved.' The false teachers' promise of spiritual liberty is a cruel deception -- they cannot deliver what they themselves do not possess.",
+          "explainer": "They promise freedom while being slaves to corruption themselves. 'For a man is brought into bondage by whoever overcomes him.' The false teachers' promise of spiritual liberty is a cruel deception -- they cannot deliver what they themselves do not possess.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -630,8 +645,8 @@
           "crossReferences": [
             {
               "reference": "Matthew 12:45",
-              "text": "",
-              "connection": ""
+              "text": "Then he goes, and takes with himself seven other spirits more evil than he is, and they enter in and dwell there. The last state of that man becomes worse than the first. Even so will it be also to this evil generation.”",
+              "connection": "Jesus taught that when an evil spirit returns with seven worse ones, 'the last state of that man becomes worse than the first' -- the same phrase Peter uses."
             }
           ],
           "thenVsNow": null
@@ -639,7 +654,7 @@
         {
           "number": 21,
           "text": "For it would be better for them not to have known the way of righteousness, than, after knowing it, to turn back from the holy commandment delivered to them.",
-          "explainer": "It would have been better for them never to have known the way of righteousness than, after knowing it, to turn back from the holy commandment delivered to them. Knowledge increases responsibility. Greater light means greater accountability.",
+          "explainer": "Peter speaks of false teachers who knew the way of righteousness and then turned away from God's holy commandment. Knowing the truth increases responsibility. Greater light means greater accountability, so rejecting what you once knew is worse than never having heard it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -648,14 +663,14 @@
         {
           "number": 22,
           "text": "But it has happened to them according to the true proverb, “The dog turns to his own vomit again,” and “the sow that has washed to wallowing in the mire.”",
-          "explainer": "Peter quotes two proverbs: 'The dog returns to its own vomit' and 'the sow, after washing herself, returns to wallow in the mire.' The imagery is deliberately disgusting -- apostasy is not a neutral choice but a revolting return to what was rightfully abandoned.",
+          "explainer": "Peter quotes two proverbs: 'The dog turns to his own vomit again' and 'the sow that has washed to wallowing in the mire.' The imagery is deliberately disgusting -- apostasy is not a neutral choice but a revolting return to what was rightfully abandoned.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Proverbs 26:11",
-              "text": "",
-              "connection": ""
+              "text": "As a dog that returns to his vomit, so is a fool who repeats his folly.",
+              "connection": "The source of Peter's first proverb: 'As a dog that returns to his vomit, so is a fool who repeats his folly.'"
             }
           ],
           "thenVsNow": null
@@ -665,7 +680,7 @@
     {
       "number": 3,
       "explainer": {
-        "summary": "The final chapter addresses the scoffers' central objection: 'Where is the promise of his coming?' Peter answers by pointing to the flood as proof that God has intervened catastrophically before, by explaining that God's timescale is not ours ('one day is like a thousand years'), and by revealing that the delay is motivated by God's patience -- he wants all people to come to repentance. The chapter culminates in a vision of cosmic destruction and renewal: the present heavens and earth will be dissolved, and new heavens and a new earth will emerge.",
+        "summary": "The final chapter addresses the scoffers' central objection: 'Where is the promise of his coming?' Peter answers by pointing to the flood as proof that God has intervened catastrophically before, by explaining that God's timescale is not ours ('one day is with the Lord as a thousand years'), and by revealing that the delay is motivated by God's patience -- he wants all people to come to repentance. The chapter culminates in a vision of cosmic destruction and renewal: the present heavens and earth will be dissolved, and new heavens and a new earth will emerge.",
         "themes": [
           "Scoffers and the delayed return of Christ",
           "God's patience as the reason for delay",
@@ -673,23 +688,23 @@
           "Paul's letters as Scripture",
           "Living in light of the end"
         ],
-        "contextInBook": "Chapter 3 addresses the most pressing pastoral issue facing Peter's readers: the apparent failure of Christ to return as promised. Peter transforms this crisis of faith into an opportunity for deeper understanding of God's character."
+        "contextInBook": "Chapter 3 answers the scoffers who mocked the promise of Christ's return because it had not happened yet. Peter shows that God's apparent delay is really his patience, and he calls believers to holy living while they wait for the day of the Lord."
       },
       "wordStudies": [
         {
           "id": "scoffers",
-          "greek": "Greek: empaiktai",
-          "transliteration": "Scoffers",
+          "greek": "Greek: ἐμπαῖκται (empaiktai)",
+          "transliteration": "empaiktai",
           "translatedAs": "Mockers, those who ridicule",
           "meaning": "Mockers, those who ridicule. The word implies not just doubt but contemptuous dismissal. These scoffers are not asking honest questions but mocking the very idea of divine intervention.",
           "significance": "3:3"
         },
         {
           "id": "elements",
-          "greek": "Greek: stoicheia",
-          "transliteration": "Elements",
+          "greek": "Greek: στοιχεῖα (stoicheia)",
+          "transliteration": "stoicheia",
           "translatedAs": "The basic building blocks of the physical universe",
-          "meaning": "The basic building blocks of the physical universe. In ancient thought, these were earth, water, fire, and air. Peter says these fundamental elements will be 'dissolved with intense heat' -- a complete undoing of creation's basic structure.",
+          "meaning": "The basic building blocks of the physical universe. In ancient thought, these were earth, water, fire, and air. Peter says these fundamental elements will be 'dissolved with fervent heat' -- a complete undoing of creation's basic structure.",
           "significance": "3:10"
         }
       ],
@@ -697,14 +712,14 @@
         {
           "number": 1,
           "text": "This is now, beloved, the second letter that I have written to you; and in both of them I stir up your sincere mind by reminding you;",
-          "explainer": "Peter addresses them as 'beloved' and says this is now his second letter to them. Both letters aim to 'stir up your sincere mind by way of reminder.' The pastoral strategy is not new information but renewed attention to what they already know.",
+          "explainer": "Peter addresses them as 'beloved' and says this is now his second letter to them. Both letters aim to 'stir up your sincere mind by reminding you.' The pastoral strategy is not new information but renewed attention to what they already know.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "1 Peter 1:1",
-              "text": "",
-              "connection": ""
+              "text": "Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,",
+              "connection": "Peter's first letter, written to the same scattered believers in Asia Minor. This is his second letter to them."
             }
           ],
           "thenVsNow": null
@@ -721,14 +736,14 @@
         {
           "number": 3,
           "text": "knowing this first, that in the last days mockers will come, walking after their own lusts,",
-          "explainer": "Scoffers will come in the last days, 'following their own sinful desires.' Their mockery is not intellectually honest; it is motivated by their desire to live without accountability. If Christ is not returning, there is no judgment to face.",
+          "explainer": "Scoffers will come in the last days, 'walking after their own lusts.' Their mockery is not intellectually honest; it is motivated by their desire to live without accountability. If Christ is not returning, there is no judgment to face.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Jude 18",
-              "text": "",
-              "connection": ""
+              "text": "They said to you that “In the last time there will be mockers, walking after their own ungodly lusts.”",
+              "connection": "Jude recalls the same apostolic warning: 'In the last time there will be mockers, walking after their own ungodly lusts.'"
             }
           ],
           "thenVsNow": null
@@ -736,13 +751,13 @@
         {
           "number": 4,
           "text": "and saying, “Where is the promise of his coming? For, from the day that the fathers fell asleep, all things continue as they were from the beginning of the creation.”",
-          "explainer": "The scoffers' argument: 'Where is the promise of his coming? Since the fathers fell asleep, everything continues as it was from the beginning of creation.' This is a philosophical argument from uniformity -- nothing has ever changed, so nothing ever will. It assumes that the past is a reliable predictor of the future.",
+          "explainer": "The scoffers' argument: 'Where is the promise of his coming? For, from the day that the fathers fell asleep, all things continue as they were from the beginning of the creation.' This is a philosophical argument from uniformity -- nothing has ever changed, so nothing ever will. It assumes that the past is a reliable predictor of the future.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "The 'delay of the parousia' (Christ's return) was the first major theological crisis of early Christianity. The first generation expected Jesus to return within their lifetime. As apostles died and decades passed, the question became urgent.",
-            "now": "Nearly 2,000 years later, the question has not gone away. Every generation of Christians has had to reckon with the delayed return, and Peter's answer -- that God's patience is the reason -- continues to shape Christian eschatology."
+            "then": "Believers lived eagerly expecting Jesus' return, as he had promised. As the years passed and the first believers began to die, scoffers used the wait to mock the promise and excuse their sin.",
+            "now": "Nearly 2,000 years later, people still ask why Jesus has not returned. Peter's answer -- that God is patient and wants people to repent -- still gives believers confidence to keep waiting and keep sharing the gospel."
           }
         },
         {
@@ -754,8 +769,8 @@
           "crossReferences": [
             {
               "reference": "Genesis 1:6-9",
-              "text": "",
-              "connection": ""
+              "text": "God said, “Let there be an expanse in the middle of the waters, and let it divide the waters from the waters.” God made the expanse, and divided the waters which were under the expanse from the waters which were above the expanse; and it was so. God called the expanse “sky”. There was evening and there was morning,…",
+              "connection": "On the second and third days of creation, God spoke and separated the waters, and the dry land appeared out of the water -- the world formed 'out of water and amid water.'"
             }
           ],
           "thenVsNow": null
@@ -772,7 +787,7 @@
         {
           "number": 7,
           "text": "But the heavens that now exist, and the earth, by the same word have been stored up for fire, being reserved against the day of judgment and destruction of ungodly men.",
-          "explainer": "The present heavens and earth are being 'stored up for fire, kept until the day of judgment and destruction of the ungodly.' Just as water was the instrument of the first destruction, fire will be the instrument of the second. The cosmos is not eternal -- it has an appointment with divine fire.",
+          "explainer": "The present heavens and earth are being 'stored up for fire, being reserved against the day of judgment and destruction of ungodly men.' Just as water was the instrument of the first destruction, fire will be the instrument of the second. The cosmos is not eternal -- it has an appointment with divine fire.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -781,49 +796,49 @@
         {
           "number": 8,
           "text": "But don’t forget this one thing, beloved, that one day is with the Lord as a thousand years, and a thousand years as one day.",
-          "explainer": "Do not ignore this one fact: 'with the Lord one day is as a thousand years, and a thousand years as one day.' God does not experience time the way we do. What seems like an eternity of waiting to us is, from God's perspective, barely a moment.",
+          "explainer": "Do not ignore this one fact: 'one day is with the Lord as a thousand years, and a thousand years as one day.' God does not experience time the way we do. What seems like an eternity of waiting to us is, from God's perspective, barely a moment.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Psalm 90:4",
-              "text": "",
-              "connection": ""
+              "text": "For a thousand years in your sight are just like yesterday when it is past, like a watch in the night.",
+              "connection": "Moses prays, 'A thousand years in your sight are just like yesterday when it is past' -- the passage Peter draws on."
             }
           ],
           "thenVsNow": {
-            "then": "In a world where the expected timeline for Christ's return was measured in years or decades, Peter's reframing in terms of millennia was a radical shift in perspective.",
-            "now": "This verse has generated extensive debate about whether it should be taken literally (as in some millennial calculations) or as a poetic statement about divine transcendence. Most scholars read it as the latter -- a reminder that divine patience operates on a scale incomprehensible to us."
+            "then": "Believers waiting for Christ's return were troubled that years had passed. Peter reminded them that God is not bound by time the way people are.",
+            "now": "When God's promises seem slow, this verse reminds us that God sees time differently than we do. His timing is never late, even when our waiting feels long."
           }
         },
         {
           "number": 9,
           "text": "The Lord is not slow concerning his promise, as some count slowness; but is patient with us, not wishing that any should perish, but that all should come to repentance.",
-          "explainer": "The Lord is not slow about his promise, as some count slowness. Instead, he is 'patient toward you, not wishing that any should perish, but that all should reach repentance.' The delay is not indifference or impotence but mercy. Every day of delay is another day for someone to turn to God.",
+          "explainer": "The Lord is not slow about his promise, as some count slowness. Instead, he is 'patient with us, not wishing that any should perish, but that all should come to repentance.' The delay is not indifference or impotence but mercy. Every day of delay is another day for someone to turn to God.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
           "thenVsNow": {
-            "then": "This verse reframes the entire problem: the delay that seems like evidence against God's faithfulness is actually evidence of his mercy. He is giving people more time to repent.",
-            "now": "This remains one of the most pastorally powerful answers to the problem of the delayed return. It transforms a theological embarrassment into a demonstration of divine love."
+            "then": "This verse reframed the problem: the delay that seemed like evidence against God's faithfulness was actually evidence of his mercy. He was giving people more time to repent.",
+            "now": "Every day Christ has not yet returned is another day of God's patience. Believers today can see the wait not as a broken promise but as God's open invitation for more people to turn to him."
           }
         },
         {
           "number": 10,
           "text": "But the day of the Lord will come as a thief in the night; in which the heavens will pass away with a great noise, and the elements will be dissolved with fervent heat, and the earth and the works that are in it will be burned up.",
-          "explainer": "The day of the Lord will come like a thief -- unexpected and unavoidable. The heavens will pass away with a roar, the elements will be dissolved with fire, and the earth and everything in it will be laid bare. This is total cosmic dissolution, not a local event.",
+          "explainer": "The day of the Lord will arrive suddenly, like a thief no one expects. Peter describes the heavens passing away with a roar, the elements melting in fierce heat, and the earth and everything built on it burned up. This is a judgment on the whole created order, not a local disaster.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "1 Thessalonians 5:2",
-              "text": "",
-              "connection": ""
+              "text": "For you yourselves know well that the day of the Lord comes like a thief in the night.",
+              "connection": "Paul uses the same image: 'the day of the Lord comes like a thief in the night.'"
             },
             {
               "reference": "Matthew 24:43",
-              "text": "",
-              "connection": ""
+              "text": "But know this, that if the master of the house had known in what watch of the night the thief was coming, he would have watched, and would not have allowed his house to be broken into.",
+              "connection": "Jesus said that if the master of the house had known when the thief was coming, he would have stayed awake -- so his followers must always be ready."
             }
           ],
           "thenVsNow": null
@@ -831,7 +846,7 @@
         {
           "number": 11,
           "text": "Therefore since all these things will be destroyed like this, what kind of people ought you to be in holy living and godliness,",
-          "explainer": "Since all these things are to be dissolved, 'what sort of people ought you to be in lives of holiness and godliness?' The eschatological vision drives the ethical imperative. If the entire material world is temporary, investing your life in character rather than possessions is the only rational choice.",
+          "explainer": "Since all these things are to be dissolved, 'what kind of people ought you to be in holy living and godliness?' The eschatological vision drives the ethical imperative. If the entire material world is temporary, investing your life in character rather than possessions is the only rational choice.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -840,7 +855,7 @@
         {
           "number": 12,
           "text": "looking for and earnestly desiring the coming of the day of God, which will cause the burning heavens to be dissolved, and the elements will melt with fervent heat?",
-          "explainer": "They should be 'waiting for and hastening the coming of the day of God.' The idea that human behavior can 'hasten' God's timing is remarkable. Some Jewish traditions held that if all Israel repented for even one day, the Messiah would come. Peter may share this view -- faithfulness accelerates God's plan.",
+          "explainer": "Believers are to look forward to the day of God and long for it eagerly. The Greek word behind 'earnestly desiring' can also mean 'hastening,' suggesting that holy living and prayer are part of how God brings that day. Christians live not in dread of the end but in eager hope.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -849,19 +864,19 @@
         {
           "number": 13,
           "text": "But, according to his promise, we look for new heavens and a new earth, in which righteousness dwells.",
-          "explainer": "According to God's promise, 'we are waiting for new heavens and a new earth in which righteousness dwells.' The destruction is not the end but the beginning of something better. The future is not annihilation but renewal -- a cosmos purged of evil where righteousness is at home.",
+          "explainer": "According to God's promise, 'we look for new heavens and a new earth, in which righteousness dwells.' The destruction is not the end but the beginning of something better. The future is not annihilation but renewal -- a cosmos purged of evil where righteousness is at home.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Isaiah 65:17",
-              "text": "",
-              "connection": ""
+              "text": "“For, behold, I create new heavens and a new earth; and the former things will not be remembered, nor come into mind.",
+              "connection": "God promised through Isaiah, 'I create new heavens and a new earth; and the former things will not be remembered.'"
             },
             {
               "reference": "Revelation 21:1",
-              "text": "",
-              "connection": ""
+              "text": "I saw a new heaven and a new earth: for the first heaven and the first earth have passed away, and the sea is no more.",
+              "connection": "John sees the fulfillment: 'I saw a new heaven and a new earth: for the first heaven and the first earth have passed away.'"
             }
           ],
           "thenVsNow": null
@@ -869,7 +884,7 @@
         {
           "number": 14,
           "text": "Therefore, beloved, seeing that you look for these things, be diligent to be found in peace, without defect and blameless in his sight.",
-          "explainer": "Therefore, beloved, since you are waiting for these things, be diligent to be found by him 'without spot or blemish, and at peace.' The expectation of the end produces not panic but peace, not frantic activity but diligent holiness.",
+          "explainer": "Therefore, beloved, since you are waiting for these things, be diligent to be found by him 'in peace, without defect and blameless.' The expectation of the end produces not panic but peace, not frantic activity but diligent holiness.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -878,14 +893,14 @@
         {
           "number": 15,
           "text": "Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the wisdom given to him, wrote to you;",
-          "explainer": "Count the patience of our Lord as salvation, 'just as our beloved brother Paul also wrote to you according to the wisdom given to him.' Peter cites Paul as an authority and calls him 'beloved brother.' This is a remarkable endorsement, especially given the tensions between Peter and Paul recorded in Galatians 2.",
+          "explainer": "Count the patience of our Lord as salvation, 'even as our beloved brother Paul also, according to the wisdom given to him, wrote to you.' Peter cites Paul as an authority and calls him 'beloved brother.' This is a remarkable endorsement, especially given the tensions between Peter and Paul recorded in Galatians 2.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [
             {
               "reference": "Romans 2:4",
-              "text": "",
-              "connection": ""
+              "text": "Or do you despise the riches of his goodness, forbearance, and patience, not knowing that the goodness of God leads you to repentance?",
+              "connection": "Paul writes that God's kindness and patience are meant to lead people to repentance -- the same point Peter makes about the Lord's patience."
             }
           ],
           "thenVsNow": null
@@ -893,7 +908,7 @@
         {
           "number": 16,
           "text": "as also in all of his letters, speaking in them of these things. In those, there are some things that are hard to understand, which the ignorant and unsettled twist, as they also do to the other Scriptures, to their own destruction.",
-          "explainer": "Paul speaks of these things in all his letters, in which 'there are some things hard to understand, which the ignorant and unstable twist to their own destruction, as they do the other Scriptures.' This is extraordinary -- Peter places Paul's letters on the same level as 'the other Scriptures.' The New Testament canon is being formed before our eyes.",
+          "explainer": "Paul speaks of these things in all his letters, in which 'there are some things that are hard to understand, which the ignorant and unsettled twist, as they also do to the other Scriptures, to their own destruction.' This is extraordinary -- Peter places Paul's letters on the same level as 'the other Scriptures.' The New Testament canon is being formed before our eyes.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -905,7 +920,7 @@
         {
           "number": 17,
           "text": "You therefore, beloved, knowing these things beforehand, beware, lest being carried away with the error of the wicked, you fall from your own steadfastness.",
-          "explainer": "Peter warns them to be on guard so that they are not 'carried away with the error of lawless people' and lose their own stability. Forewarned is forearmed -- knowing that deception is coming gives them the ability to resist it.",
+          "explainer": "Peter warns them to be on guard so that they are not 'carried away with the error of the wicked' and lose their own stability. Forewarned is forearmed -- knowing that deception is coming gives them the ability to resist it.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
@@ -914,7 +929,7 @@
         {
           "number": 18,
           "text": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.",
-          "explainer": "The letter ends with a single command and a doxology: 'Grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and to the day of eternity. Amen.' The antidote to false teaching is not just defensive vigilance but active growth in knowing Christ.",
+          "explainer": "The letter ends with a single command and a doxology: 'Grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.' The antidote to false teaching is not just defensive vigilance but active growth in knowing Christ.",
           "annotations": [],
           "culturalNotes": [],
           "crossReferences": [],
